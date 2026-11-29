@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<title>TRAPFAN — Competition results</title>
+<style>
+:root{color-scheme:dark;--bg:#101c29;--panel:#192d3c;--line:#284654;--cyan:#67e0dc;--ink:#f5f8fb;--muted:#a2b7c3}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:24px 16px}header{display:flex;align-items:center;justify-content:space-between;gap:12px}header a{color:var(--cyan);font-weight:900;letter-spacing:.15em;text-decoration:none}h1{font-size:clamp(24px,5vw,42px);margin:36px 0 8px}p{color:var(--muted)}button,input,select{font:inherit;border-radius:8px;padding:10px 14px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}button{cursor:pointer}button:hover{border-color:var(--cyan)}form,.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}form input{width:220px;max-width:100%}form button[type=submit]{background:var(--cyan);color:var(--bg);font-weight:700}#status{min-height:24px}#result{margin-top:24px}.toolbar{justify-content:space-between;margin:12px 0}.scroll{overflow:auto;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{padding:12px 14px;text-align:center;border-bottom:1px solid var(--line)}th{background:var(--panel);color:var(--muted);font-size:.78rem;letter-spacing:.07em}th.ownership,td.ownership{width:1%;padding-inline:3px;font-size:.78rem;letter-spacing:0}td.player,th.player,td.city,th.city{text-align:left}td.player{font-weight:650}td.player .player-name{vertical-align:middle}th.stars,td.stars{color:#f7c965;font-weight:800;padding-inline:5px;width:1%}[data-category="FAN"] .stars{color:#67e0dc}[data-category="FUNNY"] .stars{color:#f29ac4}[data-category="PRO"] .stars{color:#e2e8f0}th.final,td.final{background:#342b4d}th.final{color:#e7c6ff}.final-first{border-left:2px solid #9475bd}td.player canvas{vertical-align:middle;width:38px;height:38px;image-rendering:pixelated;border-radius:7px;margin-right:10px}td.perfect{color:#ff6868;font-weight:800}td.near{color:#6be596;font-weight:800}td.missing{color:#77909e}td.total{color:var(--cyan);font-weight:900}td.rank{font-weight:800}small{color:var(--muted)}[hidden]{display:none!important}button:disabled{opacity:.5;cursor:default}@media(max-width:600px){main{padding:16px 10px}th,td{padding:10px 7px}td.player canvas{width:30px;height:30px;margin-right:6px}}
+@media(max-width:700px){table{--rank-width:48px;border-collapse:separate;border-spacing:0}th.rank,td.rank{position:sticky;left:0;z-index:3;width:var(--rank-width);min-width:var(--rank-width);max-width:var(--rank-width);padding-inline:4px;background:var(--bg)}th.player,td.player{position:sticky;left:var(--rank-offset,var(--rank-width));z-index:2;background:var(--bg);box-shadow:2px 0 0 var(--line);padding-inline:5px}th.rank,th.player{background:var(--panel)}td.player{max-width:clamp(112px,42vw,160px);overflow:hidden;text-overflow:ellipsis}td.player .player-name{display:inline-block;vertical-align:middle;max-width:calc(clamp(112px,42vw,160px) - 12px);overflow:hidden;text-overflow:ellipsis}td.player canvas+.player-name{max-width:calc(clamp(112px,42vw,160px) - 48px)}}
+
+/* Presentation only. Layout and score semantics are common to all skins. */
+:root{--row-alt:#152534;--edge:#294b5a;--perfect:#ff6868;--near:#6be596;--final-bg:#342b4d;--final-head:#e7c6ff;--final-edge:#9475bd;--card-radius:14px;--hero-start:#192d3c;--hero-end:#0b1a27;--button:#67e0dc}
+:root[data-skin="master"]{--bg:#100f0d;--panel:#29231a;--line:#554730;--cyan:#eac579;--ink:#fff9eb;--muted:#c6b598;--row-alt:#1c1914;--edge:#927246;--hero-start:#2b2418;--hero-end:#100f0d;--card-radius:6px;--button:#eac579;--final-bg:#342a19;--final-head:#f1d29a;--final-edge:#c39853}
+:root[data-skin="pro"]{--bg:#171d25;--panel:#303b48;--line:#495665;--cyan:#cbd9e7;--ink:#f3f6f9;--muted:#b3c0cf;--row-alt:#202833;--edge:#718397;--hero-start:#303b48;--hero-end:#141b22;--card-radius:3px;--button:#d1e5f8;--final-bg:#353445;--final-head:#eddef7;--final-edge:#9995b9}
+:root[data-skin="fan"]{--bg:#101c29;--panel:#193b47;--line:#2b5362;--cyan:#67e0dc;--ink:#f5f8fb;--muted:#a2b7c3;--row-alt:#152b38;--edge:#2a8190;--hero-start:#164454;--hero-end:#102435;--card-radius:14px;--button:#67e0dc}
+:root[data-skin="funny"]{color-scheme:light;--bg:#fff0f7;--panel:#f5c5db;--line:#dfa7c4;--cyan:#9b225c;--ink:#392033;--muted:#68445a;--row-alt:#fce1ef;--edge:#d779a7;--hero-start:#ffd0e7;--hero-end:#fff5fa;--card-radius:24px;--button:#9b225c;--perfect:#b42339;--near:#087347;--final-bg:#eadcf7;--final-head:#644087;--final-edge:#a986bd}
+:root[data-skin="kids"]{color-scheme:light;--bg:#fff8ee;--panel:#d8f1ed;--line:#b8d9d6;--cyan:#176764;--ink:#243544;--muted:#526474;--row-alt:#eef8f6;--edge:#82c9c0;--hero-start:#cdeee9;--hero-end:#fff2c8;--card-radius:26px;--button:#176764;--perfect:#b42339;--near:#087347;--final-bg:#efdef7;--final-head:#593d75;--final-edge:#a083bf}
+body{transition:background-color .15s,color .15s}
+.skin-tools{display:flex;align-items:center;gap:10px;padding:10px 0 4px;font-weight:700}
+.skin-tools select{min-width:150px;border-color:var(--edge);color:var(--cyan)}
+.event-banner{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:clamp(16px,3vw,28px);border:1px solid var(--edge);border-top:4px solid var(--cyan);border-radius:var(--card-radius);background:linear-gradient(130deg,var(--hero-start),var(--hero-end));align-items:center}
+.event-banner:has(figure:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(180px,38%)}
+.event-copy{min-width:0}
+.event-copy h2{font-size:clamp(25px,4.6vw,45px);line-height:1.12;letter-spacing:-.035em;margin:10px 0 16px;overflow-wrap:anywhere}
+.event-kicker{display:inline-block;font-size:.72rem;font-weight:850;letter-spacing:.18em;color:var(--cyan);border:1px solid var(--edge);border-radius:99px;padding:5px 9px}
+.event-meta{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:.85rem;font-weight:650;letter-spacing:.035em}
+.event-meta>span{display:inline-flex;align-items:center;gap:7px}
+.event-meta svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#progress{color:var(--cyan);font-weight:750;margin:15px 0 0}
+#eventCover{margin:0;min-width:0}
+#coverImage{display:block;width:100%;height:clamp(120px,21vw,198px);object-fit:cover;object-position:center;border-radius:calc(var(--card-radius) * .7);border:1px solid var(--edge)}
+#coverCaption{font-size:.69rem;margin-top:6px;color:var(--muted)}
+.scroll{border-radius:var(--card-radius)}
+tbody tr:nth-child(even){background:var(--row-alt)}
+td.perfect{color:var(--perfect)}td.near{color:var(--near)}
+th.final,td.final{background:var(--final-bg)}th.final{color:var(--final-head)}.final-first{border-left-color:var(--final-edge)}
+[data-skin="kids"] [data-category="FUNNY"] .stars{color:#744a90}
+[data-skin="kids"] td.missing{color:#687b89}
+[data-skin="kids"] form button[type=submit]{color:#fff;background:var(--button)}
+[data-skin="master"] .event-copy h2{font-family:Georgia,serif;letter-spacing:.025em}
+[data-skin="pro"] .event-copy h2{font-family:system-ui,sans-serif;font-weight:900;letter-spacing:.02em;text-transform:uppercase}
+[data-skin="funny"] .event-banner{border-top-width:8px}
+[data-skin="funny"] [data-category="FUNNY"] .stars{color:#a12366}
+[data-skin="funny"] td.missing{color:#755d6d}
+[data-skin="kids"] .event-banner{border-top:8px solid #66c6b8}
+[data-skin="kids"] th{font-weight:900}
+[data-skin="kids"] td.rank{color:#176764}
+@media(max-width:700px){.event-banner:has(figure:not([hidden])){grid-template-columns:1fr;gap:13px}.event-banner{padding:16px}#coverImage{height:118px}tbody tr:nth-child(even) td.rank,tbody tr:nth-child(even) td.player{background:var(--row-alt)}}
+
+
+/* Player event card: only public event snapshot fields, same skin as leaderboard. */
+.player-card-link{display:inline-flex;align-items:center;gap:7px;max-width:100%;padding:3px 0;border:0;background:transparent;text-align:left;border-radius:5px;color:var(--ink);font:inherit;font-weight:750;white-space:nowrap}
+.player-card-link .player-name{text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:4px}
+.player-card-link:hover,.player-card-link:focus-visible{color:var(--cyan);outline:2px solid var(--cyan);outline-offset:2px}
+td.player .player-card-link canvas{flex:none;margin-right:0}
+#playerCard{width:min(620px,calc(100% - 24px));max-height:90dvh;padding:0;margin:auto;border:1px solid var(--edge);border-radius:var(--card-radius);background:var(--bg);color:var(--ink);box-shadow:0 20px 90px #0008}
+#playerCard::backdrop{background:#07121cbb}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+.card-top strong{font-size:.76rem;letter-spacing:.14em;color:var(--cyan)}
+.card-top button{padding:7px 12px;font-weight:750}
+.card-body{padding:clamp(16px,4vw,26px)}
+.card-hero{display:grid;grid-template-columns:108px minmax(0,1fr);gap:18px;align-items:center}
+.card-photo{aspect-ratio:1;border-radius:calc(var(--card-radius) * .7);background:var(--panel);border:1px solid var(--edge);display:grid;place-items:center;overflow:hidden}
+.card-photo canvas{width:100%;height:100%;image-rendering:pixelated}
+.card-initials{font-size:34px;letter-spacing:.02em;font-weight:900;color:var(--cyan)}
+.card-name{font-size:clamp(23px,5vw,36px);line-height:1.12;letter-spacing:-.025em;margin:8px 0;overflow-wrap:anywhere}
+.card-event{color:var(--muted);font-size:.79rem;font-weight:700;letter-spacing:.04em;margin:0;overflow-wrap:anywhere}
+.card-meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin:8px 0;font-size:.86rem;color:var(--muted)}
+.card-own{color:var(--cyan);font-weight:800}
+.card-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:8px;margin:20px 0 12px}
+.card-metric{background:var(--panel);border:1px solid var(--line);border-radius:calc(var(--card-radius) * .65);padding:12px 9px;text-align:center;min-width:0}
+.card-metric small{display:block;font-weight:700;font-size:.68rem;letter-spacing:.06em;line-height:1.3}
+.card-metric strong{display:block;color:var(--cyan);font-size:clamp(23px,5vw,34px);line-height:1.25;font-variant-numeric:tabular-nums}
+.card-metric.star strong{color:#f7c965}
+[data-skin="funny"] .card-metric.star strong{color:#a12366}
+[data-skin="kids"] .card-metric.star strong{color:#744a90}
+.card-section-heading{margin:22px 0 10px;font-size:.86rem;letter-spacing:.08em;color:var(--muted)}
+
+.card-awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.award{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--award);border-radius:7px;background:var(--panel);min-width:0}
+.award[data-level="MASTER"]{--award:#dcae50}.award[data-level="PRO"]{--award:#9caec4}.award[data-level="FAN"]{--award:#40c9dd}.award[data-level="FUNNY"]{--award:#f08ebc}
+.award-label{font-weight:850;font-size:.72rem;letter-spacing:.04em}.award-stars{color:var(--award);font-size:1.03rem;font-weight:900;letter-spacing:.02em;white-space:nowrap}.award-empty{color:var(--muted);font-size:.78rem}
+[data-skin="kids"] .award-stars{color:#765615}[data-skin="kids"] .award[data-level="PRO"] .award-stars{color:#4c6178}[data-skin="kids"] .award[data-level="FAN"] .award-stars{color:#176764}[data-skin="kids"] .award[data-level="FUNNY"] .award-stars{color:#a12366}
+[data-skin="funny"] .award-stars{color:#775216}[data-skin="funny"] .award[data-level="PRO"] .award-stars{color:#46566c}[data-skin="funny"] .award[data-level="FAN"] .award-stars{color:#146876}[data-skin="funny"] .award[data-level="FUNNY"] .award-stars{color:#a12366}
+.card-history{display:grid;gap:7px}
+.history-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);text-decoration:none}
+.history-row:hover,.history-row:focus-visible{outline:2px solid var(--cyan);outline-offset:1px}
+.history-name{display:block;font-weight:800;font-size:.94rem;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:3px}
+.history-details{display:block;margin-top:4px;color:var(--muted);font-size:.72rem;line-height:1.4}
+.history-total{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.history-total strong{display:block;color:var(--cyan);font-size:1rem}
+.history-total small{display:block;color:var(--muted);font-size:.72rem}
+.history-star{color:var(--cyan);font-weight:800}
+.card-empty{padding:13px;background:var(--panel);border-radius:8px;border:1px solid var(--line);font-size:.84rem;color:var(--muted);line-height:1.4}
+.card-rating{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:.79rem;font-weight:700}
+.community-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:750;border:1px solid var(--edge);border-radius:8px;padding:7px 12px;background:var(--panel)}
+.community-link:hover,.community-link:focus-visible{outline:2px solid #1877f2;outline-offset:2px}.fb-icon{display:grid;place-items:end center;width:25px;height:25px;background:#1877f2;color:#fff;border-radius:50%;font:bold 24px/25px Arial,sans-serif;flex:none}.community-photo-label{display:block;color:var(--muted);font-size:.7rem;font-weight:500;margin-top:2px}
+#demoBack{display:inline-block;margin:12px 0 0;color:var(--cyan);font-weight:750}
+@media(max-width:370px){.award{padding:8px 6px}.award-stars{font-size:.82rem}.history-row{padding:9px}.history-details{font-size:.68rem}}
+.card-note{font-size:.78rem;color:var(--muted);line-height:1.5;margin:15px 0 0}
+@media(max-width:700px){.player-card-link{width:100%;overflow:hidden}.player-card-link .player-name{flex:1;min-width:0;max-width:none!important}.card-hero{grid-template-columns:82px minmax(0,1fr);gap:12px}.card-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.card-metric{padding:9px 5px}}
+
+</style>
+<script src="results.js" defer></script>
+</head>
+<body><main>
+<header><a href="./">TRAPFAN</a><label><select id="lang" aria-label="Language"><option value="en">EN</option><option value="lt">LT</option></select></label></header>
+<h1 id="title">Competition results</h1><p id="intro">Enter the view code shown on TF COMPETE.</p>
+<form id="form"><input id="code" aria-label="View code" placeholder="16-character code" maxlength="16" required autocomplete="off" spellcheck="false" autocapitalize="off"><button id="open" type="submit">Open event</button></form>
+<p id="status" role="status" aria-live="polite"></p><a id="demoBack" hidden href="results.html?demo=layout">← DEMO</a>
+<div id="skinTools" class="skin-tools" hidden><label for="skin"><span id="skinLabel">Design</span></label><select id="skin" aria-label="Preview design"><option value="master">MASTER</option><option value="pro">PRO</option><option value="fan" selected>FAN</option><option value="funny">FUNNY</option><option value="kids">KIDS</option></select></div>
+<section id="result" hidden><div class="event-banner"><div class="event-copy"><span id="demoMark" class="event-kicker" hidden>DEMO EVENT</span><h2 id="event"></h2><div id="eventMeta" class="event-meta" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6 7-13a7 7 0 1 0-14 0c0 7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.5"/></svg><span id="eventVenue"></span></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18"/></svg><time id="eventDate" datetime="2026-11-29"></time></span></div><p id="progress"></p><a id="communityLink" class="community-link" href="https://www.facebook.com/groups/2676032672838386" target="_blank" rel="noopener noreferrer"><span class="fb-icon" aria-hidden="true">f</span><span>Trap Fans Club<span class="community-photo-label" id="communityPhotos">Competition photos &amp; community</span></span></a></div><figure id="eventCover" hidden><img id="coverImage" alt="" width="640" height="360"><figcaption id="coverCaption"></figcaption></figure></div><div class="toolbar"><label><span id="sortLabel">Sort:</span> <select id="sort"><option value="rank">Rank</option><option value="no">Player no.</option></select></label><div><button id="refresh" type="button">Refresh</button> <button id="share" type="button">Copy link</button></div></div>
+<div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div>
+<p><small id="note">Provisional ranking until all series are complete. Equal totals share a place.</small></p><p><small id="updated"></small></p></section>
+<dialog id="playerCard" aria-labelledby="cardName">
+<div class="card-top"><strong id="cardTitle">PLAYER CARD</strong><button id="cardClose" type="button" autofocus>Close</button></div>
+<div class="card-body">
+<div class="card-hero"><div id="cardPhoto" class="card-photo"></div><div><p id="cardEvent" class="card-event"></p><h2 id="cardName" class="card-name"></h2><div id="cardMeta" class="card-meta"></div><small id="cardPhotoNote" hidden></small></div></div>
+<div id="cardMetrics" class="card-metrics"></div>
+<h3 id="cardAwardsTitle" class="card-section-heading">ACHIEVEMENTS</h3><div id="cardAwards" class="card-awards"></div>
+<h3 id="cardHistoryTitle" class="card-section-heading">COMPETITION HISTORY</h3><div id="cardHistory" class="card-history"></div>
+<div class="card-rating"><span id="cardRatingTitle">RATING</span><span id="cardRatingState">Coming later</span></div>
+<p id="cardNote" class="card-note"></p>
+</div>
+</dialog>
+</main></body></html>
+
+
