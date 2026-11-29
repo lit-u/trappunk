@@ -30,3 +30,16 @@ test("auth fails closed",()=>{
   const secret="test".repeat(10);
   assert(authorized("Bearer "+secret,secret));assert(!authorized("Bearer nope",secret));assert(!authorized("Bearer ",undefined));
 });
+test("city: legacy compatibility, verified update/removal, independent of avatar and scores",()=>{
+  const before=normalize(raw()),a=raw();a.rows[0].city="PALANGA";a.rows[0].age=99;a.rows[0].country="LT";
+  const withCity=merge(before,normalize(a));
+  assert.equal(withCity.rows[0].city,"PALANGA");
+  assert.equal(publicSnapshot(withCity).rows[0].city,"PALANGA");
+  assert.equal(publicSnapshot(withCity).rows[0].age,undefined);
+  assert.equal(publicSnapshot(withCity).rows[0].country,undefined);
+  assert.equal(merge(withCity,before).rows[0].city,"PALANGA");
+  const b=raw();b.rows[0].city="  KLAIPEDA  ";assert.equal(merge(withCity,normalize(b)).rows[0].city,"KLAIPEDA");
+  b.rows[0].city=null;const cleared=merge(withCity,normalize(b));assert.equal(publicSnapshot(cleared).rows[0].city,undefined);
+  for(const value of ["", "   ", "A".repeat(21), "<script>", 42]){b.rows[0].city=value;assert.throws(()=>normalize(b),{status:400});}
+  b.rows[0].city="ANY CITY";b.rows[0].scores[0]=24;assert.throws(()=>merge(withCity,normalize(b)),{status:409});
+});
