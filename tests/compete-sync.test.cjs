@@ -76,7 +76,7 @@ class E {
 }
 function run(search){
  const els={};const get=id=>els[id]??=new E();get("lang").value=search.includes("lang=lt")?"lt":"en";
- let timers=0;const ctx={document:{getElementById:get,createElement:()=>new E(),createDocumentFragment:()=>new E(),documentElement:{}},location:{search,hash:""},setInterval:()=>{timers++},window:{addEventListener(){}},URLSearchParams};
+ let timers=0;const ctx={document:{getElementById:get,createElement:()=>new E(),createDocumentFragment:()=>new E(),documentElement:new E()},location:{search,hash:""},setInterval:()=>{timers++},window:{addEventListener(){}},URLSearchParams};
  vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(__dirname,"../results.js"),"utf8"),ctx);
  const read=()=>({header:get("head").children[0].children.map(x=>x.textContent),rows:get("rows").children[0].children.map(r=>r.children.map(x=>x.textContent))});
  return {ctx,get,read,timers}
@@ -91,6 +91,15 @@ for(const lang of ["en","lt"]){
  assert.deepEqual(read().rows[1].slice(-4),["190","4★","24","23"]);
  assert.deepEqual(read().rows[2].slice(-4),["184","3★","",""]);
 }
+for(const [skin,category] of [["master","MASTER"],["pro","PRO"],["fan","FAN"],["funny","FUNNY"],["kids","FUNNY"]]){
+ const {ctx,get,read,timers}=run("?demo=layout&skin="+skin);
+ assert.equal(timers,0);assert.equal(get("skinTools").hidden,false);
+ assert.equal(ctx.document.documentElement["data-skin"],skin);
+ assert.ok(get("event").textContent.endsWith(" — "+category));
+ assert.equal(get("eventCover").hidden,false);assert.match(get("coverImage").src,/^assets\//);
+ assert.match(get("eventVenue").textContent,/PALANGA/);assert.match(get("eventDate").textContent,/2026/);
+ assert.deepEqual(read().rows[0].slice(-4),["192","4★","24","25"]);
+}
 const {ctx,read,get,timers}=run("");
 assert.equal(timers,1);
 const evalJS=x=>vm.runInContext(x,ctx);
@@ -98,9 +107,9 @@ for(const [preset,cat] of [["H1C1","MASTER"],["H1C2","PRO"],["H2C1","FAN"],["H2C
 for(const [scores,expect] of [[[15],0],[[16],1],[[21,21],2],[[21,null,21],1],[[23,22,23,22],3],[[24,24,24,24],4],[Array(6).fill(24),4],[Array(8).fill(24),4],[[25,25,25,24,24,24,24,24],5],[[25,25,25,24,null,24,24,24,24],4],[[24,24,24,24,0],4]])assert.equal(evalJS('eventStars('+JSON.stringify(scores)+')'),expect);
 evalJS('snapshot={name:"LIVE",series:10,rows:[{no:1,name:"TEST",scores:Array(10).fill(24)}],updatedAt:"2026-11-29"};render()');
 assert.deepEqual(read().header.slice(-4),["S9","S10","TOTAL","DONE"]);
-assert.equal(get("event").textContent,"LIVE");
+assert.equal(get("event").textContent,"LIVE");assert.equal(get("eventCover").hidden,true);assert.equal(get("eventMeta").hidden,true);
 evalJS('snapshot.preset="H1C2";render()');
-assert.deepEqual(read().header.slice(-5),["S9","S10","TOTAL","★","DONE"]);assert.equal(get("event").textContent,"LIVE — PRO");
+assert.deepEqual(read().header.slice(-5),["S9","S10","TOTAL","★","DONE"]);assert.equal(get("event").textContent,"LIVE — PRO");assert.equal(ctx.document.documentElement["data-skin"],"pro");
 assert.deepEqual(read().rows[0].slice(-3),["240","4★","10/10"]);
 });
 
