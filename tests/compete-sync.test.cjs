@@ -43,3 +43,16 @@ test("city: legacy compatibility, verified update/removal, independent of avatar
   for(const value of ["", "   ", "A".repeat(21), "<script>", 42]){b.rows[0].city=value;assert.throws(()=>normalize(b),{status:400});}
   b.rows[0].city="ANY CITY";b.rows[0].scores[0]=24;assert.throws(()=>merge(withCity,normalize(b)),{status:409});
 });
+
+test("ownership: yes/no/unknown independent from assigned gun and serial",()=>{
+  const a=raw();a.rows[0].ownGun=true;a.rows[0].gunSerial="TFG173";a.rows[1].ownGun=false;
+  const before=normalize(a);const view=publicSnapshot(before);
+  assert.equal(view.rows[0].ownGun,true);assert.equal(view.rows[1].ownGun,false);
+  assert.equal(view.rows[0].gunSerial,undefined);assert.equal(before.rows[0].gunSerial,undefined);
+  assert.deepEqual(merge(before,normalize(raw())),before);
+  const b=raw();b.rows[0].ownGun=false;b.rows[1].ownGun=null;
+  const next=merge(before,normalize(b));assert.equal(publicSnapshot(next).rows[0].ownGun,false);
+  assert.equal(publicSnapshot(next).rows[1].ownGun,undefined);
+  for(const value of ["YES","TFG173",1,0,{}]){b.rows[0].ownGun=value;assert.throws(()=>normalize(b),{status:400});}
+  b.rows[0].ownGun=true;b.rows[0].scores[0]=24;assert.throws(()=>merge(before,normalize(b)),{status:409});
+});
