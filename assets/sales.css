@@ -11,3 +11,11 @@
 .sale-legal p{color:#c4d4de}
 @media(max-width:900px){.sale-product{grid-template-columns:1fr}}
 [hidden]{display:none!important}
+
+.pilot-delivery{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.delivery-summary{margin:0;padding:16px;background:#091722;border:1px solid #304a5b;border-radius:12px}
+.delivery-summary>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid #304a5b;padding:12px 0;font-size:.93rem}
+.delivery-summary>div:last-child{border:0;padding-bottom:0}
+.delivery-summary dt{color:#9ab4c2}.delivery-summary dd{margin:0;color:#edf7f8;text-align:right;font-weight:650;overflow-wrap:anywhere}
+.delivery-summary .delivery-total dd{font-size:1.21rem;color:#67e0dc;font-weight:850}
+@media(max-width:680px){.pilot-delivery{grid-template-columns:1fr;gap:12px}}

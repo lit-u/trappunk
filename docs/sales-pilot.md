@@ -1,0 +1,28 @@
+# TFGUN first-sales pilot — draft, no orders or live payments
+The existing BUY DEVICE page is prepared for a single device sold domestically, with a visible delivery method, delivery estimate, shipping fee and final total. The proposal is €99 including the preconfigured device, installed battery, cardboard holder and a microSD card (new proposed addition; capacity and price still pending). The prior €99 bundle excluded SD; recalculate and confirm the actual price and package before offering it. Self-shipping only; gift checkout is deferred to avoid duplicate inventory allocation. No new checkout backend, customer DB, subscriptions, Stripe Tax activation, or shipment integration.
+
+## Launch checklist (owner and relevant sections)
+1. Confirm actual number of finished tested devices, package dimensions/weight, price and applicable tax treatment; final-device compliance including radio/battery, traceability, seller registration, product and safety information, Lithuanian instructions. Existing LEGAL checkpoint has unresolved items; component compliance alone is not a final-device determination.
+2. Choose carrier + home delivery or locker, verify the installed battery and packaging conditions directly with the carrier, and calculate actual shipping cost and delivery estimate. Never ship a loose or damaged lithium battery as an ordinary parcel. The country setting is LT; start domestically, expand only after separate review. Do not promise a price or date not confirmed.
+3. Prepare public seller identity/contact, purchase/delivery/returns/warranty and privacy information (actual same-origin pages), including the applicable withdrawal procedure and consumer rights. Check current law and obtain appropriate advice. The public Stripe page must show the final total before payment. Shipping/billing/phone data stay in Stripe or a controlled seller system; not GitHub, Neon competition registry, FB or public event pages.
+4. Stripe Dashboard, TEST mode first: create a one-time product price, quantity fixed at 1; Payment Links > Collect customer addresses > billing and shipping; allowed country Lithuania only; add confirmed fixed shipping fee; collect phone if carrier requires it; payment limit equals physically ready stock. Verify receipt, address, price, taxes, limit, refund, and cancellation path. No API credentials or payment card details in GitHub.
+5. When compliance, seller terms and logistics are confirmed, owner approves a LIVE Payment Link. Verify exact product/price, shipping country and fee, inventory quantity and payment limit again. Configure the public values and the readiness flags in assets/sales-config.js. Live payment link must be the canonical HTTPS buy.stripe.com URL, not a test URL. Publish only after owner approval. The gate is a client-side readiness check, not a substitute for actual Stripe configuration, inventory or law. Never rely on the website gate to deactivate a Stripe link already shared.
+6. Each paid order: confirm actual payment status in the Stripe Dashboard, not screenshot or success URL; reserve and record serial privately, package safely, create the carrier label, send tracking with confirmation and required documents, keep private accounting and support records. Disable payment link on stock exhaustion or pause. No customer data in GitHub; no automatic emails or shipment created by this draft.
+
+Official references:
+- Stripe Payment Links creation: https://docs.stripe.com/payment-links/create
+- Stripe shipping/address/limits: https://docs.stripe.com/payment-links/customize
+- EU distance selling: https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/
+- EU product compliance: https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/index_en.htm
+- Carrier restrictions: https://www.omniva.lt/draudziami-siusti-daiktai/ and https://www.post.lt/lt/pagalba/patarimai/draudziami-siusti-daiktai-0
+
+Run `node --test tests/sales-pilot.test.cjs`. Tests are synthetic, not actual payments. Preview checkout remains closed.
+
+## Per-unit checklist (proposed by owner)
+- Receive the board, inspect screen, case, connectors, battery and speaker; use safe non-conductive fastening suited to the specific battery and casing. Do not deform or stress the battery; confirm the installed pack is not loose and audio works after reassembly.
+- Flash the approved stable firmware; record serial and firmware version privately. Do not mix development builds with sellable units.
+- Verify boot/calibration, charging, touch, sound/microphone, all three simulator modes, TRAP score and persistence, and a full test series. Format/test the chosen genuine microSD in the supported format; check save/export/read-back and reboot. The owner proposed at least 5 GB; choose a practical tested capacity (existing 32 GB FAT32 tested configuration is the baseline, other capacities need bench verification).
+- Apply labels, cut and check cardboard holder, include approved safety and use instructions in Lithuanian, verify package contents, clean device, perform final inspection.
+- Package safely, confirm carrier permits installed battery and protects against accidental activation/damage. Weigh and measure the complete package, record shipping fee, package and labour time. Mark a unit ready only after all checks; offer only actual ready stock.
+
+Cost cards: board + battery + microSD + labels + holder + packaging + labour/test + payment fee + compliance/accounting + warranty/returns reserve + shipping (if charged separately, still account for cost). Fill in actual costs and confirm whether €99 remains viable; do not silently absorb SD card cost.

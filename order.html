@@ -11,8 +11,7 @@
 <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="any">
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="assets/sales-config.js"></script>
-<script defer src="assets/sales.js"></script>
-<link rel="stylesheet" href="assets/i18n.css"><script defer src="assets/i18n-lt.js"></script><script defer src="assets/i18n.js"></script></head>
+<link rel="stylesheet" href="assets/i18n.css"><script defer src="assets/i18n-lt.js"></script><script defer src="assets/i18n.js"></script><script defer src="assets/sales.js"></script></head>
 <body>
 <header>
 <div class="wrap top">
@@ -34,15 +33,28 @@
 <div class="card">
 <p class="eyebrow">ONE PREPARED DEVICE</p>
 <h2>TrapFanGun</h2>
-<p>Dual-core ESP32-S3 processor, 3.49-inch IPS touchscreen (640 × 172), and six-axis gyroscope/accelerometer. Delivered with TrapFan software preinstalled and configured. Three modes: TRAP, MOSQUITO and FLY. Review on-device results and export COACH data to microSD (card sold separately).</p>
+<p id="productDescription">Dual-core ESP32-S3 processor, 3.49-inch IPS touchscreen (640 × 172), and six-axis gyroscope/accelerometer. Delivered with TrapFan software preinstalled and configured. Three modes: TRAP, MOSQUITO and FLY. Review on-device results and export COACH data to microSD (microSD planned for the pilot; final package pending).</p>
 <p class="small">DEVICE PRICE · SHIPPING EXTRA</p>
 <p class="sale-price" id="salePrice" aria-live="polite">€99</p>
 <p class="small" id="saleAvailability">Availability confirmed before purchase</p>
-<p><strong>Included in the €99 price:</strong> one tested TrapFanGun with preinstalled software, a battery and a cardboard holder. <strong>Ready to use</strong>, with no firmware installation needed.</p>
-<p><strong>Not included:</strong> microSD card. A microSD card is required for optional COACH export; normal gameplay does not require one.</p>
-<p class="small">Shipping is additional, with destinations and charges confirmed before checkout opens. Final payment total, exact package contents and applicable tax treatment will be disclosed before any order is accepted. No delivery date is promised at this stage.</p>
+<p id="bundleDisclosure"><strong>Planned bundle:</strong> tested TrapFanGun with installed software, battery, cardboard holder and microSD. Final capacity, contents and price are pending.</p>
+<p id="sdDisclosure">microSD is used for optional COACH export and other supported save features. Normal gameplay does not require one.</p>
+<p class="small" id="shippingDisclosure">Shipping is additional, with destinations and charges confirmed before checkout opens. Final payment total, exact package contents and applicable tax treatment will be disclosed before any order is accepted. No delivery date is promised at this stage.</p>
 </div>
 </section>
+<section class="section" aria-labelledby="delivery-title">
+<div class="card pilot-delivery">
+<div><p class="eyebrow" data-lang="en">DELIVERY · FIRST SALES</p><p class="eyebrow" data-lang="lt" hidden>PRISTATYMAS · PIRMIEJI PARDAVIMAI</p>
+<h2 id="delivery-title"><span data-lang="en">One device, delivered to you.</span><span data-lang="lt" hidden>Vienas įrenginys – tiesiai jums.</span></h2>
+<p data-lang="en">Start with one tested device. The seller handles packing and delivery; no account is required on TrapFan.</p><p data-lang="lt" hidden>Pradėkime nuo vieno patikrinto įrenginio. Pardavėjas pasirūpina pakavimu ir pristatymu, TrapFan paskyros nereikia.</p></div>
+<dl class="delivery-summary">
+<div><dt><span data-lang="en">Destination</span><span data-lang="lt" hidden>Pristatymo šalis</span></dt><dd id="deliveryCountry">Lithuania · planned</dd></div>
+<div><dt><span data-lang="en">Delivery method</span><span data-lang="lt" hidden>Pristatymo būdas</span></dt><dd id="deliveryMethod">To be confirmed</dd></div>
+<div><dt><span data-lang="en">Delivery estimate</span><span data-lang="lt" hidden>Pristatymo terminas</span></dt><dd id="deliveryEstimate">To be confirmed</dd></div>
+<div><dt><span data-lang="en">Shipping fee</span><span data-lang="lt" hidden>Siuntimo kaina</span></dt><dd id="deliveryPrice">To be confirmed</dd></div>
+<div class="delivery-total"><dt><span data-lang="en">Total incl. delivery</span><span data-lang="lt" hidden>Iš viso su pristatymu</span></dt><dd id="deliveryTotal">To be confirmed</dd></div>
+</dl>
+</div></section>
 <section class="section" aria-labelledby="choose-title">
 <div class="section-head">
 <p class="eyebrow">CHOOSE WHO RECEIVES IT</p>
@@ -60,7 +72,7 @@
 <p class="number">02 · FOR A FRIEND</p>
 <h3>SHIP TO A FRIEND</h3>
 <p>Buy a prepared device as a gift. The recipient shares their delivery address <strong>privately with the seller</strong>, not in a public challenge or tree. After payment, the seller coordinates the handover with you.</p>
-<a id="checkoutGift" class="btn primary" href="#" rel="noopener noreferrer" hidden>Continue to gift payment</a>
+<a id="checkoutGift" class="btn primary" href="#" rel="noopener noreferrer" hidden>Continue to gift payment</a><p class="small" data-lang="en">Gift checkout is planned for a later stage.</p><p class="small" data-lang="lt" hidden>Dovanos pirkimas numatytas vėlesniam etapui.</p>
 </article>
 </div>
 <p id="saleStatus" class="notice sale-status" role="status">Checkout is not open yet. No payment or order is being accepted.</p>
@@ -88,10 +100,12 @@
 <section class="section sale-legal">
 <p class="eyebrow">BEFORE PUBLIC CHECKOUT</p>
 <h2>Seller and purchase information</h2>
-<p>Checkout will open only after the seller publishes their legal identity and contact information, full price and shipping costs, delivery terms, returns and warranty information, and a privacy notice. No orders are collected on this page while checkout is closed.</p>
+<p id="sellerDisclosure">Checkout will open only after the seller publishes their legal identity and contact information, full price and shipping costs, delivery terms, returns and warranty information, and a privacy notice. No orders are collected on this page while checkout is closed.</p>
+<div id="policyLinks" class="btns" hidden><a id="sellerInfo" class="btn"><span data-lang="en">Seller details</span><span data-lang="lt" hidden>Pardavėjo duomenys</span></a><a id="purchaseTerms" class="btn"><span data-lang="en">Purchase &amp; delivery terms</span><span data-lang="lt" hidden>Pirkimo ir siuntimo sąlygos</span></a><a id="privacyPolicy" class="btn"><span data-lang="en">Privacy notice</span><span data-lang="lt" hidden>Privatumo pranešimas</span></a></div>
 <p class="small">TrapFan is an independent simulator project, not affiliated with IOC or ISSF.</p>
 </section>
 </main>
 <footer class="footer"><div class="wrap foot"><div><strong>TrapFan</strong> · Ready-to-play gyro simulator<br>Independent project.</div><div class="links"><a href="challenge.html">Challenge Forest</a><a href="community.html">Community</a></div></div></footer>
 </body>
 </html>
+
