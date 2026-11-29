@@ -2,6 +2,8 @@
   "use strict";
 
   const $ = (id) => document.getElementById(id);
+  const t = window.tfT || (value => value);
+  const country = window.tfCountry || (value => value);
   const people = JSON.parse($("demoData").textContent);
   const byId = new Map(people.map((person) => [person.id, person]));
   const statusLabels = { invited: "Challenge sent", accepted: "Accepted", delivered: "Device received", recorded: "Result recorded" };
@@ -49,13 +51,13 @@
   function el(tag, className, content) {
     const item = document.createElement(tag);
     if (className) item.className = className;
-    if (content !== undefined && content !== null) item.textContent = String(content);
+    if (content !== undefined && content !== null) item.textContent = t(String(content));
     return item;
   }
   function svgEl(tag, attrs = {}, value) {
     const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
-    Object.entries(attrs).forEach(([name, val]) => node.setAttribute(name, String(val)));
-    if (value !== undefined) node.textContent = String(value);
+    Object.entries(attrs).forEach(([name, val]) => node.setAttribute(name, name === "aria-label" ? t(String(val)) : String(val)));
+    if (value !== undefined) node.textContent = t(String(value));
     return node;
   }
   function updateAddress() {
@@ -84,13 +86,13 @@
     people.slice().sort((a, b) => a.name.localeCompare(b.name)).forEach((person) => {
       const opt = document.createElement("option");
       opt.value = person.id;
-      opt.textContent = person.name + " · " + person.country;
+      opt.textContent = person.name + " · " + country(person.country);
       peopleSelect.append(opt);
     });
     roots.forEach((person) => {
       const opt = document.createElement("option");
       opt.value = person.id;
-      opt.textContent = person.name + "'s tree";
+      opt.textContent = t(person.name + "'s tree");
       rootSelect.append(opt);
     });
   }
@@ -114,7 +116,7 @@
     const matches = roots.filter((root) => {
       const members = people.filter((person) => rootFor(person.id) === root.id);
       return !query || members.some((person) =>
-        (person.name + " " + person.country).toLocaleLowerCase().includes(query));
+        (person.name + " " + person.country + " " + country(person.country)).toLocaleLowerCase().includes(query));
     }).sort((a, b) => descendants(b.id) - descendants(a.id));
     for (const root of matches) {
       const card = el("button", "forest-tile");
@@ -133,8 +135,8 @@
     const root = byId.get(rootFor(selectedId));
     const svg = $("treeSvg");
     svg.replaceChildren();
-    $("treeTitle").textContent = root.name + "'s challenge tree";
-    $("treeCount").textContent = (descendants(root.id) + 1) + " connected shooters in this example";
+    $("treeTitle").textContent = t(root.name + "'s challenge tree");
+    $("treeCount").textContent = t((descendants(root.id) + 1) + " connected shooters in this example");
     $("treeRoot").value = root.id;
 
     const visible = new Map();
@@ -201,7 +203,7 @@
       const name = person.name.length > 14 ? person.name.slice(0, 12) + "…" : person.name;
       g.append(svgEl("text", { x: xy.x - 39, y: xy.y - 12, fill: "#f4faf7", "font-size": "15", "font-weight": "750" }, name));
       g.append(svgEl("text", { x: xy.x - 70, y: xy.y + 15, fill: "#b1cbd0", "font-size": "11.5" },
-        person.country.length > 21 ? person.country.slice(0, 19) + "…" : person.country));
+        country(person.country).length > 21 ? country(person.country).slice(0, 19) + "…" : country(person.country)));
       const note = person.score ? "Score " + person.score : statusLabels[person.status] || "Participant";
       g.append(svgEl("text", { x: xy.x - 70, y: xy.y + 32, fill: person.score ? "#ffcb86" : "#a4dfbf", "font-size": "11", "font-weight": "650" }, note));
       g.addEventListener("click", () => selectPerson(person.id, "tree"));
@@ -292,8 +294,9 @@
     if (activeView === "path") renderPath();
     updateAddress();
   }
-  function inform(text) { $("copyStatus").textContent = text; }
+  function inform(text) { $("copyStatus").textContent = t(text); }
   async function copyText(value) {
+    value = t(value);
     try {
       await navigator.clipboard.writeText(value);
       inform("Copied. Paste the message into email or Facebook.");
@@ -321,7 +324,7 @@
   $("searchInput").addEventListener("keydown", (event) => {
     if (event.key !== "Enter") return;
     const text = event.target.value.trim().toLocaleLowerCase();
-    const match = people.find((person) => (person.name + " " + person.country).toLocaleLowerCase().includes(text));
+    const match = people.find((person) => (person.name + " " + person.country + " " + country(person.country)).toLocaleLowerCase().includes(text));
     if (match) selectPerson(match.id, "path");
   });
   $("shareView").addEventListener("click", () => copyText(window.location.href));

@@ -1,0 +1,11 @@
+/* Shared language selection and fair-play feature. */
+header .top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center}
+header .top nav{justify-content:flex-end;min-width:0}
+.site-language{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;padding:3px;gap:2px;white-space:nowrap}
+.site-language a{font-size:.78rem;font-weight:850;text-decoration:none;color:var(--muted);padding:6px 9px;border-radius:5px;line-height:1.25}
+.site-language a[aria-current=true]{background:var(--orange);color:#16202a}
+.site-language a:focus-visible{outline:2px solid var(--blue)}
+.fair-play{padding-top:32px;padding-bottom:32px}.fair-play-grid{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:22px;align-items:center}.fair-play-grid .lead{max-width:800px}.fair-play-grid .small{margin-bottom:0}.fair-play-mark{display:grid;justify-items:center;text-align:center;background:#122a37;border:1px solid #385a68;border-radius:14px;padding:22px;color:#d5e9ec}.fair-play-mark span{color:var(--orange);font-size:3.5rem;line-height:1;font-weight:900}.fair-play-mark strong{font-size:2.8rem;color:#72e0be;line-height:1.2}.fair-play-mark small{font-size:.68rem;letter-spacing:.07em;font-weight:800;margin-top:8px}
+.cp-page .cp-hero{padding-top:36px}
+@media(max-width:1000px){header .top{grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;padding-top:10px;padding-bottom:10px}header .top .brand{grid-column:1;grid-row:1}header .top .site-language{grid-column:2;grid-row:1}header .top nav{grid-column:1/-1;grid-row:2;justify-content:flex-start;flex-wrap:wrap;max-width:100%;overflow:visible}header .top .brand-logo{width:min(252px,100%)}}
+@media(max-width:580px){header .top .brand-logo{width:min(205px,100%)}header .top nav a{font-size:.72rem;padding:6px 7px}.fair-play-grid{grid-template-columns:1fr}.fair-play-mark{max-width:260px;grid-template-columns:auto auto;justify-content:center;gap:8px 18px}.fair-play-mark small{grid-column:1/-1}.fair-play-mark span{font-size:2.5rem}.fair-play-mark strong{font-size:2.3rem}}

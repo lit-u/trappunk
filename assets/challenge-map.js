@@ -1,6 +1,8 @@
 (() => {
   "use strict";
   const $ = (id) => document.getElementById(id);
+  const t = window.tfT || (value => value);
+  const country = window.tfCountry || (value => value);
   const people = JSON.parse($("demoData").textContent);
   const byId = new Map(people.map(p => [p.id, p]));
   // Geographic coordinates are rounded country centroids for illustration, not personal locations.
@@ -35,20 +37,20 @@
   for (const name of countryNames) {
     const option = document.createElement("option");
     option.value = name;
-    option.textContent = name;
+    option.textContent = country(name);
     $country.append(option);
   }
 
   const node = (tag, attrs = {}, text) => {
     const item = document.createElementNS("http://www.w3.org/2000/svg", tag);
-    for (const [key,value] of Object.entries(attrs)) item.setAttribute(key, String(value));
-    if (text !== undefined) item.textContent = String(text);
+    for (const [key,value] of Object.entries(attrs)) item.setAttribute(key, key === "aria-label" ? t(String(value)) : String(value));
+    if (text !== undefined) item.textContent = t(String(text));
     return item;
   };
   const htmlNode = (tag, cls, text) => {
     const item = document.createElement(tag);
     if (cls) item.className = cls;
-    if (text !== undefined) item.textContent = String(text);
+    if (text !== undefined) item.textContent = t(String(text));
     return item;
   };
   function projection(name) {
@@ -94,7 +96,7 @@
       const path = node("path", { d:mapArc(route.from,route.to,route.kind), fill:"none", stroke:colors[route.kind],
         "stroke-width":Math.min(5,1.7+Math.sqrt(route.count)*1.2),opacity:".82", "stroke-linecap":"round",
         "stroke-dasharray":route.kind === "invited"?"7 6":"none" });
-      path.append(node("title", {}, route.from+" → "+route.to+": "+route.count+" "+kindLabels[route.kind].toLowerCase()+(route.count>1?"s":"")));
+      path.append(node("title", {}, country(route.from)+" → "+country(route.to)+": "+route.count+" "+(window.tfLang==="lt"?t(kindLabels[route.kind]).toLowerCase():kindLabels[route.kind].toLowerCase()+(route.count>1?"s":""))));
       $svg.append(path);
     }
     const visibleCountries = focus === "all" ? countryNames : countryNames.filter(name => name === focus || list.some(r=>r.from===name||r.to===name));
@@ -139,7 +141,7 @@
         button.type="button";
         const mark=htmlNode("i","route-mark "+r.kind);
         button.prepend(mark);
-        button.title=kindLabels[r.kind];
+        button.title=t(kindLabels[r.kind]);
         button.addEventListener("click",()=>{$country.value=r.to;render()});
         box.append(button);
       });
