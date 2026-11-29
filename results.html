@@ -47,6 +47,41 @@ th.final,td.final{background:var(--final-bg)}th.final{color:var(--final-head)}.f
 [data-skin="kids"] td.rank{color:#176764}
 @media(max-width:700px){.event-banner:has(figure:not([hidden])){grid-template-columns:1fr;gap:13px}.event-banner{padding:16px}#coverImage{height:118px}tbody tr:nth-child(even) td.rank,tbody tr:nth-child(even) td.player{background:var(--row-alt)}}
 
+
+/* Player event card: only public event snapshot fields, same skin as leaderboard. */
+.player-card-link{display:inline-flex;align-items:center;gap:7px;max-width:100%;padding:3px 0;border:0;background:transparent;text-align:left;border-radius:5px;color:var(--ink);font:inherit;font-weight:750;white-space:nowrap}
+.player-card-link .player-name{text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:4px}
+.player-card-link:hover,.player-card-link:focus-visible{color:var(--cyan);outline:2px solid var(--cyan);outline-offset:2px}
+td.player .player-card-link canvas{flex:none;margin-right:0}
+#playerCard{width:min(620px,calc(100% - 24px));max-height:90dvh;padding:0;margin:auto;border:1px solid var(--edge);border-radius:var(--card-radius);background:var(--bg);color:var(--ink);box-shadow:0 20px 90px #0008}
+#playerCard::backdrop{background:#07121cbb}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+.card-top strong{font-size:.76rem;letter-spacing:.14em;color:var(--cyan)}
+.card-top button{padding:7px 12px;font-weight:750}
+.card-body{padding:clamp(16px,4vw,26px)}
+.card-hero{display:grid;grid-template-columns:108px minmax(0,1fr);gap:18px;align-items:center}
+.card-photo{aspect-ratio:1;border-radius:calc(var(--card-radius) * .7);background:var(--panel);border:1px solid var(--edge);display:grid;place-items:center;overflow:hidden}
+.card-photo canvas{width:100%;height:100%;image-rendering:pixelated}
+.card-initials{font-size:34px;letter-spacing:.02em;font-weight:900;color:var(--cyan)}
+.card-name{font-size:clamp(23px,5vw,36px);line-height:1.12;letter-spacing:-.025em;margin:8px 0;overflow-wrap:anywhere}
+.card-event{color:var(--muted);font-size:.79rem;font-weight:700;letter-spacing:.04em;margin:0;overflow-wrap:anywhere}
+.card-meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin:8px 0;font-size:.86rem;color:var(--muted)}
+.card-own{color:var(--cyan);font-weight:800}
+.card-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:8px;margin:20px 0 12px}
+.card-metric{background:var(--panel);border:1px solid var(--line);border-radius:calc(var(--card-radius) * .65);padding:12px 9px;text-align:center;min-width:0}
+.card-metric small{display:block;font-weight:700;font-size:.68rem;letter-spacing:.06em;line-height:1.3}
+.card-metric strong{display:block;color:var(--cyan);font-size:clamp(23px,5vw,34px);line-height:1.25;font-variant-numeric:tabular-nums}
+.card-metric.star strong{color:#f7c965}
+[data-skin="funny"] .card-metric.star strong{color:#a12366}
+[data-skin="kids"] .card-metric.star strong{color:#744a90}
+.card-section-heading{margin:22px 0 10px;font-size:.86rem;letter-spacing:.08em;color:var(--muted)}
+.card-series{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:7px}
+.card-score{border:1px solid var(--line);background:var(--panel);border-radius:7px;text-align:center;padding:9px 5px;font-variant-numeric:tabular-nums}
+.card-score small{display:block;font-size:.69rem;letter-spacing:.04em}.card-score strong{display:block;font-size:1.28rem;margin-top:3px}
+.card-score.perfect strong{color:var(--perfect)}.card-score.near strong{color:var(--near)}.card-score.final{background:var(--final-bg);border-color:var(--final-edge)}
+.card-note{font-size:.78rem;color:var(--muted);line-height:1.5;margin:15px 0 0}
+@media(max-width:700px){.player-card-link{width:100%;overflow:hidden}.player-card-link .player-name{flex:1;min-width:0;max-width:none!important}.card-hero{grid-template-columns:82px minmax(0,1fr);gap:12px}.card-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.card-metric{padding:9px 5px}}
+
 </style>
 <script src="results.js" defer></script>
 </head>
@@ -59,4 +94,15 @@ th.final,td.final{background:var(--final-bg)}th.final{color:var(--final-head)}.f
 <section id="result" hidden><div class="event-banner"><div class="event-copy"><span id="demoMark" class="event-kicker" hidden>DEMO EVENT</span><h2 id="event"></h2><div id="eventMeta" class="event-meta" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6 7-13a7 7 0 1 0-14 0c0 7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.5"/></svg><span id="eventVenue"></span></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18"/></svg><time id="eventDate" datetime="2026-11-29"></time></span></div><p id="progress"></p></div><figure id="eventCover" hidden><img id="coverImage" alt="" width="640" height="360"><figcaption id="coverCaption"></figcaption></figure></div><div class="toolbar"><label><span id="sortLabel">Sort:</span> <select id="sort"><option value="rank">Rank</option><option value="no">Player no.</option></select></label><div><button id="refresh" type="button">Refresh</button> <button id="share" type="button">Copy link</button></div></div>
 <div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div>
 <p><small id="note">Provisional ranking until all series are complete. Equal totals share a place.</small></p><p><small id="updated"></small></p></section>
+<dialog id="playerCard" aria-labelledby="cardName">
+<div class="card-top"><strong id="cardTitle">PLAYER CARD</strong><button id="cardClose" type="button" autofocus>Close</button></div>
+<div class="card-body">
+<div class="card-hero"><div id="cardPhoto" class="card-photo"></div><div><p id="cardEvent" class="card-event"></p><h2 id="cardName" class="card-name"></h2><div id="cardMeta" class="card-meta"></div><small id="cardPhotoNote" hidden></small></div></div>
+<div id="cardMetrics" class="card-metrics"></div>
+<h3 id="cardSeriesTitle" class="card-section-heading">SERIES</h3><div id="cardSeries" class="card-series"></div>
+<div id="cardFinalsSection" hidden><h3 id="cardFinalsTitle" class="card-section-heading">FINALS (DEMO)</h3><div id="cardFinals" class="card-series"></div></div>
+<p id="cardNote" class="card-note"></p>
+</div>
+</dialog>
 </main></body></html>
+

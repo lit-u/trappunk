@@ -69,9 +69,12 @@ test("event preset is optional, validated and immutable once recorded",()=>{
 
 const fs=require("node:fs"),vm=require("node:vm"),path=require("node:path");
 class E {
- constructor(){this.value="";this.children=[];this.options=[{},{}];this._text="";this.style={setProperty(){}};}
+ constructor(){this.value="";this.children=[];this.options=[{},{}];this._text="";this.style={setProperty(){}};this.events={};this.open=false;}
  set textContent(t){this._text=String(t);this.children=[]}get textContent(){return this._text+this.children.map(x=>x.textContent).join("")}
- append(x){this.children.push(x)}prepend(x){this.children.unshift(x)}replaceChildren(...c){this.children=c}addEventListener(){}setAttribute(k,v){this[k]=v}
+ append(...x){this.children.push(...x)}prepend(...x){this.children.unshift(...x)}replaceChildren(...c){this.children=c}
+ addEventListener(k,cb){this.events[k]=cb}click(){this.events.click?.()}setAttribute(k,v){this[k]=v}
+ showModal(){this.open=true}close(){this.open=false;this.events.close?.()}
+ getContext(){return {createImageData:(w,h)=>({data:new Uint8ClampedArray(w*h*4)}),putImageData(){}}}
  querySelector(sel){return sel==="th.rank"?this.children[0]?.children[0]:null}getBoundingClientRect(){return {width:48}}closest(){return this}
 }
 function run(search){
@@ -113,3 +116,54 @@ assert.deepEqual(read().header.slice(-5),["S9","S10","TOTAL","★","DONE"]);asse
 assert.deepEqual(read().rows[0].slice(-3),["240","4★","10/10"]);
 });
 
+
+
+test("player card from name button, two portraits, no-photo fallback, demo only finals and both languages",()=>{
+ for(const lang of ["en","lt"]){
+  const {ctx,get,read}=run("?demo=layout&lang="+lang);
+  const body=get("rows").children[0].children;
+  const nameButton=body[0].children[3].children[0];
+  assert.equal(nameButton.className,"player-card-link");
+  nameButton.click();
+  assert.equal(get("playerCard").open,true);
+  assert.equal(get("cardName").textContent,"TEST ALPHA");
+  assert.equal(get("cardPhoto").children[0].width,64);
+  assert.match(get("cardPhotoNote").textContent,/DEMO/);
+  assert.match(get("cardMeta").textContent,/PALANGA/);
+  assert.match(get("cardMetrics").textContent,/192 \/ 200/);
+  assert.match(get("cardMetrics").textContent,/4★/);
+  assert.equal(get("cardSeries").children.length,8);
+  assert.equal(get("cardFinalsSection").hidden,false);
+  assert.equal(get("cardFinals").children.length,2);
+  get("cardClose").click();assert.equal(get("playerCard").open,false);
+  body[1].children[3].children[0].click();
+  assert.equal(get("cardPhoto").children[0].width,64);
+  assert.equal(get("cardMeta").textContent.includes("OWN TFGUN"),false);
+  get("cardClose").click();
+  body[2].children[3].children[0].click();
+  assert.equal(get("cardPhoto").children[0].className,"card-initials");
+  assert.equal(get("cardPhoto").children[0].textContent,"TL");
+  assert.equal(get("cardName").textContent,"TEST LONG PLAYER NAME");
+  assert.equal(read().rows[0][3],"TEST ALPHA");
+ }
+});
+test("live card uses only public event data; zero distinct from pending; refresh updates same event number",()=>{
+ const {ctx,get}=run("");
+ const evalJS=x=>vm.runInContext(x,ctx);
+ evalJS('snapshot={name:"CUP",preset:"H2C2",series:3,updatedAt:"2026-11-29",rows:[{no:2,name:"PLAYER",city:"PALANGA",ownGun:true,scores:[24,0,null],avatar:demoPortrait(3,0),id:"TF-000222",age:55,gunSerial:"777",recoveryHash:"SECRET"}]};render()');
+ get("rows").children[0].children[0].children[3].children[0].click();
+ assert.equal(get("playerCard").open,true);
+ assert.equal(get("cardName").textContent,"PLAYER");
+ assert.equal(get("cardFinalsSection").hidden,true);
+ assert.deepEqual(get("cardSeries").children.map(x=>x.textContent),["S124","S20","S3—"]);
+ assert.match(get("cardMetrics").textContent,/24 \/ 75/);
+ assert.equal(get("cardPhoto").children[0].width,64);
+ const view=["cardName","cardMeta","cardNote","cardMetrics","cardSeries"].map(id=>get(id).textContent).join(" ");
+ for(const privateField of ["TF-000222","55","777","SECRET"])assert.ok(!view.includes(privateField));
+ evalJS('snapshot.rows[0].scores[2]=25;delete snapshot.rows[0].avatar;render()');
+ assert.equal(get("cardPhoto").children[0].className,"card-initials");
+ assert.match(get("cardMetrics").textContent,/49 \/ 75/);
+ assert.equal(get("cardSeries").children[2].textContent,"S325");
+ evalJS('snapshot.rows=[];render()');
+ assert.equal(get("playerCard").open,false);
+});
