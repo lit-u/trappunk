@@ -56,3 +56,51 @@ test("ownership: yes/no/unknown independent from assigned gun and serial",()=>{
   for(const value of ["YES","TFG173",1,0,{}]){b.rows[0].ownGun=value;assert.throws(()=>normalize(b),{status:400});}
   b.rows[0].ownGun=true;b.rows[0].scores[0]=24;assert.throws(()=>merge(before,normalize(b)),{status:409});
 });
+
+test("event preset is optional, validated and immutable once recorded",()=>{
+ const a=raw(),old=normalize(a);a.preset="H2C1";const next=merge(old,normalize(a));
+ assert.equal(next.preset,"H2C1");assert.equal(publicSnapshot(next).preset,"H2C1");assert.deepEqual(merge(next,old),next);
+ assert.equal(publicSnapshot(old).preset,undefined);
+ for(const preset of ["H0C1","FAN","H1C3",null,2]){a.preset=preset;assert.throws(()=>normalize(a),{status:400});}
+ for(const preset of ["H1C1","H1C2","H2C2","H3C1","H3C2"]){a.preset=preset;assert.equal(normalize(a).preset,preset);assert.throws(()=>merge(next,normalize(a)),{status:409});}
+});
+
+// Minimal DOM harness executes the actual page script; no DB/network required.
+
+const fs=require("node:fs"),vm=require("node:vm"),path=require("node:path");
+class E {
+ constructor(){this.value="";this.children=[];this.options=[{},{}];this._text="";this.style={setProperty(){}};}
+ set textContent(t){this._text=String(t);this.children=[]}get textContent(){return this._text+this.children.map(x=>x.textContent).join("")}
+ append(x){this.children.push(x)}prepend(x){this.children.unshift(x)}replaceChildren(...c){this.children=c}addEventListener(){}setAttribute(k,v){this[k]=v}
+ querySelector(sel){return sel==="th.rank"?this.children[0]?.children[0]:null}getBoundingClientRect(){return {width:48}}closest(){return this}
+}
+function run(search){
+ const els={};const get=id=>els[id]??=new E();get("lang").value=search.includes("lang=lt")?"lt":"en";
+ let timers=0;const ctx={document:{getElementById:get,createElement:()=>new E(),createDocumentFragment:()=>new E(),documentElement:{}},location:{search,hash:""},setInterval:()=>{timers++},window:{addEventListener(){}},URLSearchParams};
+ vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(__dirname,"../results.js"),"utf8"),ctx);
+ const read=()=>({header:get("head").children[0].children.map(x=>x.textContent),rows:get("rows").children[0].children.map(r=>r.children.map(x=>x.textContent))});
+ return {ctx,get,read,timers}
+}
+test("results UI: demo, category mapping, event-local stars and normal ten-series layout",()=>{
+for(const lang of ["en","lt"]){
+ const {ctx,get,read,timers}=run("?demo=layout&lang="+lang);
+ assert.equal(timers,0);assert.equal(get("form").hidden,true);
+ assert.match(get("event").textContent,/FAN$/);
+ assert.deepEqual(read().header.slice(-4),[lang==="lt"?"SUMA":"TOTAL","★","F1","F2"]);
+ assert.deepEqual(read().rows[0].slice(-4),["192","4★","24","25"]);
+ assert.deepEqual(read().rows[1].slice(-4),["190","4★","24","23"]);
+ assert.deepEqual(read().rows[2].slice(-4),["184","3★","",""]);
+}
+const {ctx,read,get,timers}=run("");
+assert.equal(timers,1);
+const evalJS=x=>vm.runInContext(x,ctx);
+for(const [preset,cat] of [["H1C1","MASTER"],["H1C2","PRO"],["H2C1","FAN"],["H2C2","FAN"],["H3C1","FUNNY"],["H3C2","FUNNY"],["",""],["FAN",""]])assert.equal(evalJS('categoryFor('+JSON.stringify(preset)+')'),cat);
+for(const [scores,expect] of [[[15],0],[[16],1],[[21,21],2],[[21,null,21],1],[[23,22,23,22],3],[[24,24,24,24],4],[Array(6).fill(24),4],[Array(8).fill(24),4],[[25,25,25,24,24,24,24,24],5],[[25,25,25,24,null,24,24,24,24],4],[[24,24,24,24,0],4]])assert.equal(evalJS('eventStars('+JSON.stringify(scores)+')'),expect);
+evalJS('snapshot={name:"LIVE",series:10,rows:[{no:1,name:"TEST",scores:Array(10).fill(24)}],updatedAt:"2026-11-29"};render()');
+assert.deepEqual(read().header.slice(-4),["S9","S10","TOTAL","DONE"]);
+assert.equal(get("event").textContent,"LIVE");
+evalJS('snapshot.preset="H1C2";render()');
+assert.deepEqual(read().header.slice(-5),["S9","S10","TOTAL","★","DONE"]);assert.equal(get("event").textContent,"LIVE — PRO");
+assert.deepEqual(read().rows[0].slice(-3),["240","4★","10/10"]);
+});
+
