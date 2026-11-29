@@ -75,10 +75,28 @@ td.player .player-card-link canvas{flex:none;margin-right:0}
 [data-skin="funny"] .card-metric.star strong{color:#a12366}
 [data-skin="kids"] .card-metric.star strong{color:#744a90}
 .card-section-heading{margin:22px 0 10px;font-size:.86rem;letter-spacing:.08em;color:var(--muted)}
-.card-series{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:7px}
-.card-score{border:1px solid var(--line);background:var(--panel);border-radius:7px;text-align:center;padding:9px 5px;font-variant-numeric:tabular-nums}
-.card-score small{display:block;font-size:.69rem;letter-spacing:.04em}.card-score strong{display:block;font-size:1.28rem;margin-top:3px}
-.card-score.perfect strong{color:var(--perfect)}.card-score.near strong{color:var(--near)}.card-score.final{background:var(--final-bg);border-color:var(--final-edge)}
+
+.card-awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.award{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--award);border-radius:7px;background:var(--panel);min-width:0}
+.award[data-level="MASTER"]{--award:#dcae50}.award[data-level="PRO"]{--award:#9caec4}.award[data-level="FAN"]{--award:#40c9dd}.award[data-level="FUNNY"]{--award:#f08ebc}
+.award-label{font-weight:850;font-size:.72rem;letter-spacing:.04em}.award-stars{color:var(--award);font-size:1.03rem;font-weight:900;letter-spacing:.02em;white-space:nowrap}.award-empty{color:var(--muted);font-size:.78rem}
+[data-skin="kids"] .award-stars{color:#765615}[data-skin="kids"] .award[data-level="PRO"] .award-stars{color:#4c6178}[data-skin="kids"] .award[data-level="FAN"] .award-stars{color:#176764}[data-skin="kids"] .award[data-level="FUNNY"] .award-stars{color:#a12366}
+[data-skin="funny"] .award-stars{color:#775216}[data-skin="funny"] .award[data-level="PRO"] .award-stars{color:#46566c}[data-skin="funny"] .award[data-level="FAN"] .award-stars{color:#146876}[data-skin="funny"] .award[data-level="FUNNY"] .award-stars{color:#a12366}
+.card-history{display:grid;gap:7px}
+.history-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);text-decoration:none}
+.history-row:hover,.history-row:focus-visible{outline:2px solid var(--cyan);outline-offset:1px}
+.history-name{display:block;font-weight:800;font-size:.94rem;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:3px}
+.history-details{display:block;margin-top:4px;color:var(--muted);font-size:.72rem;line-height:1.4}
+.history-total{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.history-total strong{display:block;color:var(--cyan);font-size:1rem}
+.history-total small{display:block;color:var(--muted);font-size:.72rem}
+.history-star{color:var(--cyan);font-weight:800}
+.card-empty{padding:13px;background:var(--panel);border-radius:8px;border:1px solid var(--line);font-size:.84rem;color:var(--muted);line-height:1.4}
+.card-rating{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:.79rem;font-weight:700}
+.community-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:750;border:1px solid var(--edge);border-radius:8px;padding:7px 12px;background:var(--panel)}
+.community-link:hover,.community-link:focus-visible{outline:2px solid #1877f2;outline-offset:2px}.fb-icon{display:grid;place-items:end center;width:25px;height:25px;background:#1877f2;color:#fff;border-radius:50%;font:bold 24px/25px Arial,sans-serif;flex:none}.community-photo-label{display:block;color:var(--muted);font-size:.7rem;font-weight:500;margin-top:2px}
+#demoBack{display:inline-block;margin:12px 0 0;color:var(--cyan);font-weight:750}
+@media(max-width:370px){.award{padding:8px 6px}.award-stars{font-size:.82rem}.history-row{padding:9px}.history-details{font-size:.68rem}}
 .card-note{font-size:.78rem;color:var(--muted);line-height:1.5;margin:15px 0 0}
 @media(max-width:700px){.player-card-link{width:100%;overflow:hidden}.player-card-link .player-name{flex:1;min-width:0;max-width:none!important}.card-hero{grid-template-columns:82px minmax(0,1fr);gap:12px}.card-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.card-metric{padding:9px 5px}}
 
@@ -89,9 +107,9 @@ td.player .player-card-link canvas{flex:none;margin-right:0}
 <header><a href="./">TRAPFAN</a><label><select id="lang" aria-label="Language"><option value="en">EN</option><option value="lt">LT</option></select></label></header>
 <h1 id="title">Competition results</h1><p id="intro">Enter the view code shown on TF COMPETE.</p>
 <form id="form"><input id="code" aria-label="View code" placeholder="16-character code" maxlength="16" required autocomplete="off" spellcheck="false" autocapitalize="off"><button id="open" type="submit">Open event</button></form>
-<p id="status" role="status" aria-live="polite"></p>
+<p id="status" role="status" aria-live="polite"></p><a id="demoBack" hidden href="results.html?demo=layout">← DEMO</a>
 <div id="skinTools" class="skin-tools" hidden><label for="skin"><span id="skinLabel">Design</span></label><select id="skin" aria-label="Preview design"><option value="master">MASTER</option><option value="pro">PRO</option><option value="fan" selected>FAN</option><option value="funny">FUNNY</option><option value="kids">KIDS</option></select></div>
-<section id="result" hidden><div class="event-banner"><div class="event-copy"><span id="demoMark" class="event-kicker" hidden>DEMO EVENT</span><h2 id="event"></h2><div id="eventMeta" class="event-meta" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6 7-13a7 7 0 1 0-14 0c0 7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.5"/></svg><span id="eventVenue"></span></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18"/></svg><time id="eventDate" datetime="2026-11-29"></time></span></div><p id="progress"></p></div><figure id="eventCover" hidden><img id="coverImage" alt="" width="640" height="360"><figcaption id="coverCaption"></figcaption></figure></div><div class="toolbar"><label><span id="sortLabel">Sort:</span> <select id="sort"><option value="rank">Rank</option><option value="no">Player no.</option></select></label><div><button id="refresh" type="button">Refresh</button> <button id="share" type="button">Copy link</button></div></div>
+<section id="result" hidden><div class="event-banner"><div class="event-copy"><span id="demoMark" class="event-kicker" hidden>DEMO EVENT</span><h2 id="event"></h2><div id="eventMeta" class="event-meta" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6 7-13a7 7 0 1 0-14 0c0 7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.5"/></svg><span id="eventVenue"></span></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18"/></svg><time id="eventDate" datetime="2026-11-29"></time></span></div><p id="progress"></p><a id="communityLink" class="community-link" href="https://www.facebook.com/groups/2676032672838386" target="_blank" rel="noopener noreferrer"><span class="fb-icon" aria-hidden="true">f</span><span>Trap Fans Club<span class="community-photo-label" id="communityPhotos">Competition photos &amp; community</span></span></a></div><figure id="eventCover" hidden><img id="coverImage" alt="" width="640" height="360"><figcaption id="coverCaption"></figcaption></figure></div><div class="toolbar"><label><span id="sortLabel">Sort:</span> <select id="sort"><option value="rank">Rank</option><option value="no">Player no.</option></select></label><div><button id="refresh" type="button">Refresh</button> <button id="share" type="button">Copy link</button></div></div>
 <div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div>
 <p><small id="note">Provisional ranking until all series are complete. Equal totals share a place.</small></p><p><small id="updated"></small></p></section>
 <dialog id="playerCard" aria-labelledby="cardName">
@@ -99,10 +117,12 @@ td.player .player-card-link canvas{flex:none;margin-right:0}
 <div class="card-body">
 <div class="card-hero"><div id="cardPhoto" class="card-photo"></div><div><p id="cardEvent" class="card-event"></p><h2 id="cardName" class="card-name"></h2><div id="cardMeta" class="card-meta"></div><small id="cardPhotoNote" hidden></small></div></div>
 <div id="cardMetrics" class="card-metrics"></div>
-<h3 id="cardSeriesTitle" class="card-section-heading">SERIES</h3><div id="cardSeries" class="card-series"></div>
-<div id="cardFinalsSection" hidden><h3 id="cardFinalsTitle" class="card-section-heading">FINALS (DEMO)</h3><div id="cardFinals" class="card-series"></div></div>
+<h3 id="cardAwardsTitle" class="card-section-heading">ACHIEVEMENTS</h3><div id="cardAwards" class="card-awards"></div>
+<h3 id="cardHistoryTitle" class="card-section-heading">COMPETITION HISTORY</h3><div id="cardHistory" class="card-history"></div>
+<div class="card-rating"><span id="cardRatingTitle">RATING</span><span id="cardRatingState">Coming later</span></div>
 <p id="cardNote" class="card-note"></p>
 </div>
 </dialog>
 </main></body></html>
+
 

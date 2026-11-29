@@ -118,7 +118,7 @@ assert.deepEqual(read().rows[0].slice(-3),["240","4★","10/10"]);
 
 
 
-test("player card from name button, two portraits, no-photo fallback, demo only finals and both languages",()=>{
+test("player card from name button, two portraits, no-photo fallback, history, awards and both languages",()=>{
  for(const lang of ["en","lt"]){
   const {ctx,get,read}=run("?demo=layout&lang="+lang);
   const body=get("rows").children[0].children;
@@ -132,9 +132,12 @@ test("player card from name button, two portraits, no-photo fallback, demo only 
   assert.match(get("cardMeta").textContent,/PALANGA/);
   assert.match(get("cardMetrics").textContent,/192 \/ 200/);
   assert.match(get("cardMetrics").textContent,/4★/);
-  assert.equal(get("cardSeries").children.length,8);
-  assert.equal(get("cardFinalsSection").hidden,false);
-  assert.equal(get("cardFinals").children.length,2);
+  assert.equal(get("cardHistory").children.length,4);
+  assert.deepEqual(get("cardAwards").children.map(x=>x.textContent),["MASTER★★★","PRO★★","FAN★★★★","FUNNY★★★★★"]);
+  assert.match(get("cardHistory").children[0].href,/event=master-autumn/);
+  assert.match(get("cardHistory").children[0].textContent,/90 \/ 100/);
+  assert.match(get("cardHistory").children[0].textContent,/3★/);
+  assert.match(get("cardHistory").children[2].textContent,/195 \/ 200/);
   get("cardClose").click();assert.equal(get("playerCard").open,false);
   body[1].children[3].children[0].click();
   assert.equal(get("cardPhoto").children[0].width,64);
@@ -147,23 +150,73 @@ test("player card from name button, two portraits, no-photo fallback, demo only 
   assert.equal(read().rows[0][3],"TEST ALPHA");
  }
 });
-test("live card uses only public event data; zero distinct from pending; refresh updates same event number",()=>{
+test("live card uses only public event data, no fabricated history; refresh updates same event number",()=>{
  const {ctx,get}=run("");
  const evalJS=x=>vm.runInContext(x,ctx);
  evalJS('snapshot={name:"CUP",preset:"H2C2",series:3,updatedAt:"2026-11-29",rows:[{no:2,name:"PLAYER",city:"PALANGA",ownGun:true,scores:[24,0,null],avatar:demoPortrait(3,0),id:"TF-000222",age:55,gunSerial:"777",recoveryHash:"SECRET"}]};render()');
  get("rows").children[0].children[0].children[3].children[0].click();
  assert.equal(get("playerCard").open,true);
  assert.equal(get("cardName").textContent,"PLAYER");
- assert.equal(get("cardFinalsSection").hidden,true);
- assert.deepEqual(get("cardSeries").children.map(x=>x.textContent),["S124","S20","S3—"]);
+ assert.equal(get("cardHistory").children.length,1);
+ assert.equal(get("cardHistory").children[0].href,undefined);
+ assert.deepEqual(get("cardAwards").children.map(x=>x.textContent),["MASTER—","PRO—","FAN—","FUNNY—"]);
  assert.match(get("cardMetrics").textContent,/24 \/ 75/);
  assert.equal(get("cardPhoto").children[0].width,64);
- const view=["cardName","cardMeta","cardNote","cardMetrics","cardSeries"].map(id=>get(id).textContent).join(" ");
+ const view=["cardName","cardMeta","cardNote","cardMetrics","cardHistory","cardAwards"].map(id=>get(id).textContent).join(" ");
  for(const privateField of ["TF-000222","55","777","SECRET"])assert.ok(!view.includes(privateField));
  evalJS('snapshot.rows[0].scores[2]=25;delete snapshot.rows[0].avatar;render()');
  assert.equal(get("cardPhoto").children[0].className,"card-initials");
  assert.match(get("cardMetrics").textContent,/49 \/ 75/);
- assert.equal(get("cardSeries").children[2].textContent,"S325");
+ assert.match(get("cardMetrics").textContent,/49 \/ 75/);
  evalJS('snapshot.rows=[];render()');
  assert.equal(get("playerCard").open,false);
+});
+
+
+test("history links open distinct actual demo leaderboards and retain participant identity",()=>{
+ const {get}=run("?demo=layout&lang=lt");
+ get("rows").children[0].children[0].children[3].children[0].click();
+ const links=get("cardHistory").children.map(e=>e.href);
+ const expected=[["MASTER AUTUMN","MASTER",4,90,2],["PRO OPEN","PRO",2,42,2],["FUN DAY","FUNNY",8,195,1],["FAN CUP","FAN",4,90,2]];
+ links.forEach((href,i)=>{
+  const u=new URL(href,"https://example.test/");
+  assert.equal(u.pathname,"/results.html");
+  const {ctx,get:archiveGet,read,timers}=run(u.search);
+  const [name,cat,count,total,rank]=expected[i];
+  assert.equal(timers,0);
+  assert.equal(archiveGet("event").textContent,name+" · DEMO — "+cat);
+  assert.equal(archiveGet("skinTools").hidden,true);
+  assert.equal(archiveGet("demoBack").hidden,false);
+  const row=read().rows.find(r=>r[3]==="TEST ALPHA");
+  assert.equal(row[0],String(rank));assert.equal(row.slice(-3)[0],String(total));assert.equal(row.at(-1),count+"/"+count);
+  assert.equal(read().header.includes("F1"),false);
+  const btn=archiveGet("rows").children[0].children.find(r=>r.children[3].textContent==="TEST ALPHA").children[3].children[0];btn.click();
+  assert.equal(archiveGet("cardName").textContent,"TEST ALPHA");
+  assert.deepEqual(archiveGet("cardAwards").children.map(x=>x.textContent),["MASTER★★★","PRO★★","FAN★★★★","FUNNY★★★★★"]);
+  assert.equal(archiveGet("cardHistory").children.some(e=>e.href.includes("event="+u.searchParams.get("event"))),false);
+  assert.equal(archiveGet("cardHistory").children.some(e=>e.href.includes("skin=fan")),true);
+ });
+});
+test("award levels are maximum per category, not sum, ignore incomplete events",()=>{
+ const {ctx}=run("?demo=layout");
+ const actual=vm.runInContext('JSON.stringify(bestAwards([{category:"PRO",stars:2,complete:true},{category:"PRO",stars:3,complete:true},{category:"PRO",stars:5,complete:false},{category:"FAN",stars:4,complete:true}]))',ctx);
+ assert.deepEqual(JSON.parse(actual),{MASTER:0,PRO:3,FAN:4,FUNNY:0});
+});
+test("community link uses owner-provided group URL and no embeds",()=>{
+ const html=fs.readFileSync(path.join(__dirname,"../results.html"),"utf8");
+ assert.match(html,/id="communityLink"[^>]*href="https:\/\/www\.facebook\.com\/groups\/2676032672838386"[^>]*rel="noopener noreferrer"/);
+ assert.doesNotMatch(html,/<iframe|connect\.facebook\.net/);
+ for(const [lang,expected] of [["en","Competition photos & community"],["lt","Varžybų nuotraukos ir bendruomenė"]]){
+  const {get}=run("?demo=layout&lang="+lang);
+  assert.equal(get("communityPhotos").textContent,expected);
+ }
+ assert.doesNotMatch(html,/id="cardSeries"|id="cardFinals"/);
+});
+
+test("permanent demo star portfolio does not change with visual skin preview",()=>{
+ for(const skin of ["master","pro","fan","funny","kids"]){
+  const {get}=run("?demo=layout&skin="+skin);
+  get("rows").children[0].children[0].children[3].children[0].click();
+  assert.deepEqual(get("cardAwards").children.map(x=>x.textContent),["MASTER★★★","PRO★★","FAN★★★★","FUNNY★★★★★"]);
+ }
 });
