@@ -1,8 +1,8 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const words={
- en:{title:"Competition results",intro:"Enter the view code shown on TF COMPETE.",open:"Open event",sortLabel:"Sort:",rank:"Rank",no:"Player no.",refresh:"Refresh",share:"Copy link",note:"Provisional ranking until all series are complete. Equal totals share a place.",pos:"POS",num:"NO.",player:"PLAYER",city:"CITY",ownGun:"OWN TFGUN",yes:"YES",noGun:"NO",tot:"TOTAL",done:"DONE",complete:"Complete",progress:"In progress",loading:"Loading…",error:"Could not refresh. Check the code or connection.",invalid:"Enter the 16-character view code.",copied:"Link copied.",copyError:"Copy the address from the browser.",updated:"Last sync",placeholder:"16-character code"},
- lt:{title:"Varžybų rezultatai",intro:"Įveskite TF COMPETE ekrane rodomą kodą.",open:"Atverti varžybas",sortLabel:"Rikiuoti:",rank:"Vieta",no:"Dalyvio nr.",refresh:"Atnaujinti",share:"Kopijuoti nuorodą",note:"Vietos preliminarios, kol nebaigtos visos serijos. Vienodos sumos – ta pati vieta.",pos:"VIETA",num:"NR.",player:"DALYVIS",city:"MIESTAS",ownGun:"NUOSAVAS TFGUN",yes:"TAIP",noGun:"NE",tot:"SUMA",done:"BAIGTA",complete:"Baigta",progress:"Vyksta",loading:"Kraunama…",error:"Nepavyko atnaujinti. Patikrinkite kodą arba ryšį.",invalid:"Įveskite 16 simbolių peržiūros kodą.",copied:"Nuoroda nukopijuota.",copyError:"Nukopijuokite adresą naršyklėje.",updated:"Paskutinis atnaujinimas",placeholder:"16 simbolių kodas"}
+ en:{title:"Competition results",intro:"Enter the view code shown on TF COMPETE.",open:"Open event",sortLabel:"Sort:",rank:"Rank",no:"Player no.",refresh:"Refresh",share:"Copy link",note:"Provisional ranking until all series are complete. Equal totals share a place.",pos:"POS",num:"NO.",player:"PLAYER",city:"CITY",ownGun:"OWN TFGUN",yes:"YES",tot:"TOTAL",done:"DONE",complete:"Complete",progress:"In progress",loading:"Loading…",error:"Could not refresh. Check the code or connection.",invalid:"Enter the 16-character view code.",copied:"Link copied.",copyError:"Copy the address from the browser.",updated:"Last sync",placeholder:"16-character code"},
+ lt:{title:"Varžybų rezultatai",intro:"Įveskite TF COMPETE ekrane rodomą kodą.",open:"Atverti varžybas",sortLabel:"Rikiuoti:",rank:"Vieta",no:"Dalyvio nr.",refresh:"Atnaujinti",share:"Kopijuoti nuorodą",note:"Vietos preliminarios, kol nebaigtos visos serijos. Vienodos sumos – ta pati vieta.",pos:"VIETA",num:"NR.",player:"DALYVIS",city:"MIESTAS",ownGun:"NUOSAVAS TFGUN",yes:"TAIP",tot:"SUMA",done:"BAIGTA",complete:"Baigta",progress:"Vyksta",loading:"Kraunama…",error:"Nepavyko atnaujinti. Patikrinkite kodą arba ryšį.",invalid:"Įveskite 16 simbolių peržiūros kodą.",copied:"Nuoroda nukopijuota.",copyError:"Nukopijuokite adresą naršyklėje.",updated:"Paskutinis atnaujinimas",placeholder:"16 simbolių kodas"}
 };
 const palettes=[[0x17243d,0xe56b42,0xffdf9b],[0x172e43,0x168d9d,0xf2d66e],[0x352043,0xc4518b,0xffcfb1],[0x183626,0x63a85d,0xf4e7a1],[0x252441,0x7763cf,0xbde9f0],[0x3e2521,0xd77e35,0xffecba],[0x233043,0x4488e0,0xf5ce93],[0x39273a,0xe05d68,0xffe2ca],[0x172f38,0x35a89b,0xffd6e7],[0x3b263d,0x9c77c5,0xf7dc76],[0x263427,0xa2ab43,0xffd4aa],[0x132f50,0xe47899,0xf4eada]];
 let code="", snapshot=null,seq=0,busy=false;
@@ -24,15 +24,14 @@ function render(){
  $("progress").textContent=(completed===total?t.complete:t.progress)+" · "+completed+"/"+total;
  if($("sort").value==="no")ordered.sort((a,b)=>a.no-b.no);
  const h=document.createElement("tr");
- for(const [name,cls] of [[t.pos,""],[t.num,""],[t.player,"player"],[t.city,"city"],[t.ownGun,""]])cell(h,"th",name,cls);
+ for(const [name,cls] of [[t.pos,""],[t.ownGun,""],[t.num,""],[t.player,"player"],[t.city,"city"]])cell(h,"th",name,cls);
  for(let j=1;j<=s.series;j++)cell(h,"th","S"+j);
  cell(h,"th",t.tot);cell(h,"th",t.done);$("head").replaceChildren(h);
  const fragment=document.createDocumentFragment();
  for(const r of ordered){
-  const tr=document.createElement("tr");cell(tr,"td",r.rank,"rank");cell(tr,"td",r.no);
+  const tr=document.createElement("tr");cell(tr,"td",r.rank,"rank");cell(tr,"td",r.ownGun===true?t.yes:"");cell(tr,"td",r.no);
   const name=cell(tr,"td",r.name,"player");if(r.avatar){const av=portrait(r.avatar);if(av)name.prepend(av);}
   cell(tr,"td",r.city||"—",r.city?"city":"city missing");
-  cell(tr,"td",r.ownGun===true?t.yes:r.ownGun===false?t.noGun:"—",typeof r.ownGun==="boolean"?"":"missing");
   for(const v of r.scores)cell(tr,"td",v===null?"—":v,v===25?"perfect":v===24?"near":v===null?"missing":"");
   cell(tr,"td",r.total,"total");cell(tr,"td",r.done+"/"+s.series);fragment.append(tr);
  }
