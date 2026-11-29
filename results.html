@@ -7,6 +7,44 @@
 <style>
 :root{color-scheme:dark;--bg:#101c29;--panel:#192d3c;--line:#284654;--cyan:#67e0dc;--ink:#f5f8fb;--muted:#a2b7c3}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:24px 16px}header{display:flex;align-items:center;justify-content:space-between;gap:12px}header a{color:var(--cyan);font-weight:900;letter-spacing:.15em;text-decoration:none}h1{font-size:clamp(24px,5vw,42px);margin:36px 0 8px}p{color:var(--muted)}button,input,select{font:inherit;border-radius:8px;padding:10px 14px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}button{cursor:pointer}button:hover{border-color:var(--cyan)}form,.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}form input{width:220px;max-width:100%}form button[type=submit]{background:var(--cyan);color:var(--bg);font-weight:700}#status{min-height:24px}#result{margin-top:24px}.toolbar{justify-content:space-between;margin:12px 0}.scroll{overflow:auto;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{padding:12px 14px;text-align:center;border-bottom:1px solid var(--line)}th{background:var(--panel);color:var(--muted);font-size:.78rem;letter-spacing:.07em}th.ownership,td.ownership{width:1%;padding-inline:3px;font-size:.78rem;letter-spacing:0}td.player,th.player,td.city,th.city{text-align:left}td.player{font-weight:650}td.player .player-name{vertical-align:middle}th.stars,td.stars{color:#f7c965;font-weight:800;padding-inline:5px;width:1%}[data-category="FAN"] .stars{color:#67e0dc}[data-category="FUNNY"] .stars{color:#f29ac4}[data-category="PRO"] .stars{color:#e2e8f0}th.final,td.final{background:#342b4d}th.final{color:#e7c6ff}.final-first{border-left:2px solid #9475bd}td.player canvas{vertical-align:middle;width:38px;height:38px;image-rendering:pixelated;border-radius:7px;margin-right:10px}td.perfect{color:#ff6868;font-weight:800}td.near{color:#6be596;font-weight:800}td.missing{color:#77909e}td.total{color:var(--cyan);font-weight:900}td.rank{font-weight:800}small{color:var(--muted)}[hidden]{display:none!important}button:disabled{opacity:.5;cursor:default}@media(max-width:600px){main{padding:16px 10px}th,td{padding:10px 7px}td.player canvas{width:30px;height:30px;margin-right:6px}}
 @media(max-width:700px){table{--rank-width:48px;border-collapse:separate;border-spacing:0}th.rank,td.rank{position:sticky;left:0;z-index:3;width:var(--rank-width);min-width:var(--rank-width);max-width:var(--rank-width);padding-inline:4px;background:var(--bg)}th.player,td.player{position:sticky;left:var(--rank-offset,var(--rank-width));z-index:2;background:var(--bg);box-shadow:2px 0 0 var(--line);padding-inline:5px}th.rank,th.player{background:var(--panel)}td.player{max-width:clamp(112px,42vw,160px);overflow:hidden;text-overflow:ellipsis}td.player .player-name{display:inline-block;vertical-align:middle;max-width:calc(clamp(112px,42vw,160px) - 12px);overflow:hidden;text-overflow:ellipsis}td.player canvas+.player-name{max-width:calc(clamp(112px,42vw,160px) - 48px)}}
+
+/* Presentation only. Layout and score semantics are common to all skins. */
+:root{--row-alt:#152534;--edge:#294b5a;--perfect:#ff6868;--near:#6be596;--final-bg:#342b4d;--final-head:#e7c6ff;--final-edge:#9475bd;--card-radius:14px;--hero-start:#192d3c;--hero-end:#0b1a27;--button:#67e0dc}
+:root[data-skin="master"]{--bg:#100f0d;--panel:#29231a;--line:#554730;--cyan:#eac579;--ink:#fff9eb;--muted:#c6b598;--row-alt:#1c1914;--edge:#927246;--hero-start:#2b2418;--hero-end:#100f0d;--card-radius:6px;--button:#eac579;--final-bg:#342a19;--final-head:#f1d29a;--final-edge:#c39853}
+:root[data-skin="pro"]{--bg:#171d25;--panel:#303b48;--line:#495665;--cyan:#cbd9e7;--ink:#f3f6f9;--muted:#b3c0cf;--row-alt:#202833;--edge:#718397;--hero-start:#303b48;--hero-end:#141b22;--card-radius:3px;--button:#d1e5f8;--final-bg:#353445;--final-head:#eddef7;--final-edge:#9995b9}
+:root[data-skin="fan"]{--bg:#101c29;--panel:#193b47;--line:#2b5362;--cyan:#67e0dc;--ink:#f5f8fb;--muted:#a2b7c3;--row-alt:#152b38;--edge:#2a8190;--hero-start:#164454;--hero-end:#102435;--card-radius:14px;--button:#67e0dc}
+:root[data-skin="funny"]{--bg:#211a34;--panel:#3d2b57;--line:#654d81;--cyan:#f9bd72;--ink:#fff5ff;--muted:#dcc3ee;--row-alt:#30213e;--edge:#ab72cb;--hero-start:#573a79;--hero-end:#211a34;--card-radius:24px;--button:#f6b6d9;--final-bg:#493153;--final-head:#ffdc99;--final-edge:#f7ba78}
+:root[data-skin="kids"]{color-scheme:light;--bg:#fff8ee;--panel:#d8f1ed;--line:#b8d9d6;--cyan:#176764;--ink:#243544;--muted:#526474;--row-alt:#eef8f6;--edge:#82c9c0;--hero-start:#cdeee9;--hero-end:#fff2c8;--card-radius:26px;--button:#176764;--perfect:#b42339;--near:#087347;--final-bg:#efdef7;--final-head:#593d75;--final-edge:#a083bf}
+body{transition:background-color .15s,color .15s}
+.skin-tools{display:flex;align-items:center;gap:10px;padding:10px 0 4px;font-weight:700}
+.skin-tools select{min-width:150px;border-color:var(--edge);color:var(--cyan)}
+.event-banner{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:clamp(16px,3vw,28px);border:1px solid var(--edge);border-top:4px solid var(--cyan);border-radius:var(--card-radius);background:linear-gradient(130deg,var(--hero-start),var(--hero-end));align-items:center}
+.event-banner:has(figure:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(180px,38%)}
+.event-copy{min-width:0}
+.event-copy h2{font-size:clamp(25px,4.6vw,45px);line-height:1.12;letter-spacing:-.035em;margin:10px 0 16px;overflow-wrap:anywhere}
+.event-kicker{display:inline-block;font-size:.72rem;font-weight:850;letter-spacing:.18em;color:var(--cyan);border:1px solid var(--edge);border-radius:99px;padding:5px 9px}
+.event-meta{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:.85rem;font-weight:650;letter-spacing:.035em}
+.event-meta>span{display:inline-flex;align-items:center;gap:7px}
+.event-meta svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#progress{color:var(--cyan);font-weight:750;margin:15px 0 0}
+#eventCover{margin:0;min-width:0}
+#coverImage{display:block;width:100%;height:clamp(120px,21vw,198px);object-fit:cover;object-position:center;border-radius:calc(var(--card-radius) * .7);border:1px solid var(--edge)}
+#coverCaption{font-size:.69rem;margin-top:6px;color:var(--muted)}
+.scroll{border-radius:var(--card-radius)}
+tbody tr:nth-child(even){background:var(--row-alt)}
+td.perfect{color:var(--perfect)}td.near{color:var(--near)}
+th.final,td.final{background:var(--final-bg)}th.final{color:var(--final-head)}.final-first{border-left-color:var(--final-edge)}
+[data-skin="kids"] [data-category="FUNNY"] .stars{color:#744a90}
+[data-skin="kids"] td.missing{color:#687b89}
+[data-skin="kids"] form button[type=submit]{color:#fff;background:var(--button)}
+[data-skin="master"] .event-copy h2{font-family:Georgia,serif;letter-spacing:.025em}
+[data-skin="pro"] .event-copy h2{font-family:system-ui,sans-serif;font-weight:900;letter-spacing:.02em;text-transform:uppercase}
+[data-skin="funny"] .event-banner{border-top-width:8px}
+[data-skin="kids"] .event-banner{border-top:8px solid #66c6b8}
+[data-skin="kids"] th{font-weight:900}
+[data-skin="kids"] td.rank{color:#176764}
+@media(max-width:700px){.event-banner:has(figure:not([hidden])){grid-template-columns:1fr;gap:13px}.event-banner{padding:16px}#coverImage{height:118px}tbody tr:nth-child(even) td.rank,tbody tr:nth-child(even) td.player{background:var(--row-alt)}}
+
 </style>
 <script src="results.js" defer></script>
 </head>
@@ -15,7 +53,8 @@
 <h1 id="title">Competition results</h1><p id="intro">Enter the view code shown on TF COMPETE.</p>
 <form id="form"><input id="code" aria-label="View code" placeholder="16-character code" maxlength="16" required autocomplete="off" spellcheck="false" autocapitalize="off"><button id="open" type="submit">Open event</button></form>
 <p id="status" role="status" aria-live="polite"></p>
-<section id="result" hidden><h2 id="event"></h2><p id="progress"></p><div class="toolbar"><label><span id="sortLabel">Sort:</span> <select id="sort"><option value="rank">Rank</option><option value="no">Player no.</option></select></label><div><button id="refresh" type="button">Refresh</button> <button id="share" type="button">Copy link</button></div></div>
+<div id="skinTools" class="skin-tools" hidden><label for="skin"><span id="skinLabel">Design</span></label><select id="skin" aria-label="Preview design"><option value="master">MASTER</option><option value="pro">PRO</option><option value="fan" selected>FAN</option><option value="funny">FUNNY</option><option value="kids">KIDS</option></select></div>
+<section id="result" hidden><div class="event-banner"><div class="event-copy"><span id="demoMark" class="event-kicker" hidden>DEMO EVENT</span><h2 id="event"></h2><div id="eventMeta" class="event-meta" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6 7-13a7 7 0 1 0-14 0c0 7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.5"/></svg><span id="eventVenue"></span></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18"/></svg><time id="eventDate" datetime="2026-11-29"></time></span></div><p id="progress"></p></div><figure id="eventCover" hidden><img id="coverImage" alt="" width="640" height="360"><figcaption id="coverCaption"></figcaption></figure></div><div class="toolbar"><label><span id="sortLabel">Sort:</span> <select id="sort"><option value="rank">Rank</option><option value="no">Player no.</option></select></label><div><button id="refresh" type="button">Refresh</button> <button id="share" type="button">Copy link</button></div></div>
 <div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div>
 <p><small id="note">Provisional ranking until all series are complete. Equal totals share a place.</small></p><p><small id="updated"></small></p></section>
 </main></body></html>
