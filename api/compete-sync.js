@@ -38,7 +38,10 @@ module.exports=async function handler(req,res){
     const combined=merge(r.rows[0].snapshot,next);
     await db.query("UPDATE tf_compete_events SET snapshot=$2::jsonb,updated_at=now() WHERE event_id=$1",[next.event,JSON.stringify(combined)]);
     await db.query("COMMIT");transaction=false;
-    return res.status(200).json({code:r.rows[0].view_code});
+    const body=JSON.stringify({code:r.rows[0].view_code});
+    res.setHeader("Content-Type","application/json; charset=utf-8");
+    res.setHeader("Content-Length",Buffer.byteLength(body));
+    return res.status(200).end(body);
   }catch(e){
     if(transaction)await db.query("ROLLBACK").catch(()=>{});
     if(e.status===409)return res.status(409).json({error:e.message});
