@@ -1,6 +1,15 @@
 "use strict";
 const $=id=>document.getElementById(id);
-const layoutDemo=new URLSearchParams(location.search).get("demo")==="layout";
+const params=new URLSearchParams(location.search);
+const layoutDemo=params.get("demo")==="layout";
+const skinData={
+ master:{preset:"H1C1",name:"MASTER OPEN",photo:"assets/start-banner.webp"},
+ pro:{preset:"H1C2",name:"PRO CUP",photo:"assets/photos/trap/trap-gameplay.webp"},
+ fan:{preset:"H2C1",name:"TRAPFAN CUP",photo:"assets/photos/home/home-hero-blue.webp"},
+ funny:{preset:"H3C2",name:"FUN DAY",photo:"assets/trappunk-screen-trap.png"},
+ kids:{preset:"H3C2",name:"JUNIOR CUP",photo:"assets/photos/home/home-hero-blue.webp"}
+};
+const validSkin=value=>Object.hasOwn(skinData,value)?value:"fan";
 // Visual fixture only. Never infer final rounds from the live series count.
 const layoutFixture={name:"TRAPFAN CUP · DEMO",preset:"H2C1",series:8,rows:[
  {no:3,name:"TEST ALPHA",city:"PALANGA",ownGun:true,scores:[25,24,23,25,24,22,25,24],demoFinals:[24,25]},
@@ -9,8 +18,8 @@ const layoutFixture={name:"TRAPFAN CUP · DEMO",preset:"H2C1",series:8,rows:[
  {no:4,name:"TEST DELTA",city:"KAUNAS",scores:[20,18,19,21,24,20,22,18],demoFinals:[null,null]}
 ]};
 const words={
- en:{title:"Competition results",intro:"Enter the view code shown on TF COMPETE.",demoIntro:"Layout preview — fictitious scores, stars and final rounds.",demoNote:"TOT = S1–S8. Stars use the existing series thresholds. F1/F2 are examples only; no final ranking is calculated.",starNote:"Stars: event-local best only, not a permanent or Challenge ranking.",open:"Open event",sortLabel:"Sort:",rank:"Rank",no:"Player no.",refresh:"Refresh",share:"Copy link",note:"Provisional ranking until all series are complete. Equal totals share a place.",pos:"POS",num:"NO.",player:"PLAYER",city:"CITY",ownGun:"OWN",ownGunFull:"Own TFGUN",yes:"YES",tot:"TOTAL",done:"DONE",complete:"Complete",progress:"In progress",loading:"Loading…",error:"Could not refresh. Check the code or connection.",invalid:"Enter the 16-character view code.",copied:"Link copied.",copyError:"Copy the address from the browser.",updated:"Last sync",placeholder:"16-character code"},
- lt:{title:"Varžybų rezultatai",intro:"Įveskite TF COMPETE ekrane rodomą kodą.",demoIntro:"Maketas — išgalvoti rezultatai, žvaigždės ir finalo serijos.",demoNote:"SUMA = S1–S8. Žvaigždės pagal esamas serijų ribas. F1/F2 – tik pavyzdys; finalo vietos neskaičiuojamos.",starNote:"Žvaigždės: tik šio renginio pasiekimai, ne nuolatinis ar Challenge reitingas.",open:"Atverti varžybas",sortLabel:"Rikiuoti:",rank:"Vieta",no:"Dalyvio nr.",refresh:"Atnaujinti",share:"Kopijuoti nuorodą",note:"Vietos preliminarios, kol nebaigtos visos serijos. Vienodos sumos – ta pati vieta.",pos:"VIETA",num:"NR.",player:"DALYVIS",city:"MIESTAS",ownGun:"SAVAS",ownGunFull:"Nuosavas TFGUN",yes:"TAIP",tot:"SUMA",done:"BAIGTA",complete:"Baigta",progress:"Vyksta",loading:"Kraunama…",error:"Nepavyko atnaujinti. Patikrinkite kodą arba ryšį.",invalid:"Įveskite 16 simbolių peržiūros kodą.",copied:"Nuoroda nukopijuota.",copyError:"Nukopijuokite adresą naršyklėje.",updated:"Paskutinis atnaujinimas",placeholder:"16 simbolių kodas"}
+ en:{title:"Competition results",intro:"Enter the view code shown on TF COMPETE.",demoIntro:"Design preview — choose a theme. All results and event information are fictitious.",skinLabel:"Design",demoVenue:"PALANGA · EXAMPLE VENUE",demoDate:"29 NOV 2026",demoPhoto:"Illustrative cover, not an event photograph",demoMark:"DEMO EVENT",demoNote:"TOT = S1–S8. Stars use the existing series thresholds. F1/F2 are examples only; no final ranking is calculated.",starNote:"Stars: event-local best only, not a permanent or Challenge ranking.",open:"Open event",sortLabel:"Sort:",rank:"Rank",no:"Player no.",refresh:"Refresh",share:"Copy link",note:"Provisional ranking until all series are complete. Equal totals share a place.",pos:"POS",num:"NO.",player:"PLAYER",city:"CITY",ownGun:"OWN",ownGunFull:"Own TFGUN",yes:"YES",tot:"TOTAL",done:"DONE",complete:"Complete",progress:"In progress",loading:"Loading…",error:"Could not refresh. Check the code or connection.",invalid:"Enter the 16-character view code.",copied:"Link copied.",copyError:"Copy the address from the browser.",updated:"Last sync",placeholder:"16-character code"},
+ lt:{title:"Varžybų rezultatai",intro:"Įveskite TF COMPETE ekrane rodomą kodą.",demoIntro:"Dizaino maketas — pasirinkite stilių. Visi rezultatai ir renginio informacija išgalvoti.",skinLabel:"Dizainas",demoVenue:"PALANGA · PAVYZDINĖ VIETA",demoDate:"2026-11-29",demoPhoto:"Iliustracinis viršelis, ne renginio nuotrauka",demoMark:"RENGINIO MAKETAS",demoNote:"SUMA = S1–S8. Žvaigždės pagal esamas serijų ribas. F1/F2 – tik pavyzdys; finalo vietos neskaičiuojamos.",starNote:"Žvaigždės: tik šio renginio pasiekimai, ne nuolatinis ar Challenge reitingas.",open:"Atverti varžybas",sortLabel:"Rikiuoti:",rank:"Vieta",no:"Dalyvio nr.",refresh:"Atnaujinti",share:"Kopijuoti nuorodą",note:"Vietos preliminarios, kol nebaigtos visos serijos. Vienodos sumos – ta pati vieta.",pos:"VIETA",num:"NR.",player:"DALYVIS",city:"MIESTAS",ownGun:"SAVAS",ownGunFull:"Nuosavas TFGUN",yes:"TAIP",tot:"SUMA",done:"BAIGTA",complete:"Baigta",progress:"Vyksta",loading:"Kraunama…",error:"Nepavyko atnaujinti. Patikrinkite kodą arba ryšį.",invalid:"Įveskite 16 simbolių peržiūros kodą.",copied:"Nuoroda nukopijuota.",copyError:"Nukopijuokite adresą naršyklėje.",updated:"Paskutinis atnaujinimas",placeholder:"16 simbolių kodas"}
 };
 // PR128 classification and PR130 achievement thresholds. Event-local best only.
 function categoryFor(preset){
@@ -44,9 +53,19 @@ window.addEventListener("resize",updatePinnedWidth);
 function render(){
  if(!snapshot)return;
  const s=snapshot,t=lang();
- const category=categoryFor(s.preset);
- $("event").textContent=s.name+(category?" — "+category:"");
- $("event").title=category?s.preset:"";$("result").setAttribute("data-category",category);
+ const demoSkin=layoutDemo?skinData[validSkin($("skin").value)]:null;
+ const preset=demoSkin?demoSkin.preset:s.preset;
+ const category=categoryFor(preset);
+ const skin=demoSkin?validSkin($("skin").value):validSkin(category.toLowerCase());
+ document.documentElement.setAttribute("data-skin",skin);
+ $("event").textContent=(demoSkin?demoSkin.name+" · DEMO":s.name)+(category?" — "+category:"");
+ $("event").title=category?preset:"";$("result").setAttribute("data-category",category);
+ $("eventCover").hidden=!demoSkin;$("eventMeta").hidden=!demoSkin;$("demoMark").hidden=!demoSkin;
+ if(demoSkin){
+  $("coverImage").src=demoSkin.photo;$("coverImage").alt=t.demoPhoto;
+  $("coverCaption").textContent=t.demoPhoto;$("eventVenue").textContent=t.demoVenue;
+  $("eventDate").textContent=t.demoDate;$("demoMark").textContent=t.demoMark;
+ }
  $("note").textContent=layoutDemo?t.demoNote:t.note+(category?" "+t.starNote:"");
  const ordered=s.rows.map(r=>({...r,total:r.scores.reduce((a,b)=>a+(b??0),0),done:r.scores.filter(x=>x!==null).length})).sort((a,b)=>b.total-a.total||a.no-b.no);
  let previous=-1,rank=0;ordered.forEach((r,i)=>{if(r.total!==previous)rank=i+1;previous=r.total;r.rank=r.done?rank:"—";});
@@ -81,9 +100,10 @@ function selectCode(value){
  if(v!==code){seq++;busy=false;code=v;snapshot=null;$("result").hidden=true;}
  $("code").value=v;history.replaceState(null,"","#"+v);refresh(true);
 }
-function language(){const t=lang();document.documentElement.lang=$("lang").value;for(const id of ["title","intro","open","sortLabel","refresh","share","note"])$(id).textContent=t[id];$("sort").options[0].textContent=t.rank;$("sort").options[1].textContent=t.no;$("code").placeholder=t.placeholder;if(layoutDemo){$("intro").textContent=t.demoIntro;$("note").textContent=t.demoNote;}render();}
+function language(){const t=lang();document.documentElement.lang=$("lang").value;for(const id of ["title","intro","open","sortLabel","refresh","share","note"])$(id).textContent=t[id];$("sort").options[0].textContent=t.rank;$("sort").options[1].textContent=t.no;$("code").placeholder=t.placeholder;if(layoutDemo){$("intro").textContent=t.demoIntro;$("note").textContent=t.demoNote;$("skinLabel").textContent=t.skinLabel;}render();}
 $("form").addEventListener("submit",e=>{e.preventDefault();selectCode($("code").value);});
+$("skin").addEventListener("change",()=>{if(layoutDemo)render();});
 $("lang").addEventListener("change",language);$("sort").addEventListener("change",render);$("refresh").addEventListener("click",()=>refresh(true));
 $("share").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname+"#"+code);$("status").textContent=lang().copied;}catch{$("status").textContent=lang().copyError;}});
 if(new URLSearchParams(location.search).get("lang")==="lt")$("lang").value="lt";
-if(layoutDemo){snapshot=layoutFixture;$("form").hidden=true;$("refresh").hidden=true;$("share").hidden=true;language();}else{language();if(location.hash.length===17)selectCode(location.hash.slice(1));setInterval(()=>{if(!document.hidden)refresh();},30000);}
+if(layoutDemo){snapshot=layoutFixture;$("skinTools").hidden=false;$("skin").value=validSkin(params.get("skin"));$("form").hidden=true;$("refresh").hidden=true;$("share").hidden=true;language();}else{language();if(location.hash.length===17)selectCode(location.hash.slice(1));setInterval(()=>{if(!document.hidden)refresh();},30000);}
