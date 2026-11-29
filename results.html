@@ -13,7 +13,7 @@
 :root[data-skin="master"]{--bg:#100f0d;--panel:#29231a;--line:#554730;--cyan:#eac579;--ink:#fff9eb;--muted:#c6b598;--row-alt:#1c1914;--edge:#927246;--hero-start:#2b2418;--hero-end:#100f0d;--card-radius:6px;--button:#eac579;--final-bg:#342a19;--final-head:#f1d29a;--final-edge:#c39853}
 :root[data-skin="pro"]{--bg:#171d25;--panel:#303b48;--line:#495665;--cyan:#cbd9e7;--ink:#f3f6f9;--muted:#b3c0cf;--row-alt:#202833;--edge:#718397;--hero-start:#303b48;--hero-end:#141b22;--card-radius:3px;--button:#d1e5f8;--final-bg:#353445;--final-head:#eddef7;--final-edge:#9995b9}
 :root[data-skin="fan"]{--bg:#101c29;--panel:#193b47;--line:#2b5362;--cyan:#67e0dc;--ink:#f5f8fb;--muted:#a2b7c3;--row-alt:#152b38;--edge:#2a8190;--hero-start:#164454;--hero-end:#102435;--card-radius:14px;--button:#67e0dc}
-:root[data-skin="funny"]{--bg:#211a34;--panel:#3d2b57;--line:#654d81;--cyan:#f9bd72;--ink:#fff5ff;--muted:#dcc3ee;--row-alt:#30213e;--edge:#ab72cb;--hero-start:#573a79;--hero-end:#211a34;--card-radius:24px;--button:#f6b6d9;--final-bg:#493153;--final-head:#ffdc99;--final-edge:#f7ba78}
+:root[data-skin="funny"]{color-scheme:light;--bg:#fff0f7;--panel:#f5c5db;--line:#dfa7c4;--cyan:#9b225c;--ink:#392033;--muted:#68445a;--row-alt:#fce1ef;--edge:#d779a7;--hero-start:#ffd0e7;--hero-end:#fff5fa;--card-radius:24px;--button:#9b225c;--perfect:#b42339;--near:#087347;--final-bg:#eadcf7;--final-head:#644087;--final-edge:#a986bd}
 :root[data-skin="kids"]{color-scheme:light;--bg:#fff8ee;--panel:#d8f1ed;--line:#b8d9d6;--cyan:#176764;--ink:#243544;--muted:#526474;--row-alt:#eef8f6;--edge:#82c9c0;--hero-start:#cdeee9;--hero-end:#fff2c8;--card-radius:26px;--button:#176764;--perfect:#b42339;--near:#087347;--final-bg:#efdef7;--final-head:#593d75;--final-edge:#a083bf}
 body{transition:background-color .15s,color .15s}
 .skin-tools{display:flex;align-items:center;gap:10px;padding:10px 0 4px;font-weight:700}
@@ -40,6 +40,8 @@ th.final,td.final{background:var(--final-bg)}th.final{color:var(--final-head)}.f
 [data-skin="master"] .event-copy h2{font-family:Georgia,serif;letter-spacing:.025em}
 [data-skin="pro"] .event-copy h2{font-family:system-ui,sans-serif;font-weight:900;letter-spacing:.02em;text-transform:uppercase}
 [data-skin="funny"] .event-banner{border-top-width:8px}
+[data-skin="funny"] [data-category="FUNNY"] .stars{color:#a12366}
+[data-skin="funny"] td.missing{color:#755d6d}
 [data-skin="kids"] .event-banner{border-top:8px solid #66c6b8}
 [data-skin="kids"] th{font-weight:900}
 [data-skin="kids"] td.rank{color:#176764}
