@@ -43,3 +43,15 @@ Build and run `npm test`; exercise demo and test QR on the protected preview,
 then test database migrations, concurrent claims, revocation, per-profile
 history, and class membership in isolated integration tests before enabling
 any real intake.
+
+## Game-style achievement view
+
+The result hero now shows all 25 outcomes in signed order (green first-hit,
+gold second-hit, muted miss). If an older response lacks the outcome array,
+the tile board is hidden, never synthesized from totals. Practice milestones
+(first series, score >=20, perfect 25, four completed series / 100 targets)
+are derived from the same saved profile statistics, not an additional XP
+ledger, purchase, streak pressure, or official CHALLENGE stars. The demo has
+fictional milestones only; unsigned pilot results never unlock badges.
+Animations respect reduced-motion preferences. No change to QR encoding,
+signature checks, claim rules, databases, or saved score semantics.

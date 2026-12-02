@@ -5,13 +5,64 @@ const demo=query.get("demo")==="1";
 const KEY="trapfan-participant-recovery-v1";
 const lt={eyebrow:"MY TRAPFAN",title:"Mano pasiekimai",subtitle:"Tavo treniruotės. Tavo rekordai.",latest:"Nauja serija",first:"Pirmu šūviu",second:"Antru šūviu",miss:"Nepataikyta",nickname:"Tavo slapyvardis",consent:"Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.",save:"Išsaugoti rezultatą",saved:"✓ Rezultatas išsaugotas.",profile:"MANO PROFILIS",records:"Asmeniniai rekordai",history:"Rezultatų istorija",empty:"Dar nėra išsaugotų serijų.",awards:"Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.",getprofile:"Tavo TRAPFAN profilis",profilehint:"Vienas dalyvio kodas – treniruotėms ir varžyboms.",register:"Dalyvio kortelė",privacy:"QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.",loading:"Tikriname rezultatą…",test:"TESTINIS QR. Rodomi nuskaityti, bet nepatvirtinti duomenys. Į rekordus nepatenka.",demo:"DEMO. Visi rezultatai ir profilis išgalvoti, niekas nesaugoma serveryje.",ready:"Parašas patikrintas. Patvirtink, kam priklauso rezultatas.",closed:"Rezultatų priėmimas dar neatidarytas.",none:"Nuskenuok TFGUN QR RESULT arba atverk savo dalyvio kortelę.",invalid_qr:"Neteisingas arba nebaigtas QR kodas.",untrusted:"Įrenginio raktas nežinomas arba parašas neteisingas.",test_only:"Testinio rezultato išsaugoti negalima.",already_claimed:"Ši serija jau priskirta. Antrą kartą išsaugoti negalima.",profile_required:"Reikalinga tavo dalyvio kortelė.",school_enrollment:"Mokyklos rezultatui reikalingas mokytojo priskirtas profilis.",invalid_nickname:"Įrašyk 1–20 raidžių, skaičių, tarpų ar brūkšnelių ir patvirtink sutikimą.",unavailable:"Nepavyko pasiekti serverio. Bandyk vėliau.",saveDemo:"Išsaugoti DEMO rezultatą",for:"Išsaugoti žaidėjui",testBadge:"TEST · NEPATVIRTINTA",verifiedBadge:"PATVIRTINTA",demoBadge:"DEMO",done:"Išsaugota. Gali perduoti TFGUN kitam.",series:"ser.",duplicate:"Rezultatas jau išsaugotas tavo profilyje."};
 const en={eyebrow:"MY TRAPFAN",title:"My achievements",subtitle:"Your practice. Your personal bests.",latest:"New series",first:"First shot",second:"Second shot",miss:"Misses",nickname:"Your nickname",consent:"I agree to create a test profile in this private pilot.",save:"Save result",saved:"✓ Result saved.",profile:"MY PROFILE",records:"Personal bests",history:"Result history",empty:"No saved series yet.",awards:"Official stars follow the separate CHALLENGE rules.",getprofile:"Your TRAPFAN profile",profilehint:"One player code for practice and competitions.",register:"Player card",privacy:"A QR proof does not identify the shooter. School rankings will remain separate.",loading:"Checking result…",test:"TEST QR. Decoded but NOT authenticated data. Not eligible for records.",demo:"DEMO. All results and the player are fictional. Nothing is stored on the server.",ready:"Signature verified. Confirm the player before saving.",closed:"Result submission is not open yet.",none:"Scan TFGUN QR RESULT or open your player card.",invalid_qr:"Invalid or incomplete QR code.",untrusted:"Unknown device key or invalid signature.",test_only:"Test results cannot be saved.",already_claimed:"This attempt has already been claimed. It cannot be claimed again.",profile_required:"Your player card is required.",school_enrollment:"This school result requires a teacher-assigned profile.",invalid_nickname:"Enter 1–20 letters, numbers, spaces or hyphens and consent.",unavailable:"Server unavailable. Try again later.",saveDemo:"Save DEMO result",for:"Save for",testBadge:"TEST · UNVERIFIED",verifiedBadge:"VERIFIED",demoBadge:"DEMO",done:"Saved. You can hand TFGUN to the next player.",series:"series",duplicate:"Already saved to your profile."};
-let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false;
+Object.assign(lt,{
+  title:"Mano pasiekimai",subtitle:"Žaisk. Gerink rekordus. Rink ženklelius!",latest:"Tavo nauja serija",targets:"Tavo 25 lėkštelės",
+  scoreNice:"Puikiai padirbėta!",scorePerfect:"TOBULA SERIJA!",scoreKeep:"Kiekviena serija – nauja patirtis!",recordPotential:"Gali pagerinti savo rekordą!",
+  recordEarned:"NAUJAS ASMENINIS REKORDAS!",recordBest:"TAVO GERIAUSIAS REZULTATAS!",collection:"Mano ženkleliai",collectionHint:"Maži pasiekimai, didelė pažanga!",
+  badgeStart:"Pirmoji serija",badge20:"20+ klubas",badge25:"Tobula serija",badge100:"100 lėkštelių",earned:"PELNYTA",
+  progressShots:"lėkštelių",progressSeries:"ser.",saveDemo:"Pasiimti savo rezultatą · DEMO",save:"Pasiimti savo rezultatą",
+  first:"Pirmu šūviu",second:"Antru šūviu",miss:"Pro šalį",awards:"Šie treniruočių ženkleliai nėra oficialios CHALLENGE žvaigždės.",
+  test:"TESTINIS QR. Tai nuskaityti, bet nepatvirtinti duomenys. Pasiekimai neskiriami."
+});
+Object.assign(en,{
+  title:"My achievements",subtitle:"Play. Beat your records. Collect badges!",latest:"Your new series",targets:"Your 25 clays",
+  scoreNice:"Great work!",scorePerfect:"PERFECT SERIES!",scoreKeep:"Every series is new experience!",recordPotential:"You can beat your personal best!",
+  recordEarned:"NEW PERSONAL BEST!",recordBest:"YOUR PERSONAL BEST!",collection:"My badges",collectionHint:"Small achievements, big progress!",
+  badgeStart:"First series",badge20:"20+ club",badge25:"Perfect series",badge100:"100 clays",earned:"EARNED",
+  progressShots:"clays",progressSeries:"series",saveDemo:"Collect your result · DEMO",save:"Collect your result",
+  first:"First shot",second:"Second shot",miss:"Misses",awards:"Practice badges are separate from official CHALLENGE stars.",
+  test:"TEST QR. Decoded but NOT authenticated data. Achievements are not awarded."
+});
+let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 const t=k=>(lang==="en"?en:lt)[k]||k;
 function setStatus(key){statusKey=key;$("status").textContent=t(key);}
 function node(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;}
 function preset(x){return "H"+x.h+"C"+x.c+" · ISSF "+x.program;}
 function timeText(seconds){return Math.floor(seconds/60)+":"+String(seconds%60).padStart(2,"0");}
 function dateText(epoch){return new Intl.DateTimeFormat(lang==="en"?"en-GB":"lt-LT",{dateStyle:"medium",timeStyle:"short",timeZone:"UTC"}).format(new Date(epoch*1000))+" UTC";}
+function previousBest(x){return (profile?.best||[]).find(b=>preset(b)===preset(x))?.score??null;}
+function isNewBest(x){const best=previousBest(x);return best===null||x.score>best;}
+function targetBoard(x){
+  const grid=$("targets"),values=x.outcomes;
+  const valid=Array.isArray(values)&&values.length===25&&values.every(v=>[1,2,3].includes(v))&&
+    values.filter(v=>v===1).length===x.first&&values.filter(v=>v===2).length===x.second&&values.filter(v=>v===3).length===x.miss;
+  $("target-section").hidden=!valid;
+  grid.replaceChildren();
+  if(!valid)return;
+  values.forEach((v,i)=>{
+    const e=node("div",v===1?"✓":v===2?"2":"×","target "+["","first","second","miss"][v]);
+    e.setAttribute("role","listitem");
+    e.setAttribute("aria-label",(i+1)+": "+t(["","first","second","miss"][v]));
+    e.title=(i+1)+": "+t(["","first","second","miss"][v]);
+    grid.append(e);
+  });
+}
+function renderBadges(){
+  const records=profile?.best||[],total=records.reduce((sum,r)=>sum+Number(r.series||0),0),max=Math.max(0,...records.map(r=>Number(r.score||0)));
+  const items=[
+    ["🚀","badgeStart",total>=1,Math.min(total,1)+"/1 "+t("progressSeries")],
+    ["⚡","badge20",max>=20,Math.min(max,20)+"/20"],
+    ["🎯","badge25",max>=25,Math.min(max,25)+"/25"],
+    ["🏅","badge100",total>=4,Math.min(total*25,100)+"/100 "+t("progressShots")]
+  ];
+  $("badges").replaceChildren();
+  for(const [icon,key,earned,progress] of items){
+    const el=node("div",null,"achievement"+(earned?" earned":""));
+    const symbol=node("span",icon,"badge-icon");symbol.setAttribute("aria-hidden","true");
+    const body=node("div");body.append(node("strong",t(key),"badge-name"),node("span",earned?"✓ "+t("earned"):progress,"badge-progress"));
+    el.append(symbol,body);$("badges").append(el);
+  }
+}
 function renderProfile(){
   $("profile").hidden=!profile;$("no-profile").hidden=!!profile||(!!data&&!data.school);
   if(!profile)return;
@@ -31,6 +82,7 @@ function renderProfile(){
     row.append(left,node("strong",x.score+"/25"));$("history").append(row);
   }
   $("history-empty").hidden=(profile.history||[]).length>0;
+  renderBadges();
 }
 function render(){
   document.documentElement.lang=lang;
@@ -46,6 +98,12 @@ function render(){
     $("badge").textContent=t(demo?"demoBadge":data.verified?"verifiedBadge":"testBadge");
     $("badge").classList.toggle("verified",data.verified===true&&!demo);
     const canClaim=demo||data.verified===true;
+    targetBoard(x);
+    $("score-message").textContent=canClaim?t(x.score===25?"scorePerfect":x.score>=16?"scoreNice":"scoreKeep"):"";
+    const candidate=canClaim&&!saved&&!!profile&&previousBest(x)!==null&&isNewBest(x);
+    $("record-celebration").hidden=!(newRecord||candidate);
+    $("record-message").textContent=t(newRecord?(demo?"recordEarned":"recordBest"):"recordPotential");
+    $("record-celebration").classList.toggle("celebrate",newRecord);
     $("owner").hidden=!profile||!canClaim;
     if(profile)$("owner").textContent=t("for")+": "+profile.name;
     $("claim").hidden=!canClaim||saved||!!(data.school&&!profile);
@@ -58,7 +116,7 @@ function render(){
   renderProfile();
 }
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
-const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,start:1796200300,end:1796200397},verified:false};
+const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
 const demoProfile={name:"TEST ALPHA",id:"TF-000001 · DEMO",best:[{h:2,c:2,program:3,score:19,series:2},{h:1,c:2,program:1,score:14,series:1}],history:[{h:2,c:2,program:3,score:19,end:1796100000},{h:2,c:2,program:3,score:16,end:1796000000},{h:1,c:2,program:1,score:14,end:1795900000}]};
 function readCredential(){try{const v=localStorage.getItem(KEY);return /^[a-f0-9]{64}$/.test(v||"")?v:null;}catch{return null;}}
 function createCredential(){
@@ -73,6 +131,7 @@ async function request(body){
 $("claim").onsubmit=async e=>{
   e.preventDefault();if(saved||!data)return;
   if(demo){
+    newRecord=isNewBest(data.result);
     profile.history.unshift({...data.result});
     const best=profile.best.find(x=>preset(x)===preset(data.result));
     best.score=Math.max(best.score,data.result.score);best.series++;
@@ -84,7 +143,8 @@ $("claim").onsubmit=async e=>{
     if(!credential)credential=createCredential();
     const body={action:"claim",token:proof,recoveryToken:credential};
     if(!profile){body.nickname=$("nickname").value;body.consent=$("consent").checked;}
-    const r=await request(body);profile=r.profile;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus(r.created?"done":"duplicate");
+    const improves=isNewBest(data.result);
+    const r=await request(body);profile=r.profile;newRecord=r.created===true&&improves&&previousBest(data.result)===data.result.score;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus(r.created?"done":"duplicate");
   }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
   finally{$("save").disabled=false;render();}
 };

@@ -51,7 +51,7 @@ test("malformed fields, signature, canonical token, wrong curve/key rejected",()
 });
 test("reserved pilot can display decoded data, never authenticate or claim",async()=>{
   const token=make({keyId:PILOT});const db=new Proxy({},{get(){throw Error("DB accessed");}});
-  const r=await inspect(db,token,a);assert.equal(r.kind,"test");assert.equal(r.verified,false);assert.equal(r.profile,null);
+  const r=await inspect(db,token,a);assert.equal(r.kind,"test");assert.equal(r.verified,false);assert.equal(r.profile,null);assert.equal(r.result.outcomes.length,25);
   await assert.rejects(claim(db,body(token)),{code:"test_only"});
 });
 test("unknown device key rejected; explicit consent required",async()=>{
@@ -126,6 +126,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
     constructor(){this.children=[];this._text="";this.classList={toggle(){}};this.dataset={};}
     set textContent(s){this._text=String(s);this.children=[];}
     get textContent(){return this._text+this.children.map(e=>e.textContent).join("");}
+    setAttribute(k,v){this[k]=v;}
     append(...e){this.children.push(...e);} replaceChildren(...e){this.children=e;}
   }
   const elements={},get=id=>elements[id]??=new E(),writes=[];
@@ -141,9 +142,17 @@ test("demo displays fictional profile; save updates record once; language toggle
   await ready;
   assert.equal(get("score").textContent,"21");assert.match(get("records").textContent,/19\/25/);
   assert.equal(get("claim").hidden,false);
+  assert.equal(get("targets").children.length,25);
+  assert.equal(get("targets").children.filter(c=>c.className==="target first").length,18);
+  assert.equal(get("targets").children.filter(c=>c.className==="target second").length,3);
+  assert.equal(get("targets").children.filter(c=>c.className==="target miss").length,4);
+  assert.equal(get("badges").children.filter(c=>c.className==="achievement earned").length,1);
+  assert.equal(get("record-celebration").hidden,false);
   await get("claim").onsubmit({preventDefault(){}});
   assert.match(get("records").textContent,/21\/25/);assert.equal(get("history").children.length,4);
   assert.equal(get("claim").hidden,true);
+  assert.equal(get("badges").children.filter(c=>c.className==="achievement earned").length,3);
+  assert.match(get("record-message").textContent,/NAUJAS ASMENINIS REKORDAS/);
   await get("claim").onsubmit({preventDefault(){}});assert.equal(get("history").children.length,4);
   get("lang").onclick();assert.match(get("saved").textContent,/DEMO/);
 });
@@ -156,7 +165,7 @@ test("pilot page displays test warning with no save or fabricated profile",async
   });
   await ready;assert.equal(requests,1);assert.equal(get("score").textContent,"21");
   assert.match(get("badge").textContent,/NEPATVIRTINTA/);assert.equal(get("claim").hidden,true);
-  assert.equal(get("profile").hidden,true);assert.equal(writes.length,0);
+  assert.equal(get("profile").hidden,true);assert.equal(get("record-celebration").hidden,true);assert.equal(get("targets").children.length,25);assert.equal(writes.length,0);
 });
 test("existing-profile receipt assigns to existing player only after explicit save",async()=>{
   const token=make(),calls=[];
