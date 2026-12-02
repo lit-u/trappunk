@@ -180,3 +180,17 @@ test("existing-profile receipt assigns to existing player only after explicit sa
   assert.equal(calls.length,2);assert.equal(calls[1].action,"claim");assert.equal(calls[1].nickname,undefined);
   assert.equal(get("claim").hidden,true);assert.equal(writes.length,1);
 });
+test("all six H/C presets display their established category name and keep the code",async()=>{
+  for(const [h,c,name] of [[1,1,"MASTER"],[1,2,"PRO"],[2,1,"FAN"],[2,2,"FAN"],[3,1,"FUNNY"],[3,2,"FUNNY"]]){
+    const token=make({keyId:PILOT,h,c});
+    const {get,ready}=runPage("","#p="+token,async()=>({ok:true,json:()=>inspect(null,token)}));
+    await ready;
+    assert.equal(get("category").textContent,name);
+    assert.equal(get("preset").textContent,"H"+h+"C"+c);
+    assert.equal(get("category").dataset.category,name);
+  }
+  const {get,ready}=runPage("?demo=1");await ready;
+  assert.match(get("records").textContent,/FAN.*H2C2/);
+  assert.match(get("records").textContent,/PRO.*H1C2/);
+  assert.match(get("history").textContent,/FAN.*H2C2/);
+});

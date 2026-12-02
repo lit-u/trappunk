@@ -27,6 +27,17 @@ let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null
 const t=k=>(lang==="en"?en:lt)[k]||k;
 function setStatus(key){statusKey=key;$("status").textContent=t(key);}
 function node(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;}
+function category(x){
+  if(x.h===1)return x.c===1?"MASTER":"PRO";
+  if(x.h===2)return "FAN";
+  if(x.h===3)return "FUNNY";
+  return "";
+}
+function categoryNode(x){
+  const n=node("span",category(x),"category-label");
+  n.dataset.category=category(x);
+  return n;
+}
 function preset(x){return "H"+x.h+"C"+x.c+" · ISSF "+x.program;}
 function timeText(seconds){return Math.floor(seconds/60)+":"+String(seconds%60).padStart(2,"0");}
 function dateText(epoch){return new Intl.DateTimeFormat(lang==="en"?"en-GB":"lt-LT",{dateStyle:"medium",timeStyle:"short",timeZone:"UTC"}).format(new Date(epoch*1000))+" UTC";}
@@ -72,13 +83,13 @@ function renderProfile(){
   $("records").replaceChildren();
   for(const x of profile.best||[]){
     const item=node("div",null,"record");
-    item.append(node("strong",x.score+"/25"),node("span",preset(x)),node("span",x.series+" "+t("series")));
+    item.append(categoryNode(x),node("strong",x.score+"/25"),node("span",preset(x)),node("span",x.series+" "+t("series")));
     $("records").append(item);
   }
   $("history").replaceChildren();
   for(const x of profile.history||[]){
     const row=node("div",null,"history-row"),left=node("div");
-    left.append(node("div",preset(x)),node("small",dateText(x.end)));
+    left.append(categoryNode(x),node("div",preset(x)),node("small",dateText(x.end)));
     row.append(left,node("strong",x.score+"/25"));$("history").append(row);
   }
   $("history-empty").hidden=(profile.history||[]).length>0;
@@ -93,6 +104,7 @@ function render(){
   $("current").hidden=!data;
   if(data){
     const x=data.result;$("score").textContent=x.score;$("preset").textContent="H"+x.h+"C"+x.c;
+    $("category").textContent=category(x);$("category").dataset.category=category(x);
     $("program").textContent="ISSF "+x.program;$("duration").textContent=timeText(x.duration);
     $("first").textContent=x.first;$("second").textContent=x.second;$("miss").textContent=x.miss;
     $("badge").textContent=t(demo?"demoBadge":data.verified?"verifiedBadge":"testBadge");
