@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
+<meta name="theme-color" content="#101c29">
+<title>TRAPFAN — My achievements</title>
+<link rel="stylesheet" href="assets/result-profile.css"><script defer src="result.js"></script>
+</head>
+<body>
+<main>
+<header><a class="brand" href="index.html">TRAP<span>FAN</span></a><button type="button" class="language" id="lang" aria-label="English / Lithuanian">EN</button></header>
+<div class="intro"><p class="eyebrow" data-msg="eyebrow">MY TRAPFAN</p><h1 data-msg="title">Mano pasiekimai</h1><p data-msg="subtitle">Tavo treniruotės. Tavo rekordai.</p></div>
+<p class="notice" role="status" id="status" aria-live="polite">Tikriname rezultatą…</p>
+<section class="panel result" id="current" aria-labelledby="latest" hidden>
+  <div class="section-top"><h2 id="latest" data-msg="latest">Nauja serija</h2><span class="tag" id="badge">TEST</span></div>
+  <div class="score"><strong id="score">—</strong><span>/ 25</span></div>
+  <div class="details"><span id="preset"></span><span id="program"></span><span id="duration"></span></div>
+  <div class="hits"><div><strong id="first"></strong><small data-msg="first">Pirmu šūviu</small></div><div><strong id="second"></strong><small data-msg="second">Antru šūviu</small></div><div><strong id="miss"></strong><small data-msg="miss">Nepataikyta</small></div></div>
+  <p id="owner" class="owner" hidden></p>
+  <form id="claim" hidden>
+    <div id="new-profile" hidden><label for="nickname" data-msg="nickname">Tavo slapyvardis</label><input id="nickname" name="nickname" type="text" maxlength="20" autocomplete="off" placeholder="NICK"><label class="agreement"><input type="checkbox" id="consent"><span data-msg="consent">Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.</span></label></div>
+    <button class="primary" type="submit" id="save" data-msg="save">Išsaugoti rezultatą</button>
+  </form>
+  <p id="saved" class="saved" hidden data-msg="saved">✓ Rezultatas išsaugotas.</p>
+</section>
+<section class="panel profile" id="profile" aria-labelledby="profile-title" hidden>
+  <div class="profile-heading"><div class="avatar" id="initial">T</div><div><p class="eyebrow" data-msg="profile">MANO PROFILIS</p><h2 id="profile-title">—</h2><p class="small" id="player-id"></p></div></div>
+  <h3 data-msg="records">Asmeniniai rekordai</h3><div id="records" class="records"></div>
+  <h3 data-msg="history">Rezultatų istorija</h3><p class="small" id="history-empty" data-msg="empty">Dar nėra išsaugotų serijų.</p><div id="history" class="history"></div>
+  <p class="small footnote" data-msg="awards">Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.</p>
+</section>
+<section class="panel" id="no-profile" hidden><h2 data-msg="getprofile">Tavo TRAPFAN profilis</h2><p data-msg="profilehint">Vienas dalyvio kodas – treniruotėms ir varžyboms.</p><a class="secondary" id="register" href="register.html" data-msg="register">Dalyvio kortelė</a></section>
+<p class="small footer" data-msg="privacy">QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.</p>
+<noscript>Įjunk JavaScript / Enable JavaScript.</noscript>
+</main>
+</body></html>

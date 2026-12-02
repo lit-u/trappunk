@@ -1,0 +1,173 @@
+"use strict";
+const {test}=require("node:test");
+const assert=require("node:assert/strict");
+const {generateKeyPairSync,sign}=require("node:crypto");
+const {decode,authenticate,inspect,claim,loadProfile,PILOT}=require("../lib/result-receipt.cjs");
+const {withTransaction}=require("../lib/result-receipt-db.cjs");
+const handler=require("../api/result-receipt.js");
+const keys=generateKeyPairSync("ec",{namedCurve:"prime256v1"});
+const wrong=generateKeyPairSync("ec",{namedCurve:"prime256v1"});
+const der=keys.publicKey.export({format:"der",type:"spki"});
+const a="a".repeat(64),b="b".repeat(64);
+function make({keyId=1,attempt=10,h=2,c=2,program=3,key=keys.privateKey,mutate=()=>{}}={}){
+  const p=Buffer.alloc(34);p.write("TR");p[2]=1;p[3]=h*16+c;p[4]=program;
+  Buffer.from("010203040506","hex").copy(p,5);
+  p.writeUInt32BE(keyId,11);p.writeUInt32BE(attempt,15);
+  p.writeUInt32BE(1796200300,19);p.writeUInt32BE(1796200397,23);
+  for(let i=0;i<25;i++)p[27+(i>>2)]|=(i<18?1:i<21?2:3)<<(6-2*(i%4));
+  mutate(p);
+  return Buffer.concat([p,sign("sha256",p,{key,dsaEncoding:"ieee-p1363"})]).toString("base64url");
+}
+function memory({school=null,known=true}={}){
+  const members=new Map(),attempts=new Map(),enrolled=new Set();
+  return {members,attempts,enrolled,key:async(d,k)=>known&&d==="010203040506"&&(k===1||k===2)?{public_der:der,school_id:school}:null,
+    member:async h=>members.get(h)||null,
+    async createMember(h,name){if(!members.has(h))members.set(h,{id:members.size+1,name});return members.get(h);},
+    enrollment:async(id,s)=>enrolled.has(id)&&s===school?{school_id:s,class_code:"4A"}:null,
+    async insertAttempt(p,m,s){const id=p.device+":"+p.attempt;if(attempts.has(id))return false;
+      attempts.set(id,{participant_id:m.id,school_id:s?.school_id??null,proof_id:p.proofId,p});return true;},
+    attempt:async(d,n)=>attempts.get(d+":"+n),
+    async profile(m){const history=[...attempts.values()].filter(r=>r.participant_id===m.id).map(r=>r.p.score);
+      return {id:"TF-"+m.id,name:m.name,history};}
+  };
+}
+const body=(token,recoveryToken=a)=>({token,recoveryToken,nickname:"TEST ALPHA",consent:true});
+test("canonical signed 25-target receipt",()=>{
+  const x=authenticate(decode(make()),der);
+  assert.equal(x.score,21);assert.equal(x.first,18);assert.equal(x.second,3);
+  assert.equal(x.end-x.start,97);assert.equal(x.h,2);assert.equal(x.c,2);assert.equal(x.program,3);
+  assert.equal(x.proofId.length,64);
+});
+test("each of 98 modified bytes is rejected",()=>{
+  const raw=Buffer.from(make(),"base64url");
+  for(let i=0;i<raw.length;i++){const changed=Buffer.from(raw);changed[i]^=1;
+    assert.throws(()=>authenticate(decode(changed.toString("base64url")),der),undefined,"byte "+i);}
+});
+test("malformed fields, signature, canonical token, wrong curve/key rejected",()=>{
+  for(const opt of [{h:0},{c:3},{program:11},{attempt:0},{keyId:0},{mutate:p=>p[33]|=1},{mutate:p=>p[27]&=63},
+    {mutate:p=>p.writeUInt32BE(0,23)}])assert.throws(()=>decode(make(opt)));
+  assert.throws(()=>decode(make()+"="));assert.throws(()=>decode("a".repeat(130)));
+  assert.throws(()=>authenticate(decode(make({key:wrong.privateKey})),der),{code:"untrusted"});
+});
+test("reserved pilot can display decoded data, never authenticate or claim",async()=>{
+  const token=make({keyId:PILOT});const db=new Proxy({},{get(){throw Error("DB accessed");}});
+  const r=await inspect(db,token,a);assert.equal(r.kind,"test");assert.equal(r.verified,false);assert.equal(r.profile,null);
+  await assert.rejects(claim(db,body(token)),{code:"test_only"});
+});
+test("unknown device key rejected; explicit consent required",async()=>{
+  await assert.rejects(inspect(memory({known:false}),make(),a),{code:"untrusted"});
+  const db=memory();await assert.rejects(claim(db,{...body(make()),consent:false}),{code:"invalid_nickname"});
+  assert.equal(db.attempts.size,0);
+});
+test("one credential, one player, repeated scans idempotent, rotation cannot reassign",async()=>{
+  const db=memory(),token=make();
+  const first=await claim(db,body(token));assert.equal(first.created,true);assert.equal(first.profile.name,"TEST ALPHA");
+  assert.equal((await claim(db,body(token))).created,false);
+  assert.equal((await claim(db,body(make({attempt:11}),a))).profile.id,first.profile.id);
+  assert.equal((await loadProfile(db,a)).profile.history.length,2);
+  assert.equal(db.members.size,1);
+  await assert.rejects(claim(db,body(token,b)),{code:"already_claimed"});
+  await assert.rejects(claim(db,body(make({keyId:2}),b)),{code:"already_claimed"});
+  assert.equal(db.attempts.size,2);
+});
+test("school enrollment requires approved existing identity",async()=>{
+  const db=memory({school:"demo-school"}),token=make();
+  await assert.rejects(claim(db,body(token)),{code:"school_enrollment"});
+  const {hashToken}=require("../lib/participant-registration.cjs");
+  const m=await db.createMember(hashToken(a),"TEST ALPHA");
+  await assert.rejects(claim(db,body(token)),{code:"school_enrollment"});
+  db.enrolled.add(m.id);
+  assert.equal((await claim(db,body(token))).created,true);
+  assert.equal([...db.attempts.values()][0].school_id,"demo-school");
+  assert.equal(db.members.size,1);
+});
+test("responses do not expose credentials, device IDs, proof or public keys",async()=>{
+  const db=memory(),token=make();await claim(db,body(token));
+  const result=JSON.stringify(await inspect(db,token,a));
+  for(const secret of [a,token,"010203040506","public_der","signature","proofId","payload"])assert.ok(!result.includes(secret));
+});
+test("transaction commits or rolls back",async()=>{
+  const calls=[],client={query:async q=>{calls.push(q);return {rows:[]};}};
+  assert.equal(await withTransaction(client,async()=>7),7);assert.deepEqual(calls,["BEGIN","COMMIT"]);
+  calls.length=0;await assert.rejects(withTransaction(client,async()=>{throw Error("failure");}));
+  assert.deepEqual(calls,["BEGIN","ROLLBACK"]);
+});
+async function call(body,headers={},method="POST"){
+  const req={method,body,headers:{host:"preview.example.invalid",origin:"https://preview.example.invalid","content-type":"application/json",...headers}};
+  const res={headers:{},setHeader(k,v){this.headers[k]=v;},status(n){this.code=n;return this;},json(x){this.data=x;return this;}};
+  return handler(req,res);
+}
+test("HTTP gate defaults closed; pilot display has no DB; no origin denied",async()=>{
+  const old=process.env.TF_RESULT_RECEIPTS_ENABLED;delete process.env.TF_RESULT_RECEIPTS_ENABLED;
+  try{
+    const token=make({keyId:PILOT});
+    assert.equal((await call({action:"inspect",token})).data.verified,false);
+    assert.equal((await call({action:"claim",token})).code,403);
+    assert.equal((await call({action:"claim",...body(make())})).code,503);
+    assert.equal((await call({action:"inspect",token},{origin:"https://foreign.example.invalid"})).code,403);
+    assert.equal((await call({action:"inspect",token},{origin:""})).code,403);
+    assert.equal((await call(null,{},"GET")).data.enabled,false);
+  }finally{if(old===undefined)delete process.env.TF_RESULT_RECEIPTS_ENABLED;else process.env.TF_RESULT_RECEIPTS_ENABLED=old;}
+});
+test("production remains disabled even with explicit preview flag",async()=>{
+  const old={...process.env};
+  try{
+    process.env.VERCEL_ENV="production";process.env.TF_RESULT_RECEIPTS_ENABLED="1";process.env.DATABASE_URL="not-used";
+    assert.equal((await call({action:"claim",...body(make())})).code,503);
+    assert.equal((await call(null,{},"GET")).data.enabled,false);
+  }finally{for(const key of ["VERCEL_ENV","TF_RESULT_RECEIPTS_ENABLED","DATABASE_URL"]){if(old[key]===undefined)delete process.env[key];else process.env[key]=old[key];}}
+});
+
+// Execute the actual browser script with the same minimal DOM approach as
+// the existing results tests. Real visual/phone review remains a preview task.
+function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},stored=null){
+  const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
+  class E {
+    constructor(){this.children=[];this._text="";this.classList={toggle(){}};this.dataset={};}
+    set textContent(s){this._text=String(s);this.children=[];}
+    get textContent(){return this._text+this.children.map(e=>e.textContent).join("");}
+    append(...e){this.children.push(...e);} replaceChildren(...e){this.children=e;}
+  }
+  const elements={},get=id=>elements[id]??=new E(),writes=[];
+  const ctx=vm.createContext({document:{getElementById:get,createElement:()=>new E(),querySelectorAll:()=>[],documentElement:{}},
+    location:{search,hash,pathname:"/result.html"},history:{replaceState(...x){writes.push(x);}},
+    localStorage:{getItem:()=>stored,setItem(){throw Error("unexpected storage write");}},
+    URLSearchParams,structuredClone,fetch,Intl});
+  const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
+  return {get,ready,writes};
+}
+test("demo displays fictional profile; save updates record once; language toggles, no network/storage",async()=>{
+  const {get,ready}=runPage("?demo=1");
+  await ready;
+  assert.equal(get("score").textContent,"21");assert.match(get("records").textContent,/19\/25/);
+  assert.equal(get("claim").hidden,false);
+  await get("claim").onsubmit({preventDefault(){}});
+  assert.match(get("records").textContent,/21\/25/);assert.equal(get("history").children.length,4);
+  assert.equal(get("claim").hidden,true);
+  await get("claim").onsubmit({preventDefault(){}});assert.equal(get("history").children.length,4);
+  get("lang").onclick();assert.match(get("saved").textContent,/DEMO/);
+});
+test("pilot page displays test warning with no save or fabricated profile",async()=>{
+  const token=make({keyId:PILOT});let requests=0;
+  const {get,ready,writes}=runPage("","#p="+token,async(url,o)=>{
+    requests++;assert.equal(url,"/api/result-receipt");
+    assert.equal(JSON.parse(o.body).token,token);
+    return {ok:true,json:()=>inspect(null,token)};
+  });
+  await ready;assert.equal(requests,1);assert.equal(get("score").textContent,"21");
+  assert.match(get("badge").textContent,/NEPATVIRTINTA/);assert.equal(get("claim").hidden,true);
+  assert.equal(get("profile").hidden,true);assert.equal(writes.length,0);
+});
+test("existing-profile receipt assigns to existing player only after explicit save",async()=>{
+  const token=make(),calls=[];
+  const p={name:"TEST ALPHA",id:"TF-100000",history:[],best:[]};
+  const {get,ready,writes}=runPage("","#p="+token,async(url,o)=>{
+    const req=JSON.parse(o.body);calls.push(req);assert.equal(req.recoveryToken,a);
+    const data={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97},verified:true,profile:p};
+    return {ok:true,json:async()=>req.action==="inspect"?{...data,kind:"result"}:{...data,kind:"saved",created:true}};
+  },a);
+  await ready;assert.equal(calls.length,1);assert.match(get("owner").textContent,/TEST ALPHA/);
+  await get("claim").onsubmit({preventDefault(){}});
+  assert.equal(calls.length,2);assert.equal(calls[1].action,"claim");assert.equal(calls[1].nickname,undefined);
+  assert.equal(get("claim").hidden,true);assert.equal(writes.length,1);
+});

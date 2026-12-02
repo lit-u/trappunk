@@ -2,9 +2,10 @@
   "name": "trapfan-site",
   "private": true,
   "scripts": {
-    "test": "node --test tests/compete-sync.test.cjs tests/participant-registration.test.cjs"
+    "test": "node --test tests/compete-sync.test.cjs tests/participant-registration.test.cjs tests/result-receipt.test.cjs"
   },
   "dependencies": {
     "pg": "^8.13.1"
   }
 }
+
