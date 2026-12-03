@@ -154,13 +154,14 @@ function syncSettings(){
   if(s?.isPublic&&s.handle&&!publicView){$("public-link").href="/@"+s.handle;$("public-link").textContent="/@"+s.handle;}
   $("settings-status").textContent=settingsStatus?t(settingsStatus):"";
 }
+function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
 function renderProfile(){
   $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
   if(!profile)return;
   const displayName=publicView?"@"+profile.handle:profile.name;
   $("profile-title").textContent=displayName;
   $("initial").textContent=(publicView?profile.handle:profile.name).slice(0,1);
-  $("player-id").textContent=publicView?"":profile.id;
+  $("player-id").textContent=publicView?"":visibleId(profile.id);
   $("player-id").hidden=publicView;
   $("avatar-picker").hidden=publicView;
   $("private-history").hidden=publicView;

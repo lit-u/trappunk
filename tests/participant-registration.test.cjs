@@ -17,7 +17,7 @@ test("bounded authorized batch lookup IDs",()=>{
 });
 test("QR matrix supports only fixed-width ID payload",()=>{
   const qr=require("../assets/participant-qr.js");
-  for (const id of ["TF-000001","TF-100000","TF-999999"]) {
+  for (const id of ["TF-000000","TF-000001","TF-100000","TF-999999"]) {
     const m=qr(id);
     assert.equal(m.length,21);
     assert.ok(m.every(row=>row.length===21&&row.every(v=>typeof v==="boolean")));
@@ -34,16 +34,17 @@ test("single optional serial field derives ownership in actual registration scri
   const elements={},get=id=>elements[id]??={hidden:false,textContent:"",append(){},scrollIntoView(){},
     getContext(){return {fillRect(){}};}};
   get("form").elements={name:{value:"TEST ALPHA"},city:{value:""},age:{value:""},serial:{value:""},consent:{checked:true}};
-  const calls=[];
+  const calls=[],qrPayloads=[];
   const ctx=vm.createContext({document:{getElementById:get,querySelectorAll:()=>[],createElement:()=>({})},
     location:{search:"",hash:"",pathname:"/register.html"},URLSearchParams,localStorage:{getItem:()=>"a".repeat(64)},
     fetch:async(path,options)=>{if(!options.method)return {ok:true,json:async()=>({enabled:true})};
       const body=JSON.parse(options.body);calls.push(body.profile);
-      return {ok:true,json:async()=>({participant:{...normalizeProfile(body.profile),id:"TF-100000"}})};},
-    trapfanQR:()=>[[true]]});
+      return {ok:true,json:async()=>({participant:{...normalizeProfile(body.profile),id:"TF-000001"}})};},
+    trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
   await vm.runInContext(source,ctx);
   const submit=()=>get("form").onsubmit({preventDefault(){}});
   await submit();assert.equal(calls[0].ownsTfgun,false);assert.equal(calls[0].gunSerial,null);
+  assert.equal(get("id").textContent,"ID 1");assert.equal(qrPayloads[0],"TF-000001");
   get("form").elements.serial.value="007";await submit();
   assert.equal(calls[1].ownsTfgun,true);assert.equal(calls[1].gunSerial,"007");
   get("form").elements.serial.value="7X";await submit();assert.equal(calls.length,2);
@@ -75,4 +76,15 @@ test("English link from profile starts registration in English and retains langu
   assert.equal(get("profile-link").href,"/me?lang=lt");
   assert.equal(get("footer-docs").href,"/docs/index.html?lang=lt");
   assert.equal(get("footer-tree").href,"/challenge.html?lang=lt");
+});
+
+test("demo uses reserved zero and cannot collide with the new registry starting at ID 1",async()=>{
+  const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
+  const source=fs.readFileSync(path.join(__dirname,"../register.js"),"utf8");
+  const elements={},get=id=>elements[id]??={hidden:false,textContent:"",append(){},scrollIntoView(){},getContext(){return {fillRect(){}};}};
+  get("form").elements={name:{value:"TEST ALPHA"},city:{value:""},age:{value:""},serial:{value:""},consent:{checked:true}};
+  let qrCode;const ctx=vm.createContext({document:{getElementById:get,querySelectorAll:()=>[],createElement:()=>({})},location:{search:"?demo=1",hash:"",pathname:"/register.html"},URLSearchParams,trapfanQR:id=>{qrCode=id;return [[true]];}});
+  await vm.runInContext(source,ctx);await get("form").onsubmit({preventDefault(){}});
+  assert.equal(get("id").textContent,"ID 0 · DEMO");assert.equal(qrCode,"TF-000000");
+  const schema=fs.readFileSync(path.join(__dirname,"../db/participants.sql"),"utf8");assert.match(schema,/START WITH 1 MINVALUE 1 MAXVALUE 999999 NO CYCLE/);assert.match(schema,/CREATE TABLE IF NOT EXISTS/);
 });

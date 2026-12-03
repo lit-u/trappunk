@@ -143,7 +143,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
 test("demo displays fictional profile; save updates record once; language toggles, no network/storage",async()=>{
   const {get,ready}=runPage("?demo=1");
   await ready;
-  assert.equal(get("score").textContent,"21");assert.match(get("records").textContent,/19\/25/);
+  assert.equal(get("score").textContent,"21");assert.match(get("records").textContent,/19\/25/);assert.equal(get("player-id").textContent,"ID 1 · DEMO");
   assert.equal(get("claim").hidden,false);
   assert.equal(get("targets").children.length,25);
   assert.equal(get("targets").children.filter(c=>c.className==="target first").length,18);
