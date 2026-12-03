@@ -44,6 +44,9 @@ Object.assign(lt,{cardName:"Vardas varžybose",optionalDetails:"Papildomi duomen
 Object.assign(en,{cardName:"Competition name",optionalDetails:"Additional details (optional)",cardCity:"City",cardAge:"Age (private)",cardSerial:"TFGUN serial",invalid_card:"Check your name, city, age and TFGUN serial.",extraActions:"Additional actions",downloadQr:"Download QR (PNG)",backupRecovery:"Save private recovery link",backupHint:"Treat the recovery link like a password. Do not share it.",backupCopied:"Private link copied.",register:"Player QR card"});
 Object.assign(lt,{"avatar_silhouette":"Trafaretas","avatar_punk":"Pankas","avatar_goth":"Gotė","avatar_emo":"Emo","avatar_ghost":"Šmėkla","avatar_neon":"Neoninė mergina","avatar_diva":"Disco diva","avatar_witch":"Ragana","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Senis rokeris","avatar_professor":"Profesorius","avatar_alien":"Ateivis","avatar_robot":"Robotas","avatar_vampire":"Vampyras"});
 Object.assign(en,{"avatar_silhouette":"Silhouette","avatar_punk":"Punk","avatar_goth":"Goth","avatar_emo":"Emo","avatar_ghost":"Ghost","avatar_neon":"Neon girl","avatar_diva":"Disco diva","avatar_witch":"Witch","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Rocking grandpa","avatar_professor":"Mad professor","avatar_alien":"Alien","avatar_robot":"Robot","avatar_vampire":"Vampire"});
+Object.assign(lt,{tabAchievements:"Pasiekimai",tabProfile:"Profilis",tabLabel:"Profilio skyriai"});
+Object.assign(en,{tabAchievements:"Achievements",tabProfile:"Profile",tabLabel:"Profile sections"});
+let activeTab="achievements";
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 const t=k=>(lang==="en"?en:lt)[k]||k;
@@ -146,6 +149,29 @@ function renderBadges(){
     el.append(symbol,body);$("badges").append(el);
   }
 }
+function canEditProfile(){return !!profile?.settings&&!!credential&&!publicView&&!demo;}
+function syncTabs(){
+  const enabled=canEditProfile();
+  if(!enabled)activeTab="achievements";
+  $("profile-tabs").hidden=!enabled;$("profile-tabs").setAttribute("aria-label",t("tabLabel"));
+  for(const name of ["achievements","profile"]){
+    const selected=activeTab===name;
+    $("tab-"+name).setAttribute("aria-selected",String(selected));$("tab-"+name).tabIndex=selected?0:-1;
+    $("panel-"+name).hidden=!selected||(name==="profile"&&!enabled);
+  }
+  // With no visible tabs (demo/public), the achievements region is ordinary content.
+  if(enabled){$("panel-achievements").setAttribute("role","tabpanel");$("panel-achievements").setAttribute("aria-labelledby","tab-achievements");}
+  else{$("panel-achievements").setAttribute("role","region");$("panel-achievements").removeAttribute("aria-labelledby");$("panel-achievements").setAttribute("aria-label",t("tabAchievements"));}
+}
+function selectTab(name){if(!canEditProfile())return;activeTab=name;syncTabs();}
+for(const name of ["achievements","profile"]){
+  const button=$("tab-"+name);button.onclick=()=>selectTab(name);
+  button.onkeydown=e=>{
+    if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;
+    e.preventDefault();const next=e.key==="Home"?"achievements":e.key==="End"?"profile":name==="profile"?"achievements":"profile";
+    selectTab(next);$("tab-"+next).focus();
+  };
+}
 function syncSettings(){
   const s=profile?.settings;
   if(s&&profile!==settingsProfile){
@@ -155,7 +181,7 @@ function syncSettings(){
       if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";}
     }
   }
-  const owner=!!s&&!publicView&&!demo;
+  const owner=canEditProfile();
   $("profile-settings").hidden=!owner;
   $("card-fields").hidden=!owner||!profile.card;
   $("card-name").disabled=!owner||!profile.card;
@@ -210,7 +236,7 @@ function renderProfile(){
   renderBadges();
 }
 function render(){
-  syncSettings();syncSkin();syncAvatar();
+  syncSettings();syncSkin();syncAvatar();syncTabs();
   document.documentElement.lang=lang;
   document.title=lang==="lt"?"Olympic Trap – Mano pasiekimai":"Olympic Trap – My achievements";
   $("lang").textContent=lang==="lt"?"EN":"LT";

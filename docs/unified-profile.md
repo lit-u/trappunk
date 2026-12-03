@@ -7,3 +7,5 @@
 - Existing reserved-handle registry remains authoritative. No production activation.
 
 - Avatar gallery (2026-12-03): 14 selectable original inline SVG avatars incl. neutral silhouette, punk, goth, emo, ghost, neon girl, disco diva, witch, rockabilly, rocking grandpa, mad professor, alien, robot and vampire. No externally hosted assets. The old owl, fox and clay are not offered; legacy stored values render as neutral without a write until the owner saves a new choice. Apply `db/profile-avatars.sql` once in a transaction before deploying the new UI/API. No identity or results changes.
+
+- Private owner view now opens on Achievements by default; Profile tab contains the same single editor and permanent QR/recovery controls. Tab choice persists during in-page rendering/saves but resets to Achievements on a new page load. Public and demo views do not have editing tabs. Keyboard tab navigation supported. No backend/data changes.

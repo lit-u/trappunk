@@ -127,7 +127,9 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
     set textContent(s){this._text=String(s);this.children=[];}
     get textContent(){return this._text+this.children.map(e=>e.textContent).join("");}
     setAttribute(k,v){this[k]=v;}
+    removeAttribute(k){delete this[k];}
     getContext(){return {fillRect(){}};}
+    focus(){this.focused=true;}
     append(...e){this.children.push(...e);} replaceChildren(...e){this.children=e;}
   }
   const elements={},get=id=>elements[id]??=new E(),writes=[],qrPayloads=[];
@@ -283,6 +285,8 @@ test("server settings override local preferences; owner submits exact change",as
     return {ok:true,json:async()=>({profile:req.action==="profile"?p:{...p,handleChangesRemaining:2,name:req.card.name.toUpperCase(),card:{city:req.card.city,age:req.card.age,gunSerial:req.card.gunSerial},settings:{handle:req.handle,skin:req.skin,avatar:req.avatar,isPublic:req.isPublic}}})};
   },a,new Map([["trapfan-profile-skin-v1:TF-100000","master"]]),"/me");
   await ready;assert.equal(root["data-skin"],"pro");assert.equal(get("avatar-art")["data-avatar"],"goth");
+  assert.equal(get("profile-tabs").hidden,false);assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
+  get("tab-profile").onclick();assert.equal(get("panel-profile").hidden,false);assert.equal(get("panel-achievements").hidden,true);
   assert.equal(get("handle-quota").textContent,"Liko @nick pakeitimų: 3 / 12 mėn.");assert.equal(get("handle-quota").hidden,false);
   assert.equal(get("card-name").value,"TEST");assert.equal(get("card-city").value,"VILNIUS");assert.equal(get("card-age").value,"31");assert.equal(get("card-serial").value,"003");
   get("card-name").value="Benino";get("card-age").value="";get("handle").value="test-new";get("public-toggle").checked=true;
@@ -290,7 +294,7 @@ test("server settings override local preferences; owner submits exact change",as
   get("lang").onclick();assert.equal(get("handle").value,"test-new");
   await get("profile-settings").onsubmit({preventDefault(){}});
   assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,handle:"test-new",isPublic:true,skin:"funny",avatar:"punk",card:{name:"Benino",city:"VILNIUS",age:null,gunSerial:"003"}});
-  assert.equal(get("public-link").href,"/@test-new");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"@nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-title").textContent,"BENINO");
+  assert.equal(get("public-link").href,"/@test-new");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"@nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-title").textContent,"BENINO");assert.equal(get("panel-profile").hidden,false);get("tab-achievements").onclick();assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
   assert.equal(preferences.get("trapfan-profile-skin-v1:TF-100000"),"master");
 });
 test("public route ignores demo, fragment, and owner credential; no settings or private history",async()=>{
@@ -301,7 +305,7 @@ test("public route ignores demo, fragment, and owner credential; no settings or 
   },a,new Map(),"/@test-public");
   await ready;assert.deepEqual(calls,[{action:"publicProfile",handle:"test-public"}]);
   assert.equal(root["data-skin"],"master");assert.equal(get("profile-title").textContent,"@test-public");
-  for(const id of ["skin-picker","avatar-picker","player-id","private-history","profile-settings","current","no-profile","member-card"])assert.equal(get(id).hidden,true,id);
+  for(const id of ["skin-picker","avatar-picker","player-id","private-history","profile-settings","current","no-profile","member-card","profile-tabs","panel-profile"])assert.equal(get(id).hidden,true,id);
   await get("profile-settings").onsubmit({preventDefault(){}});assert.equal(calls.length,1);assert.equal(preferences.size,0);
 });
 
@@ -348,4 +352,17 @@ test("previous retired avatar preference falls back to silhouette without writin
     const {get,ready}=runPage("","",async()=>({ok:true,json:async()=>({profile:p})}),a);await ready;
     assert.equal(get("avatar-art")["data-avatar"],"silhouette");
   }
+});
+
+test("owner tabs default to achievements, preserve unsaved form, support keyboard and restore default on reload",async()=>{
+  const p={name:"TEST",id:"TF-100000",history:[],best:[],card:{city:"",age:null,gunSerial:null},settings:{handle:"benino",skin:"play",avatar:"punk",isPublic:false}};
+  const open=()=>runPage("","",async()=>({ok:true,json:async()=>({profile:p})}),a);
+  const x=open();await x.ready;
+  assert.equal(x.get("panel-achievements").hidden,false);assert.equal(x.get("panel-profile").hidden,true);assert.equal(x.get("tab-achievements")["aria-selected"],"true");
+  x.get("tab-achievements").onkeydown({key:"ArrowRight",preventDefault(){}});assert.equal(x.get("tab-profile").focused,true);assert.equal(x.get("tab-profile").tabIndex,0);
+  x.get("card-name").value="PENDING";
+  x.get("tab-achievements").onclick();x.get("tab-profile").onclick();assert.equal(x.get("card-name").value,"PENDING");
+  x.get("lang").onclick();assert.equal(x.get("panel-profile").hidden,false);
+  const y=open();await y.ready;assert.equal(y.get("panel-profile").hidden,true);
+  const demo=runPage("?demo=1");await demo.ready;assert.equal(demo.get("profile-tabs").hidden,true);assert.equal(demo.get("panel-achievements").hidden,false);
 });
