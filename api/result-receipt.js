@@ -1,0 +1,69 @@
+"use strict";
+const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
+const {withTransaction}=require("../lib/result-receipt-db.cjs");
+const {restrictedPilot,pilotEnabled,pilotAuthorized}=require("../lib/participant-registration.cjs");
+function enabled(){return pilotEnabled(process.env,"TF_RESULT_RECEIPTS_ENABLED");}
+function sameOrigin(req){
+  const origin=req.headers.origin,host=req.headers.host;
+  return typeof origin==="string"&&typeof host==="string"&&origin==="https://"+host;
+}
+module.exports=async function handler(req,res){
+  res.setHeader("Cache-Control","private, no-store");
+  res.setHeader("Referrer-Policy","no-referrer");
+  res.setHeader("X-Content-Type-Options","nosniff");
+  const restricted=restrictedPilot(process.env);
+  const publicGet=req.method==="GET"&&req.query?.handle!==undefined;
+  if(req.method==="GET"&&!publicGet)return res.status(200).json({enabled:enabled(),restricted});
+  if(req.method!=="POST"&&!publicGet){res.setHeader("Allow","GET, POST");return res.status(405).json({error:"method"});}
+  if(!publicGet&&!sameOrigin(req))return res.status(403).json({error:"origin"});
+  if(!publicGet&&!String(req.headers["content-type"]||"").toLowerCase().startsWith("application/json"))
+    return res.status(415).json({error:"json"});
+  let body;
+  try{
+    if(Number(req.headers["content-length"]||0)>2048)return res.status(413).json({error:"size"});
+    body=publicGet?{action:"publicProfile",handle:req.query.handle}:typeof req.body==="string"?JSON.parse(req.body):req.body;
+    if(!body||typeof body!=="object"||Array.isArray(body)||JSON.stringify(body).length>2048)
+      throw Error("body");
+    if(!["inspect","claim","profile","updateProfile","publicProfile"].includes(body.action))throw Error("action");
+  }catch{return res.status(400).json({error:"invalid_request"});}
+  let db;
+  try{
+    // Current physical pilot keys cannot be authenticated by the site. Show
+    // decoded TEST data only; never let a reserved test proof reach any DB.
+    if(["inspect","claim"].includes(body.action)){
+      const raw=decode(body.token);
+      if(raw.keyId===PILOT){
+        if(body.action!=="inspect")return res.status(403).json({error:"test_only"});
+        return res.status(200).json({kind:"test",verified:false,result:view(raw),profile:null});
+      }
+    }
+    if(!enabled())return res.status(503).json({error:"pilot_closed"});
+    if(restricted){
+      if(body.action==="publicProfile")return res.status(404).json({error:"public_not_found"});
+      if(!pilotAuthorized(process.env,body.recoveryToken))return res.status(403).json({error:"pilot_invite"});
+      if(body.action==="updateProfile"&&(body.isPublic!==false ||
+          (body.card?.age!=null && body.card.age!=="" && Number(body.card.age)<18)))
+        return res.status(403).json({error:"pilot_private"});
+      // Registration is an explicit step; a QR can never create a pilot participant.
+      if(body.action==="claim"){delete body.nickname;delete body.consent;}
+    }
+    const {Client}=require("pg");
+    db=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});
+    await db.connect();
+    const response=await withTransaction(db,tx=>{
+      if(body.action==="inspect")return inspect(tx,body.token,body.recoveryToken);
+      if(body.action==="profile")return loadProfile(tx,body.recoveryToken);
+      if(body.action==="updateProfile")return updateProfile(tx,body);
+      if(body.action==="publicProfile")return loadPublicProfile(tx,body.handle);
+      return claim(tx,body);
+    });
+    if(restricted&&body.action==="inspect"&&!response.profile)return res.status(404).json({error:"profile_required"});
+    if(restricted&&response.profile)response.profile.restrictedPilot=true;
+    return res.status(200).json(response);
+  }catch(e){
+    if(e instanceof ReceiptError)return res.status(e.status).json({error:e.code});
+    // Never log a token, profile credential, driver message, or query.
+    return res.status(503).json({error:"unavailable"});
+  }finally{if(db)await db.end().catch(()=>{});}
+};
+

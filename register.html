@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
+<title>TRAPFAN — Player registration</title>
+<meta name="theme-color" content="#09131d">
+<style>
+/* Match assets/site.css: the same brand palette and card surface. */
+:root{color-scheme:dark;--bg:#09131d;--surface:#132533;--line:#294354;--muted:#abbfce;--text:#eaf2f6;--orange:#ff883f;--blue:#8dcced}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 78% 6%,#14374d 0,transparent 41%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:980px;padding:24px 20px 48px;margin:auto}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:14px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.brand-logo{display:block;width:232px;max-width:100%;height:auto}
+.profile-link{display:inline-block;color:var(--orange);font-size:.87rem;font-weight:850;text-decoration:none;padding:9px 13px;border:1px solid #866044;border-radius:8px;background:#32251d;text-align:center}
+a{color:var(--blue)}a:hover{color:#fff}.profile-link:hover{border-color:var(--orange);color:#ffc095}
+.eyebrow{color:var(--orange);font-size:.77rem;letter-spacing:.17em;font-weight:900;margin:30px 0 8px}h1{font-size:clamp(28px,6vw,49px);letter-spacing:-.04em;line-height:1.06;margin:5px 0 12px}
+p{color:var(--muted);line-height:1.5}label{font-weight:650;display:block}
+input,select,button{font:inherit;border:1px solid #436074;border-radius:9px;padding:12px;background:#0b1c28;color:var(--text);min-width:0}
+input:not([type=checkbox]){width:100%;margin-top:7px;display:block}input::placeholder{color:#92a9b8}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+button{cursor:pointer;font-weight:800}button.primary{background:var(--orange);color:#191a1b;border-color:var(--orange);width:100%;padding:15px}button.primary:hover:not(:disabled){background:#ffac7b}button:disabled{opacity:.5;cursor:default}
+.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
+.panel{background:linear-gradient(140deg,#152d3e,#0e202d);border:1px solid #304a5b;border-radius:14px;padding:22px;min-width:0}
+.notice{border:1px solid #866044;background:#32251d;color:#f7e2d1;padding:12px 15px;border-radius:10px;font-size:.9rem;margin:16px 0}
+.formgrid{display:grid;gap:17px}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.check{display:flex;align-items:flex-start;gap:12px;font-weight:500;color:var(--text);font-size:.92rem;line-height:1.5;padding:13px;border:1px solid #866044;border-radius:10px;background:#32251d;cursor:pointer}
+.check input[type="checkbox"]{flex:0 0 26px;width:26px;height:26px;min-width:26px;min-height:26px;appearance:auto;padding:0;margin:1px 0 0;accent-color:var(--orange);cursor:pointer}
+.check:focus-within,.check:has(input:checked){border-color:var(--orange)}
+small{color:var(--muted);font-size:.82rem;display:block;margin-top:5px}
+.field-note{margin:0;padding:10px 12px;color:#f7e2d1;background:#32251d;border-left:3px solid var(--orange);border-radius:5px;font-weight:500}
+.card{text-align:center}.card h2{font-size:1.25rem;margin:0 0 12px}
+.pass{background:#fff;color:#12202a;border-radius:13px;padding:15px 18px 18px;max-width:310px;margin:18px auto;border-top:4px solid var(--orange)}
+.pass-logo{display:flex;justify-content:center;align-items:center;background:#09131d;border-radius:8px;padding:5px 9px;margin:0 0 8px}.pass-logo img{display:block;width:184px;max-width:100%;height:auto}
+.pass p{color:#314c58}.id{font-size:1.6rem;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.pass canvas{width:100%;height:auto;display:block;image-rendering:pixelated}.pass .name{font-size:1.05rem;font-weight:800;overflow-wrap:anywhere}
+.status{min-height:1.5em;font-size:.9rem;color:#ffc095}.card button{width:100%;margin-top:8px;background:#193447;color:var(--text)}
+.card button:hover{background:#29516a}.card .profile-main{display:block;text-align:center;padding:13px;border-radius:9px;background:var(--orange);color:#191a1b;font-weight:850;text-decoration:none}.card details{margin-top:12px;border-top:1px solid var(--line);padding-top:8px}.card summary{color:var(--text);font-weight:750;cursor:pointer;padding:7px}.card details button{font-size:.9rem}.card button#download{border-color:#866044;color:#ffc095}
+[hidden]{display:none!important}
+@media(max-width:670px){.layout{grid-template-columns:1fr}.panel{padding:18px}}
+@media(max-width:480px){main{padding:16px 14px 36px}header{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo lang" "profile profile";gap:10px}.brand-link{grid-area:logo}.brand-logo{width:190px}#lang{grid-area:lang}.profile-link{grid-area:profile}.check{padding:10px;gap:10px}.two{gap:10px}}
+</style>
+<script src="assets/participant-qr.js" defer></script><script src="register.js" defer></script>
+</head>
+<body><main>
+<header><a class="brand-link" href="/index.html"><img class="brand-logo" src="/assets/trapfan-header-logo.webp" width="360" height="92" alt="TrapFan" decoding="async"></a><a class="profile-link" id="profile-link" href="/me" data-t="myProfile">MANO PASIEKIMAI</a><select id="lang" aria-label="Language"><option value="lt">LT</option><option value="en">EN</option></select></header>
+<div class="eyebrow">PLAYER CARD / REGISTER</div><h1 data-t="title">Gauk savo dalyvio kodą</h1>
+<p data-t="intro">Užpildyk vieną anketą. Turėk savo nuolatinį kodą telefone — nereikia paskyros.</p>
+<div id="notice" class="notice" role="status"></div>
+<div class="layout"><section class="panel">
+<form id="form" class="formgrid">
+<div id="fields" class="formgrid">
+<label><span data-t="name">Vardas / slapyvardis</span><input name="name" aria-describedby="letter-hint" maxlength="20" required placeholder="DEMO PLAYER" autocomplete="off"></label>
+<label><span data-t="city">Miestas (nebūtina)</span><input name="city" aria-describedby="letter-hint" maxlength="20" placeholder="VILNIUS" autocomplete="off"></label>
+<small class="field-note" id="letter-hint" data-t="letterHint">Vardas ir miestas išsaugomi be lietuviškų raidžių, didžiosiomis lotyniškomis raidėmis (pvz. Čiūdai → CIUDAI).</small>
+<div class="two"><label><span data-t="age">Amžius (nebūtina)</span><input type="number" name="age" min="0" max="120" step="1"></label>
+<label><span data-t="serial">TFGUN numeris (jei turi)</span><input name="serial" inputmode="numeric" pattern="[0-9]{1,3}" maxlength="3" placeholder="007" aria-describedby="serial-hint"><small id="serial-hint" data-t="serialHint">Jei neturi savo TFGUN, palik tuščią. Numeris deklaruojamas savarankiškai ir nesuteikia prieigos prie įrenginio ar rezultatų.</small></label></div>
+<label class="check"><input type="checkbox" name="consent" required><span id="consent-text" data-t="consent">Sutinku, kad vardas / slapyvardis, miestas ir TFGUN turėjimo faktas būtų naudojami varžybų rezultatams. Amžius ir įrenginio nr. viešai nerodomi.</span></label>
+<small id="guardian-text" data-t="guardian">Jei registruojamas vaikas, anketą pildo suaugęs atstovas.</small>
+<button class="primary" id="submit" type="submit" disabled data-t="submit">Gauti QR kodą</button>
+<button id="cancel" type="button" data-t="cancel" hidden>Atšaukti</button>
+</div>
+<button id="recover" type="button" data-t="recover" hidden>Atkurti savo kortelę</button>
+<div id="status" class="status" aria-live="polite"></div>
+</form></section>
+<section class="panel card" id="card"><h2 data-t="cardTitle">Mano TRAPFAN kortelė</h2><p id="empty" data-t="empty">Užpildžius anketą čia atsiras QR kodas. Parodyk jį varžybų organizatoriui.</p>
+<div id="pass" class="pass" hidden><div class="pass-logo"><img src="/assets/trapfan-header-logo.webp" width="360" height="92" alt="TrapFan" decoding="async"></div><canvas id="qr" width="348" height="348" aria-label="Player QR code"></canvas><div id="id" class="id"></div><div id="playerName" class="name"></div><p id="playerCity"></p></div>
+<a class="profile-main" id="open-profile" href="/me" hidden data-t="openProfile">Atidaryti mano profilį</a>
+<button id="edit" type="button" hidden data-t="edit">Redaguoti dalyvio kortelę</button>
+<details id="extras" hidden><summary data-t="extras">Papildomi veiksmai</summary>
+<button id="download" type="button" hidden data-t="download">Išsisaugoti QR (PNG)</button>
+<button id="backup" type="button" hidden data-t="backup">Išsisaugoti privačią atkūrimo nuorodą</button>
+<small id="backupHint" hidden data-t="backupHint">Atkūrimo nuoroda yra privati. Nesidalink ja. QR kode nėra tavo anketos.</small></details>
+</section></div>
+<p style="text-align:center"><a style="color:var(--blue)" href="mailto:info@trapfan.com">info@trapfan.com</a> · <a id="footer-docs" style="color:var(--blue)" href="/docs/index.html?lang=lt" data-t="footerDocs">ŽINYNAS</a> · <a id="footer-tree" style="color:var(--blue)" href="/challenge.html?lang=lt" data-t="footerTree">Iššūkių miškas</a></p>
+</main></body></html>
+
+

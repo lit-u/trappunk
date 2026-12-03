@@ -1,0 +1,360 @@
+"use strict";
+const $=id=>document.getElementById(id);
+const query=new URLSearchParams(location.search);
+const publicView=location.pathname.startsWith("/@");
+const demo=!publicView&&query.get("demo")==="1";
+const KEY="trapfan-participant-recovery-v1";
+const lt={footerDocs:"ŽINYNAS",footerTree:"Iššūkių miškas",eyebrow:"MY TRAPFAN",title:"Mano pasiekimai",subtitle:"Tavo treniruotės. Tavo rekordai.",latest:"Nauja serija",first:"Pirmu šūviu",second:"Antru šūviu",miss:"Nepataikyta",nickname:"Vardas varžybose",consent:"Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.",save:"Išsaugoti rezultatą",saved:"✓ Rezultatas išsaugotas.",profile:"MANO PROFILIS",records:"Asmeniniai rekordai",history:"Treniruočių istorija",empty:"Dar nėra išsaugotų serijų.",awards:"Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.",getprofile:"Tavo TRAPFAN profilis",profilehint:"Vienas dalyvio kodas – treniruotėms ir varžyboms.",register:"Dalyvio kortelė",privacy:"QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.",loading:"Tikriname rezultatą…",test:"TESTINIS QR. Rodomi nuskaityti, bet nepatvirtinti duomenys. Į rekordus nepatenka.",demo:"DEMO. Visi rezultatai ir profilis išgalvoti, niekas nesaugoma serveryje.",ready:"Parašas patikrintas. Patvirtink, kam priklauso rezultatas.",closed:"Rezultatų priėmimas dar neatidarytas.",none:"Nuskenuok TFGUN QR RESULT arba atverk savo dalyvio kortelę.",invalid_qr:"Neteisingas arba nebaigtas QR kodas.",untrusted:"Įrenginio raktas nežinomas arba parašas neteisingas.",test_only:"Testinio rezultato išsaugoti negalima.",already_claimed:"Ši serija jau priskirta. Antrą kartą išsaugoti negalima.",profile_required:"Reikalinga tavo dalyvio kortelė.",school_enrollment:"Mokyklos rezultatui reikalingas mokytojo priskirtas profilis.",invalid_nickname:"Įrašyk 1–20 raidžių, skaičių, tarpų ar brūkšnelių ir patvirtink sutikimą.",unavailable:"Nepavyko pasiekti serverio. Bandyk vėliau.",saveDemo:"Išsaugoti DEMO rezultatą",for:"Išsaugoti žaidėjui",testBadge:"TEST · NEPATVIRTINTA",verifiedBadge:"PATVIRTINTA",demoBadge:"DEMO",done:"Išsaugota. Gali perduoti TFGUN kitam.",series:"ser.",duplicate:"Rezultatas jau išsaugotas tavo profilyje."};
+const en={footerDocs:"DOCS",footerTree:"Challenge Forest",eyebrow:"MY TRAPFAN",title:"My achievements",subtitle:"Your practice. Your personal bests.",latest:"New series",first:"First shot",second:"Second shot",miss:"Misses",nickname:"Competition name",consent:"I agree to create a test profile in this private pilot.",save:"Save result",saved:"✓ Result saved.",profile:"MY PROFILE",records:"Personal bests",history:"Practice history",empty:"No saved series yet.",awards:"Official stars follow the separate CHALLENGE rules.",getprofile:"Your TRAPFAN profile",profilehint:"One player code for practice and competitions.",register:"Player card",privacy:"A QR proof does not identify the shooter. School rankings will remain separate.",loading:"Checking result…",test:"TEST QR. Decoded but NOT authenticated data. Not eligible for records.",demo:"DEMO. All results and the player are fictional. Nothing is stored on the server.",ready:"Signature verified. Confirm the player before saving.",closed:"Result submission is not open yet.",none:"Scan TFGUN QR RESULT or open your player card.",invalid_qr:"Invalid or incomplete QR code.",untrusted:"Unknown device key or invalid signature.",test_only:"Test results cannot be saved.",already_claimed:"This attempt has already been claimed. It cannot be claimed again.",profile_required:"Your player card is required.",school_enrollment:"This school result requires a teacher-assigned profile.",invalid_nickname:"Enter 1–20 letters, numbers, spaces or hyphens and consent.",unavailable:"Server unavailable. Try again later.",saveDemo:"Save DEMO result",for:"Save for",testBadge:"TEST · UNVERIFIED",verifiedBadge:"VERIFIED",demoBadge:"DEMO",done:"Saved. You can hand TFGUN to the next player.",series:"series",duplicate:"Already saved to your profile."};
+Object.assign(lt,{
+  skinLabel:"Stilius",eyebrow:"OLYMPIC TRAP TRENIRUOKLIS",getprofile:"Tavo profilis",avatarLabel:"Keisti avatarą",avatarSilhouette:"Trafaretas",avatarOwl:"Pelėda",avatarFox:"Lapė",avatarRobot:"Robotas",avatarClay:"Lėkštelė",competitionHistory:"Varžybų istorija",notConnected:"Dar neprijungta",
+  title:"Mano pasiekimai",subtitle:"Žaisk. Gerink rekordus. Rink ženklelius!",latest:"Tavo nauja serija",targets:"Tavo 25 lėkštelės",
+  scoreNice:"Puikiai padirbėta!",scorePerfect:"TOBULA SERIJA!",scoreKeep:"Kiekviena serija – nauja patirtis!",recordPotential:"Gali pagerinti savo rekordą!",
+  recordEarned:"NAUJAS ASMENINIS REKORDAS!",recordBest:"TAVO GERIAUSIAS REZULTATAS!",collection:"Mano ženkleliai",collectionHint:"Maži pasiekimai, didelė pažanga!",
+  badgeStart:"Pirmoji serija",badge20:"20+ klubas",badge25:"Tobula serija",badge100:"100 lėkštelių",earned:"PELNYTA",
+  progressShots:"lėkštelių",progressSeries:"ser.",saveDemo:"Pasiimti savo rezultatą · DEMO",save:"Pasiimti savo rezultatą",
+  first:"Pirmu šūviu",second:"Antru šūviu",miss:"Pro šalį",awards:"Šie treniruočių ženkleliai nėra oficialios CHALLENGE žvaigždės.",
+  test:"TESTINIS QR. Tai nuskaityti, bet nepatvirtinti duomenys. Pasiekimai neskiriami."
+});
+Object.assign(en,{
+  skinLabel:"Design",eyebrow:"OLYMPIC TRAP SIMULATOR",getprofile:"Your profile",avatarLabel:"Change avatar",avatarSilhouette:"Silhouette",avatarOwl:"Owl",avatarFox:"Fox",avatarRobot:"Robot",avatarClay:"Clay",competitionHistory:"Competition history",notConnected:"Not connected yet",
+  title:"My achievements",subtitle:"Play. Beat your records. Collect badges!",latest:"Your new series",targets:"Your 25 clays",
+  scoreNice:"Great work!",scorePerfect:"PERFECT SERIES!",scoreKeep:"Every series is new experience!",recordPotential:"You can beat your personal best!",
+  recordEarned:"NEW PERSONAL BEST!",recordBest:"YOUR PERSONAL BEST!",collection:"My badges",collectionHint:"Small achievements, big progress!",
+  badgeStart:"First series",badge20:"20+ club",badge25:"Perfect series",badge100:"100 clays",earned:"EARNED",
+  progressShots:"clays",progressSeries:"series",saveDemo:"Collect your result · DEMO",save:"Collect your result",
+  first:"First shot",second:"Second shot",miss:"Misses",awards:"Practice badges are separate from official CHALLENGE stars.",
+  test:"TEST QR. Decoded but NOT authenticated data. Achievements are not awarded."
+});
+Object.assign(lt,{
+  settingsTitle:"Redaguoti profilį",handleLabel:"Viešo profilio adresas (@nick)",publicToggle:"Viešai rodyti mano slapyvardį, avatarą, rekordus ir ženklelius.",
+  settingsHint:"Vardas varžybose ir @nick gali skirtis. Amžius ir TFGUN numeris neviešinami.",
+  saveSettings:"Išsaugoti pakeitimus",settingsSaved:"✓ Profilis išsaugotas.",invalid_handle:"3–24 lotyniškos raidės, skaičiai, brūkšneliai ar pabraukimai. Pradėk raide arba skaičiumi.",
+  invalid_settings:"Patikrink slapyvardį ir pasirinkimus.",handle_taken:"Šis slapyvardis jau užimtas arba rezervuotas kitam dalyviui.",handle_reserved:"Šis @nick rezervuotas arba neleistinas. Pasirink kitą.",handle_limit:"Išnaudojai 3 @nick pakeitimus per 12 mėnesių. Palik ankstesnį adresą, jei nori išsaugoti kitus nustatymus.",handleQuota:"Liko @nick pakeitimų: ",handleQuotaPeriod:" / 12 mėn.",public_not_found:"Tokio viešo profilio nėra.",
+  publicReady:"Vieši pasiekimai",goToProfile:"Mano pasiekimai",ownerReady:"Tavo asmeninis profilis."
+});
+Object.assign(en,{
+  settingsTitle:"Edit profile",handleLabel:"Public profile address (@nick)",publicToggle:"Show my handle, avatar, personal bests and badges publicly.",
+  settingsHint:"Competition name and @nick may differ. Age and TFGUN serial stay private.",
+  saveSettings:"Save changes",settingsSaved:"✓ Profile saved.",invalid_handle:"3–24 Latin letters, numbers, hyphens or underscores. Start with a letter or digit.",
+  invalid_settings:"Check your nickname and preferences.",handle_taken:"That handle is taken or reserved for another participant.",handle_reserved:"This @nick is reserved or not allowed. Choose another.",handle_limit:"You have used your 3 @nick changes in 12 months. Keep your previous address to save other settings.",handleQuota:"@nick changes remaining: ",handleQuotaPeriod:" / 12 months",public_not_found:"Public profile not found.",
+  publicReady:"Public achievements",goToProfile:"My achievements",ownerReady:"Your private profile."
+});
+Object.assign(lt,{cardName:"Vardas varžybose",optionalDetails:"Papildomi duomenys (neprivalomi)",cardCity:"Miestas",cardAge:"Amžius (neviešas)",cardSerial:"TFGUN numeris",invalid_card:"Patikrink vardą, miestą, amžių ir TFGUN numerį.",extraActions:"Papildomi veiksmai",downloadQr:"Atsisiųsti QR (PNG)",backupRecovery:"Išsisaugoti privačią atkūrimo nuorodą",backupHint:"Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.",backupCopied:"Privati nuoroda nukopijuota.",register:"Dalyvio QR kortelė"});
+Object.assign(en,{cardName:"Competition name",optionalDetails:"Additional details (optional)",cardCity:"City",cardAge:"Age (private)",cardSerial:"TFGUN serial",invalid_card:"Check your name, city, age and TFGUN serial.",extraActions:"Additional actions",downloadQr:"Download QR (PNG)",backupRecovery:"Save private recovery link",backupHint:"Treat the recovery link like a password. Do not share it.",backupCopied:"Private link copied.",register:"Player QR card"});
+Object.assign(lt,{"avatar_silhouette":"Trafaretas","avatar_punk":"Pankas","avatar_goth":"Gotė","avatar_emo":"Emo","avatar_ghost":"Šmėkla","avatar_neon":"Neoninė mergina","avatar_diva":"Disco diva","avatar_witch":"Ragana","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Senis rokeris","avatar_professor":"Profesorius","avatar_alien":"Ateivis","avatar_robot":"Robotas","avatar_vampire":"Vampyras"});
+Object.assign(en,{"avatar_silhouette":"Silhouette","avatar_punk":"Punk","avatar_goth":"Goth","avatar_emo":"Emo","avatar_ghost":"Ghost","avatar_neon":"Neon girl","avatar_diva":"Disco diva","avatar_witch":"Witch","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Rocking grandpa","avatar_professor":"Mad professor","avatar_alien":"Alien","avatar_robot":"Robot","avatar_vampire":"Vampire"});
+Object.assign(lt,{tabAchievements:"Pasiekimai",tabProfile:"Profilis",tabLabel:"Profilio skyriai"});
+Object.assign(en,{tabAchievements:"Achievements",tabProfile:"Profile",tabLabel:"Profile sections"});
+let activeTab="achievements";
+let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
+let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
+const t=k=>(lang==="en"?en:lt)[k]||k;
+// A skin is purely presentation. Never derive scoring categories or credentials from it.
+const SKINS=new Set(["master","pro","fan","funny","play"]);
+const skinKey=()=> "trapfan-profile-skin-v1:"+(demo?"demo":profile?.id||"guest");
+let activeSkin="play",skinOwner=null;
+function applySkin(value){
+  activeSkin=SKINS.has(value)?value:"play";
+  document.documentElement.setAttribute("data-skin",activeSkin);
+  $("skin").value=activeSkin;
+}
+function syncSkin(){
+  if(profile?.settings)return;
+  const key=skinKey();
+  if(key!==skinOwner){
+    let stored=null;try{stored=localStorage.getItem(key);}catch{}
+    const guestToProfile=skinOwner==="trapfan-profile-skin-v1:guest"&&!!profile;
+    const value=SKINS.has(stored)?stored:guestToProfile?activeSkin:"play";
+    skinOwner=key;applySkin(value);
+    if(guestToProfile&&!SKINS.has(stored))try{localStorage.setItem(key,value);}catch{}
+  }
+}
+$("skin").onchange=()=>{
+  applySkin($("skin").value);
+  if(profile?.settings)return;
+  skinOwner=skinKey();
+  try{localStorage.setItem(skinOwner,activeSkin);}catch{}
+};
+const AVATARS=new Set(["silhouette","punk","goth","emo","ghost","neon","diva","witch","rockabilly","grandpa","professor","alien","robot","vampire"]);
+let activeAvatar="silhouette",avatarOwner=null;
+function avatarKey(){return profile?"trapfan-profile-avatar-v1:"+(demo?"demo":profile.id):null;}
+function applyAvatar(value){
+  activeAvatar=AVATARS.has(value)?value:"silhouette";
+  $("avatar-art").setAttribute("data-avatar",activeAvatar);
+  $("avatar-select").value=activeAvatar;
+}
+function syncAvatar(){
+  if(profile?.settings){$("avatar-select").disabled=publicView;return;}
+  const key=avatarKey();
+  if(key!==avatarOwner){
+    avatarOwner=key;
+    let value=null;if(key)try{value=localStorage.getItem(key);}catch{}
+    applyAvatar(value);
+  }
+  $("avatar-select").disabled=!key;
+}
+$("avatar-select").onchange=()=>{
+  const key=avatarKey();if(!key)return;
+  applyAvatar($("avatar-select").value);
+  if(profile?.settings)return;
+  try{localStorage.setItem(key,activeAvatar);}catch{}
+};
+function setStatus(key){statusKey=key;$("status").textContent=t(key);}
+function node(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;}
+function category(x){
+  if(x.h===1)return x.c===1?"MASTER":"PRO";
+  if(x.h===2)return "FAN";
+  if(x.h===3)return "FUNNY";
+  return "";
+}
+function categoryNode(x){
+  const n=node("span",category(x),"category-label");
+  n.dataset.category=category(x);
+  return n;
+}
+function preset(x){return "H"+x.h+"C"+x.c+" · ISSF "+x.program;}
+function timeText(seconds){return Math.floor(seconds/60)+":"+String(seconds%60).padStart(2,"0");}
+function dateText(epoch){return new Intl.DateTimeFormat(lang==="en"?"en-GB":"lt-LT",{dateStyle:"medium",timeStyle:"short",timeZone:"UTC"}).format(new Date(epoch*1000))+" UTC";}
+function previousBest(x){return (profile?.best||[]).find(b=>preset(b)===preset(x))?.score??null;}
+function isNewBest(x){const best=previousBest(x);return best===null||x.score>best;}
+function targetBoard(x){
+  const grid=$("targets"),values=x.outcomes;
+  const valid=Array.isArray(values)&&values.length===25&&values.every(v=>[1,2,3].includes(v))&&
+    values.filter(v=>v===1).length===x.first&&values.filter(v=>v===2).length===x.second&&values.filter(v=>v===3).length===x.miss;
+  $("target-section").hidden=!valid;
+  grid.replaceChildren();
+  if(!valid)return;
+  values.forEach((v,i)=>{
+    const e=node("div",v===1?"✓":v===2?"2":"×","target "+["","first","second","miss"][v]);
+    e.setAttribute("role","listitem");
+    e.setAttribute("aria-label",(i+1)+": "+t(["","first","second","miss"][v]));
+    e.title=(i+1)+": "+t(["","first","second","miss"][v]);
+    grid.append(e);
+  });
+}
+function renderBadges(){
+  const records=profile?.best||[],total=records.reduce((sum,r)=>sum+Number(r.series||0),0),max=Math.max(0,...records.map(r=>Number(r.score||0)));
+  const items=[
+    ["🚀","badgeStart",total>=1,Math.min(total,1)+"/1 "+t("progressSeries")],
+    ["⚡","badge20",max>=20,Math.min(max,20)+"/20"],
+    ["🎯","badge25",max>=25,Math.min(max,25)+"/25"],
+    ["🏅","badge100",total>=4,Math.min(total*25,100)+"/100 "+t("progressShots")]
+  ];
+  $("badges").replaceChildren();
+  for(const [icon,key,earned,progress] of items){
+    const el=node("div",null,"achievement"+(earned?" earned":""));
+    const symbol=node("span",icon,"badge-icon");symbol.setAttribute("aria-hidden","true");
+    const body=node("div");body.append(node("strong",t(key),"badge-name"),node("span",earned?"✓ "+t("earned"):progress,"badge-progress"));
+    el.append(symbol,body);$("badges").append(el);
+  }
+}
+function canEditProfile(){return !!profile?.settings&&!!credential&&!publicView&&!demo;}
+function syncTabs(){
+  const enabled=canEditProfile();
+  if(!enabled)activeTab="achievements";
+  $("profile-tabs").hidden=!enabled;$("profile-tabs").setAttribute("aria-label",t("tabLabel"));
+  for(const name of ["achievements","profile"]){
+    const selected=activeTab===name;
+    $("tab-"+name).setAttribute("aria-selected",String(selected));$("tab-"+name).tabIndex=selected?0:-1;
+    $("panel-"+name).hidden=!selected||(name==="profile"&&!enabled);
+  }
+  // With no visible tabs (demo/public), the achievements region is ordinary content.
+  if(enabled){$("panel-achievements").setAttribute("role","tabpanel");$("panel-achievements").setAttribute("aria-labelledby","tab-achievements");}
+  else{$("panel-achievements").setAttribute("role","region");$("panel-achievements").removeAttribute("aria-labelledby");$("panel-achievements").setAttribute("aria-label",t("tabAchievements"));}
+}
+function selectTab(name){if(!canEditProfile())return;activeTab=name;syncTabs();}
+for(const name of ["achievements","profile"]){
+  const button=$("tab-"+name);button.onclick=()=>selectTab(name);
+  button.onkeydown=e=>{
+    if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;
+    e.preventDefault();const next=e.key==="Home"?"achievements":e.key==="End"?"profile":name==="profile"?"achievements":"profile";
+    selectTab(next);$("tab-"+next).focus();
+  };
+}
+Object.assign(lt,{pilot_invite:"Privatus bandymas. Pirmiausia atverk savo asmeninę kvietimo nuorodą ir sukurk kortelę.",pilot_private:"Šiame bandyme vieši profiliai ir vaikų registracija išjungti.",pilotPublic:"Viešas profilis kol kas išjungtas (privatus bandymas)."});
+Object.assign(en,{pilot_invite:"Private pilot. Open your invitation and create your player card first.",pilot_private:"Public profiles and child registration are disabled during this pilot.",pilotPublic:"Public profile is disabled during the private pilot."});
+function syncSettings(){
+  const s=profile?.settings;
+  if(s&&profile!==settingsProfile){
+    settingsProfile=profile;
+    applySkin(s.skin);applyAvatar(s.avatar);
+    if(!publicView){$("handle").value=s.handle??"";$("public-toggle").checked=s.isPublic===true;
+      if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";}
+    }
+  }
+  if(profile?.restrictedPilot){$("card-age").min=18;$("public-toggle").checked=false;$("public-toggle").disabled=true;$("public-toggle-label").textContent=t("pilotPublic");}
+  const owner=canEditProfile();
+  $("profile-settings").hidden=!owner;
+  $("card-fields").hidden=!owner||!profile.card;
+  $("card-name").disabled=!owner||!profile.card;
+  if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
+  updateAddressPreview();
+  const quota=profile?.handleChangesRemaining;$("handle-quota").hidden=!owner||!Number.isInteger(quota);$("handle-quota").textContent=Number.isInteger(quota)?t("handleQuota")+quota+t("handleQuotaPeriod"):"";
+  $("public-link").hidden=!s?.isPublic||!s?.handle||publicView||demo;
+  if(s?.isPublic&&s.handle&&!publicView){$("public-link").href="/@"+s.handle;$("public-link").textContent="/@"+s.handle;}
+  $("settings-status").textContent=settingsStatus?t(settingsStatus):"";
+}
+function updateAddressPreview(){const handle=String($("handle").value||"").trim().toLowerCase();$("address-preview").textContent=handle?"trapfan.com/@"+handle:"";}
+$("handle").oninput=updateAddressPreview;
+function drawMemberQR(){
+  const show=!!profile?.card&&!publicView&&!demo&&/^TF-\d{6}$/.test(profile.id);
+  $("member-card").hidden=!show;
+  if(!show)return;
+  $("member-qr-id").textContent=visibleId(profile.id);
+  $("member-qr-name").textContent=profile.name;
+  if(qrId===profile.id||typeof trapfanQR!=="function")return;
+  const canvas=$("member-qr"),ctx=canvas.getContext("2d"),matrix=trapfanQR(profile.id),s=12,q=4;
+  canvas.width=canvas.height=(matrix.length+q*2)*s;
+  ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle="#000";
+  matrix.forEach((row,y)=>row.forEach((dark,x)=>{if(dark)ctx.fillRect((x+q)*s,(y+q)*s,s,s);}));
+  qrId=profile.id;
+}
+$("download-qr").onclick=()=>{if(publicView||demo||!profile?.card||qrId!==profile.id)return;const a=document.createElement("a");a.download=profile.id+".png";a.href=$("member-qr").toDataURL("image/png");a.click();};
+$("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential)return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
+function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
+function renderProfile(){
+  $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
+  if(!profile)return;
+  const displayName=publicView?"@"+profile.handle:profile.name;
+  $("profile-title").textContent=displayName;
+  $("initial").textContent=(publicView?profile.handle:profile.name).slice(0,1);
+  $("player-id").textContent=publicView?"":visibleId(profile.id);
+  $("player-id").hidden=publicView;
+  $("avatar-picker").hidden=publicView;
+  $("private-history").hidden=publicView;
+  $("records").replaceChildren();
+  for(const x of profile.best||[]){
+    const item=node("div",null,"record");
+    item.append(categoryNode(x),node("strong",x.score+"/25"),node("span",preset(x)),node("span",x.series+" "+t("series")));
+    $("records").append(item);
+  }
+  $("history").replaceChildren();
+  for(const x of profile.history||[]){
+    const row=node("div",null,"history-row"),left=node("div");
+    left.append(categoryNode(x),node("div",preset(x)),node("small",dateText(x.end)));
+    row.append(left,node("strong",x.score+"/25"));$("history").append(row);
+  }
+  $("history-empty").hidden=(profile.history||[]).length>0;
+  renderBadges();
+}
+function render(){
+  syncSettings();syncSkin();syncAvatar();syncTabs();
+  document.documentElement.lang=lang;
+  document.title=lang==="lt"?"Olympic Trap – Mano pasiekimai":"Olympic Trap – My achievements";
+  $("lang").textContent=lang==="lt"?"EN":"LT";
+  for(const el of document.querySelectorAll("[data-msg]"))el.textContent=t(el.dataset.msg);
+  $("footer-docs").href="/docs/index.html?lang="+lang;
+  $("footer-tree").href="/challenge.html?lang="+lang;
+  $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
+  drawMemberQR();
+  $("status").textContent=t(statusKey);
+  $("skin-picker").hidden=publicView;
+  $("own-profile-link").hidden=!publicView;
+  $("privacy-footer").hidden=publicView;
+  if(publicView){
+    $("page-title").textContent=profile?"@"+profile.handle:t("publicReady");
+    $("page-subtitle").textContent=t("publicReady");
+    $("profile-label").textContent=t("publicReady");
+  }
+  $("current").hidden=!data;
+  if(data){
+    const x=data.result;$("score").textContent=x.score;$("preset").textContent="H"+x.h+"C"+x.c;
+    $("category").textContent=category(x);$("category").dataset.category=category(x);
+    $("program").textContent="ISSF "+x.program;$("duration").textContent=timeText(x.duration);
+    $("first").textContent=x.first;$("second").textContent=x.second;$("miss").textContent=x.miss;
+    $("badge").textContent=t(demo?"demoBadge":data.verified?"verifiedBadge":"testBadge");
+    $("badge").classList.toggle("verified",data.verified===true&&!demo);
+    const canClaim=demo||data.verified===true;
+    targetBoard(x);
+    $("score-message").textContent=canClaim?t(x.score===25?"scorePerfect":x.score>=16?"scoreNice":"scoreKeep"):"";
+    const candidate=canClaim&&!saved&&!!profile&&previousBest(x)!==null&&isNewBest(x);
+    $("record-celebration").hidden=!(newRecord||candidate);
+    $("record-message").textContent=t(newRecord?(demo?"recordEarned":"recordBest"):"recordPotential");
+    $("record-celebration").classList.toggle("celebrate",newRecord);
+    $("owner").hidden=!profile||!canClaim;
+    if(profile)$("owner").textContent=t("for")+": "+profile.name;
+    $("claim").hidden=!canClaim||saved||!!(data.school&&!profile);
+    $("new-profile").hidden=!!profile||demo;
+    $("nickname").required=!profile&&!demo;
+    $("consent").required=!profile&&!demo;
+    $("save").textContent=t(demo?"saveDemo":"save");
+    $("saved").hidden=!saved; if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
+  }
+  renderProfile();
+}
+$("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
+const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
+const demoProfile={name:"TEST ALPHA",id:"TF-000001 · DEMO",best:[{h:2,c:2,program:3,score:19,series:2},{h:1,c:2,program:1,score:14,series:1}],history:[{h:2,c:2,program:3,score:19,end:1796100000},{h:2,c:2,program:3,score:16,end:1796000000},{h:1,c:2,program:1,score:14,end:1795900000}]};
+function readCredential(){try{const v=localStorage.getItem(KEY);return /^[a-f0-9]{64}$/.test(v||"")?v:null;}catch{return null;}}
+function createCredential(){
+  const v=Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,"0")).join("");
+  // Keep the SAME recovery credential as register.html, including retries.
+  localStorage.setItem(KEY,v);return v;
+}
+async function request(body){
+  const res=await fetch("/api/result-receipt",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),cache:"no-store"});
+  const json=await res.json();if(!res.ok)throw Error(json.error==="pilot_closed"?"closed":json.error||"unavailable");return json;
+}
+$("profile-settings").onsubmit=async e=>{
+  e.preventDefault();
+  if(publicView||demo||!profile?.settings||!credential)return;
+  $("save-settings").disabled=true;
+  try{
+    const body={action:"updateProfile",recoveryToken:credential,handle:$("handle").value.trim(),
+      isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
+    if(profile.card){const age=$("card-age").value;body.card={name:$("card-name").value,city:$("card-city").value,age:age===""?null:Number(age),gunSerial:$("card-serial").value.trim()||null};}
+    const r=await request(body);
+    profile=r.profile;settingsStatus="settingsSaved";
+  }catch(e){settingsStatus=Object.hasOwn(lt,e.message)?e.message:"unavailable";}
+  finally{$("save-settings").disabled=false;render();}
+};
+$("claim").onsubmit=async e=>{
+  e.preventDefault();if(saved||!data)return;
+  if(demo){
+    newRecord=isNewBest(data.result);
+    profile.history.unshift({...data.result});
+    const best=profile.best.find(x=>preset(x)===preset(data.result));
+    best.score=Math.max(best.score,data.result.score);best.series++;
+    saved=true;setStatus("demo");render();return;
+  }
+  if(!data.verified)return;
+  $("save").disabled=true;
+  try{
+    if(!credential)credential=createCredential();
+    const body={action:"claim",token:proof,recoveryToken:credential};
+    if(!profile){body.nickname=$("nickname").value;body.consent=$("consent").checked;}
+    const improves=isNewBest(data.result);
+    const r=await request(body);profile=r.profile;newRecord=r.created===true&&improves&&previousBest(data.result)===data.result.score;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus(r.created?"done":"duplicate");
+  }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+  finally{$("save").disabled=false;render();}
+};
+(async()=>{
+  // The fragment is not sent by HTTP GET. Send only the proof in a same-origin POST.
+  const hash=new URLSearchParams(location.hash.slice(1));
+  // Public views never read the visitor's credential or QR fragment.
+  if(publicView){
+    try{
+      const handle=location.pathname.match(/^\/@([a-z0-9][a-z0-9_-]{2,23})\/?$/i)?.[1];
+      if(!handle)throw Error("public_not_found");
+      profile=(await request({action:"publicProfile",handle})).profile;setStatus("publicReady");
+    }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+    render();return;
+  }
+  // Keep the fragment available for a retry or refresh until saving succeeds.
+  if(demo){profile=structuredClone(demoProfile);data=structuredClone(demoData);setStatus("demo");render();return;}
+  credential=readCredential();
+  try{
+    if(hash.has("p")){
+      if(hash.getAll("p").length!==1)throw Error("invalid_qr");
+      proof=hash.get("p");const r=await request({action:"inspect",token:proof,recoveryToken:credential});
+      data=r;profile=r.profile;
+      setStatus(r.kind==="test"?"test":r.school&&!profile?"school_enrollment":"ready");
+    }else if(credential){
+      const r=await request({action:"profile",recoveryToken:credential});
+      profile=r.profile;setStatus("ownerReady");
+    }else setStatus("none");
+  }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+  render();
+})();
+
