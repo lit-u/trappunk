@@ -45,7 +45,7 @@ English is the default. One shared header switch stores the visitor's explicit l
 
 ## Public user documentation for people and AI assistants
 
-- [Documentation index](https://trapfan.com/docs/index.html) (browser pages; DOCS is the left/default subtab within FAQ; the right subtab opens the quick questions).
+- [Documentation index](https://trapfan.com/docs/index.html) (browser pages; the main FAQ menu opens the quick questions, with four inner tabs: FAQ, DOCS, COACH and COMPETE).
 - [Olympic Trap history and 2022–2026 international podiums, records and rankings](docs/trap-history.md), [lietuviškai](docs/trap-history-lt.md). Refresh dated snapshots from official ISSF sources and keep different final formats separate.
 - [llms.txt](llms.txt) (compact topic index) and [llms-full.txt](llms-full.txt) (complete plain-text bundle).
 - Canonical topic sources: `docs/*.md`; matching `docs/*.html` pages are static mirrors for browser reading and search discovery.
