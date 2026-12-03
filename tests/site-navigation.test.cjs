@@ -7,15 +7,26 @@ test("all 19 main pages retain Customer menu and share profile navigation and co
   for(const name of pages){
     const html=read(name),nav=html.match(/<nav aria-label="Main menu">([\s\S]*?)<\/nav>/)[1];
     const expected=name==="docs/lt.html"||name==="docs/trap-history-lt.html"?
-      ["PRADŽIA","PIRKTI","DUK","MEDIS","PROFILIS"]:
-      ["HOME","BUY DEVICE","FAQ","TREE","PROFILE"];
+      ["PRADŽIA","PIRKTI","DUK","PROFILIS"]:
+      ["HOME","BUY DEVICE","FAQ","PROFILE"];
     assert.deepEqual([...nav.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x=>x[1]),expected,name);
     assert.match(nav,/href="\/me(?:\?lang=(?:en|lt))?"/,name);
-    assert.match(html,/<footer[\s\S]*?href="mailto:info@trapfan\.com"[\s\S]*?<\/footer>/,name);
+    const footer=html.match(/<footer[^>]*>[\s\S]*?<\/footer>/)[0];
+    const links=footer.match(/<div class="links">([\s\S]*?)<\/div>/)[1];
+    assert.deepEqual([...links.matchAll(/href="([^"]+)"/g)].map(x=>x[1].split("?")[0]),["mailto:info@trapfan.com","/docs/index.html","/challenge.html"],name);
+    assert.doesNotMatch(footer,/github\.com|community\.html/,name);
   }
 });
 test("four help sections survive and support docs are reachable",()=>{
   assert.match(read("faq.html"),/href="https:\/\/github\.com\/lit-u\/trappunk\/discussions"/);
+  assert.match(read("faq.html"),/href="https:\/\/github\.com\/lit-u\/trappunk"/);
+  assert.match(read("coach.html"),/href="https:\/\/github\.com\/lit-u\/olympic-trap-coach-rag"/);
+  assert.match(read("challenge.html"),/ILLUSTRATIVE DATA/);
+  for(const name of ["register.html","result.html"]){
+    assert.match(read(name),/href="mailto:info@trapfan\.com"/);
+    assert.match(read(name),/id="footer-docs"[^>]*href="\/docs\/index\.html\?lang=lt"/);
+    assert.match(read(name),/id="footer-tree"[^>]*href="\/challenge\.html\?lang=lt"/);
+  }
   for(const name of ["faq.html","docs/index.html","coach.html","compete.html"]){
     const nav=read(name).match(/<nav class="help-tabs"[^>]*>([\s\S]*?)<\/nav>/)[1];
     assert.deepEqual([...nav.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x=>x[1]),["FAQ","DOCS","COACH","COMPETE"],name);

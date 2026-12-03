@@ -68,7 +68,11 @@ test("English link from profile starts registration in English and retains langu
   await vm.runInContext(source,vm.createContext({document,location:{search:"?demo=1&lang=en"},URLSearchParams}));
   assert.equal(document.documentElement.lang,"en");
   assert.equal(get("profile-link").href,"/me?lang=en");
+  assert.equal(get("footer-docs").href,"/docs/index.html?lang=en");
+  assert.equal(get("footer-tree").href,"/challenge.html?lang=en");
   get("lang").value="lt";get("lang").onchange();
   assert.equal(document.documentElement.lang,"lt");
   assert.equal(get("profile-link").href,"/me?lang=lt");
+  assert.equal(get("footer-docs").href,"/docs/index.html?lang=lt");
+  assert.equal(get("footer-tree").href,"/challenge.html?lang=lt");
 });
