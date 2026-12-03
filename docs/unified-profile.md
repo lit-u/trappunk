@@ -5,3 +5,5 @@
 - /register.html remains registration/recovery; when both pilot gates are enabled and local recovery credential is available, its primary action opens /me; older standalone editor remains fallback if unified gate/storage is unavailable.
 - The public-visibility checkbox has a theme-ink label and 24px nonshrinking checkbox; computed from configured colors contrast is 11.58:1 or greater in all five themes. Browser/mobile visual verification still needed.
 - Existing reserved-handle registry remains authoritative. No production activation.
+
+- Avatar gallery (2026-12-03): 14 selectable original inline SVG avatars incl. neutral silhouette, punk, goth, emo, ghost, neon girl, disco diva, witch, rockabilly, rocking grandpa, mad professor, alien, robot and vampire. No externally hosted assets. The old owl, fox and clay are not offered; legacy stored values render as neutral without a write until the owner saves a new choice. Apply `db/profile-avatars.sql` once in a transaction before deploying the new UI/API. No identity or results changes.

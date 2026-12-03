@@ -42,6 +42,8 @@ Object.assign(en,{
 });
 Object.assign(lt,{cardName:"Vardas varžybose",optionalDetails:"Papildomi duomenys (neprivalomi)",cardCity:"Miestas",cardAge:"Amžius (neviešas)",cardSerial:"TFGUN numeris",invalid_card:"Patikrink vardą, miestą, amžių ir TFGUN numerį.",extraActions:"Papildomi veiksmai",downloadQr:"Atsisiųsti QR (PNG)",backupRecovery:"Išsisaugoti privačią atkūrimo nuorodą",backupHint:"Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.",backupCopied:"Privati nuoroda nukopijuota.",register:"Dalyvio QR kortelė"});
 Object.assign(en,{cardName:"Competition name",optionalDetails:"Additional details (optional)",cardCity:"City",cardAge:"Age (private)",cardSerial:"TFGUN serial",invalid_card:"Check your name, city, age and TFGUN serial.",extraActions:"Additional actions",downloadQr:"Download QR (PNG)",backupRecovery:"Save private recovery link",backupHint:"Treat the recovery link like a password. Do not share it.",backupCopied:"Private link copied.",register:"Player QR card"});
+Object.assign(lt,{"avatar_silhouette":"Trafaretas","avatar_punk":"Pankas","avatar_goth":"Gotė","avatar_emo":"Emo","avatar_ghost":"Šmėkla","avatar_neon":"Neoninė mergina","avatar_diva":"Disco diva","avatar_witch":"Ragana","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Senis rokeris","avatar_professor":"Profesorius","avatar_alien":"Ateivis","avatar_robot":"Robotas","avatar_vampire":"Vampyras"});
+Object.assign(en,{"avatar_silhouette":"Silhouette","avatar_punk":"Punk","avatar_goth":"Goth","avatar_emo":"Emo","avatar_ghost":"Ghost","avatar_neon":"Neon girl","avatar_diva":"Disco diva","avatar_witch":"Witch","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Rocking grandpa","avatar_professor":"Mad professor","avatar_alien":"Alien","avatar_robot":"Robot","avatar_vampire":"Vampire"});
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 const t=k=>(lang==="en"?en:lt)[k]||k;
@@ -71,7 +73,7 @@ $("skin").onchange=()=>{
   skinOwner=skinKey();
   try{localStorage.setItem(skinOwner,activeSkin);}catch{}
 };
-const AVATARS=new Set(["silhouette","owl","fox","robot","clay"]);
+const AVATARS=new Set(["silhouette","punk","goth","emo","ghost","neon","diva","witch","rockabilly","grandpa","professor","alien","robot","vampire"]);
 let activeAvatar="silhouette",avatarOwner=null;
 function avatarKey(){return profile?"trapfan-profile-avatar-v1:"+(demo?"demo":profile.id):null;}
 function applyAvatar(value){
