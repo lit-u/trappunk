@@ -59,3 +59,16 @@ test("registration explains diacritic normalization and has a visible nonshrinki
   const p=normalizeProfile({...profile,name:"Čiūdai",city:"Būtingė"});
   assert.equal(p.name,"CIUDAI");assert.equal(p.city,"BUTINGE");
 });
+
+test("English link from profile starts registration in English and retains language",async()=>{
+  const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
+  const source=fs.readFileSync(path.join(__dirname,"../register.js"),"utf8");
+  const elements={},get=id=>elements[id]??={hidden:false,textContent:"",append(){}};
+  const document={documentElement:{},getElementById:get,querySelectorAll:()=>[],createElement:()=>({})};
+  await vm.runInContext(source,vm.createContext({document,location:{search:"?demo=1&lang=en"},URLSearchParams}));
+  assert.equal(document.documentElement.lang,"en");
+  assert.equal(get("profile-link").href,"/me?lang=en");
+  get("lang").value="lt";get("lang").onchange();
+  assert.equal(document.documentElement.lang,"lt");
+  assert.equal(get("profile-link").href,"/me?lang=lt");
+});

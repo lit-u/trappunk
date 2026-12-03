@@ -186,6 +186,8 @@ function render(){
   $("lang").textContent=lang==="lt"?"EN":"LT";
   for(const el of document.querySelectorAll("[data-msg]"))el.textContent=t(el.dataset.msg);
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
+  $("member-card").href=$("register").href;
+  $("member-card").hidden=publicView||demo||!profile;
   $("status").textContent=t(statusKey);
   $("skin-picker").hidden=publicView;
   $("own-profile-link").hidden=!publicView;

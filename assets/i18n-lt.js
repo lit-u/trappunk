@@ -1,9 +1,19 @@
 /* Lithuanian translations for the public TrapFan website. Keep device labels in English. */
 window.TRAPFAN_TRANSLATIONS = {
   "common": {
+    "PROFILE": "PROFILIS",
+    "Supported builds include optional left, straight and right virtual drills and the UNTIL MISS challenge. These are separate from standard 25-target series.": "Palaikomose versijose yra pasirenkamos virtualios kairės, tiesios ir dešinės krypties treniruotės bei UNTIL MISS iššūkis. Jos atskirtos nuo standartinių 25 taikinių serijų.",
+    "COACH guide": "COACH instrukcija",
+    "In the simulator, first-shot and second-shot hits can be tracked separately. A virtual score alone does not demonstrate real-world accuracy.": "Simuliatoriuje pirmo ir antro virtualaus šūvio pataikymai gali būti fiksuojami atskirai. Vien virtualus rezultatas neįrodo tikro šaudymo taiklumo.",
+    "The announced price is €99 for a tested TrapFanGun with preinstalled software, battery and cardboard holder. microSD is not included; shipping is additional. Availability and payment details are on BUY DEVICE. No firmware installation is needed.": "Paskelbta kaina – 99 € už patikrintą TrapFanGun su įrašyta programine įranga, baterija ir kartoniniu laikikliu. microSD kortelė neįeina, siuntimas kainuoja papildomai. Prieinamumas ir mokėjimo informacija – PIRKTI. Programinės įrangos įrašyti nereikia.",
+    "TFGUN guide": "TFGUN instrukcija",
+    "TrapFan is designed for structured virtual practice, not certified real-world performance measurement. No simulator can guarantee improvement or replace live shooting.": "TrapFan skirtas struktūruotoms virtualioms treniruotėms, o ne sertifikuotam realių rezultatų matavimui. Joks simuliatorius negali garantuoti progreso ar pakeisti tikro šaudymo.",
     "HOME": "PRADŽIA",
     "BUY DEVICE": "PIRKTI",
     "FAQ": "DUK",
+    "DOCS": "ŽINYNAS",
+    "Help sections": "Pagalbos skyriai",
+    "Full guides, Olympic Trap history and ISSF rankings": "Išsamios instrukcijos, olimpinio TRAP istorija ir ISSF reitingai",
     "TREE": "MEDIS",
     "DISCUSSIONS": "DISKUSIJOS",
     "Illustrative product render; final appearance may vary.": "Iliustracinis gaminio vaizdas; galutinė išvaizda gali skirtis.",
@@ -315,7 +325,7 @@ window.TRAPFAN_TRANSLATIONS = {
       ". The clay aerodynamics, shot model and transfer to actual range performance have not been independently validated. Treat virtual scores as simulator scores, not as proof of competition accuracy.": ". Lėkštelės aerodinamika, šūvio modelis ir perkėlimas į realų šaudymą nėra nepriklausomai patvirtinti. Virtualius rezultatus vertinkite kaip simuliatoriaus rezultatus, ne kaip varžybinio taiklumo įrodymą.",
       "Do I need Wi-Fi, a PC or an SD card to practise?": "Ar treniruotėms reikia Wi-Fi, kompiuterio arba SD kortelės?",
       "No PC, Wi-Fi or cloud account is needed for normal standalone practice with a prepared device. A computer is optional for reviewing exported COACH files, but buyers do not need to install firmware. A microSD card is optional for exporting supported training data. Features depend on the installed software version.": "Įprastoms autonominėms treniruotėms paruoštu įrenginiu nereikia kompiuterio, Wi-Fi ar debesijos paskyros. Kompiuteris pasirinktinai naudojamas eksportuotiems COACH failams peržiūrėti, tačiau pirkėjams nereikia diegti programinės įrangos. microSD kortelė pasirinktinė palaikomų treniruočių duomenų eksportui. Funkcijos priklauso nuo įdiegtos programinės įrangos versijos.",
-      "Why is the first shot so important in Olympic Trap?": "Kodėl olimpiniame Trape toks svarbus pirmasis šūvis?",
+      "Can I track first-shot and second-shot hits?": "Ar galiu sekti pirmo ir antro šūvio pataikymus?",
       "A good first-shot hit usually means you recognized the clay's flight early enough and brought your aim onto it without unnecessary correction. The aim is a": "Geras pirmojo šūvio pataikymas paprastai reiškia, kad laiku atpažinote lėkštelės skrydį ir nukreipėte taikymą be nereikalingų korekcijų. Tikslas –",
       "timely, smooth, controlled movement": "laiku atliekamas, sklandus ir kontroliuojamas judesys",
       ", not simply pulling the trigger faster.": ", o ne vien greitesnis šūvio atlikimas.",

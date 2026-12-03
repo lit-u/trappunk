@@ -1,0 +1,31 @@
+const test=require("node:test");
+const assert=require("node:assert/strict");
+const fs=require("node:fs"),path=require("node:path");
+const read=name=>fs.readFileSync(path.join(__dirname,"..",name),"utf8");
+const pages=["build.html","challenge.html","coach.html","community.html","compete.html","docs/coach-storage.html","docs/index.html","docs/lt.html","docs/product.html","docs/results-qr.html","docs/tf-compete.html","docs/tfgun.html","docs/trap-history-lt.html","docs/trap-history.html","docs/troubleshooting.html","faq.html","index.html","install.html","order.html"];
+test("all 19 main pages retain Customer menu and share profile navigation and contact",()=>{
+  for(const name of pages){
+    const html=read(name),nav=html.match(/<nav aria-label="Main menu">([\s\S]*?)<\/nav>/)[1];
+    const expected=name==="docs/lt.html"||name==="docs/trap-history-lt.html"?
+      ["PRADŽIA","PIRKTI","DUK","MEDIS","PROFILIS","DISKUSIJOS"]:
+      ["HOME","BUY DEVICE","FAQ","TREE","PROFILE","DISCUSSIONS"];
+    assert.deepEqual([...nav.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x=>x[1]),expected,name);
+    assert.match(nav,/href="\/me(?:\?lang=(?:en|lt))?"/,name);
+    assert.match(html,/<footer[\s\S]*?href="mailto:info@trapfan\.com"[\s\S]*?<\/footer>/,name);
+  }
+});
+test("four help sections survive and support docs are reachable",()=>{
+  for(const name of ["faq.html","docs/index.html","coach.html","compete.html"]){
+    const nav=read(name).match(/<nav class="help-tabs"[^>]*>([\s\S]*?)<\/nav>/)[1];
+    assert.deepEqual([...nav.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x=>x[1]),["FAQ","DOCS","COACH","COMPETE"],name);
+  }
+  for(const name of ["faq.html","docs/index.html","llms.txt","llms-full.txt"]){
+    const content=read(name);
+    assert.match(content,/https:\/\/trapfan\.com\//);
+    assert.match(content,/llms-full\.txt/);
+    assert.match(content,/info@trapfan\.com/);
+    assert.match(content,/AI (?:can|may) make mistakes|AI-generated answers may be incorrect/);
+  }
+  assert.match(read("assets/i18n-lt.js"),/"PROFILE": "PROFILIS"/);
+  assert.match(read("assets/i18n.js"),/target\.pathname === "\/me"/);
+});

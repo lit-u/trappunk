@@ -281,7 +281,7 @@ test("server settings override local preferences; owner submits exact change",as
   get("lang").onclick();assert.equal(get("handle").value,"test-new");
   await get("profile-settings").onsubmit({preventDefault(){}});
   assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,handle:"test-new",isPublic:true,skin:"funny",avatar:"fox"});
-  assert.equal(get("public-link").href,"/@test-new");assert.equal(get("public-link").hidden,false);
+  assert.equal(get("public-link").href,"/@test-new");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.match(get("member-card").href,/^\/register\.html/);
   assert.equal(preferences.get("trapfan-profile-skin-v1:TF-100000"),"master");
 });
 test("public route ignores demo, fragment, and owner credential; no settings or private history",async()=>{
@@ -292,6 +292,6 @@ test("public route ignores demo, fragment, and owner credential; no settings or 
   },a,new Map(),"/@test-public");
   await ready;assert.deepEqual(calls,[{action:"publicProfile",handle:"test-public"}]);
   assert.equal(root["data-skin"],"master");assert.equal(get("profile-title").textContent,"@test-public");
-  for(const id of ["skin-picker","avatar-picker","player-id","private-history","profile-settings","current","no-profile"])assert.equal(get(id).hidden,true,id);
+  for(const id of ["skin-picker","avatar-picker","player-id","private-history","profile-settings","current","no-profile","member-card"])assert.equal(get(id).hidden,true,id);
   await get("profile-settings").onsubmit({preventDefault(){}});assert.equal(calls.length,1);assert.equal(preferences.size,0);
 });
