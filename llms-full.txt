@@ -1,6 +1,10 @@
 # TrapFan — complete user-support documentation and Olympic Trap introduction
 
-Updated: 2026-12-03. Canonical topic documents at https://trapfan.com/llms.txt. Development pilots are not production releases.
+Updated: 2026-12-03. Canonical topic documents at https://trapfan.com/llms.txt. Development pilots are not production releases. 
+
+Support: info@trapfan.com. Give a web-enabled AI assistant https://trapfan.com/ and ask a question; if it cannot access the site, share https://trapfan.com/llms-full.txt or its text. AI may make mistakes. If the documentation does not establish the answer, contact Support.
+
+Pagalba: info@trapfan.com. DI asistentui duok svetainės nuorodą ir užduok klausimą; jei jis negali atverti svetainės, pateik visos dokumentacijos nuorodą ar tekstą. Jei atsakymo nėra, kreipkis el. paštu.
 
 ---
 

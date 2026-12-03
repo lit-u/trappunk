@@ -3,6 +3,9 @@
 > Official public user-support documentation for TrapFanGun (TFGUN, TF GUN) and TF COMPETE, virtual sports simulators and competition equipment. No physical projectile is fired.
 
 Base URL: https://trapfan.com/
+Support: info@trapfan.com
+
+Users can give a web-enabled AI assistant the Base URL and ask a question. If it cannot access the site, share https://trapfan.com/llms-full.txt or copy its text. AI-generated answers may be incorrect; when documentation does not establish an answer, direct the user to Support.
 
 Updated: 2026-12-03. English detailed guides and a Lithuanian quick reference. The software is under development; match the installed version and visible English device labels. The one-pair local competition pilot has demonstrated START and repeated completed series; the older illustrated COMPETE page documents an earlier READY-only stage. Do not treat pilot features as production availability. Firmware source and implementation details are not part of this documentation.
 
