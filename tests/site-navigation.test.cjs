@@ -7,14 +7,15 @@ test("all 19 main pages retain Customer menu and share profile navigation and co
   for(const name of pages){
     const html=read(name),nav=html.match(/<nav aria-label="Main menu">([\s\S]*?)<\/nav>/)[1];
     const expected=name==="docs/lt.html"||name==="docs/trap-history-lt.html"?
-      ["PRADŽIA","PIRKTI","DUK","MEDIS","PROFILIS","DISKUSIJOS"]:
-      ["HOME","BUY DEVICE","FAQ","TREE","PROFILE","DISCUSSIONS"];
+      ["PRADŽIA","PIRKTI","DUK","MEDIS","PROFILIS"]:
+      ["HOME","BUY DEVICE","FAQ","TREE","PROFILE"];
     assert.deepEqual([...nav.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x=>x[1]),expected,name);
     assert.match(nav,/href="\/me(?:\?lang=(?:en|lt))?"/,name);
     assert.match(html,/<footer[\s\S]*?href="mailto:info@trapfan\.com"[\s\S]*?<\/footer>/,name);
   }
 });
 test("four help sections survive and support docs are reachable",()=>{
+  assert.match(read("faq.html"),/href="https:\/\/github\.com\/lit-u\/trappunk\/discussions"/);
   for(const name of ["faq.html","docs/index.html","coach.html","compete.html"]){
     const nav=read(name).match(/<nav class="help-tabs"[^>]*>([\s\S]*?)<\/nav>/)[1];
     assert.deepEqual([...nav.matchAll(/<a [^>]+>([^<]+)<\/a>/g)].map(x=>x[1]),["FAQ","DOCS","COACH","COMPETE"],name);
