@@ -3,9 +3,10 @@ const $=id=>document.getElementById(id);
 const query=new URLSearchParams(location.search);
 const demo=query.get("demo")==="1";
 const KEY="trapfan-participant-recovery-v1";
-const lt={eyebrow:"MY TRAPFAN",title:"Mano pasiekimai",subtitle:"Tavo treniruotės. Tavo rekordai.",latest:"Nauja serija",first:"Pirmu šūviu",second:"Antru šūviu",miss:"Nepataikyta",nickname:"Tavo slapyvardis",consent:"Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.",save:"Išsaugoti rezultatą",saved:"✓ Rezultatas išsaugotas.",profile:"MANO PROFILIS",records:"Asmeniniai rekordai",history:"Rezultatų istorija",empty:"Dar nėra išsaugotų serijų.",awards:"Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.",getprofile:"Tavo TRAPFAN profilis",profilehint:"Vienas dalyvio kodas – treniruotėms ir varžyboms.",register:"Dalyvio kortelė",privacy:"QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.",loading:"Tikriname rezultatą…",test:"TESTINIS QR. Rodomi nuskaityti, bet nepatvirtinti duomenys. Į rekordus nepatenka.",demo:"DEMO. Visi rezultatai ir profilis išgalvoti, niekas nesaugoma serveryje.",ready:"Parašas patikrintas. Patvirtink, kam priklauso rezultatas.",closed:"Rezultatų priėmimas dar neatidarytas.",none:"Nuskenuok TFGUN QR RESULT arba atverk savo dalyvio kortelę.",invalid_qr:"Neteisingas arba nebaigtas QR kodas.",untrusted:"Įrenginio raktas nežinomas arba parašas neteisingas.",test_only:"Testinio rezultato išsaugoti negalima.",already_claimed:"Ši serija jau priskirta. Antrą kartą išsaugoti negalima.",profile_required:"Reikalinga tavo dalyvio kortelė.",school_enrollment:"Mokyklos rezultatui reikalingas mokytojo priskirtas profilis.",invalid_nickname:"Įrašyk 1–20 raidžių, skaičių, tarpų ar brūkšnelių ir patvirtink sutikimą.",unavailable:"Nepavyko pasiekti serverio. Bandyk vėliau.",saveDemo:"Išsaugoti DEMO rezultatą",for:"Išsaugoti žaidėjui",testBadge:"TEST · NEPATVIRTINTA",verifiedBadge:"PATVIRTINTA",demoBadge:"DEMO",done:"Išsaugota. Gali perduoti TFGUN kitam.",series:"ser.",duplicate:"Rezultatas jau išsaugotas tavo profilyje."};
-const en={eyebrow:"MY TRAPFAN",title:"My achievements",subtitle:"Your practice. Your personal bests.",latest:"New series",first:"First shot",second:"Second shot",miss:"Misses",nickname:"Your nickname",consent:"I agree to create a test profile in this private pilot.",save:"Save result",saved:"✓ Result saved.",profile:"MY PROFILE",records:"Personal bests",history:"Result history",empty:"No saved series yet.",awards:"Official stars follow the separate CHALLENGE rules.",getprofile:"Your TRAPFAN profile",profilehint:"One player code for practice and competitions.",register:"Player card",privacy:"A QR proof does not identify the shooter. School rankings will remain separate.",loading:"Checking result…",test:"TEST QR. Decoded but NOT authenticated data. Not eligible for records.",demo:"DEMO. All results and the player are fictional. Nothing is stored on the server.",ready:"Signature verified. Confirm the player before saving.",closed:"Result submission is not open yet.",none:"Scan TFGUN QR RESULT or open your player card.",invalid_qr:"Invalid or incomplete QR code.",untrusted:"Unknown device key or invalid signature.",test_only:"Test results cannot be saved.",already_claimed:"This attempt has already been claimed. It cannot be claimed again.",profile_required:"Your player card is required.",school_enrollment:"This school result requires a teacher-assigned profile.",invalid_nickname:"Enter 1–20 letters, numbers, spaces or hyphens and consent.",unavailable:"Server unavailable. Try again later.",saveDemo:"Save DEMO result",for:"Save for",testBadge:"TEST · UNVERIFIED",verifiedBadge:"VERIFIED",demoBadge:"DEMO",done:"Saved. You can hand TFGUN to the next player.",series:"series",duplicate:"Already saved to your profile."};
+const lt={eyebrow:"MY TRAPFAN",title:"Mano pasiekimai",subtitle:"Tavo treniruotės. Tavo rekordai.",latest:"Nauja serija",first:"Pirmu šūviu",second:"Antru šūviu",miss:"Nepataikyta",nickname:"Tavo slapyvardis",consent:"Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.",save:"Išsaugoti rezultatą",saved:"✓ Rezultatas išsaugotas.",profile:"MANO PROFILIS",records:"Asmeniniai rekordai",history:"Treniruočių istorija",empty:"Dar nėra išsaugotų serijų.",awards:"Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.",getprofile:"Tavo TRAPFAN profilis",profilehint:"Vienas dalyvio kodas – treniruotėms ir varžyboms.",register:"Dalyvio kortelė",privacy:"QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.",loading:"Tikriname rezultatą…",test:"TESTINIS QR. Rodomi nuskaityti, bet nepatvirtinti duomenys. Į rekordus nepatenka.",demo:"DEMO. Visi rezultatai ir profilis išgalvoti, niekas nesaugoma serveryje.",ready:"Parašas patikrintas. Patvirtink, kam priklauso rezultatas.",closed:"Rezultatų priėmimas dar neatidarytas.",none:"Nuskenuok TFGUN QR RESULT arba atverk savo dalyvio kortelę.",invalid_qr:"Neteisingas arba nebaigtas QR kodas.",untrusted:"Įrenginio raktas nežinomas arba parašas neteisingas.",test_only:"Testinio rezultato išsaugoti negalima.",already_claimed:"Ši serija jau priskirta. Antrą kartą išsaugoti negalima.",profile_required:"Reikalinga tavo dalyvio kortelė.",school_enrollment:"Mokyklos rezultatui reikalingas mokytojo priskirtas profilis.",invalid_nickname:"Įrašyk 1–20 raidžių, skaičių, tarpų ar brūkšnelių ir patvirtink sutikimą.",unavailable:"Nepavyko pasiekti serverio. Bandyk vėliau.",saveDemo:"Išsaugoti DEMO rezultatą",for:"Išsaugoti žaidėjui",testBadge:"TEST · NEPATVIRTINTA",verifiedBadge:"PATVIRTINTA",demoBadge:"DEMO",done:"Išsaugota. Gali perduoti TFGUN kitam.",series:"ser.",duplicate:"Rezultatas jau išsaugotas tavo profilyje."};
+const en={eyebrow:"MY TRAPFAN",title:"My achievements",subtitle:"Your practice. Your personal bests.",latest:"New series",first:"First shot",second:"Second shot",miss:"Misses",nickname:"Your nickname",consent:"I agree to create a test profile in this private pilot.",save:"Save result",saved:"✓ Result saved.",profile:"MY PROFILE",records:"Personal bests",history:"Practice history",empty:"No saved series yet.",awards:"Official stars follow the separate CHALLENGE rules.",getprofile:"Your TRAPFAN profile",profilehint:"One player code for practice and competitions.",register:"Player card",privacy:"A QR proof does not identify the shooter. School rankings will remain separate.",loading:"Checking result…",test:"TEST QR. Decoded but NOT authenticated data. Not eligible for records.",demo:"DEMO. All results and the player are fictional. Nothing is stored on the server.",ready:"Signature verified. Confirm the player before saving.",closed:"Result submission is not open yet.",none:"Scan TFGUN QR RESULT or open your player card.",invalid_qr:"Invalid or incomplete QR code.",untrusted:"Unknown device key or invalid signature.",test_only:"Test results cannot be saved.",already_claimed:"This attempt has already been claimed. It cannot be claimed again.",profile_required:"Your player card is required.",school_enrollment:"This school result requires a teacher-assigned profile.",invalid_nickname:"Enter 1–20 letters, numbers, spaces or hyphens and consent.",unavailable:"Server unavailable. Try again later.",saveDemo:"Save DEMO result",for:"Save for",testBadge:"TEST · UNVERIFIED",verifiedBadge:"VERIFIED",demoBadge:"DEMO",done:"Saved. You can hand TFGUN to the next player.",series:"series",duplicate:"Already saved to your profile."};
 Object.assign(lt,{
+  skinLabel:"Stilius",portraitPlaceholder:"Vieta tavo portretui",competitionHistory:"Varžybų istorija",notConnected:"Dar neprijungta",
   title:"Mano pasiekimai",subtitle:"Žaisk. Gerink rekordus. Rink ženklelius!",latest:"Tavo nauja serija",targets:"Tavo 25 lėkštelės",
   scoreNice:"Puikiai padirbėta!",scorePerfect:"TOBULA SERIJA!",scoreKeep:"Kiekviena serija – nauja patirtis!",recordPotential:"Gali pagerinti savo rekordą!",
   recordEarned:"NAUJAS ASMENINIS REKORDAS!",recordBest:"TAVO GERIAUSIAS REZULTATAS!",collection:"Mano ženkleliai",collectionHint:"Maži pasiekimai, didelė pažanga!",
@@ -15,6 +16,7 @@ Object.assign(lt,{
   test:"TESTINIS QR. Tai nuskaityti, bet nepatvirtinti duomenys. Pasiekimai neskiriami."
 });
 Object.assign(en,{
+  skinLabel:"Design",portraitPlaceholder:"Room for your portrait",competitionHistory:"Competition history",notConnected:"Not connected yet",
   title:"My achievements",subtitle:"Play. Beat your records. Collect badges!",latest:"Your new series",targets:"Your 25 clays",
   scoreNice:"Great work!",scorePerfect:"PERFECT SERIES!",scoreKeep:"Every series is new experience!",recordPotential:"You can beat your personal best!",
   recordEarned:"NEW PERSONAL BEST!",recordBest:"YOUR PERSONAL BEST!",collection:"My badges",collectionHint:"Small achievements, big progress!",
@@ -25,6 +27,30 @@ Object.assign(en,{
 });
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 const t=k=>(lang==="en"?en:lt)[k]||k;
+// A skin is purely presentation. Never derive scoring categories or credentials from it.
+const SKINS=new Set(["master","pro","fan","funny","play"]);
+const skinKey=()=> "trapfan-profile-skin-v1:"+(demo?"demo":profile?.id||"guest");
+let activeSkin="play",skinOwner=null;
+function applySkin(value){
+  activeSkin=SKINS.has(value)?value:"play";
+  document.documentElement.setAttribute("data-skin",activeSkin);
+  $("skin").value=activeSkin;
+}
+function syncSkin(){
+  const key=skinKey();
+  if(key!==skinOwner){
+    let stored=null;try{stored=localStorage.getItem(key);}catch{}
+    const guestToProfile=skinOwner==="trapfan-profile-skin-v1:guest"&&!!profile;
+    const value=SKINS.has(stored)?stored:guestToProfile?activeSkin:"play";
+    skinOwner=key;applySkin(value);
+    if(guestToProfile&&!SKINS.has(stored))try{localStorage.setItem(key,value);}catch{}
+  }
+}
+$("skin").onchange=()=>{
+  applySkin($("skin").value);
+  skinOwner=skinKey();
+  try{localStorage.setItem(skinOwner,activeSkin);}catch{}
+};
 function setStatus(key){statusKey=key;$("status").textContent=t(key);}
 function node(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;}
 function category(x){
@@ -96,6 +122,7 @@ function renderProfile(){
   renderBadges();
 }
 function render(){
+  syncSkin();
   document.documentElement.lang=lang;
   $("lang").textContent=lang==="lt"?"EN":"LT";
   for(const el of document.querySelectorAll("[data-msg]"))el.textContent=t(el.dataset.msg);

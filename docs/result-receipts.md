@@ -55,3 +55,15 @@ ledger, purchase, streak pressure, or official CHALLENGE stars. The demo has
 fictional milestones only; unsigned pilot results never unlock badges.
 Animations respect reduced-motion preferences. No change to QR encoding,
 signature checks, claim rules, databases, or saved score semantics.
+
+## Personal appearance
+
+MASTER, PRO, FAN, FUNNY and PLAY are selectable appearance skins, not
+shooting categories or age groups. PLAY is the age-neutral replacement for
+the old event preview label (existing links with the old query value still
+work). The browser remembers the skin by participant ID; demo preferences
+are isolated. No server preference or photo upload is implemented. A
+silhouette reserves a portrait slot without collecting images. Competition
+history and COACH are explicitly unconnected; JSON/HTML archives are not
+treated as validated scores. Changing the appearance cannot change the
+receipt/category, history, record, badges or credentials.

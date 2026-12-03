@@ -7,7 +7,7 @@ const skinData={
  pro:{preset:"H1C2",name:"PRO CUP",photo:"assets/photos/trap/trap-gameplay.webp"},
  fan:{preset:"H2C1",name:"TRAPFAN CUP",photo:"assets/photos/home/home-hero-blue.webp"},
  funny:{preset:"H3C2",name:"FUN DAY",photo:"assets/trappunk-screen-trap.png"},
- kids:{preset:"H3C2",name:"JUNIOR CUP",photo:"assets/photos/home/home-hero-blue.webp"}
+ kids:{preset:"H3C2",name:"PLAY CUP",photo:"assets/photos/home/home-hero-blue.webp"}
 };
 const validSkin=value=>Object.hasOwn(skinData,value)?value:"fan";
 // Visual fixture only. Never infer final rounds from the live series count.
@@ -238,5 +238,6 @@ $("lang").addEventListener("change",language);$("sort").addEventListener("change
 $("share").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname+"#"+code);$("status").textContent=lang().copied;}catch{$("status").textContent=lang().copyError;}});
 if(new URLSearchParams(location.search).get("lang")==="lt")$("lang").value="lt";
 if(layoutDemo){snapshot=archiveKey?demoArchive[archiveKey]:layoutFixture;$("skinTools").hidden=!!archiveKey;$("skin").value=archiveKey?categoryFor(snapshot.preset).toLowerCase():validSkin(params.get("skin"));$("form").hidden=true;$("refresh").hidden=true;$("share").hidden=true;language();}else{language();if(location.hash.length===17)selectCode(location.hash.slice(1));setInterval(()=>{if(!document.hidden)refresh();},30000);}
+
 
 

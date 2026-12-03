@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="lt">
+<html lang="lt" data-skin="play">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
@@ -10,7 +10,7 @@
 </head>
 <body>
 <main>
-<header><a class="brand" href="index.html">TRAP<span>FAN</span></a><button type="button" class="language" id="lang" aria-label="English / Lithuanian">EN</button></header>
+<header><a class="brand" href="index.html">TRAP<span>FAN</span></a><div class="header-actions"><label class="skin-picker"><span data-msg="skinLabel">Stilius</span><select id="skin" aria-label="Stilius / Design"><option value="master">MASTER</option><option value="pro">PRO</option><option value="fan">FAN</option><option value="funny">FUNNY</option><option value="play" selected>PLAY</option></select></label><button type="button" class="language" id="lang" aria-label="English / Lithuanian">EN</button></div></header>
 <div class="intro"><div><p class="eyebrow" data-msg="eyebrow">MY TRAPFAN</p><h1 data-msg="title">Mano pasiekimai</h1><p data-msg="subtitle">Tavo treniruotės. Tavo rekordai.</p></div>
 <svg class="mascot" viewBox="0 0 170 142" aria-hidden="true">
 <defs><linearGradient id="clay-color" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffe17c"/><stop offset="1" stop-color="#ff8b38"/></linearGradient></defs>
@@ -43,10 +43,11 @@
   <p id="saved" class="saved" hidden data-msg="saved">✓ Rezultatas išsaugotas.</p>
 </section>
 <section class="panel profile" id="profile" aria-labelledby="profile-title" hidden>
-  <div class="profile-heading"><div class="avatar" id="initial">T</div><div><p class="eyebrow" data-msg="profile">MANO PROFILIS</p><h2 id="profile-title">—</h2><p class="small" id="player-id"></p></div></div>
+  <div class="profile-heading"><div class="avatar" role="img" aria-label="Portreto vieta / Portrait placeholder"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="currentColor" opacity=".11"/><circle cx="50" cy="35" r="17" fill="currentColor" opacity=".77"/><path d="M17 86c1-23 13-34 33-34s32 11 33 34" fill="currentColor" opacity=".77"/><path d="M24 19H13v12m63-12h11v12M13 68v12h11m63-12v12H76" fill="none" stroke="currentColor" stroke-width="2" opacity=".65"/></svg><span class="avatar-initial" id="initial">T</span></div><div><p class="eyebrow" data-msg="profile">MANO PROFILIS</p><h2 id="profile-title">—</h2><p class="small" id="player-id"></p><p class="small portrait-caption" data-msg="portraitPlaceholder">Vieta tavo portretui</p></div></div>
   <div id="collection"><h3 data-msg="collection">Mano ženkleliai</h3><p class="small collection-hint" data-msg="collectionHint">Maži pasiekimai, didelė pažanga!</p><div id="badges" class="badges"></div></div>
   <h3 data-msg="records">Asmeniniai rekordai</h3><div id="records" class="records"></div>
   <h3 data-msg="history">Rezultatų istorija</h3><p class="small" id="history-empty" data-msg="empty">Dar nėra išsaugotų serijų.</p><div id="history" class="history"></div>
+  <div class="profile-future"><div><strong data-msg="competitionHistory">Varžybų istorija</strong><small data-msg="notConnected">Dar neprijungta</small></div><div><strong>COACH</strong><small data-msg="notConnected">Dar neprijungta</small></div></div>
   <p class="small footnote" data-msg="awards">Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.</p>
 </section>
 <section class="panel" id="no-profile" hidden><h2 data-msg="getprofile">Tavo TRAPFAN profilis</h2><p data-msg="profilehint">Vienas dalyvio kodas – treniruotėms ir varžyboms.</p><a class="secondary" id="register" href="register.html" data-msg="register">Dalyvio kortelė</a></section>

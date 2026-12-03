@@ -120,7 +120,7 @@ test("production remains disabled even with explicit preview flag",async()=>{
 
 // Execute the actual browser script with the same minimal DOM approach as
 // the existing results tests. Real visual/phone review remains a preview task.
-function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},stored=null){
+function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},stored=null,preferences=new Map()){
   const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
   class E {
     constructor(){this.children=[];this._text="";this.classList={toggle(){}};this.dataset={};}
@@ -130,12 +130,15 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
     append(...e){this.children.push(...e);} replaceChildren(...e){this.children=e;}
   }
   const elements={},get=id=>elements[id]??=new E(),writes=[];
-  const ctx=vm.createContext({document:{getElementById:get,createElement:()=>new E(),querySelectorAll:()=>[],documentElement:{}},
+  const ctx=vm.createContext({document:{getElementById:get,createElement:()=>new E(),querySelectorAll:()=>[],documentElement:{setAttribute(k,v){this[k]=v;}}},
     location:{search,hash,pathname:"/result.html"},history:{replaceState(...x){writes.push(x);}},
-    localStorage:{getItem:()=>stored,setItem(){throw Error("unexpected storage write");}},
+    localStorage:{getItem:k=>k==="trapfan-participant-recovery-v1"?stored:preferences.get(k)||null,setItem(k,v){
+      if(!k.startsWith("trapfan-profile-skin-v1:"))throw Error("unexpected storage write");
+      preferences.set(k,v);
+    }},
     URLSearchParams,structuredClone,fetch,Intl});
   const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
-  return {get,ready,writes};
+  return {get,ready,writes,root:ctx.document.documentElement,preferences};
 }
 test("demo displays fictional profile; save updates record once; language toggles, no network/storage",async()=>{
   const {get,ready}=runPage("?demo=1");
@@ -193,4 +196,30 @@ test("all six H/C presets display their established category name and keep the c
   assert.match(get("records").textContent,/FAN.*H2C2/);
   assert.match(get("records").textContent,/PRO.*H1C2/);
   assert.match(get("history").textContent,/FAN.*H2C2/);
+});
+test("five design skins are age-neutral, presentation-only, and persist for the same profile",async()=>{
+  const preferences=new Map(),{get,ready,root}=runPage("?demo=1","",undefined,null,preferences);
+  await ready;assert.equal(root["data-skin"],"play");
+  const history=get("history").textContent,records=get("records").textContent,badges=get("badges").textContent;
+  for(const name of ["master","pro","fan","funny","play"]){
+    get("skin").value=name;get("skin").onchange();
+    assert.equal(root["data-skin"],name);assert.equal(get("category").textContent,"FAN");
+    assert.equal(get("preset").textContent,"H2C2");assert.equal(get("score").textContent,"21");
+    assert.equal(get("history").textContent,history);assert.equal(get("records").textContent,records);
+    assert.equal(get("badges").textContent,badges);
+  }
+  get("skin").value="master";get("skin").onchange();
+  const next=runPage("?demo=1","",undefined,null,preferences);await next.ready;
+  assert.equal(next.root["data-skin"],"master");
+  assert.equal(preferences.size,1);assert.equal(preferences.get("trapfan-profile-skin-v1:demo"),"master");
+  assert.equal(next.get("records").textContent,records);
+  next.get("skin").value="not-a-skin";next.get("skin").onchange();assert.equal(next.root["data-skin"],"play");
+});
+test("skin preferences are isolated by participant ID and do not read the demo preference",async()=>{
+  const pref=new Map([["trapfan-profile-skin-v1:demo","master"]]);
+  const open=id=>runPage("","",async()=>({ok:true,json:async()=>({profile:{name:"TEST",id,history:[],best:[]}})}),a,pref);
+  const x=open("TF-100000");await x.ready;assert.equal(x.root["data-skin"],"play");
+  x.get("skin").value="fan";x.get("skin").onchange();
+  const y=open("TF-100001");await y.ready;assert.equal(y.root["data-skin"],"play");
+  const again=open("TF-100000");await again.ready;assert.equal(again.root["data-skin"],"fan");
 });
