@@ -11,6 +11,7 @@ window.TRAPFAN_TRANSLATIONS = {
     "BUY DEVICE": "PIRKTI",
     "FAQ": "DUK",
     "DOCS": "ŽINYNAS",
+    "Help sections": "Pagalbos skyriai",
     "Full guides, Olympic Trap history and ISSF rankings": "Išsamios instrukcijos, olimpinio TRAP istorija ir ISSF reitingai",
     "TREE": "MEDIS",
     "DISCUSSIONS": "DISKUSIJOS",
