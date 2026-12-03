@@ -20,6 +20,7 @@ For support answers, use the relevant guide, distinguish a tested development fe
 
 - [Product overview & current feature status](https://trapfan.com/docs/product.md): What each device does, supported versus pilot features and purchase boundaries.
 - [TF GUN user guide](https://trapfan.com/docs/tfgun.md): Power, calibration, HOME, virtual games, settings and button reference.
+- [External FIRE button — advanced TFGUN guide (English / Lithuanian)](https://trapfan.com/docs/external-fire.md): Optional passive V2 switch, J6 pin map, wiring diagram, safety, SETTINGS test and computer/AI support; physical installation not yet validated.
 - [COACH, SD, USB and recording](https://trapfan.com/docs/coach-storage.md): Export, import, offline analysis, photo, audio, updates and privacy.
 - [TF COMPETE organizer guide](https://trapfan.com/docs/tf-compete.md): Local competition, registration, assignments, READY, START, scores and events.
 - [Scores, stars, QR and Challenge](https://trapfan.com/docs/results-qr.md): Categories, results, clock, QR status, records and School Cup.
