@@ -4,8 +4,8 @@ const query=new URLSearchParams(location.search);
 const publicView=location.pathname.startsWith("/@");
 const demo=!publicView&&query.get("demo")==="1";
 const KEY="trapfan-participant-recovery-v1";
-const lt={footerDocs:"ŽINYNAS",footerTree:"Iššūkių miškas",eyebrow:"MY TRAPFAN",title:"Mano pasiekimai",subtitle:"Tavo treniruotės. Tavo rekordai.",latest:"Nauja serija",first:"Pirmu šūviu",second:"Antru šūviu",miss:"Nepataikyta",nickname:"Tavo slapyvardis",consent:"Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.",save:"Išsaugoti rezultatą",saved:"✓ Rezultatas išsaugotas.",profile:"MANO PROFILIS",records:"Asmeniniai rekordai",history:"Treniruočių istorija",empty:"Dar nėra išsaugotų serijų.",awards:"Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.",getprofile:"Tavo TRAPFAN profilis",profilehint:"Vienas dalyvio kodas – treniruotėms ir varžyboms.",register:"Dalyvio kortelė",privacy:"QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.",loading:"Tikriname rezultatą…",test:"TESTINIS QR. Rodomi nuskaityti, bet nepatvirtinti duomenys. Į rekordus nepatenka.",demo:"DEMO. Visi rezultatai ir profilis išgalvoti, niekas nesaugoma serveryje.",ready:"Parašas patikrintas. Patvirtink, kam priklauso rezultatas.",closed:"Rezultatų priėmimas dar neatidarytas.",none:"Nuskenuok TFGUN QR RESULT arba atverk savo dalyvio kortelę.",invalid_qr:"Neteisingas arba nebaigtas QR kodas.",untrusted:"Įrenginio raktas nežinomas arba parašas neteisingas.",test_only:"Testinio rezultato išsaugoti negalima.",already_claimed:"Ši serija jau priskirta. Antrą kartą išsaugoti negalima.",profile_required:"Reikalinga tavo dalyvio kortelė.",school_enrollment:"Mokyklos rezultatui reikalingas mokytojo priskirtas profilis.",invalid_nickname:"Įrašyk 1–20 raidžių, skaičių, tarpų ar brūkšnelių ir patvirtink sutikimą.",unavailable:"Nepavyko pasiekti serverio. Bandyk vėliau.",saveDemo:"Išsaugoti DEMO rezultatą",for:"Išsaugoti žaidėjui",testBadge:"TEST · NEPATVIRTINTA",verifiedBadge:"PATVIRTINTA",demoBadge:"DEMO",done:"Išsaugota. Gali perduoti TFGUN kitam.",series:"ser.",duplicate:"Rezultatas jau išsaugotas tavo profilyje."};
-const en={footerDocs:"DOCS",footerTree:"Challenge Forest",eyebrow:"MY TRAPFAN",title:"My achievements",subtitle:"Your practice. Your personal bests.",latest:"New series",first:"First shot",second:"Second shot",miss:"Misses",nickname:"Your nickname",consent:"I agree to create a test profile in this private pilot.",save:"Save result",saved:"✓ Result saved.",profile:"MY PROFILE",records:"Personal bests",history:"Practice history",empty:"No saved series yet.",awards:"Official stars follow the separate CHALLENGE rules.",getprofile:"Your TRAPFAN profile",profilehint:"One player code for practice and competitions.",register:"Player card",privacy:"A QR proof does not identify the shooter. School rankings will remain separate.",loading:"Checking result…",test:"TEST QR. Decoded but NOT authenticated data. Not eligible for records.",demo:"DEMO. All results and the player are fictional. Nothing is stored on the server.",ready:"Signature verified. Confirm the player before saving.",closed:"Result submission is not open yet.",none:"Scan TFGUN QR RESULT or open your player card.",invalid_qr:"Invalid or incomplete QR code.",untrusted:"Unknown device key or invalid signature.",test_only:"Test results cannot be saved.",already_claimed:"This attempt has already been claimed. It cannot be claimed again.",profile_required:"Your player card is required.",school_enrollment:"This school result requires a teacher-assigned profile.",invalid_nickname:"Enter 1–20 letters, numbers, spaces or hyphens and consent.",unavailable:"Server unavailable. Try again later.",saveDemo:"Save DEMO result",for:"Save for",testBadge:"TEST · UNVERIFIED",verifiedBadge:"VERIFIED",demoBadge:"DEMO",done:"Saved. You can hand TFGUN to the next player.",series:"series",duplicate:"Already saved to your profile."};
+const lt={footerDocs:"ŽINYNAS",footerTree:"Iššūkių miškas",eyebrow:"MY TRAPFAN",title:"Mano pasiekimai",subtitle:"Tavo treniruotės. Tavo rekordai.",latest:"Nauja serija",first:"Pirmu šūviu",second:"Antru šūviu",miss:"Nepataikyta",nickname:"Vardas varžybose",consent:"Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.",save:"Išsaugoti rezultatą",saved:"✓ Rezultatas išsaugotas.",profile:"MANO PROFILIS",records:"Asmeniniai rekordai",history:"Treniruočių istorija",empty:"Dar nėra išsaugotų serijų.",awards:"Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.",getprofile:"Tavo TRAPFAN profilis",profilehint:"Vienas dalyvio kodas – treniruotėms ir varžyboms.",register:"Dalyvio kortelė",privacy:"QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.",loading:"Tikriname rezultatą…",test:"TESTINIS QR. Rodomi nuskaityti, bet nepatvirtinti duomenys. Į rekordus nepatenka.",demo:"DEMO. Visi rezultatai ir profilis išgalvoti, niekas nesaugoma serveryje.",ready:"Parašas patikrintas. Patvirtink, kam priklauso rezultatas.",closed:"Rezultatų priėmimas dar neatidarytas.",none:"Nuskenuok TFGUN QR RESULT arba atverk savo dalyvio kortelę.",invalid_qr:"Neteisingas arba nebaigtas QR kodas.",untrusted:"Įrenginio raktas nežinomas arba parašas neteisingas.",test_only:"Testinio rezultato išsaugoti negalima.",already_claimed:"Ši serija jau priskirta. Antrą kartą išsaugoti negalima.",profile_required:"Reikalinga tavo dalyvio kortelė.",school_enrollment:"Mokyklos rezultatui reikalingas mokytojo priskirtas profilis.",invalid_nickname:"Įrašyk 1–20 raidžių, skaičių, tarpų ar brūkšnelių ir patvirtink sutikimą.",unavailable:"Nepavyko pasiekti serverio. Bandyk vėliau.",saveDemo:"Išsaugoti DEMO rezultatą",for:"Išsaugoti žaidėjui",testBadge:"TEST · NEPATVIRTINTA",verifiedBadge:"PATVIRTINTA",demoBadge:"DEMO",done:"Išsaugota. Gali perduoti TFGUN kitam.",series:"ser.",duplicate:"Rezultatas jau išsaugotas tavo profilyje."};
+const en={footerDocs:"DOCS",footerTree:"Challenge Forest",eyebrow:"MY TRAPFAN",title:"My achievements",subtitle:"Your practice. Your personal bests.",latest:"New series",first:"First shot",second:"Second shot",miss:"Misses",nickname:"Competition name",consent:"I agree to create a test profile in this private pilot.",save:"Save result",saved:"✓ Result saved.",profile:"MY PROFILE",records:"Personal bests",history:"Practice history",empty:"No saved series yet.",awards:"Official stars follow the separate CHALLENGE rules.",getprofile:"Your TRAPFAN profile",profilehint:"One player code for practice and competitions.",register:"Player card",privacy:"A QR proof does not identify the shooter. School rankings will remain separate.",loading:"Checking result…",test:"TEST QR. Decoded but NOT authenticated data. Not eligible for records.",demo:"DEMO. All results and the player are fictional. Nothing is stored on the server.",ready:"Signature verified. Confirm the player before saving.",closed:"Result submission is not open yet.",none:"Scan TFGUN QR RESULT or open your player card.",invalid_qr:"Invalid or incomplete QR code.",untrusted:"Unknown device key or invalid signature.",test_only:"Test results cannot be saved.",already_claimed:"This attempt has already been claimed. It cannot be claimed again.",profile_required:"Your player card is required.",school_enrollment:"This school result requires a teacher-assigned profile.",invalid_nickname:"Enter 1–20 letters, numbers, spaces or hyphens and consent.",unavailable:"Server unavailable. Try again later.",saveDemo:"Save DEMO result",for:"Save for",testBadge:"TEST · UNVERIFIED",verifiedBadge:"VERIFIED",demoBadge:"DEMO",done:"Saved. You can hand TFGUN to the next player.",series:"series",duplicate:"Already saved to your profile."};
 Object.assign(lt,{
   skinLabel:"Stilius",eyebrow:"OLYMPIC TRAP TRENIRUOKLIS",getprofile:"Tavo profilis",avatarLabel:"Keisti avatarą",avatarSilhouette:"Trafaretas",avatarOwl:"Pelėda",avatarFox:"Lapė",avatarRobot:"Robotas",avatarClay:"Lėkštelė",competitionHistory:"Varžybų istorija",notConnected:"Dar neprijungta",
   title:"Mano pasiekimai",subtitle:"Žaisk. Gerink rekordus. Rink ženklelius!",latest:"Tavo nauja serija",targets:"Tavo 25 lėkštelės",
@@ -27,20 +27,22 @@ Object.assign(en,{
   test:"TEST QR. Decoded but NOT authenticated data. Achievements are not awarded."
 });
 Object.assign(lt,{
-  settingsTitle:"Profilio nustatymai",handleLabel:"Tavo adresas (@nick)",publicToggle:"Viešai rodyti mano slapyvardį, avatarą, rekordus ir ženklelius.",
-  settingsHint:"Rinkis slapyvardį, ne tikrą vardą. Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys ir istorija lieka privatūs.",
-  saveSettings:"Išsaugoti profilį",settingsSaved:"✓ Profilis išsaugotas.",invalid_handle:"3–24 lotyniškos raidės, skaičiai, brūkšneliai ar pabraukimai. Pradėk raide arba skaičiumi.",
+  settingsTitle:"Redaguoti profilį",handleLabel:"Viešo profilio adresas (@nick)",publicToggle:"Viešai rodyti mano slapyvardį, avatarą, rekordus ir ženklelius.",
+  settingsHint:"Vardas varžybose ir @nick gali skirtis. Amžius ir TFGUN numeris neviešinami.",
+  saveSettings:"Išsaugoti pakeitimus",settingsSaved:"✓ Profilis išsaugotas.",invalid_handle:"3–24 lotyniškos raidės, skaičiai, brūkšneliai ar pabraukimai. Pradėk raide arba skaičiumi.",
   invalid_settings:"Patikrink slapyvardį ir pasirinkimus.",handle_taken:"Šis slapyvardis jau užimtas arba rezervuotas kitam dalyviui.",handle_reserved:"Šis @nick rezervuotas arba neleistinas. Pasirink kitą.",public_not_found:"Tokio viešo profilio nėra.",
   publicReady:"Vieši pasiekimai",goToProfile:"Mano pasiekimai",ownerReady:"Tavo asmeninis profilis."
 });
 Object.assign(en,{
-  settingsTitle:"Profile settings",handleLabel:"Your address (@nick)",publicToggle:"Show my handle, avatar, personal bests and badges publicly.",
-  settingsHint:"Use a nickname, not your real name. Choose an avatar and skin and save. Personal details and history stay private.",
-  saveSettings:"Save profile",settingsSaved:"✓ Profile saved.",invalid_handle:"3–24 Latin letters, numbers, hyphens or underscores. Start with a letter or digit.",
+  settingsTitle:"Edit profile",handleLabel:"Public profile address (@nick)",publicToggle:"Show my handle, avatar, personal bests and badges publicly.",
+  settingsHint:"Competition name and @nick may differ. Age and TFGUN serial stay private.",
+  saveSettings:"Save changes",settingsSaved:"✓ Profile saved.",invalid_handle:"3–24 Latin letters, numbers, hyphens or underscores. Start with a letter or digit.",
   invalid_settings:"Check your nickname and preferences.",handle_taken:"That handle is taken or reserved for another participant.",handle_reserved:"This @nick is reserved or not allowed. Choose another.",public_not_found:"Public profile not found.",
   publicReady:"Public achievements",goToProfile:"My achievements",ownerReady:"Your private profile."
 });
-let settingsProfile=null,settingsStatus="";
+Object.assign(lt,{cardName:"Vardas varžybose",optionalDetails:"Papildomi duomenys (neprivalomi)",cardCity:"Miestas",cardAge:"Amžius (neviešas)",cardSerial:"TFGUN numeris",invalid_card:"Patikrink vardą, miestą, amžių ir TFGUN numerį.",extraActions:"Papildomi veiksmai",downloadQr:"Atsisiųsti QR (PNG)",backupRecovery:"Išsisaugoti privačią atkūrimo nuorodą",backupHint:"Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.",backupCopied:"Privati nuoroda nukopijuota.",register:"Dalyvio QR kortelė"});
+Object.assign(en,{cardName:"Competition name",optionalDetails:"Additional details (optional)",cardCity:"City",cardAge:"Age (private)",cardSerial:"TFGUN serial",invalid_card:"Check your name, city, age and TFGUN serial.",extraActions:"Additional actions",downloadQr:"Download QR (PNG)",backupRecovery:"Save private recovery link",backupHint:"Treat the recovery link like a password. Do not share it.",backupCopied:"Private link copied.",register:"Player QR card"});
+let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 const t=k=>(lang==="en"?en:lt)[k]||k;
 // A skin is purely presentation. Never derive scoring categories or credentials from it.
@@ -147,13 +149,37 @@ function syncSettings(){
   if(s&&profile!==settingsProfile){
     settingsProfile=profile;
     applySkin(s.skin);applyAvatar(s.avatar);
-    if(!publicView){$("handle").value=s.handle??"";$("public-toggle").checked=s.isPublic===true;}
+    if(!publicView){$("handle").value=s.handle??"";$("public-toggle").checked=s.isPublic===true;
+      if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";}
+    }
   }
-  $("profile-settings").hidden=!s||publicView||demo;
+  const owner=!!s&&!publicView&&!demo;
+  $("profile-settings").hidden=!owner;
+  $("card-fields").hidden=!owner||!profile.card;
+  $("card-name").disabled=!owner||!profile.card;
+  if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
+  updateAddressPreview();
   $("public-link").hidden=!s?.isPublic||!s?.handle||publicView||demo;
   if(s?.isPublic&&s.handle&&!publicView){$("public-link").href="/@"+s.handle;$("public-link").textContent="/@"+s.handle;}
   $("settings-status").textContent=settingsStatus?t(settingsStatus):"";
 }
+function updateAddressPreview(){const handle=String($("handle").value||"").trim().toLowerCase();$("address-preview").textContent=handle?"trapfan.com/@"+handle:"";}
+$("handle").oninput=updateAddressPreview;
+function drawMemberQR(){
+  const show=!!profile?.card&&!publicView&&!demo&&/^TF-\d{6}$/.test(profile.id);
+  $("member-card").hidden=!show;
+  if(!show)return;
+  $("member-qr-id").textContent=visibleId(profile.id);
+  $("member-qr-name").textContent=profile.name;
+  if(qrId===profile.id||typeof trapfanQR!=="function")return;
+  const canvas=$("member-qr"),ctx=canvas.getContext("2d"),matrix=trapfanQR(profile.id),s=12,q=4;
+  canvas.width=canvas.height=(matrix.length+q*2)*s;
+  ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle="#000";
+  matrix.forEach((row,y)=>row.forEach((dark,x)=>{if(dark)ctx.fillRect((x+q)*s,(y+q)*s,s,s);}));
+  qrId=profile.id;
+}
+$("download-qr").onclick=()=>{if(publicView||demo||!profile?.card||qrId!==profile.id)return;const a=document.createElement("a");a.download=profile.id+".png";a.href=$("member-qr").toDataURL("image/png");a.click();};
+$("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential)return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
 function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
 function renderProfile(){
   $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
@@ -189,8 +215,7 @@ function render(){
   $("footer-docs").href="/docs/index.html?lang="+lang;
   $("footer-tree").href="/challenge.html?lang="+lang;
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
-  $("member-card").href=$("register").href;
-  $("member-card").hidden=publicView||demo||!profile;
+  drawMemberQR();
   $("status").textContent=t(statusKey);
   $("skin-picker").hidden=publicView;
   $("own-profile-link").hidden=!publicView;
@@ -244,8 +269,10 @@ $("profile-settings").onsubmit=async e=>{
   if(publicView||demo||!profile?.settings||!credential)return;
   $("save-settings").disabled=true;
   try{
-    const r=await request({action:"updateProfile",recoveryToken:credential,handle:$("handle").value.trim(),
-      isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar});
+    const body={action:"updateProfile",recoveryToken:credential,handle:$("handle").value.trim(),
+      isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
+    if(profile.card){const age=$("card-age").value;body.card={name:$("card-name").value,city:$("card-city").value,age:age===""?null:Number(age),gunSerial:$("card-serial").value.trim()||null};}
+    const r=await request(body);
     profile=r.profile;settingsStatus="settingsSaved";
   }catch(e){settingsStatus=Object.hasOwn(lt,e.message)?e.message:"unavailable";}
   finally{$("save-settings").disabled=false;render();}

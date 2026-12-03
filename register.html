@@ -35,7 +35,7 @@ small{color:var(--muted);font-size:.82rem;display:block;margin-top:5px}
 .pass p{color:#314c58}.id{font-size:1.6rem;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:.06em}
 .pass canvas{width:100%;height:auto;display:block;image-rendering:pixelated}.pass .name{font-size:1.05rem;font-weight:800;overflow-wrap:anywhere}
 .status{min-height:1.5em;font-size:.9rem;color:#ffc095}.card button{width:100%;margin-top:8px;background:#193447;color:var(--text)}
-.card button:hover{background:#29516a}.card button#download{border-color:#866044;color:#ffc095}
+.card button:hover{background:#29516a}.card .profile-main{display:block;text-align:center;padding:13px;border-radius:9px;background:var(--orange);color:#191a1b;font-weight:850;text-decoration:none}.card details{margin-top:12px;border-top:1px solid var(--line);padding-top:8px}.card summary{color:var(--text);font-weight:750;cursor:pointer;padding:7px}.card details button{font-size:.9rem}.card button#download{border-color:#866044;color:#ffc095}
 [hidden]{display:none!important}
 @media(max-width:670px){.layout{grid-template-columns:1fr}.panel{padding:18px}}
 @media(max-width:480px){main{padding:16px 14px 36px}header{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo lang" "profile profile";gap:10px}.brand-link{grid-area:logo}.brand-logo{width:190px}#lang{grid-area:lang}.profile-link{grid-area:profile}.check{padding:10px;gap:10px}.two{gap:10px}}
@@ -65,10 +65,12 @@ small{color:var(--muted);font-size:.82rem;display:block;margin-top:5px}
 </form></section>
 <section class="panel card" id="card"><h2 data-t="cardTitle">Mano TRAPFAN kortelė</h2><p id="empty" data-t="empty">Užpildžius anketą čia atsiras QR kodas. Parodyk jį varžybų organizatoriui.</p>
 <div id="pass" class="pass" hidden><div class="pass-logo"><img src="/assets/trapfan-header-logo.webp" width="360" height="92" alt="TrapFan" decoding="async"></div><canvas id="qr" width="348" height="348" aria-label="Player QR code"></canvas><div id="id" class="id"></div><div id="playerName" class="name"></div><p id="playerCity"></p></div>
+<a class="profile-main" id="open-profile" href="/me" hidden data-t="openProfile">Atidaryti mano profilį</a>
 <button id="edit" type="button" hidden data-t="edit">Redaguoti dalyvio kortelę</button>
+<details id="extras" hidden><summary data-t="extras">Papildomi veiksmai</summary>
 <button id="download" type="button" hidden data-t="download">Išsisaugoti QR (PNG)</button>
 <button id="backup" type="button" hidden data-t="backup">Išsisaugoti privačią atkūrimo nuorodą</button>
-<small id="backupHint" hidden data-t="backupHint">Atkūrimo nuoroda yra privati. Nesidalink ja. QR kode nėra tavo anketos.</small>
+<small id="backupHint" hidden data-t="backupHint">Atkūrimo nuoroda yra privati. Nesidalink ja. QR kode nėra tavo anketos.</small></details>
 </section></div>
 <p style="text-align:center"><a style="color:var(--blue)" href="mailto:info@trapfan.com">info@trapfan.com</a> · <a id="footer-docs" style="color:var(--blue)" href="/docs/index.html?lang=lt" data-t="footerDocs">ŽINYNAS</a> · <a id="footer-tree" style="color:var(--blue)" href="/challenge.html?lang=lt" data-t="footerTree">Iššūkių miškas</a></p>
 </main></body></html>

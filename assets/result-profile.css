@@ -84,3 +84,24 @@ button,.secondary{cursor:pointer}.primary,.secondary{display:block;text-align:ce
 .profile-settings h3,.profile-settings p{margin:0}
 .profile-settings #public-link{overflow-wrap:anywhere}
 [hidden]{display:none!important}
+
+/* Unified member editor: readable in every skin, including PLAY. */
+.profile-settings .public-agreement{color:var(--ink);background:var(--soft,var(--panel));border:1.5px solid var(--line);border-radius:10px;padding:12px;display:flex;align-items:flex-start;gap:12px;font-weight:650;font-size:.95rem;line-height:1.45}
+.profile-settings .public-agreement input[type=checkbox]{appearance:auto;flex:0 0 24px;width:24px;height:24px;margin:1px 0 0;min-width:24px;min-height:24px;accent-color:var(--purple);cursor:pointer}
+.profile-settings .public-agreement span{color:var(--ink)}
+.profile-settings .public-agreement:focus-within{border-color:var(--purple)}
+.card-fields,.optional-fields,.style-options{display:grid;gap:8px}
+.card-fields input,.profile-settings input[type=number]{font:inherit;width:100%;padding:12px;border:1.5px solid var(--line);border-radius:9px;color:var(--ink);background:var(--panel)}
+.optional-fields summary,.player-card summary,.card-extras summary{color:var(--ink);font-weight:750;cursor:pointer;padding:8px 0}
+.optional-fields[open]>label,.optional-fields[open]>.card-two{margin-top:8px}
+.card-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.style-options{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.style-options .skin-picker,.style-options .avatar-picker{margin:0;flex-wrap:wrap;font-size:.84rem;white-space:normal}
+.style-options .skin-picker>span{display:inline}
+.player-card{border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:16px 0 20px}
+.qr-card{margin:12px auto;width:min(100%,240px);padding:12px;border-radius:10px;text-align:center;background:#fff;color:#152231}
+.qr-card canvas{display:block;width:100%;height:auto;image-rendering:pixelated}.qr-card p{color:#152231;margin:3px 0;font-weight:750}
+.card-extras{border-top:1px solid var(--line);padding-top:6px}
+.text-action{display:block;text-align:left;background:none;border:none;padding:8px 0;font:inherit;color:var(--purple);text-decoration:underline;cursor:pointer}
+.profile-link-text{color:var(--purple);font-weight:750;overflow-wrap:anywhere}
+@media(max-width:370px){.style-options{grid-template-columns:1fr}}

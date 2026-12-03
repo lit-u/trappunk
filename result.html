@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="theme-color" content="#37216d">
 <title>Olympic Trap – Mano pasiekimai</title>
-<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/result.js"></script>
+<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/result.js"></script>
 </head>
 <body>
 <main>
@@ -53,16 +53,28 @@
 <g class="avatar-art clay"><g transform="rotate(-12 50 50)"><ellipse cx="50" cy="57" rx="34" ry="31" fill="#b85b32" stroke="#5f392d" stroke-width="3"/><ellipse cx="50" cy="46" rx="34" ry="29" fill="#ffc65d" stroke="#5f392d" stroke-width="3"/><ellipse cx="50" cy="46" rx="26" ry="22" fill="none" stroke="#f08c3d" stroke-width="2"/><ellipse cx="40" cy="44" rx="3.5" ry="5.5" fill="#523b43"/><ellipse cx="61" cy="44" rx="3.5" ry="5.5" fill="#523b43"/><path d="M43 55q7 8 15 0" fill="none" stroke="#523b43" stroke-width="3" stroke-linecap="round"/></g></g>
 </svg><span class="avatar-initial" id="initial">T</span></div><div><p class="eyebrow" id="profile-label" data-msg="profile">MANO PROFILIS</p><h2 id="profile-title">—</h2><p class="small" id="player-id"></p><label class="avatar-picker" id="avatar-picker"><span data-msg="avatarLabel">Keisti avatarą</span><select id="avatar-select" aria-label="Avataras / Avatar"><option value="silhouette" data-msg="avatarSilhouette">Trafaretas</option><option value="owl" data-msg="avatarOwl">Pelėda</option><option value="fox" data-msg="avatarFox">Lapė</option><option value="robot" data-msg="avatarRobot">Robotas</option><option value="clay" data-msg="avatarClay">Lėkštelė</option></select></label></div></div>
   <form id="profile-settings" class="profile-settings" hidden>
-    <h3 data-msg="settingsTitle">Mano profilis</h3>
+    <h3 data-msg="settingsTitle">Redaguoti profilį</h3>
+    <div id="card-fields" class="card-fields" hidden>
+      <label for="card-name" data-msg="cardName">Vardas varžybose</label><input id="card-name" maxlength="20" autocomplete="off" required disabled>
+      <details class="optional-fields"><summary data-msg="optionalDetails">Papildomi duomenys (neprivalomi)</summary>
+      <label for="card-city" data-msg="cardCity">Miestas</label><input id="card-city" maxlength="20" autocomplete="off">
+      <div class="card-two"><div><label for="card-age" data-msg="cardAge">Amžius (neviešas)</label><input id="card-age" type="number" min="0" max="120" step="1"></div>
+      <div><label for="card-serial" data-msg="cardSerial">TFGUN numeris</label><input id="card-serial" inputmode="numeric" pattern="[0-9]{1,3}" maxlength="3"></div></div></details>
+    </div>
     <label for="handle" data-msg="handleLabel">Profilio adresas (@nick)</label>
-    <input id="handle" type="text" maxlength="24" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="mano-nick" pattern="[A-Za-z0-9][A-Za-z0-9_-]{2,23}">
-    <label class="agreement"><input id="public-toggle" type="checkbox"><span data-msg="publicToggle">Rodyti viešai mano slapyvardį, avatarą, rekordus ir ženklelius.</span></label>
+    <input id="handle" type="text" maxlength="24" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="mano-nick" pattern="[A-Za-z0-9][A-Za-z0-9_\-]{2,23}">
+    <p class="small" id="address-preview"></p>
+    <label class="agreement public-agreement"><input id="public-toggle" type="checkbox"><span data-msg="publicToggle">Rodyti viešai mano slapyvardį, avatarą, rekordus ir ženklelius.</span></label>
+    <div id="style-options" class="style-options"></div>
     <p class="small" data-msg="settingsHint">Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys bei istorija neviešinami.</p>
     <button class="primary" type="submit" id="save-settings" data-msg="saveSettings">Išsaugoti profilį</button>
     <p class="small" id="settings-status" role="status" aria-live="polite"></p>
-    <a class="secondary" id="public-link" hidden></a>
-    <a class="secondary" id="member-card" href="/register.html" data-msg="register" hidden>Dalyvio kortelė</a>
+    <a class="profile-link-text" id="public-link" hidden></a>
   </form>
+  <details class="player-card" id="member-card" hidden><summary data-msg="register">Dalyvio QR kortelė</summary>
+    <div class="qr-card"><canvas id="member-qr" width="348" height="348" aria-label="Player QR code"></canvas><strong id="member-qr-id"></strong><p id="member-qr-name"></p></div>
+    <details class="card-extras"><summary data-msg="extraActions">Papildomi veiksmai</summary><button class="text-action" type="button" id="download-qr" data-msg="downloadQr">Atsisiųsti QR (PNG)</button><button class="text-action" type="button" id="backup-recovery" data-msg="backupRecovery">Išsisaugoti privačią atkūrimo nuorodą</button><p class="small" data-msg="backupHint">Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.</p><p id="backup-status" class="small" role="status"></p></details>
+  </details>
   <div id="collection"><h3 data-msg="collection">Mano ženkleliai</h3><p class="small collection-hint" data-msg="collectionHint">Maži pasiekimai, didelė pažanga!</p><div id="badges" class="badges"></div></div>
   <h3 data-msg="records">Asmeniniai rekordai</h3><div id="records" class="records"></div>
   <div id="private-history"><h3 data-msg="history">Rezultatų istorija</h3><p class="small" id="history-empty" data-msg="empty">Dar nėra išsaugotų serijų.</p><div id="history" class="history"></div>

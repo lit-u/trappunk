@@ -37,7 +37,7 @@ test("single optional serial field derives ownership in actual registration scri
   const calls=[],qrPayloads=[];
   const ctx=vm.createContext({document:{getElementById:get,querySelectorAll:()=>[],createElement:()=>({})},
     location:{search:"",hash:"",pathname:"/register.html"},URLSearchParams,localStorage:{getItem:()=>"a".repeat(64)},
-    fetch:async(path,options)=>{if(!options.method)return {ok:true,json:async()=>({enabled:true})};
+    fetch:async(path,options)=>{if(!options.method)return {ok:true,json:async()=>({enabled:path==="/api/participant-register"})};
       const body=JSON.parse(options.body);if(body.action==="recover")return {ok:false,status:404};calls.push(body.profile);
       return {ok:true,json:async()=>({participant:{...normalizeProfile(body.profile),id:"TF-000001"}})};},
     trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
@@ -98,7 +98,7 @@ test("owner card auto-recovers, edits optional age and card fields, cancels and 
   const token="b".repeat(64);
   await vm.runInContext(source,vm.createContext({document:{getElementById:get,querySelectorAll:()=>[],createElement:()=>({})},
     location:{search:"",hash:"",pathname:"/register.html"},URLSearchParams,localStorage:{getItem:()=>token},
-    fetch:async(path,options)=>{if(!options.method)return {ok:true,json:async()=>({enabled:true})};const body=JSON.parse(options.body);calls.push(body);
+    fetch:async(path,options)=>{if(!options.method)return {ok:true,json:async()=>({enabled:path==="/api/participant-register"})};const body=JSON.parse(options.body);calls.push(body);
       if(body.action==="update")row={...normalizeProfile(body.profile),id:row.id};
       return {ok:true,json:async()=>({participant:row})};},trapfanQR:id=>{qrs.push(id);return [[true]];}}));
   assert.equal(calls[0].action,"recover");assert.equal(get("fields").hidden,true);assert.equal(get("edit").hidden,false);
@@ -134,4 +134,18 @@ test("update API only edits recovery-authenticated participant, no insert or his
   r=await send(update,"https://wrong.example");assert.equal(r.code,403);
   env.VERCEL_ENV="production";r=await send(update);assert.equal(r.code,503);
   assert.equal(queries.length,3);assert.equal(row.id,100001);
+});
+
+test("recovered card opens the unified editor when the result-profile pilot is available",async()=>{
+  const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
+  const source=fs.readFileSync(path.join(__dirname,"../register.js"),"utf8");
+  const elements={},get=id=>elements[id]??={hidden:false,textContent:"",append(){},scrollIntoView(){},getContext(){return {fillRect(){}};}};
+  get("form").elements={name:{value:""},city:{value:""},age:{value:""},serial:{value:""},consent:{checked:false}};
+  const calls=[],token="a".repeat(64);
+  await vm.runInContext(source,vm.createContext({document:{getElementById:get,querySelectorAll:()=>[],createElement:()=>({})},
+    location:{search:"",hash:"",pathname:"/register.html"},URLSearchParams,localStorage:{getItem:()=>token},
+    fetch:async(path,options)=>{if(!options.method)return {ok:true,json:async()=>({enabled:true})};calls.push(JSON.parse(options.body));return {ok:true,json:async()=>({participant:{id:"TF-100001",name:"TEST",city:"",age:null,gunSerial:null}})};},
+    trapfanQR:()=>[[true]]}));
+  assert.equal(get("open-profile").hidden,false);assert.equal(get("open-profile").href,"/me?lang=lt");assert.equal(get("edit").hidden,true);
+  assert.equal(get("recover").hidden,true);assert.equal(get("extras").hidden,false);assert.equal(calls.length,1);
 });
