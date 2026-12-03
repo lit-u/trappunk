@@ -28,8 +28,6 @@ Dirbtiniai taikiniai leido rengti varžybas nenaudojant gyvų paukščių. Plok�
 
 Šiame įvade pagrindinė rungtis – olimpinis TRAP, dar vadinamas tranšėjiniu stendu (Olympic Bunker / Trap). Skeet, Double Trap, Sporting ir nacionaliniai TRAP variantai yra giminingos, tačiau pagal kitas taisykles vykdomos rungtys. Jų rekordai nėra olimpinio TRAP rekordai.
 
-Papildomas istorinis skaitinys: M. I. Poliakovas, *Стрельба по летящим мишеням* („Šaudymas į skriejančius taikinius“, Maskva, „Физкультура и спорт“, 1984, 112 p.), I skyrius, p. 3–5. Tai to laikotarpio istorinis aprašas, o ne dabartinių ISSF taisyklių šaltinis. [Rusijos valstybinės bibliotekos katalogas](https://search.rsl.ru/ru/record/01001190549).
-
 ## Įsimintini tarptautiniai pasiekimai
 
 Italas Giovanni Pellielo iškovojo keturis olimpinius medalius (2000 m. bronzą, 2004, 2008 ir 2016 m. sidabrą) ir keturis pasaulio čempiono titulus. 2025 m., būdamas 55-erių, jis laimėjo Lonato pasaulio taurės etapą. Kroatijos atstovai Giovanni Cernogoraz ir Josip Glasnovic tapo olimpiniais čempionais atitinkamai 2012 ir 2016 m. Italė Jessica Rossi 2012 m. Londone laimėjo pataikiusi į 99 iš 100 taikinių pagal tuometinį bendro rezultato formatą, o 2026 m. Dohoje vėl tapo pasaulio čempione. [Pellielo](https://www.issf-sports.org/news/4716); [Kroatijos čempionai](https://www.issf-sports.org/news/2651); [Londonas 2012](https://www.issf-sports.org/competitions/results?catId=1&compId=935&ei=88&view=rsList); [Doha 2026](https://www.issf-sports.org/competitions/results?catId=1&compId=3421&ei=89&eiv=36&view=rsList).

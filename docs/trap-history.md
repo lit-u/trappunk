@@ -28,8 +28,6 @@ Artificial targets allowed clubs to organize competitions without releasing capt
 
 Olympic Trap (also called Olympic bunker or trench Trap) is the focus of this guide. Skeet, Double Trap, Sporting and national Trap variants are related disciplines, but use different competition rules; their scores and records should not be combined with Olympic Trap.
 
-For further historical reading: Mikhail I. Polyakov, *Стрельба по летящим мишеням* (Moscow, Fizkultura i sport, 1984, 112 pp.), chapter I, pp. 3–5. It is an historical account from its period, not a source for current ISSF rules. [Russian State Library catalogue](https://search.rsl.ru/ru/record/01001190549).
-
 ## Athletes and landmark achievements
 
 Italy’s Giovanni Pellielo won four Olympic medals (2000 bronze; 2004, 2008 and 2016 silver) and four world titles; at age 55 he won the 2025 Lonato World Cup. Croatia’s Giovanni Cernogoraz and Josip Glasnovic won the Olympic titles in 2012 and 2016 respectively. Italy’s Jessica Rossi won London 2012 with a nearly perfect 99/100 under the combined-score format of that time; she became world champion again in Doha in 2026. [Pellielo](https://www.issf-sports.org/news/4716); [Croatian Olympic champions](https://www.issf-sports.org/news/2651); [London 2012 results](https://www.issf-sports.org/competitions/results?catId=1&compId=935&ei=88&view=rsList); [Doha 2026 results](https://www.issf-sports.org/competitions/results?catId=1&compId=3421&ei=89&eiv=36&view=rsList).
