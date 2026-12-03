@@ -2,17 +2,33 @@
 
 Atnaujinta: 2026-12-03. Tarptautinis olimpinis TRAP (ISSF Trap Men, Trap Women, Trap Mixed Team); penkeri kalendoriniai metai – 2022–2026. Kitos lėkštelių šaudymo rungtys minimos tik istoriniame kontekste.
 
-## Nuo XIX a. iki olimpinių žaidynių
+## Prieš lėkšteles – gyvi balandžiai
 
-Šaudymo į skrendančius taikinius varžybos išaugo iš varžymosi šaudant į gyvus paukščius. Angliškas žodis „trap“ iš pradžių reiškė įrenginį, iš kurio paleisdavo paukštį. Vienas dirbtinių pakaitalų buvo stikliniai taikiniai. Svarbi data – 1880 m. George’o Ligowsky JAV patentas Nr. 231 919, skirtas skrendančiam taikiniui. Dirbtinės lėkštelės pamažu pakeitė paukščius sportinėse varžybose ir leido suvienodinti rungtyniavimo sąlygas. [Originalus patentas](https://patents.google.com/patent/US231919); [Trapshooting Hall of Fame istorinis aprašas](https://traphof.org/inductees/details/1/89-ligowsky-george).
+TRAP istorija gerokai senesnė už tarptautinę šaudymo sporto federaciją ir net šiuolaikines olimpines žaidynes. Jos ištakos – Europoje paplitęs varžymasis šaudant į skrendančius paukščius, iš pradžių susijęs su medžiokle ir aukštuomenės pramogomis. Trapshooting Hall of Fame istoriniame archyve nurodoma, kad apie tokias varžybas Anglijoje rašyta jau 1793 m. XIX a. pradžioje netoli Londono veikė balandžių šaudymo klubai, o Sinsinačio klubo dokumentai ir trofėjai liudija, kad apie 1830-uosius ši veikla pasiekė Jungtines Amerikos Valstijas. Tai dar buvo gyvų paukščių, o ne lėkštelių varžybos.
 
-- **1900 m., Paryžius:** TRAP pateko į antrųjų šiuolaikinių olimpinių žaidynių programą. Rungtis buvo ne visose žaidynėse; po ilgos pertraukos sugrįžo 1952 m. Keitėsi ir dalyvių grupės, vyko atviros varžybos. [TOK istorinis rungčių sąrašas](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Shooting-History-at-the-OG.pdf).
-- **1907 m.** Ciuriche įkurta tarptautinė federacija, iš kurios išaugo ISSF. **1986 m.** Montekatinyje (Italija) surengta pirmoji šaudymo į lėkšteles pasaulio taurė. **1998 m.** įtvirtintas dabartinis pavadinimas International Shooting Sport Federation. [ISSF istorija](https://www.issf-sports.org/issf/history).
-- **2000 m., Sidnėjus:** atskira moterų TRAP olimpinė rungtis. **2013 m.** finaluose rezultatas pradedamas skaičiuoti nuo nulio. **2018 m.** suvienodintas vyrų ir moterų taikinių skaičius. [ISSF istorija](https://www.issf-sports.org/issf/history).
-- **Tokyo 2020 (surengtos 2021 m.):** pirmą kartą olimpinį mišrių porų TRAP auksą laimėjo ispanai Fátima Gálvez ir Alberto Fernández, sidabrą – San Marino atstovai Alessandra Perilli ir Gian Marco Berti. [ISSF pranešimas](https://www.issf-sports.org/news/3620).
+Angliškas žodis **TRAP** reiškė gaudyklę ar dėžę, iš kurios paleisdavo gyvą balandį. Šaulio komanda **PULL** (traukti) buvo skirta padėjėjui, kuris patraukęs virvę atverdavo dėžę ir išleisdavo paukštį. Pasikeitus taikiniams, abu terminai išliko sporto kalboje. [Trapshooting Hall of Fame istorinis archyvas](https://traphof.org/artifacts/early-pigeon-rings).
+
+## XIX a. – nuo stiklinių rutuliukų iki lėkštelių
+
+XIX a. viduryje gyviems paukščiams imta ieškoti dirbtinių pakaitalų. Apie 1866 m. Bostone surengtos varžybos šaudant į stiklinius rutulius, o 1877 m. amerikietis A. H. Bogardus užpatentavo patobulintą stiklinį taikinį. Kai kurie tuščiaviduriai rutuliai būdavo pripildomi plunksnų, kad pataikymas būtų gerai matomas. 1880 m. George'as Ligowsky iš Sinsinačio užpatentavo dirbtinį skriejantį taikinį – šiandieninės lėkštelės pirmtaką. Abu originalūs JAV patentai išsaugoti iki šiol. [Stiklinių taikinių istorija](https://traphof.org/artifacts/history-of-glass-target-balls); [Bogardus, US 189422 (1877)](https://patents.google.com/patent/US189422A/en); [Ligowsky, US 231919 (1880)](https://patents.google.com/patent/US231919).
+
+Dirbtiniai taikiniai leido rengti varžybas nenaudojant gyvų paukščių. Plokščios, lėkštelę primenančios formos taikiniai pamažu išstūmė stiklinius rutulius. Procesas užtruko: nemažai metų senosios ir naujosios varžybos vyko greta. Prie permainų prisidėjo ir visuomenės susirūpinimas gyvūnų gerove; vienas istorinių pavyzdžių – 1921 m. Didžiosios Britanijos įstatymas, uždraudęs šaudyti į nelaisvėje laikomus, sportui paleidžiamus paukščius. [Ligowsky istorinis aprašas](https://traphof.org/inductees/details/1/89-ligowsky-george); [1921 m. įstatymas](https://www.legislation.gov.uk/ukpga/Geo5/11-12/13/pdfs/ukpga_19210013_en.pdf).
+
+## Nuo lėkštelių šaudymo iki olimpinio TRAP
+
+- **1900 m., Paryžius:** pirmąją olimpinę TRAP rungtį laimėjo prancūzas Roger de Barbarin. Vėliau rungtis nebuvo įtraukta į visas žaidynes. [Paryžiaus rezultatai](https://www.issf-sports.org/competitions/results?compId=1943&ctId=4&view=comp); [TOK istorinis rungčių sąrašas](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Shooting-History-at-the-OG.pdf).
+- Prie bendrų varžybų taisyklių įtvirtinimo prisidėjo 1907 m. įkurta tarptautinė federacija, dabar vadinama ISSF. [ISSF istorija](https://www.issf-sports.org/issf/history).
+- **1929 m., Stokholmas:** pasaulio čempionato TRAP rungtį laimėjo vengras Sándor Lumniczer. Tarptautiniai čempionatai vyko gerokai anksčiau, nei atsirado dabartinė pasaulio taurės serija. [1929 m. rezultatai](https://www.issf-sports.org/competitions/results?compId=1970&view=comp&y=1929).
+- **1952 m., Helsinkis:** po ilgos pertraukos TRAP grįžo į olimpinių žaidynių programą. Auksą iškovojo vos 17 metų kanadietis George Genereux. [Kanados olimpinė komanda](https://olympic.ca/team-canada/george-genereux-123/).
+- **1976 m., Monrealis:** kanadietė Susan Nattrass tapo pirmąja moterimi, dalyvavusia tuometinėje atviroje olimpinėje TRAP rungtyje. [Kanados olimpinė komanda](https://olympic.ca/sports/shooting/).
+- **2000 m., Sidnėjus:** į olimpines žaidynes įtraukta atskira individuali moterų TRAP rungtis. Pirmąja jos olimpine čempione tapo Lietuvos sportininkė Daina Gudzinevičiūtė, pataikiusi į 93 iš 100 taikinių pagal tuometines taisykles. [Sidnėjaus rezultatai](https://www.issf-sports.org/competitions/results?catId=1&compId=39&ei=88&eiv=23&view=rsList).
+- **2013 m.** finaluose rezultatas pradedamas skaičiuoti nuo nulio. **2018 m.** suvienodintas vyrų ir moterų taikinių skaičius. [ISSF taisyklių raida](https://www.issf-sports.org/issf/history).
+- **Tokijas 2020 (surengtos 2021 m.):** pirmą kartą olimpinį mišrių porų TRAP auksą laimėjo ispanai Fátima Gálvez ir Alberto Fernández, sidabrą – San Marino atstovai Alessandra Perilli ir Gian Marco Berti. [ISSF pranešimas](https://www.issf-sports.org/news/3620).
 - **2026 m.** įsigaliojo naujas finalų formatas, skirtas ir Los Andželo 2028 m. ciklui. [ISSF taisyklių pakeitimai](https://www.issf-sports.org/news/4878); [LA28 formatas](https://www.issf-sports.org/news/5086).
 
 Šiame įvade pagrindinė rungtis – olimpinis TRAP, dar vadinamas tranšėjiniu stendu (Olympic Bunker / Trap). Skeet, Double Trap, Sporting ir nacionaliniai TRAP variantai yra giminingos, tačiau pagal kitas taisykles vykdomos rungtys. Jų rekordai nėra olimpinio TRAP rekordai.
+
+Papildomas istorinis skaitinys: M. I. Poliakovas, *Стрельба по летящим мишеням* („Šaudymas į skriejančius taikinius“, Maskva, „Физкультура и спорт“, 1984, 112 p.), I skyrius, p. 3–5. Tai to laikotarpio istorinis aprašas, o ne dabartinių ISSF taisyklių šaltinis. [Rusijos valstybinės bibliotekos katalogas](https://search.rsl.ru/ru/record/01001190549).
 
 ## Įsimintini tarptautiniai pasiekimai
 

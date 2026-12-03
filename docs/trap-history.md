@@ -2,17 +2,33 @@
 
 Updated: 2026-12-03. Scope: international Olympic Trap (ISSF Trap Men, Trap Women and Trap Mixed Team); the last five calendar years, 2022–2026. Other clay-target disciplines are mentioned only for context.
 
-## From the nineteenth century to the Olympics
+## Before clay targets: live pigeons
 
-Competitive shooting at flying targets grew out of contests involving live birds; the word “trap” originally referred to the device from which a bird was released. Glass targets were among the artificial alternatives. A key milestone was George Ligowsky’s 1880 US patent for a flying target (US 231,919). Artificial discs gradually replaced birds in clay-target competitions, making repeatable sporting contests possible. See the [original patent](https://patents.google.com/patent/US231919) and [Trapshooting Hall of Fame historical account](https://traphof.org/inductees/details/1/89-ligowsky-george).
+Trap is older than its international federation and even older than the modern Olympic Games. Its roots are in European contests at flying birds, originally a pastime connected with hunting. The Trapshooting Hall of Fame traces a published account of such competitions in England to 1793. In the early nineteenth century, clubs organized pigeon contests near London; records and trophies from Cincinnati show that this pastime had reached the United States by the 1830s. These were not yet clay-target competitions.
 
-- **1900, Paris:** Trap appeared at the second modern Olympic Games. It was not on every subsequent programme; it returned in 1952 after a long absence. The Olympic events evolved over time, including periods of open competition. [IOC historical event list](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Shooting-History-at-the-OG.pdf).
-- **1907:** the international federation that became ISSF was founded in Zurich. **1986:** the first shotgun World Cup was held in Montecatini, Italy. **1998:** ISSF adopted its current name, International Shooting Sport Federation. [ISSF history](https://www.issf-sports.org/issf/history).
-- **2000, Sydney:** separate women’s Trap became an Olympic medal event. **2013:** finals began with a fresh score rather than carrying qualification hits forward. **2018:** men and women competed over equal target totals. [ISSF history and rule milestones](https://www.issf-sports.org/issf/history).
+The English word **trap** referred to the container holding the live pigeon. The command **pull** originally told an assistant to release the bird by pulling a cord attached to the container. Both terms survived the introduction of artificial targets. [Trapshooting Hall of Fame historical collection](https://traphof.org/artifacts/early-pigeon-rings).
+
+## The nineteenth-century transition to artificial targets
+
+By the middle of the nineteenth century, hollow glass balls offered a substitute for live birds. A glass-ball tournament took place in Boston around 1866, and the American A. H. Bogardus patented an improved glass target in 1877. Glass balls sometimes contained feathers, so a hit was conspicuous. In 1880, George Ligowsky of Cincinnati patented an artificial flying target: the ancestor of today's familiar clay disc. The original US patents are preserved. [Glass-target history](https://traphof.org/artifacts/history-of-glass-target-balls); [Bogardus, US 189422 (1877)](https://patents.google.com/patent/US189422A/en); [Ligowsky, US 231919 (1880)](https://patents.google.com/patent/US231919).
+
+Artificial targets allowed clubs to organize competitions without releasing captive birds. The saucer-like clay disc became more widespread than glass balls as the sport developed. The transition was gradual, with old and new contests coexisting for years. Animal welfare concerns helped drive the change; Britain's 1921 Captive Birds Shooting (Prohibition) Act is a historical example. [Ligowsky historical account](https://traphof.org/inductees/details/1/89-ligowsky-george); [1921 Act](https://www.legislation.gov.uk/ukpga/Geo5/11-12/13/pdfs/ukpga_19210013_en.pdf).
+
+## From clay shooting to Olympic Trap
+
+- **1900, Paris:** the first Olympic Trap event was won by Frenchman Roger de Barbarin. It did not feature at every subsequent Games. [Paris results](https://www.issf-sports.org/competitions/results?compId=1943&ctId=4&view=comp); [IOC historical event list](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Shooting-History-at-the-OG.pdf).
+- The international federation founded in 1907, now ISSF, helped establish shared competition standards. [ISSF history](https://www.issf-sports.org/issf/history).
+- **1929, Stockholm:** Hungary's Sándor Lumniczer won the world championship Trap event, documented in the historical results archive. The sport thus had international championships long before the modern World Cup series. [1929 results](https://www.issf-sports.org/competitions/results?compId=1970&view=comp&y=1929).
+- **1952, Helsinki:** Trap returned to the Olympic programme after a long absence. Canada's George Genereux won gold aged 17. [Team Canada](https://olympic.ca/team-canada/george-genereux-123/).
+- **1976, Montreal:** Canada's Susan Nattrass became the first woman to compete in Olympic Trap, then an open event. [Team Canada, shooting history](https://olympic.ca/sports/shooting/).
+- **2000, Sydney:** individual women's Trap became a distinct Olympic medal event. Lithuania's Daina Gudzinevičiūtė was its first Olympic champion, scoring 93 of 100 targets under the rules then in force. [Sydney 2000 results](https://www.issf-sports.org/competitions/results?catId=1&compId=39&ei=88&eiv=23&view=rsList).
+- **2013:** finals began with a fresh score rather than carrying qualification hits forward. **2018:** men and women competed over equal target totals. [ISSF rule history](https://www.issf-sports.org/issf/history).
 - **Tokyo 2020 (held in 2021):** Spain’s Fátima Gálvez and Alberto Fernández became the first Olympic Trap Mixed Team champions; San Marino’s Alessandra Perilli and Gian Marco Berti took silver. [ISSF Tokyo report](https://www.issf-sports.org/news/3620).
 - **2026:** a new finals format came into force for the Los Angeles 2028 cycle. [ISSF announcement](https://www.issf-sports.org/news/4878) and [LA28 confirmation](https://www.issf-sports.org/news/5086).
 
 Olympic Trap (also called Olympic bunker or trench Trap) is the focus of this guide. Skeet, Double Trap, Sporting and national Trap variants are related disciplines, but use different competition rules; their scores and records should not be combined with Olympic Trap.
+
+For further historical reading: Mikhail I. Polyakov, *Стрельба по летящим мишеням* (Moscow, Fizkultura i sport, 1984, 112 pp.), chapter I, pp. 3–5. It is an historical account from its period, not a source for current ISSF rules. [Russian State Library catalogue](https://search.rsl.ru/ru/record/01001190549).
 
 ## Athletes and landmark achievements
 
