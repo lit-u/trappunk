@@ -253,12 +253,16 @@ test("private profile writes require credential; duplicate handle reports confli
   const writes=[],m={id:1,name:"TEST"};
   const db={member:async h=>h===require("../lib/participant-registration.cjs").hashToken(a)?m:null,
     updateSettings:async(member,s)=>writes.push([member,s]),profile:async()=>({name:"TEST",settings:writes.at(-1)?.[1]})};
-  const prefs={recoveryToken:a,handle:"test",skin:"play",avatar:"owl",isPublic:false,participantId:2};
+  const prefs={recoveryToken:a,handle:"test-player",skin:"play",avatar:"owl",isPublic:false,participantId:2};
   await assert.rejects(updateProfile(db,{...prefs,recoveryToken:b}),{code:"profile_required"});
   assert.equal(writes.length,0);
-  assert.equal((await updateProfile(db,prefs)).profile.settings.handle,"test");
+  assert.equal((await updateProfile(db,prefs)).profile.settings.handle,"test-player");
   assert.equal(writes[0][0].id,1);
   db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_preferences_handle_key"});};
+  await assert.rejects(updateProfile(db,prefs),{code:"handle_taken",status:409});
+  db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_handles_reserved"});};
+  await assert.rejects(updateProfile(db,prefs),{code:"handle_reserved",status:409});
+  db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_handle_registry_pkey"});};
   await assert.rejects(updateProfile(db,prefs),{code:"handle_taken",status:409});
 });
 test("public profile explicitly strips private fields, private handle returns 404",async()=>{

@@ -30,14 +30,14 @@ Object.assign(lt,{
   settingsTitle:"Profilio nustatymai",handleLabel:"Tavo adresas (@nick)",publicToggle:"Viešai rodyti mano slapyvardį, avatarą, rekordus ir ženklelius.",
   settingsHint:"Rinkis slapyvardį, ne tikrą vardą. Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys ir istorija lieka privatūs.",
   saveSettings:"Išsaugoti profilį",settingsSaved:"✓ Profilis išsaugotas.",invalid_handle:"3–24 lotyniškos raidės, skaičiai, brūkšneliai ar pabraukimai. Pradėk raide arba skaičiumi.",
-  invalid_settings:"Patikrink slapyvardį ir pasirinkimus.",handle_taken:"Šis slapyvardis jau užimtas.",public_not_found:"Tokio viešo profilio nėra.",
+  invalid_settings:"Patikrink slapyvardį ir pasirinkimus.",handle_taken:"Šis slapyvardis jau užimtas arba rezervuotas kitam dalyviui.",handle_reserved:"Šis @nick rezervuotas arba neleistinas. Pasirink kitą.",public_not_found:"Tokio viešo profilio nėra.",
   publicReady:"Vieši pasiekimai",goToProfile:"Mano pasiekimai",ownerReady:"Tavo asmeninis profilis."
 });
 Object.assign(en,{
   settingsTitle:"Profile settings",handleLabel:"Your address (@nick)",publicToggle:"Show my handle, avatar, personal bests and badges publicly.",
   settingsHint:"Use a nickname, not your real name. Choose an avatar and skin and save. Personal details and history stay private.",
   saveSettings:"Save profile",settingsSaved:"✓ Profile saved.",invalid_handle:"3–24 Latin letters, numbers, hyphens or underscores. Start with a letter or digit.",
-  invalid_settings:"Check your nickname and preferences.",handle_taken:"That handle is already taken.",public_not_found:"Public profile not found.",
+  invalid_settings:"Check your nickname and preferences.",handle_taken:"That handle is taken or reserved for another participant.",handle_reserved:"This @nick is reserved or not allowed. Choose another.",public_not_found:"Public profile not found.",
   publicReady:"Public achievements",goToProfile:"My achievements",ownerReady:"Your private profile."
 });
 let settingsProfile=null,settingsStatus="";
