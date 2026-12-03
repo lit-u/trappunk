@@ -45,7 +45,8 @@ English is the default. One shared header switch stores the visitor's explicit l
 
 ## Public user documentation for people and AI assistants
 
-- [Documentation index](https://trapfan.com/docs/index.html) (browser pages).
+- [Documentation index](https://trapfan.com/docs/index.html) (browser pages; DOCS tab beside FAQ).
+- [Olympic Trap history and 2022–2026 international podiums, records and rankings](docs/trap-history.md), [lietuviškai](docs/trap-history-lt.md). Refresh dated snapshots from official ISSF sources and keep different final formats separate.
 - [llms.txt](llms.txt) (compact topic index) and [llms-full.txt](llms-full.txt) (complete plain-text bundle).
 - Canonical topic sources: `docs/*.md`; matching `docs/*.html` pages are static mirrors for browser reading and search discovery.
 - When a user-visible firmware or website behavior is confirmed, update the relevant Markdown, its HTML mirror, the complete bundle and status/date as applicable in the same documentation change. Do not present an untested pilot as released. No firmware code, private implementation, credentials, personal data or raw result proofs belong in public docs.

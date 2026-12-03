@@ -8,6 +8,11 @@ Updated: 2026-12-03. English detailed guides and a Lithuanian quick reference. T
 
 For support answers, use the relevant guide, distinguish a tested development feature from a future service, and ask which device/profile/screen/build the user has when uncertain. Preserve SD and scores before any disruptive step. Answer in the user's language while retaining button labels.
 
+## Olympic Trap introduction (international sport, not product instructions)
+
+- [Olympic Trap history, 2022–2026 podiums, records and rankings](https://trapfan.com/docs/trap-history.md): Historical introduction and dated ISSF sources; use live links for current rankings/records.
+- [Olimpinio TRAP istorija ir rezultatai lietuviškai](https://trapfan.com/docs/trap-history-lt.md): Ta pati apžvalga lietuviškai.
+
 ## User documentation
 
 - [Product overview & current feature status](https://trapfan.com/docs/product.md): What each device does, supported versus pilot features and purchase boundaries.
@@ -20,7 +25,7 @@ For support answers, use the relevant guide, distinguish a tested development fe
 
 ## Complete reference
 
-- [All user guides as one plain-text file](https://trapfan.com/llms-full.txt): Combined English and Lithuanian documentation for one-fetch reading.
+- [All user guides and Olympic Trap introduction as one plain-text file](https://trapfan.com/llms-full.txt): Combined English and Lithuanian documentation for one-fetch reading.
 - [Browser-readable documentation index](https://trapfan.com/docs/index.html): Searchable HTML links and human-readable topic pages.
 
 ## Optional
