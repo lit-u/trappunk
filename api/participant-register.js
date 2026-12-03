@@ -1,5 +1,4 @@
 "use strict";
-const crypto = require("node:crypto");
 const { Client } = require("pg");
 const { authorized } = require("../lib/compete-sync.cjs");
 const { normalizeProfile, hashToken, publicProfile, parseIds } = require("../lib/participant-registration.cjs");
@@ -30,7 +29,12 @@ module.exports = async function handler(req, res) {
       ids = parseIds(body.ids);
     } else {
       hash = hashToken(body.token);
-      if (body.action === "register") profile = normalizeProfile(body.profile);
+      if (body.action === "update") {
+        if (typeof req.headers.host !== "string" || req.headers.origin !== "https://"+req.headers.host)
+          return res.status(403).json({error:"Invalid origin"});
+        if (Object.hasOwn(body,"id") || Object.hasOwn(body.profile || {},"id")) throw Error("ID cannot be changed");
+        profile = normalizeProfile(body.profile);
+      } else if (body.action === "register") profile = normalizeProfile(body.profile);
       else if (body.action !== "recover") throw Error("Invalid action");
     }
   } catch (e) { return res.status(400).json({error:e.message}); }
@@ -41,6 +45,14 @@ module.exports = async function handler(req, res) {
     if (ids) {
       const r = await db.query("SELECT "+fields+" FROM public.tf_participants WHERE id = ANY($1::integer[])", [ids]);
       return res.status(200).json({participants:r.rows.map(publicProfile)});
+    }
+    if (body.action === "update") {
+      // Only the private recovery credential authorizes a change. Never insert,
+      // modify the permanent identity, event snapshots, receipts or device registry.
+      const r = await db.query("UPDATE public.tf_participants SET name=$2,city=$3,age=$4,owns_tfgun=$5,gun_serial=$6 WHERE recovery_hash=$1 RETURNING "+fields,
+        [hash,profile.name,profile.city,profile.age,profile.ownsTfgun,profile.gunSerial]);
+      if (!r.rowCount) return res.status(404).json({error:"Card not found"});
+      return res.status(200).json({participant:publicProfile(r.rows[0])});
     }
     if (profile) {
       // Retries with the same private token return the same permanent ID.

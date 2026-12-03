@@ -49,19 +49,23 @@ small{color:var(--muted);font-size:.82rem;display:block;margin-top:5px}
 <div id="notice" class="notice" role="status"></div>
 <div class="layout"><section class="panel">
 <form id="form" class="formgrid">
+<div id="fields" class="formgrid">
 <label><span data-t="name">Vardas / slapyvardis</span><input name="name" aria-describedby="letter-hint" maxlength="20" required placeholder="DEMO PLAYER" autocomplete="off"></label>
 <label><span data-t="city">Miestas (nebūtina)</span><input name="city" aria-describedby="letter-hint" maxlength="20" placeholder="VILNIUS" autocomplete="off"></label>
 <small class="field-note" id="letter-hint" data-t="letterHint">Vardas ir miestas išsaugomi be lietuviškų raidžių, didžiosiomis lotyniškomis raidėmis (pvz. Čiūdai → CIUDAI).</small>
 <div class="two"><label><span data-t="age">Amžius (nebūtina)</span><input type="number" name="age" min="0" max="120" step="1"></label>
-<label><span data-t="serial">TFGUN numeris (jei turi)</span><input name="serial" inputmode="numeric" pattern="[0-9]{1,3}" maxlength="3" placeholder="007" aria-describedby="serial-hint"><small id="serial-hint" data-t="serialHint">Jei neturi savo TFGUN, palik tuščią.</small></label></div>
+<label><span data-t="serial">TFGUN numeris (jei turi)</span><input name="serial" inputmode="numeric" pattern="[0-9]{1,3}" maxlength="3" placeholder="007" aria-describedby="serial-hint"><small id="serial-hint" data-t="serialHint">Jei neturi savo TFGUN, palik tuščią. Numeris deklaruojamas savarankiškai ir nesuteikia prieigos prie įrenginio ar rezultatų.</small></label></div>
 <label class="check"><input type="checkbox" name="consent" required><span data-t="consent">Sutinku, kad vardas / slapyvardis, miestas ir TFGUN turėjimo faktas būtų naudojami varžybų rezultatams. Amžius ir įrenginio nr. viešai nerodomi.</span></label>
 <small data-t="guardian">Jei registruojamas vaikas, anketą pildo suaugęs atstovas.</small>
 <button class="primary" id="submit" type="submit" disabled data-t="submit">Gauti QR kodą</button>
+<button id="cancel" type="button" data-t="cancel" hidden>Atšaukti</button>
+</div>
 <button id="recover" type="button" data-t="recover" hidden>Atkurti savo kortelę</button>
 <div id="status" class="status" aria-live="polite"></div>
 </form></section>
 <section class="panel card" id="card"><h2 data-t="cardTitle">Mano TRAPFAN kortelė</h2><p id="empty" data-t="empty">Užpildžius anketą čia atsiras QR kodas. Parodyk jį varžybų organizatoriui.</p>
 <div id="pass" class="pass" hidden><div class="pass-logo"><img src="/assets/trapfan-header-logo.webp" width="360" height="92" alt="TrapFan" decoding="async"></div><canvas id="qr" width="348" height="348" aria-label="Player QR code"></canvas><div id="id" class="id"></div><div id="playerName" class="name"></div><p id="playerCity"></p></div>
+<button id="edit" type="button" hidden data-t="edit">Redaguoti dalyvio kortelę</button>
 <button id="download" type="button" hidden data-t="download">Išsisaugoti QR (PNG)</button>
 <button id="backup" type="button" hidden data-t="backup">Išsisaugoti privačią atkūrimo nuorodą</button>
 <small id="backupHint" hidden data-t="backupHint">Atkūrimo nuoroda yra privati. Nesidalink ja. QR kode nėra tavo anketos.</small>
