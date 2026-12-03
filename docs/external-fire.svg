@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">J6 — optional virtual FIRE button (V2 electrical diagram)</title>
+<desc id="diagram-desc">J6 pin 6 IO5 is connected to the normally open contact of a momentary switch by a yellow wire. J6 pin 9 GND is connected to COM by a black wire illustrated in blue. The other nine pins are not connected. Not a physical PCB view.</desc>
+<rect width="920" height="620" rx="22" fill="#0b1821"/>
+<text x="32" y="46" font-family="system-ui,sans-serif" font-size="21" font-weight="800" fill="#f3f6f7">TFGUN · EXTERNAL FIRE INPUT</text>
+<text x="32" y="77" font-family="system-ui,sans-serif" font-size="16" fill="#a9becb">Waveshare V2 / Rev1.1 · ELECTRICAL SCHEMATIC</text>
+<rect x="34" y="97" width="315" height="478" rx="16" fill="#142e3d" stroke="#416274" stroke-width="2"/>
+<text x="55" y="132" font-family="system-ui,sans-serif" font-weight="750" font-size="24" fill="#eef5f7">J6</text>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="167">1 · IO0</text><circle cx="318" cy="160" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="204">2 · IO1</text><circle cx="318" cy="197" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="241">3 · IO2</text><circle cx="318" cy="234" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="278">4 · IO3</text><circle cx="318" cy="271" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="315">5 · IO4</text><circle cx="318" cy="308" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#ffbd42" font-weight="800"><text x="55" y="352">6 · IO5</text><circle cx="318" cy="345" r="9" fill="#ffbd42" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="389">7 · IO19 / U_N</text><circle cx="318" cy="382" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="426">8 · IO20 / U_P</text><circle cx="318" cy="419" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#62c8ff" font-weight="800"><text x="55" y="463">9 · GND</text><circle cx="318" cy="456" r="9" fill="#62c8ff" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="500">10 · 3V3</text><circle cx="318" cy="493" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#b9c9d0" font-weight="500"><text x="55" y="537">11 · VBUS</text><circle cx="318" cy="530" r="9" fill="#b9c9d0" stroke="#0b1821" stroke-width="2"/></g>
+<rect x="530" y="262" width="350" height="263" rx="16" fill="#14232c" stroke="#7793a2" stroke-width="2"/>
+<text x="550" y="298" font-family="system-ui,sans-serif" font-size="21" font-weight="750" fill="#eef5f7">FIRE · NO switch</text>
+<path d="M328 345 H630 V336" stroke="#ffbd42" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M328 456 H630 V456" stroke="#62c8ff" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="630" cy="336" r="10" fill="#ffbd42"/>
+<circle cx="630" cy="456" r="10" fill="#62c8ff"/>
+<path d="M630 456 L680 355" stroke="#e9f4f4" stroke-width="7" stroke-linecap="round"/>
+<text x="655" y="331" font-family="system-ui,sans-serif" font-size="17" font-weight="750" fill="#ffbd42">NO</text>
+<text x="650" y="479" font-family="system-ui,sans-serif" font-size="17" font-weight="750" fill="#62c8ff">COM / GND</text>
+<text x="549" y="507" font-family="system-ui,sans-serif" font-size="15" fill="#a9becb">Released: open · Pressed: closed</text>
+<text x="390" y="330" font-family="system-ui,sans-serif" font-size="17" fill="#ffbd42" font-weight="700">IO5</text>
+<text x="390" y="442" font-family="system-ui,sans-serif" font-size="17" fill="#62c8ff" font-weight="700">GND</text>
+<text x="390" y="557" font-family="system-ui,sans-serif" font-size="15" fill="#b9c9d0">No supply / no other pins connected</text>
+<text x="32" y="602" font-family="system-ui,sans-serif" font-size="14" fill="#a9becb">Pin numbering follows the V2 schematic, not physical board orientation. Blue represents the suggested black GND wire.</text>
+</svg>
