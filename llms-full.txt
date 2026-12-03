@@ -1,0 +1,816 @@
+# TrapFan — complete user-support documentation and Olympic Trap introduction
+
+Updated: 2026-12-03. Canonical topic documents at https://trapfan.com/llms.txt. Development pilots are not production releases. 
+
+Support: info@trapfan.com. Give a web-enabled AI assistant https://trapfan.com/ and ask a question; if it cannot access the site, share https://trapfan.com/llms-full.txt or its text. AI may make mistakes. If the documentation does not establish the answer, contact Support.
+
+Pagalba: info@trapfan.com. DI asistentui duok svetainės nuorodą ir užduok klausimą; jei jis negali atverti svetainės, pateik visos dokumentacijos nuorodą ar tekstą. Jei atsakymo nėra, kreipkis el. paštu.
+
+---
+
+Source: https://trapfan.com/docs/product.md
+
+# TrapFan product and availability
+
+Updated: 2026-12-03. Language: English. Scope: public user support, including development pilots; not a firmware release announcement.
+
+## What are the devices?
+
+- **TrapFanGun**, abbreviated **TFGUN** or **TF GUN**: handheld standalone gyroscope-controlled virtual sports simulator. A touchscreen and motion sensor control what you see and the virtual actions. Three games: TRAP (virtual clays), MOSQUITO and FLY. Nothing is physically fired; no ammunition or real firearm is needed.
+- **TF COMPETE**, also written TFCOMPETE or TFCompete: separate touchscreen event controller for registration, group allocation, compatible TF GUN assignments and virtual competition scoring. It has a camera on the development unit for player QR and optional portraits, and separate local microSD storage.
+- **TrapFan COACH**: review and analysis of simulated sessions, including an offline browser document exported from TF GUN. It is not TF COMPETE.
+- **TF LIVE**: optional computer/TV or online spectators' view, in development; not required for the demonstrated one-controller, one-TF GUN local competition pilot.
+- **TRAINING** on TF GUN HOME refers to the standalone software profile. Within TRAP, TRAINING can also mean a specific practice drill. A normal completed 25-target series in the standalone profile differs from a directional drill.
+
+## Product facts
+
+TF GUN uses a 3.49-inch 640 × 172 IPS touchscreen, dual-core ESP32-S3 and six-axis inertial motion sensor. Prepared units arrive with software already installed. No PC, phone, account, internet or microSD card is required for normal standalone play. The optional card stores files when the relevant export or recording feature is available. The card is not included in the announced €99 package (device, battery, cardboard holder); shipping is extra. Checkout is not open as of this documentation date. See [BUY DEVICE](https://trapfan.com/order.html) for current terms. Do not promise delivery, price permanence, warranty terms, availability or compatibility with unrelated boards. TF COMPETE price and final package are not confirmed here.
+
+TrapFan is an independent simulator project, not affiliated with IOC or ISSF. Simulator scores and sensor measurements are not certified sporting results, medical assessments or validated measurements of real-world ability. The long-term goal is comparable simulated competition settings; no claim that all hardware or firmware versions are already equivalent.
+
+## Feature status
+
+| Feature | Status on 2026-12-03 |
+| --- | --- |
+| TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE | Established development functionality; exact UI varies by build |
+| Local results, COACH microSD HTML/JSON, USB read-only access, screenshot, audio recording and voice PULL | Tested in development; specific exports/recording require supported firmware and SD |
+| TRAINING ↔ COMPETE profiles | Tested; compatible prepared devices required |
+| TF COMPETE registration, saved groups, player assignment, READY, START SERIES, repeated 25-target series, EVENT COMPLETE and local results | Demonstrated with one paired TF GUN, including sharing the device sequentially among players; not a commercial release or multi-gun stress test |
+| TF COMPETE camera and QR registration | Development functionality; scan success depends on readable code and conditions |
+| TF COMPETE Wi-Fi TEST and clock synchronization | Tested in a configured pilot; not evidence of live online results publishing |
+| TF GUN single-series RESULT QR | Prototype: real display-to-phone QR scan and signature tested; latest direct button flow and production claiming are not yet fully verified |
+| TF GUN persistent clock, local two-second OFF, idle shutdown | Development versions; check actual controls and status. Battery charging behavior, run time and low-battery cutoff still require verification |
+| Public event scoreboard online sync, personal online profiles, SCHOOL CUP, verified CHALLENGE QR | In development, not available as a production service |
+| Multiple simultaneously active TF GUNs, tournament-scale operation, 25+25 turn, automated TV/LIVE | Not established by the one-device pilot |
+
+Firmware is private. There is no public source release, public firmware installer, flashing instructions or code in this user documentation. If a button is missing, verify installed version rather than assuming it is broken; the hardware in a pilot may differ from released hardware. Do not instruct users to bypass scoring or overwrite device data.
+
+## Where to go next
+
+- [TF GUN controls and first use](https://trapfan.com/docs/tfgun.md)
+- [COACH, exports and storage](https://trapfan.com/docs/coach-storage.md)
+- [TF COMPETE event workflow](https://trapfan.com/docs/tf-compete.md)
+- [Scores, stars, QR and sharing](https://trapfan.com/docs/results-qr.md)
+- [Troubleshooting](https://trapfan.com/docs/troubleshooting.md)
+
+---
+
+Source: https://trapfan.com/docs/tfgun.md
+
+# TF GUN / TrapFanGun — user guide and controls
+
+Updated: 2026-12-03. The guide covers the virtual simulator, not real firearms. Labels below are the English labels on the device; layout and availability vary by firmware. Use the visible controls rather than guessed screen coordinates.
+
+## First use and power
+
+1. Use a prepared TF GUN with its specified power source and holder. No software installation is needed.
+2. Place the unit on a stable, level surface before turning it on. Hold the middle physical PWR button until startup begins (older units typically require several seconds, approximately 4 seconds). Release it without moving the unit.
+3. Keep it completely still while START is displayed. The motion sensor calibrates. Wait for the normal HOME screen; allow roughly 10–15 seconds. The START picture is not confirmation of readiness. Once ready, pick it up.
+4. Choose TRAP, MOSQUITO or FLY. If you see the competition home and WAIT PLAYER instead, use the appropriate TRAINING profile switch when idle.
+5. On shutdown, finish the active series, recording or export first. In newer pilot versions the HOME power/OFF icon must be held about two seconds and released. Physical power-hold timing varies by build. Short touches should not shut down the newer pilot. USB power can keep the electronics powered even after the screen turns off.
+
+Some versions require approximately 5 seconds motionless for calibration; waiting for HOME is more reliable than counting seconds. An ongoing START stall beyond approximately 30 seconds warrants a stationary restart. Do not repeatedly reset while the unit is saving. See [Troubleshooting](https://trapfan.com/docs/troubleshooting.md) for power and charging limitations.
+
+## HOME controls
+
+| Display label or icon | Function and prerequisite |
+| --- | --- |
+| TRAP | Open regular virtual clay simulator / TRAP overview |
+| MOSQUITO | Open the separate moving-target game |
+| FLY | Open the separate garden/flies tracking game |
+| COACH | Open saved results and optional detailed review/export |
+| COMPETE | Switch standalone unit to the compatible competition profile to be assigned by TF COMPETE; finish active work first; switching may restart |
+| TRAINING | Return to standalone profile from competition after the event work is safe; profile switch may restart |
+| Camera icon | Save an image of the current simulator screen to SD on supported versions |
+| REC | Open local audio recorder on supported TRAINING builds; not voice PULL |
+| LAST RESULT | Newer RESULT QR pilot only: reopen the latest completed series or a read-only archived result |
+| OFF / power symbol | Hold about 2 seconds and release on newer pilot; finish saves and leave active series first |
+| Battery icon / segments | Approximate visual battery indicator, not necessarily a voltage readout or charging confirmation |
+
+Physical controls on the commonly tested TFGUN layout: short press of the PHOTO/BOOT control captures a screen; long press (about 3 seconds) opens REC on supported standalone builds; middle PWR controls power, RESET restarts. Earlier hardware and software may differ. Do not use BOOT/RESET to update firmware yourself. A restart can lose unsaved COACH detail.
+
+## Play a normal TRAP series
+
+1. From TRAINING HOME, tap TRAP. The overview represents the virtual range, with five positions and configured trajectories. Choose the visible ISSF program if offered; this is a simulator program number. Use AIM to choose your virtual difficulty before starting.
+2. In AIM, choose CLAY (C1/C2) and HIT (H1/H2/H3); use a more forgiving H3 or H2 setting for the first experience. C1 is the smaller virtual target, C2 larger. H1 is stricter, H3 most forgiving. SKY changes appearance, not difficulty. If the calibration wall/adjustment is present, use the visible controls to check the virtual center; BACK returns to the overview.
+3. LOOK is a non-scoring display of the 15 virtual target paths. It is not a series. Return from LOOK to the normal overview.
+4. Enter the play view as prompted by the TRAP screen. Use RECENTER (ring/dot icon) when available to set the current device orientation as the virtual reference. Point the simulator toward a safe clear space, hold it comfortably and move it to change the view; no object is projected out of the device.
+5. Tap PULL to release one virtual clay. With MIC ON, a voice/sound trigger can release a clay when ready. Manual PULL still works. MIC OFF is the straightforward default for a noisy room.
+6. Move the device to follow the screen target and tap FIRE for a virtual attempt. On builds with FIRE INPUT, ensure it is TOUCH unless a supported external input is intentionally connected (see the [advanced external FIRE button guide](external-fire.md), Waveshare V2 only). On a regular TRAP target up to two virtual attempts are available; a HIT on either counts as one target hit, not two. A second attempt after an existing first HIT does not erase the hit. Allow the game to resolve and follow its next-target prompt.
+7. Complete the 25 targets. The ordinary completed series has one score out of 25, with first/second virtual attempt counts and MISS. Avoid STOP or changing presets midway if you want a complete comparable series.
+8. Read SERIES COMPLETE / RESULTS. Use NEW SERIES to start another series, COACH for review, or BACK/HOME to leave. In the 2026-12-02 QR pilot NEW SERIES is a normal tap-and-release; it no longer requires a hold. Preserve/export the current result before starting over if needed.
+
+## TRAP controls and meanings
+
+| Label | Meaning |
+| --- | --- |
+| PULL | Release virtual target |
+| FIRE | Make a virtual attempt; touchscreen input when FIRE INPUT = TOUCH |
+| MIC / microphone icon | Enable/disable voice-triggered PULL; not a dictaphone or speech transcription |
+| AIM | Virtual target size, hit allowance, appearance and calibration/adjustment |
+| CLAY C1 / C2 | Smaller / larger apparent virtual target |
+| HIT H1 / H2 / H3 | Standard / intermediate / most forgiving virtual hit allowance |
+| ISSF | Virtual trajectory program selection; not an ISSF accreditation |
+| SKY / BLUE / DARK | Appearance only |
+| LOOK | Preview virtual trajectories, no points; when offered, before an active series |
+| RECENTER | Re-establish current virtual view orientation |
+| + / − in AIM | Virtual vertical calibration adjustment; changes simulated view/center, not hardware. Recent pilot uses −3…+3; older version differs |
+| QUICK NEXT | Where supported, keeps the established orientation for following targets |
+| SHOT VIEW | Optional virtual shot review, not a change to scoring |
+| HIT counter / RESULTS | View current or completed 25-target score where supported |
+| STOP | Ends/resets an active run according to profile; an incomplete run is not a completed series |
+| BACK | Return when allowed; can be blocked during flying target or unresolved virtual attempt |
+| NEW SERIES | Start a new series after the previous one; normal tap in newer build |
+| COACH | Review/export; see separate guide |
+| TRAINING within TRAP | Select practice drill rather than standard series |
+
+MIC is for PULL, not FIRE. If a competing real sound causes unexpected releases, switch MIC OFF and use PULL manually. Do not assume a shotless release is handled identically across all builds: standalone practice may repeat an unfired target, while a controlled competition can count it according to the event policy. A repeat, STOP or aborted attempt can invalidate QR eligibility; it does not make an already resolved scored target replayable.
+
+## Difficulty and practice types
+
+MASTER = H1C1; PRO = H1C2; FAN = H2C1 or H2C2; FUNNY = H3C1 or H3C2. H and C are separate choices. Start with comfortable virtual difficulty. Do not compare results across different exact C/H settings as if they were identical. See [scores and stars](https://trapfan.com/docs/results-qr.md).
+
+Some versions offer directional practice via TRAINING: RANDOM, LEFT, CENTER/STRAIGHT or RIGHT, plus 25 CLAYS or UNTIL MISS. UNTIL MISS ends at the first missed virtual target or at 25. These drill results are kept separate from normal series and are not eligible for official Challenge categories or regular-series stars. Earlier screens may call TRAP overview FUDZI.
+
+## MOSQUITO
+
+Select MOSQUITO from HOME. Use its own overview and PULL, move the handheld device to follow the virtual target, use FIRE, and read its own scoreboard. Recent versions offer two virtual attempts per target, Quick Next and RECENTER. The TRAP HIT presets, TRAP rankings and regular 25-clay results do not define MOSQUITO scoring. Return via the visible BACK/HOME control.
+
+## FLY
+
+Select FLY from HOME. Move the device to follow moving on-screen flies in the garden game and use the screen's virtual-action control. The game has its own YOU vs FLIES score display and sound effects; the task is to defend the virtual honey. This is separate from TRAP records and Challenge. Return with BACK/HOME when allowed.
+
+## TRAINING or COMPETE?
+
+TRAINING is for personal standalone play, games and local COACH. COMPETE is for an organizer-controlled virtual TRAP series, with player assignment, READY and organizer START. On competition builds settings may be locked and local personal awards/exports unavailable. A missing START in TF GUN COMPETE is normal before the organizer issues START SERIES. See [TF COMPETE](https://trapfan.com/docs/tf-compete.md).
+
+---
+
+Source: https://trapfan.com/docs/external-fire.md
+
+# External FIRE button — advanced TFGUN guide / Išorinis FIRE mygtukas
+
+Updated: 2026-12-03. EN / LT. Optional input for a virtual sports simulator; not a production hardware accessory approval.
+
+## English
+
+For experienced adult simulator users or an electronics technician. This optional passive switch is for standalone virtual games only. It is not a firearm accessory; never connect it to a real firearm, firing mechanism or any circuit that causes physical discharge. Normal touchscreen play needs no modification.
+
+### Compatibility
+
+Applies only to Waveshare ESP32-S3-Touch-LCD-3.49B V2 (PCB Rev1.1; case label V2) with TFGUN firmware showing SETTINGS → FIRE INPUT. The mapping below matches the manufacturer’s V2 schematic and the current development firmware. Physical installation of the external button on a finished TFGUN has not yet been validated. Verify the PCB revision, connector label and actual pin numbering before wiring; the diagram is electrical, not a photograph or a physical solder-pad map. Do not extrapolate to V1 or other boards.
+
+### Wiring
+
+| Contact | Signal | Wire | Switch |
+| --- | --- | --- | --- |
+| J6-6 | GPIO5 / IO5 | Yellow | NO |
+| J6-9 | GND | Black (blue in diagram) | COM |
+
+Use one momentary normally open (NO), dry-contact switch; connect COM and NO, leaving NC unused. Two insulated wires only: GPIO5/IO5 to NO (yellow suggested), GND to COM (black suggested; shown blue in the drawing). A press shorts the input to ground; released means open. The firmware enables INPUT_PULLUP in EXTERNAL or BOTH. No external supply or additional resistor is needed for this simple passive switch. Never connect 3V3, VBUS, a battery, powered trigger circuit or USB data pins to this input.
+
+![J6 electrical wiring diagram](https://trapfan.com/docs/external-fire.svg)
+
+Full J6 pin numbering (V2): 1 IO0; 2 IO1; 3 IO2; 4 IO3; 5 IO4; 6 IO5; 7 IO19 / U_N; 8 IO20 / U_P; 9 GND; 10 3V3; 11 VBUS. Only pins 6 and 9 are connected.
+
+### Safe installation
+
+1. Ask an electronics technician to do the soldering if you are unfamiliar with small PCB connectors or lithium batteries. Turn off the simulator, unplug USB and disconnect the battery safely before opening or soldering. Do not pry, pull on wires or heat the battery.
+2. Identify J6 and pins 6 and 9 against the original V2 schematic and board markings. Do not count pins using the drawing’s orientation alone. Use insulated connections and strain relief; avoid pinched wires, shorts and exposed conductors.
+3. With both power sources disconnected, have the technician verify the switch is open when released and closed when pressed, and inspect for unintended bridges. Reassemble before reconnecting power. If anything is uncertain, stop and ask support.
+
+### SETTINGS → FIRE INPUT
+
+| Mode | Function |
+| --- | --- |
+| TOUCH | Touchscreen FIRE only; normal default. |
+| EXTERNAL | Use the external button; touchscreen FIRE is disabled. |
+| BOTH | Touchscreen and external FIRE are both enabled. |
+
+### Test the button
+
+1. With the simulator fully assembled, disconnect USB and power on normally. Wait for HOME.
+2. Go to SETTINGS → FIRE INPUT; tap to cycle TOUCH / EXTERNAL / BOTH. Choose BOTH first.
+3. Observe RELEASED when unpressed and PRESSED while held; on release it should return to RELEASED. The status appears only in EXTERNAL / BOTH.
+4. Try a virtual TRAINING game and confirm each deliberate press makes one eligible virtual attempt. This does not bypass PULL, target timing, or other game conditions. Active USB data mode inhibits external virtual fire. Recheck the setting after restart; the checked build initializes TOUCH.
+5. If the status is stuck or unexpected, switch back to TOUCH, switch the device off and ask a technician to check the passive switch/wiring. Do not bridge adjacent pins or try other voltages.
+
+### Work with an AI assistant on your computer
+
+Open this guide on a computer and give ChatGPT, Claude, Gemini or another web-enabled assistant the link https://trapfan.com/docs/external-fire.html. Ask it to explain the schematic or checklist in your language. If it cannot open the website, share the Markdown or copy the text from https://trapfan.com/llms-full.txt. You can show a clear photo of the disconnected board to an assistant; a photo or AI answer is not proof of correct pin identification. Never work on a powered PCB. If in doubt, contact info@trapfan.com.
+
+A completely assembled TFGUN may be connected to the computer by USB for supported read-only SD export or diagnostics, if needed. The assistant does not directly control the device; connecting USB is not required for this guide. Unplug USB before testing virtual FIRE and disconnect both power sources before opening the case.
+
+## Lietuviškai
+
+Patyrusiems suaugusiems virtualaus TRAP treniruoklio naudotojams arba elektronikos meistrui. Šis papildomas pasyvus mygtukas skirtas tik autonominiam virtualiam žaidimui. Tai nėra tikro ginklo priedas: nejunkite jo prie tikro ginklo, šūvio mechanizmo ar fiziškai iššaunančios sistemos. Įprastam žaidimui jutikliniu ekranu jokių modifikacijų nereikia.
+
+### Suderinamumas
+
+Taikoma tik Waveshare ESP32-S3-Touch-LCD-3.49B V2 plokštei (PCB žyma Rev1.1; korpuso žyma V2) su TFGUN firmware, kuriame yra SETTINGS → FIRE INPUT. Kontaktai sutikrinti pagal gamintojo V2 schemą ir dabartinį bandomąjį firmware. Išorinio mygtuko fizinis montavimas užbaigtame TFGUN dar nepatikrintas. Prieš jungdami patikrinkite plokštės versiją, J6 žymą ir realią kontaktų numeraciją. Brėžinys yra elektrinė schema, ne plokštės nuotrauka ar fizinių litavimo taškų išdėstymas. Netaikykite V1 ar kitoms plokštėms.
+
+### Pajungimas
+
+| Kontaktas | Signalas | Laidas | Mygtukas |
+| --- | --- | --- | --- |
+| J6-6 | GPIO5 / IO5 | Geltonas | NO |
+| J6-9 | GND | Juodas (schemoje mėlynas) | COM |
+
+Reikia vieno momentinio, normaliai atviro (NO), bepotencialio kontakto mikrojungiklio. Jungti COM ir NO, NC palikti neprijungtą. Tik du izoliuoti laidai: GPIO5/IO5 į NO (siūlomas geltonas), GND į COM (siūlomas juodas, brėžinyje mėlynas). Paspaudus įėjimas sujungiamas su GND, atleidus grandinė atvira. EXTERNAL arba BOTH režime firmware įjungia vidinį INPUT_PULLUP. Paprastam pasyviam jungikliui nereikia papildomo maitinimo ar rezistoriaus. Prie šio įėjimo nejunkite 3V3, VBUS, baterijos, aktyvaus gaiduko grandinės ar USB duomenų kontaktų.
+
+Visa J6 kontaktų numeracija (V2): 1 IO0; 2 IO1; 3 IO2; 4 IO3; 5 IO4; 6 IO5; 7 IO19 / U_N; 8 IO20 / U_P; 9 GND; 10 3V3; 11 VBUS. Jungiami tik 6 ir 9 kontaktai.
+
+[Elektrinė schema](https://trapfan.com/docs/external-fire.svg)
+
+### Saugus montavimas
+
+1. Jei neturite smulkių PCB jungčių ar ličio baterijų tvarkymo patirties, litavimą patikėkite elektronikos meistrui. Išjunkite treniruoklį, atjunkite USB ir saugiai atjunkite bateriją prieš atidarydami ar lituodami. Neplėškite jungties, netraukite už laidų ir nekaitinkite baterijos.
+2. Pagal originalią V2 schemą ir plokštės žymas identifikuokite J6 bei 6 ir 9 kontaktus. Neskaičiuokite nuo brėžinio viršaus pagal fizinę plokštės padėtį. Izoliuokite sujungimus, apsaugokite išvestus laidus nuo tempimo ir prispaudimo, venkite trumpojo jungimo.
+3. Atjungus abu maitinimo šaltinius, meistras turi patikrinti, kad atleistas mygtukas grandinę atveria, paspaustas – uždaro, ir nėra netyčinių litavimo tiltelių. Surinkite korpusą prieš prijungdami maitinimą. Jei abejojate, sustokite ir kreipkitės pagalbos.
+
+### SETTINGS → FIRE INPUT
+
+| Režimas | Veiksmas |
+| --- | --- |
+| TOUCH | FIRE tik jutikliniame ekrane; įprastas pradinis režimas. |
+| EXTERNAL | Išorinis mygtukas, ekraninis FIRE neveikia. |
+| BOTH | Veikia ir ekraninis FIRE, ir išorinis mygtukas. |
+
+### Mygtuko patikra
+
+1. Surinkus treniruoklį, atjunkite USB ir įjunkite TFGUN įprastai. Sulaukite HOME.
+2. Eikite į SETTINGS → FIRE INPUT; paspaudimu perjunkite TOUCH / EXTERNAL / BOTH. Pirmam bandymui pasirinkite BOTH.
+3. Atleidus mygtuką turi rodyti RELEASED, nuspaudus – PRESSED, vėl atleidus – RELEASED. Šis indikatorius rodomas tik EXTERNAL / BOTH režimais.
+4. Išbandykite virtualų TRAINING režimą. Kiekvienas sąmoningas paspaudimas turi inicijuoti vieną leistiną virtualų šūvį. Tai neapeina PULL, taikinio laiko ar kitų žaidimo sąlygų. Aktyvus USB duomenų režimas blokuoja išorinį virtualų FIRE. Po perkrovimo patikrinkite režimą: sutikrintas firmware startuoja TOUCH.
+5. Jei indikatorius užstrigęs ar neteisingas, grįžkite į TOUCH, išjunkite įrenginį ir paprašykite meistro patikrinti jungiklį bei laidus. Nejunkite gretimų kontaktų ir nebandykite kitokios įtampos.
+
+### Darbas su DI asistentu kompiuteryje
+
+Kompiuteryje atsidarykite dokumentą ir duokite ChatGPT, Claude, Gemini ar kitam interneto prieigą turinčiam DI asistentui nuorodą https://trapfan.com/docs/external-fire.html. Paprašykite paaiškinti schemą ar patikrų sąrašą jūsų kalba. Jeigu svetainės perskaityti negali, pateikite Markdown arba nukopijuokite tekstą iš https://trapfan.com/llms-full.txt. Galite parodyti DI aiškią atjungtos plokštės nuotrauką, bet nuotrauka ar DI atsakymas negarantuoja, kad kontaktai nustatyti teisingai. Nedirbkite su įjungta plokšte. Kilus abejonių: info@trapfan.com.
+
+Visiškai surinktą TFGUN, jei reikia, galite prijungti USB prie kompiuterio įprastam palaikomam SD duomenų eksportui (skaitymui) ar diagnostikai. DI asistentas įrenginio tiesiogiai nevaldo, todėl šiai instrukcijai USB nebūtinas. Prieš virtualų FIRE bandymą atjunkite USB, o prieš atidarydami korpusą – abu maitinimo šaltinius.
+
+## Official manufacturer documentation / Gamintojo dokumentacija
+
+- [Waveshare V2 schematic (J6, OUTPUT)](https://github.com/waveshareteam/ESP32-S3-Touch-LCD-3.49-V2/blob/main/schematic/ESP32-S3-Touch-LCD-3.49%20V2.pdf)
+- [Waveshare resources and revision identification](https://docs.waveshare.com/ESP32-S3-Touch-LCD-3.49/Resources-And-Documents)
+- [TFGUN user guide](https://trapfan.com/docs/tfgun.html)
+
+---
+
+Source: https://trapfan.com/docs/coach-storage.md
+
+# COACH, SD card, USB, photo and audio — TF GUN
+
+Updated: 2026-12-03. Applies to supported standalone TRAINING builds. TF COMPETE has its own event storage.
+
+## Prepare a card
+
+Normal play does not require microSD. For exports, screenshots and REC, use a supported, working FAT32 microSD card. A 32 GB FAT32 card with 32 KB allocation units was a successful configuration in development; this is not a guarantee for every card. Insert/remove the card only when the device is safely off and no files are being written. Back up files before formatting; do not format as the first troubleshooting step. exFAT/NTFS support is not established.
+
+## Save and copy a completed result
+
+1. Complete a normal 25-target TRAP series; wait until the game has resolved the final target and displays RESULTS / SERIES COMPLETE.
+2. Open COACH (from completion or HOME), then the relevant RESULTS or export control. On builds with a dedicated EXPORT ALL / SAVE RESULTS action, use it to create a numbered RESULTS_ALL_*.JSON file. Do not interrupt the save. For detailed review use the visible COACH EXPORT HTML action.
+3. Wait for successful save confirmation. A missing card, SD ERROR, busy state or failed save is not successful export.
+4. If USB READ ONLY access is supported, connect the running controller to the computer with a data-capable USB cable while idle. Wait through PREPARE SD / USB CONNECTED; some cards need 20–30 seconds. The presented SD drive is read-only by design. Copy files from it to a computer, not onto it.
+5. Safely eject the drive on the computer and disconnect USB when safe. Let the device return to normal play. Alternatively power off safely and use an SD card reader. Keep backups. Do not remove the card or power off during writing.
+
+Different screens may expose the export button in COACH or RESULTS; do not press a nonexistent label. Export the detailed COACH data before a reset, new session or profile change. Volatile motion detail may be lost even when the ordinary saved score survives.
+
+## What files mean
+
+| File | Contents |
+| --- | --- |
+| RESULTS_ALL_0001.JSON, later numbered files | Snapshot of locally retained series and practice data: outcomes, scores, available metadata; repeated exports may contain the same series. Not authenticated proof of a record |
+| COACH_0001.HTML, later numbered files | Standalone offline COACH page with a particular captured session and its available detailed data |
+| PHOTO folder, numbered JPG/BMP images | Simulator screen pictures in supported builds; not photo/video of the physical surroundings and not official score proof |
+| REC0001.WAV, later numbered WAV files | Local microphone recording. Current development audio is 12 kHz, 16-bit mono; no automatic transcription |
+| Timing / diagnostics files on some builds | Technical support data, not a required user export |
+
+The existing numbered files are not meant to be overwritten. Older data may lack a real timestamp or exact settings; treat unknown values as unknown. Do not infer date from a file number. UTC and local time can differ; FAT timestamps may display UTC. Old files are not retroactively corrected after clock setup.
+
+## Use offline COACH on a computer
+
+1. Copy your trusted TF GUN COACH HTML file to a computer and open it in a current browser. No internet account is needed for offline analysis.
+2. Use RESULTS for individual outcomes; TRAJECTORY for available clay and device movement paths; ANALYSIS for timing and movement metrics; HISTORY for saved sessions; CLASSES & STARS for local class/star displays.
+3. To combine archives, use IMPORT JSON / HTML and choose the trusted exported RESULTS_ALL JSON or COACH HTML. Missing detailed data stay missing. Do not double-count repeated exports. Imports are into the offline browser document, not a write back to TF GUN.
+4. Use SAVE HTML to create a new standalone file with current imported data and notes. EXPORT JSON saves a portable archive. Keep the original file and the new download. A browser normally cannot silently overwrite the original.
+5. EXPORT CARD HTML, if present, creates a shareable achievement card from selected results. A card is not verified proof or an official title. DELETE SERIES changes the local browser archive; preserve an original copy before deleting anything.
+
+### What the measurements mean
+
+- Score is the count of virtual hits. First HIT and second HIT are counted separately; MISS is no resolved hit.
+- Reaction / movement onset is an algorithmic estimate from visible target and motion data, not a medical reaction test.
+- First/second shot time is measured in the simulator relative to target appearance as defined by the recording. Compare the same session settings and the same metric definition.
+- Angular speed describes device motion (degrees per second). Linear speed in m/s is a derived virtual estimate, not the measured path of a real barrel.
+- N/A means unavailable or not reliably calculated. Do not fill missing timing, trajectory or H/C data with invented numbers.
+- COACH cannot directly measure eye movement, true trigger pressure, real-world gun path, diagnosis or range accuracy.
+
+### Update only the browser COACH
+
+If CHECK UPDATE appears, connect the computer to the internet, open the trusted COACH file, click CHECK UPDATE and, if offered, UPDATE COACH. A new HTML copy is downloaded with current in-memory data. Open that copy and verify history. Old file is unchanged. The public manifest identifies the available COACH interface version; on 2026-12-03 it was 1.2.6. This is not a TF GUN firmware update; no device flashing is required to update an already compatible COACH file. If CHECK UPDATE is absent, do not flash yourself or send data to a third-party updater.
+
+### AI COACH and privacy
+
+Open AI COACH, review the brief, then choose COPY COACH BRIEF or DOWNLOAD BRIEF. You can paste it into your chosen language model, optionally together with this product documentation. The local browser does not automatically transmit scores, notes or movement records to an AI service. Explicit sharing is the user's choice. The exported app does not contain the full training reference corpus; don't claim sources were retrieved unless they really were. Do not share private recordings or third-party personal information without permission.
+
+## Screen image
+
+On firmware with screen capture, use the HOME camera icon or the short physical PHOTO button; the latter can capture the current game/results screen. Wait for SD saved confirmation. If no card or warning appears, resolve storage first. A capture is a screen image, not a certified result or camera photo.
+
+## Voice PULL, sound and audio REC are different
+
+- MIC ON listens for a sound/voice cue to release a virtual target in a ready play state. MIC OFF and touch PULL are available for silent operation.
+- VOL + / VOL − adjust the speaker level (0 = muted, 1–4 in tested builds).
+- REC is a separate local microphone recorder. Open REC from HOME or hold the PHOTO/REC physical control about 3 seconds on supported builds. Start the recording using the visible REC control, then STOP & SAVE (label may appear as STOP/SAVE). Wait for the final WAV; BACK in tested builds finalizes an active recording. Make an audible short test and play back the copied WAV before relying on it.
+- REC is not an always-on recording feature during COMPETE and does not transcribe speech. Obtain permission to record others.
+
+---
+
+Source: https://trapfan.com/docs/tf-compete.md
+
+# TF COMPETE — organizer and player guide
+
+Updated: 2026-12-03. TFCOMPETE / TFCompete is the separate event controller for the virtual TF GUN simulator. This guide describes a one-paired-device development pilot, not a commercial release. The illustrated [29 November READY guide](https://trapfan.com/compete.html) shows setup screens; subsequent local START, scoring and repeated series have been demonstrated, so use this text for the newer pilot status. Actual screen layouts and optional buttons depend on the installed build. Do not copy fictional sample identities into an event.
+
+## Quick flow
+
+Power on prepared devices → PLAYERS → TF GUN inventory → EVENT → SETTINGS → GROUPS/DRAW/SAVE → COMPETE/PREPARE → TF GUN READY → controller START SERIES → virtual 25-target series → SCORE CONFIRMED / SAVED TO SD → next group/series → EVENT COMPLETE → RESULTS.
+
+## 1. Prepare equipment
+
+- Use compatible, previously paired TF COMPETE and TF GUN devices. Adding a device number to inventory is not the same as configuring or pairing radio hardware.
+- With power off, install a working FAT32 microSD card in the controller's ESP/camera board card slot, not the display slot indicated in the older prototype illustration. Exact production enclosure can differ. The event roster, assignments and scoring history are local to the controller; verify SD before creating a real event.
+- Power on TF COMPETE, open PLAYERS and resolve SD errors first.
+- On TF GUN, complete or stop the standalone session and save any needed files. From HOME select COMPETE. The competition profile may restart; wait for its normal HOME and WAIT PLAYER. The TF COMPETE HOME indicator should show the configured TF GUN ONLINE. Use one paired unit for the demonstrated pilot. No PC or internet is necessary for that local autonomous test when devices are already prepared.
+
+## 2. Register players
+
+On TF COMPETE choose PLAYERS → SCAN QR. Hold a valid player identification QR facing the camera. Include the white border; adjust distance, focus and lighting gently. When QR OK appears, verify the displayed player ID and press ADD. ALREADY ADDED means open the existing record instead of making a duplicate. Registration QR identifies a player record, not a shooting result. A public profile generator is still in development; don't invent a player ID or provide a forged QR.
+
+Open a player row. NAME / NICK controls the displayed participant label. Enter CITY or other optional fields only as appropriate and with permission. The on-screen keyboard uses SP = space, DEL = delete, OK = accept. If the participant brings a prepared TF GUN, select/enter its actual number in OWN TF GUN; otherwise leave NONE. Optional PROFILE PHOTO: PHOTO → CAPTURE; COLOR changes the stylized portrait if offered, SAVE accepts and RETAKE retries. Obtain consent; do not require or publish a child's face or identifying details. Press SAVE on the player card.
+
+### Three different numbers
+
+- ID 123: permanent player identifier (older UI may show TF-123). The QR representation can differ.
+- NO. / START NO.: start number inside this event, which may change between events. Older screen may use BIB.
+- TFG003: physical device identifier, not the player or their start number.
+- OWN TF GUN describes a player's own device; an assigned shared unit is not automatically owned by the player.
+
+## 3. Device inventory
+
+Open TF GUN → ADD TFG, enter the actual three-digit serial of each shared eligible device and press SAVE. Numbers need not be consecutive. Check player-owned units separately. An inventory entry does not prove radio connectivity. Avoid assigning the same physical device to two simultaneous players in one group. In the tested sequential pilot, the same shared unit was reused by different players across groups.
+
+## 4. Event configuration
+
+Open EVENT. Enter a recognizable event name where NAME / RENAME is available; use GROUP SIZE − / + and SERIES − / +. For an initial local verification choose group size 1 and one 25-target series. Press SAVE; confirm the player and estimated group counts.
+
+Open SETTINGS. Choose identical virtual HIT H1–H3, CLAY C1–C2, SKY BLUE/DARK and ISSF program rules for participants. Use 25 targets per turn for a documented pilot. If ISSF AUTO/DRAW is offered, draw the program schedule and check it before saving. The exact pilot draw algorithm and allowed counts can differ by version; 25+25 turns and simultaneous multi-unit use are not established by the one-device test. Press SAVE.
+
+Return to EVENT → GROUPS → DRAW. PREV/NEXT display the drawn groups; where supported tap two eligible players to swap before finalizing. Confirm participant, assigned device, group and settings, then SAVE. A group represents a shooting turn, not necessarily a team. Keep the saved assignment throughout the event. Do not casually redraw after scoring; later pilot locks protect event settings/roster/assignments after START.
+
+## 5. Prepare, player check and READY
+
+1. On the controller open COMPETE. Check the current group, series and correct participant/device. Press PREPARE. Wait for the TF GUN to receive the offered assignment.
+2. Give the correctly assigned device to the current player. Verify player name/Nick, group/series, H/C and ISSF display. Never press READY for the wrong player or device.
+3. On newer COMPETE HOME before READY, AIM and LOOK may be available. AIM permits the virtual center adjustment and virtual calibration wall without changing organizer-locked H/C/ISSF; LOOK previews paths without scoring. BACK returns to the assigned competition HOME. These are not available after the final READY/START in the corresponding pilot.
+4. On TF GUN press READY. The controller must also show the assignment confirmed READY. If the display says WAIT PLAYER, check the device and have its assigned player confirm. If OFFLINE, NO PAIR, BUSY or mismatched assignment appears, do not start. Correct it or have the organizer cancel/re-PREPARE in a safe state.
+
+## 6. Start and complete a series
+
+In newer compatible local-pilot builds, after READY is confirmed, the organizer presses START SERIES on TF COMPETE. TF GUN then enters the event's virtual TRAP series; the player uses the displayed PULL and FIRE controls and plays the assigned 25 virtual targets. In some builds the player first taps the newly available TRAP control. Do not look for organizer START on the player's TF GUN; it comes from the controller. Settings are controlled by the organizer.
+
+Watch the controller's LIVE score/target progress. The expected completion includes a 25-target result, RX25/25, SCORE CONFIRMED and SAVED TO SD (wording depends on build). Compare both screens and make sure the participant is correct. If results are incomplete, not confirmed or not saved, pause the event and resolve it; do not create or alter scores by hand or assume a missing target is a zero.
+
+Between series follow the controller's next group/series prompt and repeat PREPARE → READY → START. Sequential shared-device use and repeated local series have been tested. Stop at READY if operating the older, explicitly READY-only firmware. Do not assume the multi-device or repeated-series capacity of an untested build.
+
+## 7. Event results and new events
+
+- Open RESULTS on TF COMPETE for the active event. In newer pilots the table shows NO., NAME/NICK, series columns and TOT; a completed zero differs from an unfinished/blank series. Some older builds order by NO., not by rank.
+- 25 may be red, 24 green; missing scores display a dash. PREV/NEXT and player/series paging arrows may be absent/disabled when there is only one page. This is not necessarily a touch defect.
+- On supported TF GUN competition builds, tap the hit counter between targets to see current series RESULTS (5×5); after completion or from that view, COMPETE RESULTS can request the shared controller scoreboard. BACK returns to the previous safe view. REFRESH rereads a read-only snapshot when present. STALE means the displayed copy may not be current. The controller's confirmed SD results are the primary local record. This table is not standalone TRAINING star history.
+- After all event entries/series are confirmed, EVENT COMPLETE is shown. Use RESULTS to review. Where offered, NEW EVENT starts a fresh named event only after the completed event is closed/archived. Inspect prior totals first. Do not clear the SD or redraw to fix a historical mismatch.
+- Prior-event paging and recovery after interruption vary by build and still need full validation. For an interrupted event, keep the SD archive, do not start a fresh event over an incomplete one, and contact the organizer/support if recovery is uncertain.
+
+## 8. Wi-Fi and clock (optional pilots)
+
+The local paired competition link is distinct from Wi-Fi internet. On versions with WIFI TEST, when no series is active and edits/saves are finished, use the controller HOME test with the preconfigured compatible 2.4 GHz hotspot. WIFI OK means Wi-Fi association/IP succeeded, not that an upload succeeded. NOW OK means that local radio service was restored; separately check TFGUN ONLINE. WIFI FAIL / NOW OK can mean internet connection failed but local play recovered. RADIO ERROR needs attention before proceeding.
+
+If HOME shows SYNC TIME, use it only between series with a configured hotspot and internet access. TIME OK / NOW OK indicates successful clock update and radio restoration; NTP FAIL / NOW OK means clock network request failed but local radio returned. A compatible TF GUN can receive time while idle in COMPETE. UTC can differ from local civil time. Do not claim that clock sync proves identity or authenticates competition scores.
+
+SYNC RESULTS and SYNC + PHOTOS may be visible on development builds. They are intended for optional manual publication between series; local scores stay on SD. The actual public online publishing workflow is not yet a production feature. Avoid testing with real personal data or sharing private event links. The one-controller local scoring pilot does not require internet or online sharing.
+
+## Power and safety
+
+Finish active event work and pending SD/camera/export operations before powering off. Newer controller pilot: physical PWR hold about two seconds then release, or use the visible OFF control. Ten-minute idle shutdown was demonstrated in a safe HOME state under USB power; active/unsaved work is intended to inhibit it. Do not rely on timeout to end a series. If USB-powered screen remains off, reconnect the USB power/data cable after safe shutdown to restart; do not assume the remaining indicator LED means play is active. Battery-only behavior and run time are not yet fully verified.
+
+See [troubleshooting](https://trapfan.com/docs/troubleshooting.md) for READY, radio and storage errors.
+
+---
+
+Source: https://trapfan.com/docs/results-qr.md
+
+# TF GUN scores, stars, RESULT QR and Challenge
+
+Updated: 2026-12-03. Local practice and event standings are distinct from verified public records.
+
+## Score and categories
+
+A normal completed TRAP series contains 25 virtual clays, five positions and the selected virtual ISSF program. Each target has one final outcome: first-attempt HIT, second-attempt HIT or MISS. A first and second virtual shot cannot count as two separate target hits. The score is the count of hit targets out of 25. A partial/aborted run or directional drill is not a completed standard series.
+
+| Category | Exact H/C | Meaning |
+| --- | --- | --- |
+| MASTER | H1C1 | strict hit zone, smaller virtual target |
+| PRO | H1C2 | strict hit zone, larger virtual target |
+| FAN | H2C1 or H2C2 | intermediate hit assistance |
+| FUNNY | H3C1 or H3C2 | most forgiving assistance |
+
+H2 and H3 affect virtual allowance, not a real pellet pattern. C1/C2 affect virtual clay size. Scores grouped under one class still need matching exact H/C for meaningful comparison and local consecutive-series awards. Compare same program/build when relevant.
+
+## Local stars
+
+The public [COACH page](https://trapfan.com/coach.html) lists 1 star at 16/25 in a completed regular series and 2 at combined 42/50 over two consecutive completed regular 25-target series of exactly the same H/C. Directional TRAINING / UNTIL MISS is separate. Higher levels on that public page are planned: 3 stars 90/100 or 134/150, 4 stars 96/100 or 143/150 or 190/200, 5 stars 195/200. Some newer pilot builds have higher-level local logic; do not assume availability on every unit. Existing awards and RUN/BEST are local and version-dependent; they do not prove an online record, human identity, ISSF qualification or achievement by the same person on a shared device.
+
+TF COMPETE event results are assigned to event players, not the personal local stars of a shared TF GUN.
+
+## Single series RESULT QR — pilot, not public production claiming
+
+Purpose: show a QR containing data from the most recent eligible complete standard 25-target standalone TRAP series without requiring the simulator itself to access Wi-Fi. A real screen-to-phone scan has worked in a test. Direct current-series navigation and production website receipt/identity association are still in validation. A scanned test QR or demo is not an accepted online score.
+
+If the compatible pilot build offers QR RESULT:
+
+1. Before the series, in standalone TRAINING check SETTINGS for TIME OK. The QR pilot needs a valid device clock before play; it cannot assign a new time to an already played series.
+2. Finish one ordinary 25-target TRAP series, unchanged presets, with all targets resolved. Drills, COMPETE, FLY/MOSQUITO, aborted runs, imported archives, repeated/unfired releases or invalid timing may be ineligible for QR.
+3. At SERIES COMPLETE, tap QR RESULT (green in newer pilot). Wait for the black-and-white QR. Some pilot versions also offer it in current COACH/RESULTS. Hold the device steady and use the phone's normal camera QR scanner; include the full white border, avoid glare.
+4. Follow the TrapFan website URL only if it is the real official domain. The production result intake and online save are not operational as of this date; a missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
+5. After closing the QR, the current result may be reopened via HOME → LAST RESULT on newer pilot. An older archived result can be read-only without QR. Once a newer attempt begins, an older QR must not be expected to regenerate. NEW SERIES is a short tap in the latest pilot after completion; save/share as appropriate first.
+
+### Standalone time setup (supported clock pilot)
+
+Finish active series/export; save needed COACH detail. From TRAP → SETTINGS → SYNC TIME → RESTART if present, follow the temporary TFGUN time-setup Wi-Fi instructions on the screen. Enable automatic time on the phone, connect to the displayed temporary network with its displayed PIN, stay connected if the phone reports no internet, and open the local address displayed/instructed by the setup screen (the tested flow used http://192.168.4.1/). Tap SYNC TIME. A successful setup returns to normal TRAINING after restart, with TIME OK in SETTINGS. If it fails or the feature is missing, return to normal use and seek support before using QR. Later prepared units may retain time across a restart/power-off using a persistent clock, but verify TIME OK rather than assuming it. TIME OK is not independent proof of event time.
+
+### What an online result could prove
+
+The designed service checks the device proof and derives the score rather than trusting a screenshot or editable JSON. A valid device signature does not establish who actually played or prove independently accurate time. Verified online claim, dedicated device registration and privacy controls are still being prepared. No official result should be accepted solely from a photograph, exported JSON, local star, QR decode or demo page.
+
+## Official Challenge versus a single-result QR
+
+The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Challenge Forest / TREE](https://trapfan.com/challenge.html) is a separate invitation/genealogy concept preview with illustrative data, not an official ranking or registration form.
+
+## School Cup / player profile (planned service)
+
+The intended SCHOOL CUP scenario can use one shared TF GUN, without TF COMPETE or conventional sign-in for each session: one pupil completes a regular series, scans RESULT QR on a phone, selects/claims their own nickname/profile and the result can contribute to class history. The definitive claim, profile recovery, moderation, ranking and privacy processes are still under development. Do not tell a school that results are currently saved to a production table. Do not expose children's real names, exact ages, images, class/contact details or other identifying information to a public page. Use minimum necessary information, a supervised nickname workflow and explicit organizer authorization once available.
+
+---
+
+Source: https://trapfan.com/docs/troubleshooting.md
+
+# TrapFan troubleshooting and frequently asked support questions
+
+Updated: 2026-12-03. All procedures concern the virtual simulator and compatible pilot hardware. Match the user's actual device, installed version, visible screen, power source and task. Preserve scores/files before disruptive steps.
+
+## Startup, touch, power and battery
+
+**START never disappears / simulator does not calibrate.**
+Put TF GUN on a stable flat surface, power on and leave it completely still until HOME (usually 10–15 seconds; timing varies). Motion can delay calibration. If START is unchanged after roughly 30 seconds, shut down and try one stationary restart, provided nothing is being saved. A repeated stall needs support. Do not instruct users to flash or erase the unit.
+
+**Screen does not respond or buttons seem dead.**
+Lift your finger and tap the exact enabled control once. Check whether a series, USB READ ONLY, recording, camera, QR generation, save, or organizer READY/START makes the action unavailable. During an active virtual target BACK and some settings are deliberately locked. Paging PREV/NEXT may be inactive at a boundary. Wait for ongoing work; safe power cycle only when no write/series is ongoing. If still frozen, record the screen and steps; a hardware fault is not established by one freeze.
+
+**It turns itself off after waiting.**
+Several development builds implement about ten minutes idle auto-off (tested on TF COMPETE HOME and TF GUN READY under USB). Active series and data work are intended to inhibit it. Short holds or ordinary movement/touch may affect the idle interval depending on build. Check the battery and activity; do not assume an unexplained mid-series shutdown is normal. Some USB-powered controller builds go to sleep and need USB reconnect to restart.
+
+**How do I charge, and must HOME remain on?**
+Charge using the supplied/approved USB power arrangement and compatible installed rechargeable battery. The display's bars are an approximate battery indicator, not confirmation of charging state, voltage or full capacity. Charging with the display/system OFF versus ON has not been conclusively documented across the two devices; follow the device's supplied charging instructions or ask support for the exact revision instead of assuming leaving HOME on is necessary. A USB indicator can remain lit after shutdown. Do not open the case, substitute loose batteries, rewire or bypass protection. Stop using/charging if the battery is swollen, unusually hot, leaking, damaged or smells abnormal. No general battery endurance or charge-time claim is supported yet.
+
+**LOW BATTERY / unexpected power loss.**
+Save needed data while possible and recharge safely. Low-battery warning and cutoff are in development on some TF GUN versions, not a guarantee of battery protection or a precise percent. A critical shutdown or power loss can interrupt a series, unsaved COACH or recording. Never deliberately deeply discharge a battery to test it.
+
+## Virtual play
+
+**The target appears but tapping FIRE does nothing.**
+If the version has SETTINGS → FIRE INPUT, check TOUCH rather than EXTERNAL (external trigger is optional/development). Wait until PULL has released an active virtual target and FIRE is enabled. If the second virtual attempt is still locked briefly, wait for the UI prompt. In COMPETE check the organizer has issued START and the correct player assignment is active. If the issue persists in a fresh stationary-calibrated normal TRAP series, report exact screen and settings.
+
+**MIC triggers unexpectedly / does not follow my voice.**
+MIC enables sound-triggered PULL, not FIRE or dictation. Toggle MIC OFF for noisy surroundings; tap PULL manually. Test MIC ON only in a ready non-active state. A REC WAV working does not guarantee voice detector success, and vice versa.
+
+**View drifts or center feels wrong.**
+Restart motion calibration on the stable surface and use RECENTER when offered. Check AIM virtual calibration, if enabled, and return to the game. Do not change organizer-locked settings during competition. Persistent repeatable drift with correct calibration needs support.
+
+**Why can't I change H/C/ISSF or open LOOK/AIM?**
+Settings may be locked during a live series or after READY in COMPETE. Stop/finish the current work safely or ask the organizer to prepare the correct session. In the newer pilot AIM and LOOK are only accessible during the configured pre-READY stage, not after START.
+
+**Why does my higher score not earn a star?**
+Ensure it is a normal completed 25-target series (not TRAINING drill, FLY, MOSQUITO or COMPETE) with the exact same H/C combination as the qualifying previous consecutive series. 1 star = 16/25; 2 = 42/50 across two consecutive completed series. Other levels/version rules differ. Local stars do not equal an official record. See [results](https://trapfan.com/docs/results-qr.md).
+
+## SD, USB and files
+
+**SD ERROR, warning or export fails.**
+Wait for the current SD operation to finish. Power off safely, reseat the card in the correct board's card slot, then retry. Check the card with a computer and back up data. FAT32 32 GB/32 KB was a working tested configuration; format only if backed up and required, never as the first response. Do not use the display's wrong slot on TF COMPETE.
+
+**USB disk doesn't appear / Windows says read-only.**
+TF GUN USB READ ONLY is intentional. Start the simulator normally first, then connect a known data cable to a computer; wait through preparation. USB charge-only cables cannot expose a drive. Some cards take 20–30 seconds. If the disk shows read-only, copy existing files off; do not try to write, repair or format it through that mode. Try safe eject/disconnect/reconnect while idle, or use the powered-off card reader method. USB READ ONLY can temporarily stop normal simulator actions. Avoid unplugging during writes.
+
+**COACH has score but not motion details.**
+RESULTS_ALL JSON is a score archive; COACH HTML contains detailed data only when captured and successfully exported. Reset/profile change may lose unsaved detail. Export a completed session before rebooting; do not manufacture missing metrics. Open only trusted HTML files, import with IMPORT JSON / HTML, and preserve originals.
+
+**Sound absent or WAV missing.**
+Check VOL +/− (0 means muted), correct TRAINING profile, working SD and completed STOP/SAVE. Retry a short recording from REC while idle and wait for confirmation. Physical MIC PULL and REC/speaker control are different features. Do not discard original recordings until verified.
+
+**Recordings or exports show an old date (e.g. 1980) or UTC.**
+Clock may not have been set before creation. On a compatible clock build check TIME OK, then create a new file to verify. FAT has no time zone; UTC and local display may differ. Old timestamps need not change. Never invent dates for historical results.
+
+## TF COMPETE organizer
+
+**WAIT PLAYER / READY not confirmed.**
+Verify both compatible paired devices are powered, TF GUN is in COMPETE, correct serial/name/group and series are displayed, correct saved group and settings exist, and TF COMPETE PREPARE has completed. Player presses READY only after checking identity. The controller must agree. If the offer expired, cancel and repeat PREPARE when safe.
+
+**OFFLINE / NO PAIR.**
+Verify power, compatible prepared firmware/radio pairing, proximity and correct device number. ADD TFG does not automatically pair an unconfigured device. Check ONLINE before START. Move the devices closer for a test; no guaranteed range. Contact support if pairing was never configured. Do not ask for or share radio credentials.
+
+**BUSY or START SERIES does nothing.**
+A series/assignment/saving operation may already be active. Wait and inspect the controller and TF GUN. Do not start twice, change assignments or power-cycle halfway through. Older READY-only pilot has no autonomous START. Newer pilot START requires matched READY and complete setup. Use controller START SERIES, not a start button on the player device.
+
+**CHECK GROUP / TFG, ID mismatch, wrong person.**
+Check EVENT, SETTINGS, PLAYERS, TF GUN inventory and saved GROUPS. Before any scoring use correct assignment and PREPARE. After scoring, do not redraw or reassign records casually; seek organizer/support review. ID, START NO. and TFG serial are different.
+
+**Results not equal, RX less than 25 or SAVED TO SD absent.**
+Pause before advancing to the next group. Record the current event/group/series and both screens. Keep SD files; do not manually fabricate scores or start NEW EVENT to hide an incomplete one. Confirm corrected link and controller result first. A zero score in a resolved complete series differs from missing data.
+
+**PREV/NEXT not responding.**
+When only one page of players or series exists, paging buttons may be disabled or hidden. If the current event has previous saved events and the history control is missing/unresponsive, preserve the SD and ask which build is installed.
+
+**WIFI OK / NOW OK but no website results.**
+WIFI TEST only verifies connection to a configured hotspot; NOW OK only verifies local radio reinitialization. Check ONLINE and saved local data. Public sync is not an established production service. NTP FAIL / NOW OK means clock sync failed; do not claim TIME OK. Internet and local radio are distinct.
+
+## QR, profiles and records
+
+**RESULT QR missing or fails.**
+Check that this is a compatible standalone QR pilot, recent complete normal TRAP series, TIME OK before starting, and no new attempt after saving. Drills/COMPETE/aborted/old imported results are ineligible. A read-only LAST RESULT can lack QR by design. Do not regenerate or modify a proof to bypass eligibility; use local archived results instead.
+
+**Phone reads a URL but website says test/unverified/not found.**
+Expected for unregistered pilot proof or incomplete public deployment. The optical scan and service acceptance are different. Do not ask users to upload a raw token publicly, and don't promise online saving. Try standard camera scanning, full white border, no glare, normal steady distance; validate official domain only.
+
+**Could another person use my local record or scan my QR?**
+A local score and a QR do not themselves identify the human player. Shared-device attribution requires the intended supervised claimant flow; don't publish proof or someone else's identity. No finished production profile or official QR-claim service is documented as available here.
+
+## When contacting support
+
+Public project information and discussions: [TrapFan FAQ](https://trapfan.com/faq.html), [project Discussions](https://github.com/lit-u/trappunk/discussions). For private purchase/support contact use the current official contact channel if provided; do not assume an unverified email is active.
+
+Report just what is necessary: TF GUN or TF COMPETE, version if displayed, device serial privately as needed, visible screen/error exactly, profile, steps to reproduce, whether USB/battery powered, SD format/presence, and what was already tried. Send a redacted screenshot if helpful. Keep copies of scores and SD exports. Do not post passwords, payment or delivery data, QR proof tokens, recovery credentials, child identities or real participant rosters publicly. Do not disassemble, factory reset, format or reflash a functioning unit as generic troubleshooting. If exact release behavior is uncertain, ask support before taking an irreversible action.
+
+---
+
+Source: https://trapfan.com/docs/lt.md
+
+# TrapFan — lietuviška naudotojo atmintinė ir terminai
+
+Atnaujinta 2026-12-03. Pagrindinės detalios instrukcijos anglų kalba pateiktos [indekse](https://trapfan.com/llms.txt). Atsakant lietuviškai išlaikyti tikrus angliškus įrenginio mygtukų pavadinimus. Funkcijos priklauso nuo įdiegtos versijos; naujausi bandymai nėra galutinis komercinis leidimas.
+
+## TFGUN: kaip pradėti?
+
+TrapFanGun (TFGUN, TF GUN) — virtualus sportinis treniruoklis; nieko fiziškai neiššauna. Paprastam žaidimui nereikia interneto, telefono, kompiuterio, paskyros ar SD. Padėkite ant lygaus paviršiaus, palaikykite vidurinį PWR, paleiskite ir nejudinkite, kol START pasikeis į HOME (įprastai 10–15 s). Pasirinkite TRAP, FLY arba MOSQUITO. Jeigu rodoma WAIT PLAYER, įrenginys yra COMPETE režime; treniruotei grįžkite į TRAINING, kai nėra aktyvaus darbo.
+
+TRAP: pasirinkite AIM nustatymus, prireikus LOOK peržiūrėkite trajektorijas, naudokite RECENTER. PULL paleidžia virtualią lėkštelę, FIRE — virtualus bandymas ekrane. Jeigu FIRE neveikia ir yra FIRE INPUT, pasirinkite TOUCH, o ne EXTERNAL. MIC leidžia garsu aktyvuoti PULL, ne FIRE; triukšme naudokite MIC OFF ir rankinį PULL. Viena lėkštelė gali būti įskaityta tik vieną kartą, net jei atliekami du bandymai. Baikite 25 taikinius ir peržiūrėkite RESULTS. Naujausio bandomojo build NEW SERIES — paprastas paspaudimas. COACH atveria analizę ir eksportą. BACK ir STOP gali būti ribojami aktyvaus žaidimo metu.
+
+MASTER H1C1, PRO H1C2, FAN H2C1/C2, FUNNY H3C1/C2. H1 griežčiausias, H3 atlaidesnis; C1 mažesnis, C2 didesnis virtualus taikinys. Lyginkite tik tuos pačius H/C. 1★ už 16/25, 2★ už bendrą 42/50 per dvi iš eilės užbaigtas įprastas vienodų H/C serijas; 3–5 lygiai priklauso nuo build, viešame COACH puslapyje pažymėti planuojami. Krypties pratimai ir UNTIL MISS nėra įprastos serijos. Oficialaus 200 taikinių Challenge kryptis — tik H1C1 arba H1C2, aštuonios gretimos serijos, galutinės įrodymo taisyklės dar nepatvirtintos.
+
+## Kaip išsaugoti ir analizuoti?
+
+Palaikomuose build įdėkite veikiančią FAT32 microSD kortelę (tik išjungę maitinimą). Išbandyta 32 GB, 32 KB allocation unit. Baigę seriją atverkite COACH ir RESULTS eksportą / EXPORT ALL arba EXPORT HTML, palaukite išsaugojimo patvirtinimo. RESULTS_ALL_*.JSON — rezultatų kopija; COACH_*.HTML — savarankiškas analizės puslapis su tuo metu užfiksuotais duomenimis. Foto — ekrano vaizdas, REC*.WAV — garso įrašas.
+
+Prijunkite jau veikiantį, ne užimtą įrenginį prie PC duomenų laidu. USB READ ONLY yra normalu: kopijuokite iš SD į kompiuterį, ne atgal. Saugiai išstumkite diską ir atjunkite. COACH HTML atverkite naršyklėje; IMPORT JSON / HTML importuoja, SAVE HTML atsisiunčia naują failą, CHECK UPDATE/UPDATE COACH atnaujina COACH kopiją su duomenimis, o ne firmware. AI COACH → COPY COACH BRIEF — duomenis LLM perduodate patys, tik jei sutinkate. N/A yra trūkstami duomenys, ne nulis.
+
+Palaikomuose variantuose trumpas PHOTO/BOOT mygtukas ar HOME kameros simbolis išsaugo ekrano nuotrauką; palaikius apie 3 s atidaromas REC. STOP/SAVE ir palaukti WAV; VOL ± keičia garsiakalbio garsumą. REC nėra MIC PULL.
+
+## Kaip surengti vietines TF COMPETE varžybas?
+
+TFCOMPETE — atskiras organizatoriaus valdiklis; jam reikalinga veikianti SD, o TF GUN turi būti iš anksto suderinamas ir susietas. Vietinis vienos poros pilotas išbandytas nuo registracijos iki užbaigto renginio. Nenaudokite nepatikrintų funkcijų dideliam turnyrui.
+
+1. TF COMPETE: PLAYERS → SCAN QR → QR OK → ADD, patikrinkite kortelę, NAME/NICK, OWN TF GUN, SAVE. ID — dalyvis; NO. — renginio eilės numeris; TFG003 — įrenginys. Nuotrauka neprivaloma ir tik su sutikimu.
+2. TF GUN → ADD TFG → įveskite tikrą įrenginio numerį → SAVE. Inventoriaus papildymas nėra radijo poravimas.
+3. EVENT → GROUP SIZE 1, SERIES 1 pradinei patikrai → SAVE; SETTINGS → HIT, CLAY, SKY, ISSF ir 25 target → SAVE.
+4. EVENT → GROUPS → DRAW → patikrinkite priskyrimą → SAVE.
+5. TF GUN HOME → COMPETE. Valdiklyje COMPETE → PREPARE. TF GUN patikrina vardą/Nick, grupę ir seriją; prieš READY naujesnėje versijoje galima AIM/LOOK.
+6. Dalyvis spaudžia READY; valdiklyje patvirtintas READY. Naujesniame suderinamame pilote organizatorius spaudžia START SERIES. Dalyvis atlieka 25 virtualių taikinių seriją. Sename READY-only variante toliau neinama.
+7. Patikrinkite RX25/25, SCORE CONFIRMED, SAVED TO SD ir rezultatų sutapimą; judėkite į kitą grupę/seriją. EVENT COMPLETE → RESULTS; NEW EVENT tik baigus ankstesnį renginį. PREV/NEXT gali būti neaktyvūs, jei nėra kitų puslapių.
+8. Vietiniai rezultatai išlieka valdiklio SD. WIFI OK / NOW OK nėra publikavimo įrodymas. SYNC RESULTS ir SYNC + PHOTOS bei viešos rezultatų lentelės dar ne gamybinė paslauga.
+
+## QR, laikas ir mokyklos
+
+Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefone nuskaitykite visu QR su baltu kraštu. Vienos serijos QR optinis bandymas pavyko, bet realus įrašo priėmimas trapfan.com dar nepatvirtintas; testinis QR negali būti laikomas oficialiu. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. SCHOOL CUP (vienas bendras TFGUN, mokinio slapyvardis ir klasės istorija) bei vieši asmeniniai profiliai dar kuriami. Neskelbkite vaikų tapatybės, QR įrodymo, atkūrimo kodų ar realių registracijos duomenų.
+
+Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME → RESTART; laikykitės ekrane rodomų laikino Wi-Fi ir telefono laiko nurodymų; SYNC TIME, palaukite TIME OK ir grįžimo į įprastą režimą. Naujesniame pilotiniame įrenginyje laikas gali išlikti, visada patikrinkite.
+
+## Dažnos klaidos
+
+- START > 30 s: saugiai perkraukite nejudindami, jei nesaugoma. Pasikartojimą praneškite.
+- NO PAIR/OFFLINE: patikrinkite energiją, suderinamą porą ir įrenginio numerį. Nepradėkite varžybų.
+- BUSY/WAIT PLAYER: neinicijuokite START antrą kartą, patikrinkite aktyvią seriją ir READY.
+- SD ERROR: palaukite/saugiai išjunkite, patikrinkite tinkamą lizdą ir kortelę; prieš bet kokį formatavimą padarykite kopiją.
+- USB READ ONLY: normalu, galima kopijuoti iš kortelės; jei nepasirodo, patikrinkite USB duomenų laidą.
+- WIFI FAIL / NOW OK arba NTP FAIL / NOW OK: tinklo ar laiko užklausa nepavyko, vietinis radijas galėjo grįžti. Patikrinkite ONLINE.
+- Išjungimas: naujesniame TFGUN HOME OFF ir TFCOMPETE fizinis PWR palaikymas apie 2 s. 10 min. neveikimo funkcija bandoma; nepasikliaukite ja aktyviai serijai. Akumuliatoriaus krovimas išjungus ir darbo trukmė nėra galutinai patvirtinti; tikrinkite konkretaus įrenginio instrukciją.
+- Jei reikia pagalbos, [trapfan.com FAQ](https://trapfan.com/faq.html) ir [Discussions](https://github.com/lit-u/trappunk/discussions). Nurodykite įrenginį, versiją, būseną, veiksmus, SD/USB/maitinimą ir klaidą. Jokio viešo slaptažodžių, klientų kontaktų, mokinių identifikavimo, oficialaus QR ar privačių duomenų perdavimo.
+
+Tai virtualus žaidimas ir treniruoklis, ne oficialus IOC/ISSF įrenginys, ne medicininė ar tikro šaudymo rezultatų diagnostika.
+
+---
+
+Source: https://trapfan.com/docs/trap-history.md
+
+# Olympic Trap — from clay targets to virtual sport
+
+Updated: 2026-12-03. Scope: international Olympic Trap (ISSF Trap Men, Trap Women and Trap Mixed Team); the last five calendar years, 2022–2026. Other clay-target disciplines are mentioned only for context.
+
+## Before clay targets: live pigeons
+
+Trap is older than its international federation and even older than the modern Olympic Games. Its roots are in European contests at flying birds, originally a pastime connected with hunting. The Trapshooting Hall of Fame traces a published account of such competitions in England to 1793. In the early nineteenth century, clubs organized pigeon contests near London; records and trophies from Cincinnati show that this pastime had reached the United States by the 1830s. These were not yet clay-target competitions.
+
+The English word **trap** referred to the container holding the live pigeon. The command **pull** originally told an assistant to release the bird by pulling a cord attached to the container. Both terms survived the introduction of artificial targets. [Trapshooting Hall of Fame historical collection](https://traphof.org/artifacts/early-pigeon-rings).
+
+## The nineteenth-century transition to artificial targets
+
+By the middle of the nineteenth century, hollow glass balls offered a substitute for live birds. A glass-ball tournament took place in Boston around 1866, and the American A. H. Bogardus patented an improved glass target in 1877. Glass balls sometimes contained feathers, so a hit was conspicuous. In 1880, George Ligowsky of Cincinnati patented an artificial flying target: the ancestor of today's familiar clay disc. The original US patents are preserved. [Glass-target history](https://traphof.org/artifacts/history-of-glass-target-balls); [Bogardus, US 189422 (1877)](https://patents.google.com/patent/US189422A/en); [Ligowsky, US 231919 (1880)](https://patents.google.com/patent/US231919).
+
+Artificial targets allowed clubs to organize competitions without releasing captive birds. The saucer-like clay disc became more widespread than glass balls as the sport developed. The transition was gradual, with old and new contests coexisting for years. Animal welfare concerns helped drive the change; Britain's 1921 Captive Birds Shooting (Prohibition) Act is a historical example. [Ligowsky historical account](https://traphof.org/inductees/details/1/89-ligowsky-george); [1921 Act](https://www.legislation.gov.uk/ukpga/Geo5/11-12/13/pdfs/ukpga_19210013_en.pdf).
+
+## From clay shooting to Olympic Trap
+
+- **1900, Paris:** the first Olympic Trap event was won by Frenchman Roger de Barbarin. It did not feature at every subsequent Games. [Paris results](https://www.issf-sports.org/competitions/results?compId=1943&ctId=4&view=comp); [IOC historical event list](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Shooting-History-at-the-OG.pdf).
+- The international federation founded in 1907, now ISSF, helped establish shared competition standards. [ISSF history](https://www.issf-sports.org/issf/history).
+- **1929, Stockholm:** Hungary's Sándor Lumniczer won the world championship Trap event, documented in the historical results archive. The sport thus had international championships long before the modern World Cup series. [1929 results](https://www.issf-sports.org/competitions/results?compId=1970&view=comp&y=1929).
+- **1952, Helsinki:** Trap returned to the Olympic programme after a long absence. Canada's George Genereux won gold aged 17. [Team Canada](https://olympic.ca/team-canada/george-genereux-123/).
+- **1976, Montreal:** Canada's Susan Nattrass became the first woman to compete in Olympic Trap, then an open event. [Team Canada, shooting history](https://olympic.ca/sports/shooting/).
+- **2000, Sydney:** individual women's Trap became a distinct Olympic medal event. Lithuania's Daina Gudzinevičiūtė was its first Olympic champion, scoring 93 of 100 targets under the rules then in force. [Sydney 2000 results](https://www.issf-sports.org/competitions/results?catId=1&compId=39&ei=88&eiv=23&view=rsList).
+- **2013:** finals began with a fresh score rather than carrying qualification hits forward. **2018:** men and women competed over equal target totals. [ISSF rule history](https://www.issf-sports.org/issf/history).
+- **Tokyo 2020 (held in 2021):** Spain’s Fátima Gálvez and Alberto Fernández became the first Olympic Trap Mixed Team champions; San Marino’s Alessandra Perilli and Gian Marco Berti took silver. [ISSF Tokyo report](https://www.issf-sports.org/news/3620).
+- **2026:** a new finals format came into force for the Los Angeles 2028 cycle. [ISSF announcement](https://www.issf-sports.org/news/4878) and [LA28 confirmation](https://www.issf-sports.org/news/5086).
+
+Olympic Trap (also called Olympic bunker or trench Trap) is the focus of this guide. Skeet, Double Trap, Sporting and national Trap variants are related disciplines, but use different competition rules; their scores and records should not be combined with Olympic Trap.
+
+## Athletes and landmark achievements
+
+Italy’s Giovanni Pellielo won four Olympic medals (2000 bronze; 2004, 2008 and 2016 silver) and four world titles; at age 55 he won the 2025 Lonato World Cup. Croatia’s Giovanni Cernogoraz and Josip Glasnovic won the Olympic titles in 2012 and 2016 respectively. Italy’s Jessica Rossi won London 2012 with a nearly perfect 99/100 under the combined-score format of that time; she became world champion again in Doha in 2026. [Pellielo](https://www.issf-sports.org/news/4716); [Croatian Olympic champions](https://www.issf-sports.org/news/2651); [London 2012 results](https://www.issf-sports.org/competitions/results?catId=1&compId=935&ei=88&view=rsList); [Doha 2026 results](https://www.issf-sports.org/competitions/results?catId=1&compId=3421&ei=89&eiv=36&view=rsList).
+
+In Paris 2024, Guatemala made sporting history: Adriana Ruano Oliva won the country’s first Olympic gold in any sport and Jean Pierre Brol Cardenas earned men’s Trap bronze. Britain’s Nathan Hales won men’s Trap with an Olympic final record, and Ruano Oliva likewise set a women’s Olympic final record. [Guatemala](https://issf-sports.org/news/4412); [Hales](https://www.issf-sports.org/news/4409).
+
+## Five years: major international podiums, 2022–2026
+
+Selected senior individual medal events: four ISSF World Championships (WCH) and the 2024 Olympic Games (OG), one flagship event per year. Links lead directly to official ISSF results or reports. This is not a full World Cup or continental medal table.
+
+| Competition | Event | Gold | Silver | Bronze |
+| --- | --- | --- | --- | --- |
+| [2022 Osijek (CRO), WCH](https://www.issf-sports.org/competitions/results?compId=3073&view=comp&y=2022) | Men | Derrick Scott Mein (USA) | Nathan Hales (GBR) | Yang Kun-Pi (TPE) |
+| [2022 Osijek (CRO), WCH](https://www.issf-sports.org/competitions/results?compId=3073&view=comp&y=2022) | Women | Carole Cormenier (FRA) | Fátima Gálvez (ESP) | Zuzana Rehák Štefečeková (SVK) |
+| [2023 Baku (AZE), WCH](https://www.issf-sports.org/news/4058) | Men | Giovanni Cernogoraz (CRO) | Marian Kovačócy (SVK) | Khaled Al-Mudhaf (KUW) |
+| [2023 Baku (AZE), WCH](https://www.issf-sports.org/news/4058) | Women | Lin Yi-Chun (TPE) | Jessica Rossi (ITA) | Kathrin Murche (GER) |
+| [2024 Paris (FRA), OG](https://www.issf-sports.org/competitions/results?catId=1&compId=2728&ei=36&eiv=20&view=rsList) | Men | Nathan Hales (GBR) | Qi Ying (CHN) | Jean Pierre Brol Cardenas (GUA) |
+| [2024 Paris (FRA), OG](https://www.issf-sports.org/competitions/results?catId=1&compId=2728&ei=89&eiv=20&view=rsList) | Women | Adriana Ruano Oliva (GUA) | Silvana Maria Stanco (ITA) | Penny Smith (AUS) |
+| [2025 Athens (GRE), WCH](https://www.issf-sports.org/competitions/results?compId=3332&ctId=3&view=comp) | Men | Josip Glasnovic (CRO) | Andres Garcia (ESP) | Zoravar Singh Sandhu (IND) |
+| [2025 Athens (GRE), WCH](https://www.issf-sports.org/competitions/results?compId=3332&ctId=3&view=comp) | Women | Mar Molne Magrina (ESP) | Silvana Maria Stanco (ITA) | Sandra Bernal (POL) |
+| [2026 Doha (QAT), WCH](https://www.issf-sports.org/competitions/results?catId=1&compId=3421&ei=36&eiv=81&view=rsList) | Men | Abdulrahman Al-Faihan (KUW) | Vivaan Kapoor (IND) | Qi Ying (CHN) |
+| [2026 Doha (QAT), WCH](https://www.issf-sports.org/competitions/results?catId=1&compId=3421&ei=89&eiv=36&view=rsList) | Women | Jessica Rossi (ITA) | Adriana Ruano Oliva (GUA) | Daria Semianova (AIN) |
+
+Country/delegation abbreviations follow ISSF. TPE = Chinese Taipei; AIN = individual neutral athletes (not a national team). Names follow the official results, with common spelling or diacritics where appropriate.
+
+## What the five-year sample shows
+
+- Nine different national sporting delegations earned the ten gold medals. Croatia won the men's title twice; Italy collected four medal places (all women's), Spain and Guatemala three each. In total 15 national delegations and AIN were represented on these podiums.
+- European depth remains visible, but podiums span Asia, the Americas and Oceania: Kuwait’s Al-Faihan beat India’s Kapoor after a 29–29 tie in Doha 2026 (shoot-off 3–2); China’s Qi Ying earned silver in Paris and bronze in Doha. India also took bronze in Athens in 2025.
+- Long careers and changing champions coexist: Rossi moved from 2023 silver to 2026 gold; Ruano Oliva from Olympic gold to 2026 world silver. Chinese Taipei’s Lin Yi-Chun won a second individual world Trap title in 2023, 21 years after the first. [ISSF review of Lin](https://www.issf-sports.org/news/4140).
+- Mixed team competition matters: in Doha 2026 Jessica Rossi and Massimo Fabbrizi (ITA) took gold, Lucy Charlotte Hall and Nathan Hales (GBR) silver, and Rumeysa Pelin Kaya and N Tolga Tuncer (TUR) bronze. [ISSF mixed team report](https://www.issf-sports.org/news/5338).
+- The sample shows geographic breadth and continuity, not a statistically established rise in worldwide participation or an exhaustive league ranking.
+
+## Records: compare equivalent formats
+
+Source: [ISSF official records](https://www.issf-sports.org/competitions/records), version 30 November 2026; historical results: [Lonato 2023](https://www.issf-sports.org/competitions/results?catId=1&compId=3115&ctId=1&ei=36&view=rsList), [Paris men](https://www.issf-sports.org/competitions/results?catId=1&compId=2728&ei=36&eiv=20&view=rsList) and [Paris women](https://www.issf-sports.org/competitions/results?catId=1&compId=2728&ei=89&eiv=20&view=rsList).
+
+| Record category | Score | Athlete(s), venue, date |
+| --- | --- | --- |
+| Men’s qualification (QWR) | 125/125 | Giovanni Pellielo (ITA), Nicosia, 1994-04-01; since equalled by others |
+| Women’s qualification (QWR, QOR) | 125/125 | Zuzana Rehák Štefečeková (SVK), Tokyo, 2021-07-29 |
+| Men’s 2026 final (WR, EWR) | 30/30 | Erminio Frasca (ITA), Lonato, 2026-07-11; Walton Eller (USA), Lima, 2026-11-29 |
+| Women’s 2026 final (WR) | 30/30 | Penny Smith (AUS), Almaty, 2026-05-09 |
+| Historical men’s final WR (50-target format) | 49/50 | Nathan Hales (GBR), Lonato, 2023-07-16 |
+| Paris 2024 men’s Olympic final record | 48/50 | Nathan Hales (GBR), Paris 2024 |
+| Paris 2024 women’s Olympic final record | 45/50 | Adriana Ruano Oliva (GUA), Paris 2024 |
+
+WR = world record; EWR = equalled world record; QWR = qualification world record; QOR = qualification Olympic record. The current qualification has a 125-target maximum for both senior individual events. The modern final starts separately from qualification. Paris 2024 used six finalists and a 50-target maximum; the 2026 format uses eight finalists and a 30-target maximum, with a different elimination structure. A bronze medallist is eliminated earlier, so their final score has a lower possible ceiling. Do not compare raw scores across different formats. The ISSF 2026 record list marks the new-format Olympic final record as not yet established. LA28 includes the returning Trap Mixed Team event with four teams in a single final. [Current rules](https://www.issf-sports.org/rules); [LA28 formats](https://www.issf-sports.org/news/5086).
+
+## Where to follow Olympic Trap now
+
+Snapshot, ISSF World Ranking version 1 December 2026: men — Qi Ying (CHN) 6,500, Alessandro De Souza Ferreira (PER) 5,412, Abdulrahman Al-Faihan (KUW) 4,736; women — Erica Sessa (ITA) 6,325, Jessica Rossi (ITA) 5,560, Carole Cormenier (FRA) 4,996. Rankings change; check the official live pages rather than treating this snapshot as current forever.
+
+- [ISSF Trap Men world ranking](https://www.issf-sports.org/competitions/worldranking/TRM) and [ISSF Trap Women world ranking](https://www.issf-sports.org/competitions/worldranking/TRW).
+- [World Ranking overview and previous rankings](https://www.issf-sports.org/competitions/worldranking) — includes ranking rules and dated archives.
+- [ISSF official results archive](https://www.issf-sports.org/competitions/results) — Olympic Games, World Championships, World Cups, continental events and historical results.
+- [ISSF records](https://www.issf-sports.org/competitions/records), [athlete profiles](https://www.issf-sports.org/athletes) and [official rulebooks](https://www.issf-sports.org/rules).
+- [LA28 Olympic qualification ranking — men](https://www.issf-sports.org/competitions/olympic-qualification-data/qualification-ranking?event=TRM) and [women](https://www.issf-sports.org/competitions/olympic-qualification-data/qualification-ranking?event=TRW) — separate from the general World Ranking.
+
+## The electronic counterpart
+
+TrapFan translates the idea of standardized virtual clay-target series, comparable settings and scored competition into a standalone electronic simulator. TFGUN records simulated results; TF COMPETE organizes compatible virtual competitions; COACH supports review of simulated sessions. These are independent virtual sports products, not ISSF-certified equipment or official Olympic competition. Virtual records do not enter ISSF rankings, and actual range performance cannot be inferred from virtual scores alone.
+
+Continue with [TrapFan product overview](product.html), [TFGUN guide](tfgun.html), [TF COMPETE guide](tf-compete.html), [COACH guide](coach-storage.html) or the [documentation index](index.html). [Lietuviškai](trap-history-lt.html).
+
+---
+
+Source: https://trapfan.com/docs/trap-history-lt.md
+
+# Olimpinis TRAP – nuo lėkštelių iki virtualaus sporto
+
+Atnaujinta: 2026-12-03. Tarptautinis olimpinis TRAP (ISSF Trap Men, Trap Women, Trap Mixed Team); penkeri kalendoriniai metai – 2022–2026. Kitos lėkštelių šaudymo rungtys minimos tik istoriniame kontekste.
+
+## Prieš lėkšteles – gyvi balandžiai
+
+TRAP istorija gerokai senesnė už tarptautinę šaudymo sporto federaciją ir net šiuolaikines olimpines žaidynes. Jos ištakos – Europoje paplitęs varžymasis šaudant į skrendančius paukščius, iš pradžių susijęs su medžiokle ir aukštuomenės pramogomis. Trapshooting Hall of Fame istoriniame archyve nurodoma, kad apie tokias varžybas Anglijoje rašyta jau 1793 m. XIX a. pradžioje netoli Londono veikė balandžių šaudymo klubai, o Sinsinačio klubo dokumentai ir trofėjai liudija, kad apie 1830-uosius ši veikla pasiekė Jungtines Amerikos Valstijas. Tai dar buvo gyvų paukščių, o ne lėkštelių varžybos.
+
+Angliškas žodis **TRAP** reiškė gaudyklę ar dėžę, iš kurios paleisdavo gyvą balandį. Šaulio komanda **PULL** (traukti) buvo skirta padėjėjui, kuris patraukęs virvę atverdavo dėžę ir išleisdavo paukštį. Pasikeitus taikiniams, abu terminai išliko sporto kalboje. [Trapshooting Hall of Fame istorinis archyvas](https://traphof.org/artifacts/early-pigeon-rings).
+
+## XIX a. – nuo stiklinių rutuliukų iki lėkštelių
+
+XIX a. viduryje gyviems paukščiams imta ieškoti dirbtinių pakaitalų. Apie 1866 m. Bostone surengtos varžybos šaudant į stiklinius rutulius, o 1877 m. amerikietis A. H. Bogardus užpatentavo patobulintą stiklinį taikinį. Kai kurie tuščiaviduriai rutuliai būdavo pripildomi plunksnų, kad pataikymas būtų gerai matomas. 1880 m. George'as Ligowsky iš Sinsinačio užpatentavo dirbtinį skriejantį taikinį – šiandieninės lėkštelės pirmtaką. Abu originalūs JAV patentai išsaugoti iki šiol. [Stiklinių taikinių istorija](https://traphof.org/artifacts/history-of-glass-target-balls); [Bogardus, US 189422 (1877)](https://patents.google.com/patent/US189422A/en); [Ligowsky, US 231919 (1880)](https://patents.google.com/patent/US231919).
+
+Dirbtiniai taikiniai leido rengti varžybas nenaudojant gyvų paukščių. Plokščios, lėkštelę primenančios formos taikiniai pamažu išstūmė stiklinius rutulius. Procesas užtruko: nemažai metų senosios ir naujosios varžybos vyko greta. Prie permainų prisidėjo ir visuomenės susirūpinimas gyvūnų gerove; vienas istorinių pavyzdžių – 1921 m. Didžiosios Britanijos įstatymas, uždraudęs šaudyti į nelaisvėje laikomus, sportui paleidžiamus paukščius. [Ligowsky istorinis aprašas](https://traphof.org/inductees/details/1/89-ligowsky-george); [1921 m. įstatymas](https://www.legislation.gov.uk/ukpga/Geo5/11-12/13/pdfs/ukpga_19210013_en.pdf).
+
+## Nuo lėkštelių šaudymo iki olimpinio TRAP
+
+- **1900 m., Paryžius:** pirmąją olimpinę TRAP rungtį laimėjo prancūzas Roger de Barbarin. Vėliau rungtis nebuvo įtraukta į visas žaidynes. [Paryžiaus rezultatai](https://www.issf-sports.org/competitions/results?compId=1943&ctId=4&view=comp); [TOK istorinis rungčių sąrašas](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/OG/History-of-sports/Reference-document-Shooting-History-at-the-OG.pdf).
+- Prie bendrų varžybų taisyklių įtvirtinimo prisidėjo 1907 m. įkurta tarptautinė federacija, dabar vadinama ISSF. [ISSF istorija](https://www.issf-sports.org/issf/history).
+- **1929 m., Stokholmas:** pasaulio čempionato TRAP rungtį laimėjo vengras Sándor Lumniczer. Tarptautiniai čempionatai vyko gerokai anksčiau, nei atsirado dabartinė pasaulio taurės serija. [1929 m. rezultatai](https://www.issf-sports.org/competitions/results?compId=1970&view=comp&y=1929).
+- **1952 m., Helsinkis:** po ilgos pertraukos TRAP grįžo į olimpinių žaidynių programą. Auksą iškovojo vos 17 metų kanadietis George Genereux. [Kanados olimpinė komanda](https://olympic.ca/team-canada/george-genereux-123/).
+- **1976 m., Monrealis:** kanadietė Susan Nattrass tapo pirmąja moterimi, dalyvavusia tuometinėje atviroje olimpinėje TRAP rungtyje. [Kanados olimpinė komanda](https://olympic.ca/sports/shooting/).
+- **2000 m., Sidnėjus:** į olimpines žaidynes įtraukta atskira individuali moterų TRAP rungtis. Pirmąja jos olimpine čempione tapo Lietuvos sportininkė Daina Gudzinevičiūtė, pataikiusi į 93 iš 100 taikinių pagal tuometines taisykles. [Sidnėjaus rezultatai](https://www.issf-sports.org/competitions/results?catId=1&compId=39&ei=88&eiv=23&view=rsList).
+- **2013 m.** finaluose rezultatas pradedamas skaičiuoti nuo nulio. **2018 m.** suvienodintas vyrų ir moterų taikinių skaičius. [ISSF taisyklių raida](https://www.issf-sports.org/issf/history).
+- **Tokijas 2020 (surengtos 2021 m.):** pirmą kartą olimpinį mišrių porų TRAP auksą laimėjo ispanai Fátima Gálvez ir Alberto Fernández, sidabrą – San Marino atstovai Alessandra Perilli ir Gian Marco Berti. [ISSF pranešimas](https://www.issf-sports.org/news/3620).
+- **2026 m.** įsigaliojo naujas finalų formatas, skirtas ir Los Andželo 2028 m. ciklui. [ISSF taisyklių pakeitimai](https://www.issf-sports.org/news/4878); [LA28 formatas](https://www.issf-sports.org/news/5086).
+
+Šiame įvade pagrindinė rungtis – olimpinis TRAP, dar vadinamas tranšėjiniu stendu (Olympic Bunker / Trap). Skeet, Double Trap, Sporting ir nacionaliniai TRAP variantai yra giminingos, tačiau pagal kitas taisykles vykdomos rungtys. Jų rekordai nėra olimpinio TRAP rekordai.
+
+## Įsimintini tarptautiniai pasiekimai
+
+Italas Giovanni Pellielo iškovojo keturis olimpinius medalius (2000 m. bronzą, 2004, 2008 ir 2016 m. sidabrą) ir keturis pasaulio čempiono titulus. 2025 m., būdamas 55-erių, jis laimėjo Lonato pasaulio taurės etapą. Kroatijos atstovai Giovanni Cernogoraz ir Josip Glasnovic tapo olimpiniais čempionais atitinkamai 2012 ir 2016 m. Italė Jessica Rossi 2012 m. Londone laimėjo pataikiusi į 99 iš 100 taikinių pagal tuometinį bendro rezultato formatą, o 2026 m. Dohoje vėl tapo pasaulio čempione. [Pellielo](https://www.issf-sports.org/news/4716); [Kroatijos čempionai](https://www.issf-sports.org/news/2651); [Londonas 2012](https://www.issf-sports.org/competitions/results?catId=1&compId=935&ei=88&view=rsList); [Doha 2026](https://www.issf-sports.org/competitions/results?catId=1&compId=3421&ei=89&eiv=36&view=rsList).
+
+2024 m. Paryžiuje Gvatemala įrašė naują savo sporto istorijos puslapį: Adriana Ruano Oliva laimėjo pirmąjį šalies olimpinį aukso medalį apskritai, o Jean Pierre Brol Cardenas – vyrų TRAP bronzą. Didžiosios Britanijos atstovas Nathan Hales ir Ruano Oliva savo rungtyse pasiekė olimpinių finalų rekordus. [Gvatemalos pasiekimai](https://issf-sports.org/news/4412); [Hales rekordas](https://www.issf-sports.org/news/4409).
+
+## Penkmečio svarbiausių varžybų prizininkai (2022–2026)
+
+Atrinktos suaugusiųjų individualios rungtys: keturi ISSF pasaulio čempionatai (WCH) bei 2024 m. olimpinės žaidynės (OG) – po vieną svarbiausią renginį kasmet. Lentelės nuorodos veda į oficialius ISSF rezultatus ar pranešimus. Tai ne visų pasaulio taurės ir žemyninių varžybų medalių statistika.
+
+| Varžybos | Rungtis | Auksas | Sidabras | Bronza |
+| --- | --- | --- | --- | --- |
+| [2022 Osijek (CRO), WCH](https://www.issf-sports.org/competitions/results?compId=3073&view=comp&y=2022) | Vyrai | Derrick Scott Mein (USA) | Nathan Hales (GBR) | Yang Kun-Pi (TPE) |
+| [2022 Osijek (CRO), WCH](https://www.issf-sports.org/competitions/results?compId=3073&view=comp&y=2022) | Moterys | Carole Cormenier (FRA) | Fátima Gálvez (ESP) | Zuzana Rehák Štefečeková (SVK) |
+| [2023 Baku (AZE), WCH](https://www.issf-sports.org/news/4058) | Vyrai | Giovanni Cernogoraz (CRO) | Marian Kovačócy (SVK) | Khaled Al-Mudhaf (KUW) |
+| [2023 Baku (AZE), WCH](https://www.issf-sports.org/news/4058) | Moterys | Lin Yi-Chun (TPE) | Jessica Rossi (ITA) | Kathrin Murche (GER) |
+| [2024 Paris (FRA), OG](https://www.issf-sports.org/competitions/results?catId=1&compId=2728&ei=36&eiv=20&view=rsList) | Vyrai | Nathan Hales (GBR) | Qi Ying (CHN) | Jean Pierre Brol Cardenas (GUA) |
+| [2024 Paris (FRA), OG](https://www.issf-sports.org/competitions/results?catId=1&compId=2728&ei=89&eiv=20&view=rsList) | Moterys | Adriana Ruano Oliva (GUA) | Silvana Maria Stanco (ITA) | Penny Smith (AUS) |
+| [2025 Athens (GRE), WCH](https://www.issf-sports.org/competitions/results?compId=3332&ctId=3&view=comp) | Vyrai | Josip Glasnovic (CRO) | Andres Garcia (ESP) | Zoravar Singh Sandhu (IND) |
+| [2025 Athens (GRE), WCH](https://www.issf-sports.org/competitions/results?compId=3332&ctId=3&view=comp) | Moterys | Mar Molne Magrina (ESP) | Silvana Maria Stanco (ITA) | Sandra Bernal (POL) |
+| [2026 Doha (QAT), WCH](https://www.issf-sports.org/competitions/results?catId=1&compId=3421&ei=36&eiv=81&view=rsList) | Vyrai | Abdulrahman Al-Faihan (KUW) | Vivaan Kapoor (IND) | Qi Ying (CHN) |
+| [2026 Doha (QAT), WCH](https://www.issf-sports.org/competitions/results?catId=1&compId=3421&ei=89&eiv=36&view=rsList) | Moterys | Jessica Rossi (ITA) | Adriana Ruano Oliva (GUA) | Daria Semianova (AIN) |
+
+Šalių ir delegacijų kodai – pagal ISSF. TPE – Kinijos Taipėjus, AIN – individualūs neutralūs sportininkai (ne nacionalinė rinktinė). Sportininkų vardai pateikiami pagal tarptautinius rezultatus.
+
+## Kokias tendencijas matome?
+
+- Dešimt aukso medalių išsidalijo devynių nacionalinių sporto delegacijų atstovai. Kroatija du kartus laimėjo vyrų auksą. Italija užėmė keturias prizines vietas (visas moterų rungtyje), Ispanija ir Gvatemala – po tris. Iš viso prizininkai atstovavo 15 nacionalinių delegacijų ir AIN kategorijai.
+- Europa išlaiko stiprias pozicijas, tačiau prizininkai atstovauja ir Azijai, Amerikai bei Okeanijai. 2026 m. Dohoje Kuveito atstovas Al-Faihan ir indas Kapoor finale surinko po 29 taškus; persišaudyme 3:2 laimėjo Kuveito sportininkas. Kinas Qi Ying iškovojo olimpinį sidabrą ir 2026 m. pasaulio čempionato bronzą. Indija taip pat laimėjo 2025 m. bronzą.
+- Greta naujų čempionų išlieka ilgalaikis meistriškumas: Rossi po 2023 m. sidabro laimėjo 2026 m. auksą; Ruano Oliva po olimpinio aukso – pasaulio čempionato sidabrą. Lin Yi-Chun (TPE) 2023 m. antrą kartą tapo pasaulio čempione praėjus 21 metams po pirmojo titulo. [ISSF apžvalga](https://www.issf-sports.org/news/4140).
+- Mišrios poros taip pat svarbios: 2026 m. Dohoje Jessica Rossi ir Massimo Fabbrizi (ITA) laimėjo auksą, Lucy Charlotte Hall ir Nathan Hales (GBR) – sidabrą, Rumeysa Pelin Kaya ir N Tolga Tuncer (TUR) – bronzą. [ISSF mišrių porų finalas](https://www.issf-sports.org/news/5338).
+- Ši imtis parodo geografinę pasiekimų įvairovę, tačiau jos nepakanka įrodyti bendrą sporto populiarumo augimą ar sudaryti visų šalių sezono reitingą.
+
+## Rekordai: lyginkime lygiaverčius formatus
+
+Šaltinis – [oficialūs ISSF rekordai](https://www.issf-sports.org/competitions/records), 2026-11-30 versija; istorinių formatų rezultatai: [Lonato 2023](https://www.issf-sports.org/competitions/results?catId=1&compId=3115&ctId=1&ei=36&view=rsList), [Paryžius, vyrai](https://www.issf-sports.org/competitions/results?catId=1&compId=2728&ei=36&eiv=20&view=rsList), [Paryžius, moterys](https://www.issf-sports.org/competitions/results?catId=1&compId=2728&ei=89&eiv=20&view=rsList).
+
+| Rekordo rūšis | Rezultatas | Sportininkai, vieta, data |
+| --- | --- | --- |
+| Vyrų kvalifikacija (QWR) | 125/125 | Giovanni Pellielo (ITA), Nicosia, 1994-04-01; pakartotas kitų |
+| Moterų kvalifikacija (QWR, QOR) | 125/125 | Zuzana Rehák Štefečeková (SVK), Tokyo, 2021-07-29 |
+| Vyrų 2026 m. finalas (WR, EWR) | 30/30 | Erminio Frasca (ITA), Lonato, 2026-07-11; Walton Eller (USA), Lima, 2026-11-29 |
+| Moterų 2026 m. finalas (WR) | 30/30 | Penny Smith (AUS), Almaty, 2026-05-09 |
+| Istorinis vyrų finalo WR (50 taikinių) | 49/50 | Nathan Hales (GBR), Lonato, 2023-07-16 |
+| 2024 m. vyrų olimpinis finalo rekordas | 48/50 | Nathan Hales (GBR), Paris 2024 |
+| 2024 m. moterų olimpinis finalo rekordas | 45/50 | Adriana Ruano Oliva (GUA), Paris 2024 |
+
+WR – pasaulio rekordas; EWR – pakartotas pasaulio rekordas; QWR – kvalifikacijos pasaulio rekordas; QOR – kvalifikacijos olimpinis rekordas. Dabartinėje vyrų ir moterų kvalifikacijoje galima surinkti 125 taškus. Finalo rezultatas skaičiuojamas atskirai. 2024 m. Paryžiaus finale varžėsi šeši dalyviai, daugiausia 50 taikinių. 2026 m. finale – aštuoni dalyviai ir daugiausia 30 taikinių, kita iškritimo tvarka. Bronzą laimintis dalyvis iškrinta anksčiau, taigi jo galimas maksimalus finalo rezultatas mažesnis. Tiesiogiai lyginti skirtingų formatų rezultatus nekorektiška. ISSF 2026 m. naujo formato olimpinis finalo rekordas dar nenustatytas. LA28 programoje grįžta mišrių porų TRAP rungtis, viename finale rungtyniaus keturios poros. [Taisyklės](https://www.issf-sports.org/rules); [LA28 formatas](https://www.issf-sports.org/news/5086).
+
+## Kur sekti pasaulio TRAP rezultatus?
+
+ISSF 2026-12-01 pasaulio reitingo momentinė nuotrauka: vyrai – Qi Ying (CHN) 6 500, Alessandro De Souza Ferreira (PER) 5 412, Abdulrahman Al-Faihan (KUW) 4 736; moterys – Erica Sessa (ITA) 6 325, Jessica Rossi (ITA) 5 560, Carole Cormenier (FRA) 4 996. Reitingai nuolat atnaujinami, todėl tikrinkite oficialius puslapius.
+
+- [Pasaulio vyrų TRAP reitingas](https://www.issf-sports.org/competitions/worldranking/TRM) ir [moterų TRAP reitingas](https://www.issf-sports.org/competitions/worldranking/TRW).
+- [ISSF reitingai, metodika ir ankstesnių reitingų archyvas](https://www.issf-sports.org/competitions/worldranking).
+- [ISSF oficialių varžybų rezultatų archyvas](https://www.issf-sports.org/competitions/results) – olimpinės žaidynės, pasaulio čempionatai, pasaulio taurės, žemyninės varžybos.
+- [ISSF rekordai](https://www.issf-sports.org/competitions/records), [sportininkų profiliai](https://www.issf-sports.org/athletes) ir [oficialios taisyklės](https://www.issf-sports.org/rules).
+- [Olimpinės atrankos į LA28 reitingas – vyrai](https://www.issf-sports.org/competitions/olympic-qualification-data/qualification-ranking?event=TRM) ir [moterys](https://www.issf-sports.org/competitions/olympic-qualification-data/qualification-ranking?event=TRW) – tai ne tas pats, kas bendras pasaulio reitingas.
+
+## Elektroninis sporto variantas
+
+TRAPFAN iš standartizuotų serijų, palyginamų sąlygų ir varžybų rezultatų idėjos kuria atskirą elektroninį sportą. TFGUN fiksuoja virtualius rezultatus, TF COMPETE organizuoja suderinamų įrenginių virtualias varžybas, COACH leidžia peržiūrėti virtualių sesijų duomenis. Tai nepriklausomi elektroninio sporto gaminiai, o ne ISSF sertifikuota įranga ar oficialios olimpinės varžybos. Virtualūs rekordai nepatenka į ISSF reitingus, o virtualūs rezultatai savaime neįrodo rezultatų tikroje šaudykloje.
+
+Toliau skaitykite [produkto apžvalgą](product.html), [TFGUN instrukciją](tfgun.html), [TF COMPETE instrukciją](tf-compete.html), [COACH instrukciją](coach-storage.html) arba [visų dokumentų turinį](index.html). [Lietuviška naudojimo atmintinė](lt.html). [English](trap-history.html).

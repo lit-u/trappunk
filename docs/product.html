@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="What each device does, supported versus pilot features and purchase boundaries."><title>Product overview &amp; current feature status · TrapFan Docs</title><link rel="canonical" href="https://trapfan.com/docs/product.html"><link rel="describedby" href="https://trapfan.com/llms.txt"><link rel="alternate" type="text/markdown" href="https://trapfan.com/docs/product.md"><link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../favicon.ico"></head>
+<body><header><div class="wrap top"><a class="brand" href="../index.html"><img class="brand-logo" src="../assets/trapfan-header-logo.webp" width="360" height="92" alt="TrapFan"></a><nav aria-label="Main menu"><a href="../index.html">HOME</a><a href="../order.html">BUY DEVICE</a><a href="../faq.html" aria-current="location">FAQ</a><a href="/me?lang=en">PROFILE</a></nav></div></header>
+<main class="wrap">
+<nav class="help-tabs" aria-label="Help sections"><a href="../faq.html">FAQ</a><a href="index.html" aria-current="location">DOCS</a><a href="../coach.html">COACH</a><a href="../compete.html">COMPETE</a></nav>
+<article class="section"><p class="eyebrow">TRAPFAN · USER DOCUMENTATION</p><p><a href="index.html">Documentation index</a> · <a href="../llms.txt">LLM index</a> · <a href="product.md">Plain Markdown</a> · <a href="lt.html" lang="lt">Lietuviška atmintinė</a></p>
+<h1>TrapFan product and availability</h1>
+<p>Updated: 2026-12-03. Language: English. Scope: public user support, including development pilots; not a firmware release announcement.</p>
+<h2>What are the devices?</h2>
+<ul>
+<li><strong>TrapFanGun</strong>, abbreviated <strong>TFGUN</strong> or <strong>TF GUN</strong>: handheld standalone gyroscope-controlled virtual sports simulator. A touchscreen and motion sensor control what you see and the virtual actions. Three games: TRAP (virtual clays), MOSQUITO and FLY. Nothing is physically fired; no ammunition or real firearm is needed.</li>
+<li><strong>TF COMPETE</strong>, also written TFCOMPETE or TFCompete: separate touchscreen event controller for registration, group allocation, compatible TF GUN assignments and virtual competition scoring. It has a camera on the development unit for player QR and optional portraits, and separate local microSD storage.</li>
+<li><strong>TrapFan COACH</strong>: review and analysis of simulated sessions, including an offline browser document exported from TF GUN. It is not TF COMPETE.</li>
+<li><strong>TF LIVE</strong>: optional computer/TV or online spectators' view, in development; not required for the demonstrated one-controller, one-TF GUN local competition pilot.</li>
+<li><strong>TRAINING</strong> on TF GUN HOME refers to the standalone software profile. Within TRAP, TRAINING can also mean a specific practice drill. A normal completed 25-target series in the standalone profile differs from a directional drill.</li>
+</ul>
+<h2>Product facts</h2>
+<p>TF GUN uses a 3.49-inch 640 × 172 IPS touchscreen, dual-core ESP32-S3 and six-axis inertial motion sensor. Prepared units arrive with software already installed. No PC, phone, account, internet or microSD card is required for normal standalone play. The optional card stores files when the relevant export or recording feature is available. The card is not included in the announced €99 package (device, battery, cardboard holder); shipping is extra. Checkout is not open as of this documentation date. See <a href="https://trapfan.com/order.html">BUY DEVICE</a> for current terms. Do not promise delivery, price permanence, warranty terms, availability or compatibility with unrelated boards. TF COMPETE price and final package are not confirmed here.</p>
+<p>TrapFan is an independent simulator project, not affiliated with IOC or ISSF. Simulator scores and sensor measurements are not certified sporting results, medical assessments or validated measurements of real-world ability. The long-term goal is comparable simulated competition settings; no claim that all hardware or firmware versions are already equivalent.</p>
+<h2>Feature status</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">Feature</th><th scope="col">Status on 2026-12-03</th></tr></thead><tbody>
+<tr><td>TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE</td><td>Established development functionality; exact UI varies by build</td></tr>
+<tr><td>Local results, COACH microSD HTML/JSON, USB read-only access, screenshot, audio recording and voice PULL</td><td>Tested in development; specific exports/recording require supported firmware and SD</td></tr>
+<tr><td>TRAINING ↔ COMPETE profiles</td><td>Tested; compatible prepared devices required</td></tr>
+<tr><td>TF COMPETE registration, saved groups, player assignment, READY, START SERIES, repeated 25-target series, EVENT COMPLETE and local results</td><td>Demonstrated with one paired TF GUN, including sharing the device sequentially among players; not a commercial release or multi-gun stress test</td></tr>
+<tr><td>TF COMPETE camera and QR registration</td><td>Development functionality; scan success depends on readable code and conditions</td></tr>
+<tr><td>TF COMPETE Wi-Fi TEST and clock synchronization</td><td>Tested in a configured pilot; not evidence of live online results publishing</td></tr>
+<tr><td>TF GUN single-series RESULT QR</td><td>Prototype: real display-to-phone QR scan and signature tested; latest direct button flow and production claiming are not yet fully verified</td></tr>
+<tr><td>TF GUN persistent clock, local two-second OFF, idle shutdown</td><td>Development versions; check actual controls and status. Battery charging behavior, run time and low-battery cutoff still require verification</td></tr>
+<tr><td>Public event scoreboard online sync, personal online profiles, SCHOOL CUP, verified CHALLENGE QR</td><td>In development, not available as a production service</td></tr>
+<tr><td>Multiple simultaneously active TF GUNs, tournament-scale operation, 25+25 turn, automated TV/LIVE</td><td>Not established by the one-device pilot</td></tr>
+</tbody></table></div>
+<p>Firmware is private. There is no public source release, public firmware installer, flashing instructions or code in this user documentation. If a button is missing, verify installed version rather than assuming it is broken; the hardware in a pilot may differ from released hardware. Do not instruct users to bypass scoring or overwrite device data.</p>
+<h2>Where to go next</h2>
+<ul>
+<li><a href="https://trapfan.com/docs/tfgun.md">TF GUN controls and first use</a></li>
+<li><a href="https://trapfan.com/docs/coach-storage.md">COACH, exports and storage</a></li>
+<li><a href="https://trapfan.com/docs/tf-compete.md">TF COMPETE event workflow</a></li>
+<li><a href="https://trapfan.com/docs/results-qr.md">Scores, stars, QR and sharing</a></li>
+<li><a href="https://trapfan.com/docs/troubleshooting.md">Troubleshooting</a></li>
+</ul>
+</article></main><footer class="footer"><div class="wrap foot"><div>TrapFan · Independent virtual simulator project, not affiliated with IOC or ISSF.</div><div class="links"><a href="mailto:info@trapfan.com">info@trapfan.com</a><a href="/docs/index.html?lang=en">DOCS</a><a href="/challenge.html?lang=en">Challenge Forest</a></div></div></footer></body></html>

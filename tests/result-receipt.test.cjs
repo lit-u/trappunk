@@ -1,0 +1,368 @@
+"use strict";
+const {test}=require("node:test");
+const assert=require("node:assert/strict");
+const {generateKeyPairSync,sign}=require("node:crypto");
+const {decode,authenticate,inspect,claim,loadProfile,updateProfile,loadPublicProfile,normalizeSettings,PILOT}=require("../lib/result-receipt.cjs");
+const {withTransaction}=require("../lib/result-receipt-db.cjs");
+const handler=require("../api/result-receipt.js");
+const keys=generateKeyPairSync("ec",{namedCurve:"prime256v1"});
+const wrong=generateKeyPairSync("ec",{namedCurve:"prime256v1"});
+const der=keys.publicKey.export({format:"der",type:"spki"});
+const a="a".repeat(64),b="b".repeat(64);
+function make({keyId=1,attempt=10,h=2,c=2,program=3,key=keys.privateKey,mutate=()=>{}}={}){
+  const p=Buffer.alloc(34);p.write("TR");p[2]=1;p[3]=h*16+c;p[4]=program;
+  Buffer.from("010203040506","hex").copy(p,5);
+  p.writeUInt32BE(keyId,11);p.writeUInt32BE(attempt,15);
+  p.writeUInt32BE(1796200300,19);p.writeUInt32BE(1796200397,23);
+  for(let i=0;i<25;i++)p[27+(i>>2)]|=(i<18?1:i<21?2:3)<<(6-2*(i%4));
+  mutate(p);
+  return Buffer.concat([p,sign("sha256",p,{key,dsaEncoding:"ieee-p1363"})]).toString("base64url");
+}
+function memory({school=null,known=true}={}){
+  const members=new Map(),attempts=new Map(),enrolled=new Set();
+  return {members,attempts,enrolled,key:async(d,k)=>known&&d==="010203040506"&&(k===1||k===2)?{public_der:der,school_id:school}:null,
+    member:async h=>members.get(h)||null,
+    async createMember(h,name){if(!members.has(h))members.set(h,{id:members.size+1,name});return members.get(h);},
+    enrollment:async(id,s)=>enrolled.has(id)&&s===school?{school_id:s,class_code:"4A"}:null,
+    async insertAttempt(p,m,s){const id=p.device+":"+p.attempt;if(attempts.has(id))return false;
+      attempts.set(id,{participant_id:m.id,school_id:s?.school_id??null,proof_id:p.proofId,p});return true;},
+    attempt:async(d,n)=>attempts.get(d+":"+n),
+    async profile(m){const history=[...attempts.values()].filter(r=>r.participant_id===m.id).map(r=>r.p.score);
+      return {id:"TF-"+m.id,name:m.name,history};}
+  };
+}
+const body=(token,recoveryToken=a)=>({token,recoveryToken,nickname:"TEST ALPHA",consent:true});
+test("canonical signed 25-target receipt",()=>{
+  const x=authenticate(decode(make()),der);
+  assert.equal(x.score,21);assert.equal(x.first,18);assert.equal(x.second,3);
+  assert.equal(x.end-x.start,97);assert.equal(x.h,2);assert.equal(x.c,2);assert.equal(x.program,3);
+  assert.equal(x.proofId.length,64);
+});
+test("each of 98 modified bytes is rejected",()=>{
+  const raw=Buffer.from(make(),"base64url");
+  for(let i=0;i<raw.length;i++){const changed=Buffer.from(raw);changed[i]^=1;
+    assert.throws(()=>authenticate(decode(changed.toString("base64url")),der),undefined,"byte "+i);}
+});
+test("malformed fields, signature, canonical token, wrong curve/key rejected",()=>{
+  for(const opt of [{h:0},{c:3},{program:11},{attempt:0},{keyId:0},{mutate:p=>p[33]|=1},{mutate:p=>p[27]&=63},
+    {mutate:p=>p.writeUInt32BE(0,23)}])assert.throws(()=>decode(make(opt)));
+  assert.throws(()=>decode(make()+"="));assert.throws(()=>decode("a".repeat(130)));
+  assert.throws(()=>authenticate(decode(make({key:wrong.privateKey})),der),{code:"untrusted"});
+});
+test("reserved pilot can display decoded data, never authenticate or claim",async()=>{
+  const token=make({keyId:PILOT});const db=new Proxy({},{get(){throw Error("DB accessed");}});
+  const r=await inspect(db,token,a);assert.equal(r.kind,"test");assert.equal(r.verified,false);assert.equal(r.profile,null);assert.equal(r.result.outcomes.length,25);
+  await assert.rejects(claim(db,body(token)),{code:"test_only"});
+});
+test("unknown device key rejected; explicit consent required",async()=>{
+  await assert.rejects(inspect(memory({known:false}),make(),a),{code:"untrusted"});
+  const db=memory();await assert.rejects(claim(db,{...body(make()),consent:false}),{code:"invalid_nickname"});
+  assert.equal(db.attempts.size,0);
+});
+test("one credential, one player, repeated scans idempotent, rotation cannot reassign",async()=>{
+  const db=memory(),token=make();
+  const first=await claim(db,body(token));assert.equal(first.created,true);assert.equal(first.profile.name,"TEST ALPHA");
+  assert.equal((await claim(db,body(token))).created,false);
+  assert.equal((await claim(db,body(make({attempt:11}),a))).profile.id,first.profile.id);
+  assert.equal((await loadProfile(db,a)).profile.history.length,2);
+  assert.equal(db.members.size,1);
+  await assert.rejects(claim(db,body(token,b)),{code:"already_claimed"});
+  await assert.rejects(claim(db,body(make({keyId:2}),b)),{code:"already_claimed"});
+  assert.equal(db.attempts.size,2);
+});
+test("school enrollment requires approved existing identity",async()=>{
+  const db=memory({school:"demo-school"}),token=make();
+  await assert.rejects(claim(db,body(token)),{code:"school_enrollment"});
+  const {hashToken}=require("../lib/participant-registration.cjs");
+  const m=await db.createMember(hashToken(a),"TEST ALPHA");
+  await assert.rejects(claim(db,body(token)),{code:"school_enrollment"});
+  db.enrolled.add(m.id);
+  assert.equal((await claim(db,body(token))).created,true);
+  assert.equal([...db.attempts.values()][0].school_id,"demo-school");
+  assert.equal(db.members.size,1);
+});
+test("responses do not expose credentials, device IDs, proof or public keys",async()=>{
+  const db=memory(),token=make();await claim(db,body(token));
+  const result=JSON.stringify(await inspect(db,token,a));
+  for(const secret of [a,token,"010203040506","public_der","signature","proofId","payload"])assert.ok(!result.includes(secret));
+});
+test("transaction commits or rolls back",async()=>{
+  const calls=[],client={query:async q=>{calls.push(q);return {rows:[]};}};
+  assert.equal(await withTransaction(client,async()=>7),7);assert.deepEqual(calls,["BEGIN","COMMIT"]);
+  calls.length=0;await assert.rejects(withTransaction(client,async()=>{throw Error("failure");}));
+  assert.deepEqual(calls,["BEGIN","ROLLBACK"]);
+});
+async function call(body,headers={},method="POST"){
+  const req={method,body,headers:{host:"preview.example.invalid",origin:"https://preview.example.invalid","content-type":"application/json",...headers}};
+  const res={headers:{},setHeader(k,v){this.headers[k]=v;},status(n){this.code=n;return this;},json(x){this.data=x;return this;}};
+  return handler(req,res);
+}
+test("HTTP gate defaults closed; pilot display has no DB; no origin denied",async()=>{
+  const old=process.env.TF_RESULT_RECEIPTS_ENABLED;delete process.env.TF_RESULT_RECEIPTS_ENABLED;
+  try{
+    const token=make({keyId:PILOT});
+    assert.equal((await call({action:"inspect",token})).data.verified,false);
+    assert.equal((await call({action:"claim",token})).code,403);
+    assert.equal((await call({action:"claim",...body(make())})).code,503);
+    assert.equal((await call({action:"inspect",token},{origin:"https://foreign.example.invalid"})).code,403);
+    assert.equal((await call({action:"inspect",token},{origin:""})).code,403);
+    assert.equal((await call(null,{},"GET")).data.enabled,false);
+  }finally{if(old===undefined)delete process.env.TF_RESULT_RECEIPTS_ENABLED;else process.env.TF_RESULT_RECEIPTS_ENABLED=old;}
+});
+test("production remains disabled even with explicit preview flag",async()=>{
+  const old={...process.env};
+  try{
+    process.env.VERCEL_ENV="production";process.env.TF_RESULT_RECEIPTS_ENABLED="1";process.env.DATABASE_URL="not-used";
+    assert.equal((await call({action:"claim",...body(make())})).code,503);
+    assert.equal((await call(null,{},"GET")).data.enabled,false);
+  }finally{for(const key of ["VERCEL_ENV","TF_RESULT_RECEIPTS_ENABLED","DATABASE_URL"]){if(old[key]===undefined)delete process.env[key];else process.env[key]=old[key];}}
+});
+
+// Execute the actual browser script with the same minimal DOM approach as
+// the existing results tests. Real visual/phone review remains a preview task.
+function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},stored=null,preferences=new Map(),pathname="/result.html"){
+  const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
+  class E {
+    constructor(){this.children=[];this._text="";this.classList={toggle(){}};this.dataset={};}
+    set textContent(s){this._text=String(s);this.children=[];}
+    get textContent(){return this._text+this.children.map(e=>e.textContent).join("");}
+    setAttribute(k,v){this[k]=v;}
+    removeAttribute(k){delete this[k];}
+    getContext(){return {fillRect(){}};}
+    focus(){this.focused=true;}
+    append(...e){this.children.push(...e);} replaceChildren(...e){this.children=e;}
+  }
+  const elements={},get=id=>elements[id]??=new E(),writes=[],qrPayloads=[];
+  const ctx=vm.createContext({document:{getElementById:get,createElement:()=>new E(),querySelectorAll:()=>[],documentElement:{setAttribute(k,v){this[k]=v;}}},
+    location:{search,hash,pathname},history:{replaceState(...x){writes.push(x);}},
+    localStorage:{getItem:k=>k==="trapfan-participant-recovery-v1"?stored:preferences.get(k)||null,setItem(k,v){
+      if(!k.startsWith("trapfan-profile-skin-v1:")&&!k.startsWith("trapfan-profile-avatar-v1:"))throw Error("unexpected storage write");
+      preferences.set(k,v);
+    }},
+    URLSearchParams,structuredClone,fetch,Intl,trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
+  const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
+  return {get,ready,writes,root:ctx.document.documentElement,preferences,qrPayloads};
+}
+test("demo displays fictional profile; save updates record once; language toggles, no network/storage",async()=>{
+  const {get,ready}=runPage("?demo=1");
+  await ready;
+  assert.equal(get("score").textContent,"21");assert.match(get("records").textContent,/19\/25/);assert.equal(get("player-id").textContent,"ID 1 · DEMO");
+  assert.equal(get("claim").hidden,false);
+  assert.equal(get("targets").children.length,25);
+  assert.equal(get("targets").children.filter(c=>c.className==="target first").length,18);
+  assert.equal(get("targets").children.filter(c=>c.className==="target second").length,3);
+  assert.equal(get("targets").children.filter(c=>c.className==="target miss").length,4);
+  assert.equal(get("badges").children.filter(c=>c.className==="achievement earned").length,1);
+  assert.equal(get("record-celebration").hidden,false);
+  await get("claim").onsubmit({preventDefault(){}});
+  assert.match(get("records").textContent,/21\/25/);assert.equal(get("history").children.length,4);
+  assert.equal(get("claim").hidden,true);
+  assert.equal(get("badges").children.filter(c=>c.className==="achievement earned").length,3);
+  assert.match(get("record-message").textContent,/NAUJAS ASMENINIS REKORDAS/);
+  await get("claim").onsubmit({preventDefault(){}});assert.equal(get("history").children.length,4);
+  get("lang").onclick();assert.match(get("saved").textContent,/DEMO/);
+});
+test("pilot page displays test warning with no save or fabricated profile",async()=>{
+  const token=make({keyId:PILOT});let requests=0;
+  const {get,ready,writes}=runPage("","#p="+token,async(url,o)=>{
+    requests++;assert.equal(url,"/api/result-receipt");
+    assert.equal(JSON.parse(o.body).token,token);
+    return {ok:true,json:()=>inspect(null,token)};
+  });
+  await ready;assert.equal(requests,1);assert.equal(get("score").textContent,"21");
+  assert.match(get("badge").textContent,/NEPATVIRTINTA/);assert.equal(get("claim").hidden,true);
+  assert.equal(get("profile").hidden,true);assert.equal(get("record-celebration").hidden,true);assert.equal(get("targets").children.length,25);assert.equal(writes.length,0);
+});
+test("existing-profile receipt assigns to existing player only after explicit save",async()=>{
+  const token=make(),calls=[];
+  const p={name:"TEST ALPHA",id:"TF-100000",history:[],best:[]};
+  const {get,ready,writes}=runPage("","#p="+token,async(url,o)=>{
+    const req=JSON.parse(o.body);calls.push(req);assert.equal(req.recoveryToken,a);
+    const data={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97},verified:true,profile:p};
+    return {ok:true,json:async()=>req.action==="inspect"?{...data,kind:"result"}:{...data,kind:"saved",created:true}};
+  },a);
+  await ready;assert.equal(calls.length,1);assert.match(get("owner").textContent,/TEST ALPHA/);
+  await get("claim").onsubmit({preventDefault(){}});
+  assert.equal(calls.length,2);assert.equal(calls[1].action,"claim");assert.equal(calls[1].nickname,undefined);
+  assert.equal(get("claim").hidden,true);assert.equal(writes.length,1);
+});
+test("all six H/C presets display their established category name and keep the code",async()=>{
+  for(const [h,c,name] of [[1,1,"MASTER"],[1,2,"PRO"],[2,1,"FAN"],[2,2,"FAN"],[3,1,"FUNNY"],[3,2,"FUNNY"]]){
+    const token=make({keyId:PILOT,h,c});
+    const {get,ready}=runPage("","#p="+token,async()=>({ok:true,json:()=>inspect(null,token)}));
+    await ready;
+    assert.equal(get("category").textContent,name);
+    assert.equal(get("preset").textContent,"H"+h+"C"+c);
+    assert.equal(get("category").dataset.category,name);
+  }
+  const {get,ready}=runPage("?demo=1");await ready;
+  assert.match(get("records").textContent,/FAN.*H2C2/);
+  assert.match(get("records").textContent,/PRO.*H1C2/);
+  assert.match(get("history").textContent,/FAN.*H2C2/);
+});
+test("five design skins are age-neutral, presentation-only, and persist for the same profile",async()=>{
+  const preferences=new Map(),{get,ready,root}=runPage("?demo=1","",undefined,null,preferences);
+  await ready;assert.equal(root["data-skin"],"play");
+  const history=get("history").textContent,records=get("records").textContent,badges=get("badges").textContent;
+  for(const name of ["master","pro","fan","funny","play"]){
+    get("skin").value=name;get("skin").onchange();
+    assert.equal(root["data-skin"],name);assert.equal(get("category").textContent,"FAN");
+    assert.equal(get("preset").textContent,"H2C2");assert.equal(get("score").textContent,"21");
+    assert.equal(get("history").textContent,history);assert.equal(get("records").textContent,records);
+    assert.equal(get("badges").textContent,badges);
+  }
+  get("skin").value="master";get("skin").onchange();
+  const next=runPage("?demo=1","",undefined,null,preferences);await next.ready;
+  assert.equal(next.root["data-skin"],"master");
+  assert.equal(preferences.size,1);assert.equal(preferences.get("trapfan-profile-skin-v1:demo"),"master");
+  assert.equal(next.get("records").textContent,records);
+  next.get("skin").value="not-a-skin";next.get("skin").onchange();assert.equal(next.root["data-skin"],"play");
+});
+test("skin preferences are isolated by participant ID and do not read the demo preference",async()=>{
+  const pref=new Map([["trapfan-profile-skin-v1:demo","master"]]);
+  const open=id=>runPage("","",async()=>({ok:true,json:async()=>({profile:{name:"TEST",id,history:[],best:[]}})}),a,pref);
+  const x=open("TF-100000");await x.ready;assert.equal(x.root["data-skin"],"play");
+  x.get("skin").value="fan";x.get("skin").onchange();
+  const y=open("TF-100001");await y.ready;assert.equal(y.root["data-skin"],"play");
+  const again=open("TF-100000");await again.ready;assert.equal(again.root["data-skin"],"fan");
+});
+test("avatar selection remembers only that participant's preference in this browser",async()=>{
+  const pref=new Map();
+  const open=id=>runPage("","",async()=>({ok:true,json:async()=>({profile:{name:"TEST",id,history:[],best:[]}})}),a,pref);
+  const x=open("TF-100000");await x.ready;
+  assert.equal(x.get("avatar-art")["data-avatar"],"silhouette");
+  for(const name of ["punk","goth","emo","neon","diva","witch","rockabilly","grandpa","professor","alien","robot","vampire","ghost"]){
+    x.get("avatar-select").value=name;x.get("avatar-select").onchange();
+    assert.equal(x.get("avatar-art")["data-avatar"],name);
+  }
+  const y=open("TF-100001");await y.ready;assert.equal(y.get("avatar-art")["data-avatar"],"silhouette");
+  const again=open("TF-100000");await again.ready;assert.equal(again.get("avatar-art")["data-avatar"],"ghost");
+  again.get("avatar-select").value="bad";again.get("avatar-select").onchange();
+  assert.equal(again.get("avatar-art")["data-avatar"],"silhouette");
+  const demo=runPage("?demo=1","",undefined,null,pref);await demo.ready;
+  demo.get("avatar-select").value="goth";demo.get("avatar-select").onchange();
+  assert.equal(pref.get("trapfan-profile-avatar-v1:demo"),"goth");
+  assert.equal(pref.get("trapfan-profile-avatar-v1:TF-100000"),"silhouette");
+  const anon=runPage("");await anon.ready;assert.equal(anon.get("avatar-select").disabled,true);
+});
+test("owner profile settings validate explicit privacy and allowed values",()=>{
+  const valid={handle:"  Test-Nick ",skin:"fan",avatar:"punk",isPublic:true};
+  assert.deepEqual(normalizeSettings(valid),{...valid,handle:"test-nick"});
+  for(const partial of [{handle:"a"},{handle:"a/b"},{handle:"@test"},{handle:""},{skin:"bad"},{avatar:"https://bad"},{isPublic:"true"}])
+    assert.throws(()=>normalizeSettings({...valid,...partial}));
+  assert.deepEqual(normalizeSettings({...valid,handle:"",isPublic:false}),{handle:null,skin:"fan",avatar:"punk",isPublic:false});
+});
+test("private profile writes require credential; duplicate handle reports conflict",async()=>{
+  const writes=[],m={id:1,name:"TEST"};
+  const db={member:async h=>h===require("../lib/participant-registration.cjs").hashToken(a)?m:null,
+    updateSettings:async(member,s)=>writes.push([member,s]),profile:async()=>({name:"TEST",settings:writes.at(-1)?.[1]})};
+  const prefs={recoveryToken:a,handle:"test-player",skin:"play",avatar:"goth",isPublic:false,participantId:2};
+  await assert.rejects(updateProfile(db,{...prefs,recoveryToken:b}),{code:"profile_required"});
+  assert.equal(writes.length,0);
+  assert.equal((await updateProfile(db,prefs)).profile.settings.handle,"test-player");
+  assert.equal(writes[0][0].id,1);
+  db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_preferences_handle_key"});};
+  await assert.rejects(updateProfile(db,prefs),{code:"handle_taken",status:409});
+  db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_handles_reserved"});};
+  await assert.rejects(updateProfile(db,prefs),{code:"handle_reserved",status:409});
+  db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23514",constraint:"tf_profile_handle_change_limit"});};
+  await assert.rejects(updateProfile(db,prefs),{code:"handle_limit",status:409});
+  db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_handle_registry_pkey"});};
+  await assert.rejects(updateProfile(db,prefs),{code:"handle_taken",status:409});
+});
+test("public profile explicitly strips private fields, private handle returns 404",async()=>{
+  const db={publicProfile:async h=>h==="some-nick"?{id:1,name:"PRIVATE",handle:h,skin:"fan",avatar:"punk",
+    history:[{end:123}],best:[{h:2,c:2,program:3,score:21,series:1,device:"secret",end:123}]}:null};
+  const r=await loadPublicProfile(db,"SOME-NICK");
+  assert.deepEqual(r,{profile:{handle:"some-nick",settings:{skin:"fan",avatar:"punk"},best:[{h:2,c:2,program:3,score:21,series:1}]}});
+  await assert.rejects(loadPublicProfile(db,"not-public"),{code:"public_not_found",status:404});
+});
+test("server settings override local preferences; owner submits exact change",async()=>{
+  const requests=[];
+  const p={name:"TEST",id:"TF-100000",handleChangesRemaining:3,card:{city:"VILNIUS",age:31,gunSerial:"003"},history:[],best:[],settings:{handle:"test-old",skin:"pro",avatar:"goth",isPublic:false}};
+  const {get,ready,root,preferences,qrPayloads}=runPage("","",async(url,o)=>{
+    const req=JSON.parse(o.body);requests.push(req);
+    return {ok:true,json:async()=>({profile:req.action==="profile"?p:{...p,handleChangesRemaining:2,name:req.card.name.toUpperCase(),card:{city:req.card.city,age:req.card.age,gunSerial:req.card.gunSerial},settings:{handle:req.handle,skin:req.skin,avatar:req.avatar,isPublic:req.isPublic}}})};
+  },a,new Map([["trapfan-profile-skin-v1:TF-100000","master"]]),"/me");
+  await ready;assert.equal(root["data-skin"],"pro");assert.equal(get("avatar-art")["data-avatar"],"goth");
+  assert.equal(get("profile-tabs").hidden,false);assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
+  get("tab-profile").onclick();assert.equal(get("panel-profile").hidden,false);assert.equal(get("panel-achievements").hidden,true);
+  assert.equal(get("handle-quota").textContent,"Liko @nick pakeitimų: 3 / 12 mėn.");assert.equal(get("handle-quota").hidden,false);
+  assert.equal(get("card-name").value,"TEST");assert.equal(get("card-city").value,"VILNIUS");assert.equal(get("card-age").value,"31");assert.equal(get("card-serial").value,"003");
+  get("card-name").value="Benino";get("card-age").value="";get("handle").value="test-new";get("public-toggle").checked=true;
+  get("skin").value="funny";get("skin").onchange();get("avatar-select").value="punk";get("avatar-select").onchange();
+  get("lang").onclick();assert.equal(get("handle").value,"test-new");
+  await get("profile-settings").onsubmit({preventDefault(){}});
+  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,handle:"test-new",isPublic:true,skin:"funny",avatar:"punk",card:{name:"Benino",city:"VILNIUS",age:null,gunSerial:"003"}});
+  assert.equal(get("public-link").href,"/@test-new");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"@nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-title").textContent,"BENINO");assert.equal(get("panel-profile").hidden,false);get("tab-achievements").onclick();assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
+  assert.equal(preferences.get("trapfan-profile-skin-v1:TF-100000"),"master");
+});
+test("public route ignores demo, fragment, and owner credential; no settings or private history",async()=>{
+  const calls=[];
+  const {get,ready,root,preferences}=runPage("?demo=1","#p=secret",async(url,o)=>{
+    calls.push(JSON.parse(o.body));
+    return {ok:true,json:async()=>({profile:{handle:"test-public",settings:{skin:"master",avatar:"robot"},best:[]}})};
+  },a,new Map(),"/@test-public");
+  await ready;assert.deepEqual(calls,[{action:"publicProfile",handle:"test-public"}]);
+  assert.equal(root["data-skin"],"master");assert.equal(get("profile-title").textContent,"@test-public");
+  for(const id of ["skin-picker","avatar-picker","player-id","private-history","profile-settings","current","no-profile","member-card","profile-tabs","panel-profile"])assert.equal(get(id).hidden,true,id);
+  await get("profile-settings").onsubmit({preventDefault(){}});assert.equal(calls.length,1);assert.equal(preferences.size,0);
+});
+
+test("single authenticated profile update validates card fields and preserves immutable member identity",async()=>{
+  const m={id:100001,name:"TEST",city:"",age:null,gun_serial:null},calls=[];
+  const db={member:async(h,lock)=>h===require("../lib/participant-registration.cjs").hashToken(a)&&lock?m:null,
+    updateSettings:async(member,s)=>calls.push(["settings",member.id,s]),
+    updateCard:async(member,p)=>{calls.push(["card",member.id,p]);return {...member,name:p.name,city:p.city,age:p.age,gun_serial:p.gunSerial};},
+    profile:async(member)=>({id:member.id,name:member.name,card:{age:member.age,city:member.city,gunSerial:member.gun_serial},history:[17]})};
+  const prefs={recoveryToken:a,handle:"benino",skin:"pro",avatar:"punk",isPublic:true,card:{name:"Benino",city:"Šventoji",age:64,gunSerial:"7",id:2}};
+  const r=await updateProfile(db,prefs);assert.deepEqual(r.profile,{id:100001,name:"BENINO",card:{age:64,city:"SVENTOJI",gunSerial:"007"},history:[17]});
+  assert.equal(calls[0][1],100001);assert.equal(calls[1][1],100001);
+  await assert.rejects(updateProfile(db,{...prefs,recoveryToken:b}),{code:"profile_required"});
+  await assert.rejects(updateProfile(db,{...prefs,card:{...prefs.card,age:121}}),{code:"invalid_card"});
+  assert.equal(calls.length,2);
+  db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_handles_reserved"});};
+  await assert.rejects(updateProfile(db,{...prefs,handle:"admin"}),{code:"handle_reserved"});
+  assert.equal(calls.length,2);
+});
+test("private card controls hidden for public view; visible checkbox uses theme text and nonshrinking target",()=>{
+  const fs=require("node:fs"),path=require("node:path");
+  const html=fs.readFileSync(path.join(__dirname,"../result.html"),"utf8"),css=fs.readFileSync(path.join(__dirname,"../assets/result-profile.css"),"utf8");
+  assert.match(html,/class="agreement public-agreement"><input id="public-toggle"/);
+  assert.match(css,/\.profile-settings \.public-agreement span\{color:var\(--ink\)\}/);
+  assert.match(css,/flex:0 0 24px;width:24px;height:24px/);
+  assert.match(html,/<details class="player-card" id="member-card" hidden>/);
+  assert.match(html,/<details class="card-extras">/);
+});
+
+test("14 original avatar options agree with allowlist and SVG selectors, retired avatars are unavailable",()=>{
+  const fs=require("node:fs"),path=require("node:path");
+  const read=p=>fs.readFileSync(path.join(__dirname,"..",p),"utf8");
+  const html=read("result.html"),css=read("assets/result-profile.css");
+  const picker=html.match(/<select id="avatar-select"[^>]*>([\s\S]*?)<\/select>/)[1];
+  const ids=[...picker.matchAll(/<option value="([^"]+)"/g)].map(m=>m[1]);
+  assert.deepEqual(ids,["silhouette","punk","goth","emo","ghost","neon","diva","witch","rockabilly","grandpa","professor","alien","robot","vampire"]);
+  for(const avatar of ids){assert.match(html,new RegExp('class="avatar-art '+avatar+'"'));assert.ok(css.includes('#avatar-art[data-avatar="'+avatar+'"] .'+avatar));
+    assert.equal(normalizeSettings({handle:"benino",skin:"play",avatar,isPublic:false}).avatar,avatar);}
+  for(const avatar of ["owl","fox","clay","unknown"])assert.throws(()=>normalizeSettings({handle:"benino",skin:"play",avatar,isPublic:false}),{code:"invalid_settings"});
+});
+test("previous retired avatar preference falls back to silhouette without writing",async()=>{
+  for(const avatar of ["owl","fox","clay"]){
+    const p={name:"TEST",id:"TF-100000",history:[],best:[],settings:{handle:"benino",skin:"play",avatar,isPublic:false}};
+    const {get,ready}=runPage("","",async()=>({ok:true,json:async()=>({profile:p})}),a);await ready;
+    assert.equal(get("avatar-art")["data-avatar"],"silhouette");
+  }
+});
+
+test("owner tabs default to achievements, preserve unsaved form, support keyboard and restore default on reload",async()=>{
+  const p={name:"TEST",id:"TF-100000",history:[],best:[],card:{city:"",age:null,gunSerial:null},settings:{handle:"benino",skin:"play",avatar:"punk",isPublic:false}};
+  const open=()=>runPage("","",async()=>({ok:true,json:async()=>({profile:p})}),a);
+  const x=open();await x.ready;
+  assert.equal(x.get("panel-achievements").hidden,false);assert.equal(x.get("panel-profile").hidden,true);assert.equal(x.get("tab-achievements")["aria-selected"],"true");
+  x.get("tab-achievements").onkeydown({key:"ArrowRight",preventDefault(){}});assert.equal(x.get("tab-profile").focused,true);assert.equal(x.get("tab-profile").tabIndex,0);
+  x.get("card-name").value="PENDING";
+  x.get("tab-achievements").onclick();x.get("tab-profile").onclick();assert.equal(x.get("card-name").value,"PENDING");
+  x.get("lang").onclick();assert.equal(x.get("panel-profile").hidden,false);
+  const y=open();await y.ready;assert.equal(y.get("panel-profile").hidden,true);
+  const demo=runPage("?demo=1");await demo.ready;assert.equal(demo.get("profile-tabs").hidden,true);assert.equal(demo.get("panel-achievements").hidden,false);
+});
