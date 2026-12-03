@@ -48,3 +48,14 @@ test("single optional serial field derives ownership in actual registration scri
   assert.equal(calls[1].ownsTfgun,true);assert.equal(calls[1].gunSerial,"007");
   get("form").elements.serial.value="7X";await submit();assert.equal(calls.length,2);
 });
+test("registration explains diacritic normalization and has a visible nonshrinking consent checkbox and real logo",()=>{
+  const fs=require("node:fs"),path=require("node:path");
+  const html=fs.readFileSync(path.join(__dirname,"../register.html"),"utf8");
+  assert.match(html,/letter-hint[^>]*data-t="letterHint"/);
+  assert.match(html,/Čiūdai → CIUDAI/);
+  assert.equal((html.match(/src="\/assets\/trapfan-header-logo\.webp"/g)||[]).length,2);
+  assert.match(html,/\.check input\[type="checkbox"\]\{flex:0 0 26px;width:26px;height:26px/);
+  assert.match(html,/--orange:#ff883f/);
+  const p=normalizeProfile({...profile,name:"Čiūdai",city:"Būtingė"});
+  assert.equal(p.name,"CIUDAI");assert.equal(p.city,"BUTINGE");
+});
