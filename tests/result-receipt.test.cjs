@@ -263,6 +263,8 @@ test("private profile writes require credential; duplicate handle reports confli
   await assert.rejects(updateProfile(db,prefs),{code:"handle_taken",status:409});
   db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_handles_reserved"});};
   await assert.rejects(updateProfile(db,prefs),{code:"handle_reserved",status:409});
+  db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23514",constraint:"tf_profile_handle_change_limit"});};
+  await assert.rejects(updateProfile(db,prefs),{code:"handle_limit",status:409});
   db.updateSettings=async()=>{throw Object.assign(Error(),{code:"23505",constraint:"tf_profile_handle_registry_pkey"});};
   await assert.rejects(updateProfile(db,prefs),{code:"handle_taken",status:409});
 });
@@ -275,19 +277,20 @@ test("public profile explicitly strips private fields, private handle returns 40
 });
 test("server settings override local preferences; owner submits exact change",async()=>{
   const requests=[];
-  const p={name:"TEST",id:"TF-100000",card:{city:"VILNIUS",age:31,gunSerial:"003"},history:[],best:[],settings:{handle:"test-old",skin:"pro",avatar:"goth",isPublic:false}};
+  const p={name:"TEST",id:"TF-100000",handleChangesRemaining:3,card:{city:"VILNIUS",age:31,gunSerial:"003"},history:[],best:[],settings:{handle:"test-old",skin:"pro",avatar:"goth",isPublic:false}};
   const {get,ready,root,preferences,qrPayloads}=runPage("","",async(url,o)=>{
     const req=JSON.parse(o.body);requests.push(req);
-    return {ok:true,json:async()=>({profile:req.action==="profile"?p:{...p,name:req.card.name.toUpperCase(),card:{city:req.card.city,age:req.card.age,gunSerial:req.card.gunSerial},settings:{handle:req.handle,skin:req.skin,avatar:req.avatar,isPublic:req.isPublic}}})};
+    return {ok:true,json:async()=>({profile:req.action==="profile"?p:{...p,handleChangesRemaining:2,name:req.card.name.toUpperCase(),card:{city:req.card.city,age:req.card.age,gunSerial:req.card.gunSerial},settings:{handle:req.handle,skin:req.skin,avatar:req.avatar,isPublic:req.isPublic}}})};
   },a,new Map([["trapfan-profile-skin-v1:TF-100000","master"]]),"/me");
   await ready;assert.equal(root["data-skin"],"pro");assert.equal(get("avatar-art")["data-avatar"],"goth");
+  assert.equal(get("handle-quota").textContent,"Liko @nick pakeitimų: 3 / 12 mėn.");assert.equal(get("handle-quota").hidden,false);
   assert.equal(get("card-name").value,"TEST");assert.equal(get("card-city").value,"VILNIUS");assert.equal(get("card-age").value,"31");assert.equal(get("card-serial").value,"003");
   get("card-name").value="Benino";get("card-age").value="";get("handle").value="test-new";get("public-toggle").checked=true;
   get("skin").value="funny";get("skin").onchange();get("avatar-select").value="punk";get("avatar-select").onchange();
   get("lang").onclick();assert.equal(get("handle").value,"test-new");
   await get("profile-settings").onsubmit({preventDefault(){}});
   assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,handle:"test-new",isPublic:true,skin:"funny",avatar:"punk",card:{name:"Benino",city:"VILNIUS",age:null,gunSerial:"003"}});
-  assert.equal(get("public-link").href,"/@test-new");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-title").textContent,"BENINO");
+  assert.equal(get("public-link").href,"/@test-new");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"@nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-title").textContent,"BENINO");
   assert.equal(preferences.get("trapfan-profile-skin-v1:TF-100000"),"master");
 });
 test("public route ignores demo, fragment, and owner credential; no settings or private history",async()=>{

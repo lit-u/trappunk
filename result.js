@@ -30,14 +30,14 @@ Object.assign(lt,{
   settingsTitle:"Redaguoti profilį",handleLabel:"Viešo profilio adresas (@nick)",publicToggle:"Viešai rodyti mano slapyvardį, avatarą, rekordus ir ženklelius.",
   settingsHint:"Vardas varžybose ir @nick gali skirtis. Amžius ir TFGUN numeris neviešinami.",
   saveSettings:"Išsaugoti pakeitimus",settingsSaved:"✓ Profilis išsaugotas.",invalid_handle:"3–24 lotyniškos raidės, skaičiai, brūkšneliai ar pabraukimai. Pradėk raide arba skaičiumi.",
-  invalid_settings:"Patikrink slapyvardį ir pasirinkimus.",handle_taken:"Šis slapyvardis jau užimtas arba rezervuotas kitam dalyviui.",handle_reserved:"Šis @nick rezervuotas arba neleistinas. Pasirink kitą.",public_not_found:"Tokio viešo profilio nėra.",
+  invalid_settings:"Patikrink slapyvardį ir pasirinkimus.",handle_taken:"Šis slapyvardis jau užimtas arba rezervuotas kitam dalyviui.",handle_reserved:"Šis @nick rezervuotas arba neleistinas. Pasirink kitą.",handle_limit:"Išnaudojai 3 @nick pakeitimus per 12 mėnesių. Palik ankstesnį adresą, jei nori išsaugoti kitus nustatymus.",handleQuota:"Liko @nick pakeitimų: ",handleQuotaPeriod:" / 12 mėn.",public_not_found:"Tokio viešo profilio nėra.",
   publicReady:"Vieši pasiekimai",goToProfile:"Mano pasiekimai",ownerReady:"Tavo asmeninis profilis."
 });
 Object.assign(en,{
   settingsTitle:"Edit profile",handleLabel:"Public profile address (@nick)",publicToggle:"Show my handle, avatar, personal bests and badges publicly.",
   settingsHint:"Competition name and @nick may differ. Age and TFGUN serial stay private.",
   saveSettings:"Save changes",settingsSaved:"✓ Profile saved.",invalid_handle:"3–24 Latin letters, numbers, hyphens or underscores. Start with a letter or digit.",
-  invalid_settings:"Check your nickname and preferences.",handle_taken:"That handle is taken or reserved for another participant.",handle_reserved:"This @nick is reserved or not allowed. Choose another.",public_not_found:"Public profile not found.",
+  invalid_settings:"Check your nickname and preferences.",handle_taken:"That handle is taken or reserved for another participant.",handle_reserved:"This @nick is reserved or not allowed. Choose another.",handle_limit:"You have used your 3 @nick changes in 12 months. Keep your previous address to save other settings.",handleQuota:"@nick changes remaining: ",handleQuotaPeriod:" / 12 months",public_not_found:"Public profile not found.",
   publicReady:"Public achievements",goToProfile:"My achievements",ownerReady:"Your private profile."
 });
 Object.assign(lt,{cardName:"Vardas varžybose",optionalDetails:"Papildomi duomenys (neprivalomi)",cardCity:"Miestas",cardAge:"Amžius (neviešas)",cardSerial:"TFGUN numeris",invalid_card:"Patikrink vardą, miestą, amžių ir TFGUN numerį.",extraActions:"Papildomi veiksmai",downloadQr:"Atsisiųsti QR (PNG)",backupRecovery:"Išsisaugoti privačią atkūrimo nuorodą",backupHint:"Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.",backupCopied:"Privati nuoroda nukopijuota.",register:"Dalyvio QR kortelė"});
@@ -161,6 +161,7 @@ function syncSettings(){
   $("card-name").disabled=!owner||!profile.card;
   if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
   updateAddressPreview();
+  const quota=profile?.handleChangesRemaining;$("handle-quota").hidden=!owner||!Number.isInteger(quota);$("handle-quota").textContent=Number.isInteger(quota)?t("handleQuota")+quota+t("handleQuotaPeriod"):"";
   $("public-link").hidden=!s?.isPublic||!s?.handle||publicView||demo;
   if(s?.isPublic&&s.handle&&!publicView){$("public-link").href="/@"+s.handle;$("public-link").textContent="/@"+s.handle;}
   $("settings-status").textContent=settingsStatus?t(settingsStatus):"";
