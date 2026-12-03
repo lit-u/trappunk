@@ -78,3 +78,19 @@ edits: the existing high-entropy recovery credential must resolve the owner's
 profile before any real server-side preferences are introduced. A private
 recovery flow is needed for recognition on a new browser/device. The page
 uses the existing site wordmark and the Olympic Trap simulator label.
+
+## Database-backed profile pilot (2026-12-03)
+
+The additive `db/profile-preferences.sql` migration follows both earlier
+migrations. The same participant registry remains the source of identity.
+`/me` serves the private profile; `/@handle` serves a read-only public
+projection (default private, explicit opt-in). The profile's immutable ID is
+not the handle and does not authorize edits. Owner edits require the same
+existing recovery credential. Server preferences supersede local demos.
+Only the public handle, five predefined skins/avatars, aggregate bests and
+derived practice badges appear publicly. Private IDs, names, time stamps,
+schools and history are never in the public response. A handle can change
+without changing ownership. Production remains disabled. No school or real
+participant records should be entered in this pilot. Existing device pilot
+keys remain test-only, and compatibility with COACH/competition history is
+not introduced by this migration.

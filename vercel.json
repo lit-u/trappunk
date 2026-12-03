@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/me", "destination": "/result.html" },
+    { "source": "/@:handle", "destination": "/result.html" }
+  ]
+}

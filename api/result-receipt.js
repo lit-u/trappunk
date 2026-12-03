@@ -1,5 +1,5 @@
 "use strict";
-const {decode,view,inspect,claim,loadProfile,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
+const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
 const {withTransaction}=require("../lib/result-receipt-db.cjs");
 // DB writing explicitly disabled unless authorized on a protected Preview.
 function enabled(){return process.env.VERCEL_ENV==="preview" &&
@@ -12,24 +12,25 @@ module.exports=async function handler(req,res){
   res.setHeader("Cache-Control","private, no-store");
   res.setHeader("Referrer-Policy","no-referrer");
   res.setHeader("X-Content-Type-Options","nosniff");
-  if(req.method==="GET")return res.status(200).json({enabled:enabled()});
-  if(req.method!=="POST"){res.setHeader("Allow","GET, POST");return res.status(405).json({error:"method"});}
-  if(!sameOrigin(req))return res.status(403).json({error:"origin"});
-  if(!String(req.headers["content-type"]||"").toLowerCase().startsWith("application/json"))
+  const publicGet=req.method==="GET"&&req.query?.handle!==undefined;
+  if(req.method==="GET"&&!publicGet)return res.status(200).json({enabled:enabled()});
+  if(req.method!=="POST"&&!publicGet){res.setHeader("Allow","GET, POST");return res.status(405).json({error:"method"});}
+  if(!publicGet&&!sameOrigin(req))return res.status(403).json({error:"origin"});
+  if(!publicGet&&!String(req.headers["content-type"]||"").toLowerCase().startsWith("application/json"))
     return res.status(415).json({error:"json"});
   let body;
   try{
     if(Number(req.headers["content-length"]||0)>2048)return res.status(413).json({error:"size"});
-    body=typeof req.body==="string"?JSON.parse(req.body):req.body;
+    body=publicGet?{action:"publicProfile",handle:req.query.handle}:typeof req.body==="string"?JSON.parse(req.body):req.body;
     if(!body||typeof body!=="object"||Array.isArray(body)||JSON.stringify(body).length>2048)
       throw Error("body");
-    if(!["inspect","claim","profile"].includes(body.action))throw Error("action");
+    if(!["inspect","claim","profile","updateProfile","publicProfile"].includes(body.action))throw Error("action");
   }catch{return res.status(400).json({error:"invalid_request"});}
   let db;
   try{
     // Current physical pilot keys cannot be authenticated by the site. Show
     // decoded TEST data only; never let a reserved test proof reach any DB.
-    if(body.action!=="profile"){
+    if(["inspect","claim"].includes(body.action)){
       const raw=decode(body.token);
       if(raw.keyId===PILOT){
         if(body.action!=="inspect")return res.status(403).json({error:"test_only"});
@@ -43,6 +44,8 @@ module.exports=async function handler(req,res){
     const response=await withTransaction(db,tx=>{
       if(body.action==="inspect")return inspect(tx,body.token,body.recoveryToken);
       if(body.action==="profile")return loadProfile(tx,body.recoveryToken);
+      if(body.action==="updateProfile")return updateProfile(tx,body);
+      if(body.action==="publicProfile")return loadPublicProfile(tx,body.handle);
       return claim(tx,body);
     });
     return res.status(200).json(response);
