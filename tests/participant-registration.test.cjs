@@ -24,3 +24,27 @@ test("QR matrix supports only fixed-width ID payload",()=>{
   }
   assert.throws(()=>qr("TF-1"));assert.throws(()=>qr("TF-100000 NAME"));
 });
+
+test("single optional serial field derives ownership in actual registration script",async()=>{
+  const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
+  const source=fs.readFileSync(path.join(__dirname,"../register.js"),"utf8");
+  const html=fs.readFileSync(path.join(__dirname,"../register.html"),"utf8");
+  assert.doesNotMatch(html,/name="owns"/);
+  assert.match(html,/name="serial"[^>]+pattern="\[0-9\]\{1,3\}"/);
+  const elements={},get=id=>elements[id]??={hidden:false,textContent:"",append(){},scrollIntoView(){},
+    getContext(){return {fillRect(){}};}};
+  get("form").elements={name:{value:"TEST ALPHA"},city:{value:""},age:{value:""},serial:{value:""},consent:{checked:true}};
+  const calls=[];
+  const ctx=vm.createContext({document:{getElementById:get,querySelectorAll:()=>[],createElement:()=>({})},
+    location:{search:"",hash:"",pathname:"/register.html"},URLSearchParams,localStorage:{getItem:()=>"a".repeat(64)},
+    fetch:async(path,options)=>{if(!options.method)return {ok:true,json:async()=>({enabled:true})};
+      const body=JSON.parse(options.body);calls.push(body.profile);
+      return {ok:true,json:async()=>({participant:{...normalizeProfile(body.profile),id:"TF-100000"}})};},
+    trapfanQR:()=>[[true]]});
+  await vm.runInContext(source,ctx);
+  const submit=()=>get("form").onsubmit({preventDefault(){}});
+  await submit();assert.equal(calls[0].ownsTfgun,false);assert.equal(calls[0].gunSerial,null);
+  get("form").elements.serial.value="007";await submit();
+  assert.equal(calls[1].ownsTfgun,true);assert.equal(calls[1].gunSerial,"007");
+  get("form").elements.serial.value="7X";await submit();assert.equal(calls.length,2);
+});
