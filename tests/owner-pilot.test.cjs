@@ -60,3 +60,24 @@ test("registration UI disables form without invite and unlocks only authorized n
   const bad=await page(other,403);assert.equal(bad.get("submit").disabled,true);assert.deepEqual(bad.calls,["recover"]);
   const invited=await page(token,404);assert.equal(invited.get("fields").hidden,false);assert.equal(invited.get("submit").disabled,false);assert.deepEqual(invited.calls,["recover"]);
 });
+test("authorized owner may register without TFGUN serial",async()=>{
+  let inserts=0;
+  class Client {
+    async connect(){} async end(){}
+    async query(sql,args){
+      assert.match(sql,/^INSERT INTO public\.tf_participants/);
+      assert.equal(args[4],false);assert.equal(args[5],null);
+      inserts++;return {rowCount:1,rows:[{id:100000,name:"PILOT",city:"",age:null,owns_tfgun:false,gun_serial:null}]};
+    }
+  }
+  const api=load("../api/participant-register.js",Client);
+  const r=await call(api,{action:"register",token,profile:{name:"PILOT",city:"",age:null,ownsTfgun:false,consent:true}});
+  assert.equal(r.code,201);assert.equal(r.data.participant.id,"TF-100000");assert.equal(r.data.participant.gunSerial,null);assert.equal(inserts,1);
+});
+test("restricted adapter uses narrowly scoped key function, never direct key access or school enrollment",async()=>{
+  const {adapter}=require("../lib/result-receipt-db.cjs"),queries=[];
+  const db=adapter({query:async(sql,args)=>{queries.push({sql,args});return {rows:[{public_der:Buffer.alloc(91),school_id:null}]};}},{restricted:true});
+  assert.equal((await db.key("80456b35d3c4",736985961)).public_der.length,91);
+  assert.equal(await db.enrollment(100000,"school"),null);
+  assert.deepEqual(queries,[{sql:"SELECT public_der,school_id FROM tf_runtime_scope.lock_active_standalone_key($1,$2)",args:["80456b35d3c4",736985961]}]);
+});

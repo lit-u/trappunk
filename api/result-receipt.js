@@ -56,7 +56,7 @@ module.exports=async function handler(req,res){
       if(body.action==="updateProfile")return updateProfile(tx,body);
       if(body.action==="publicProfile")return loadPublicProfile(tx,body.handle);
       return claim(tx,body);
-    });
+    },{restricted});
     if(restricted&&body.action==="inspect"&&!response.profile)return res.status(404).json({error:"profile_required"});
     if(restricted&&response.profile)response.profile.restrictedPilot=true;
     return res.status(200).json(response);

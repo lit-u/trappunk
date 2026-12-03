@@ -8,7 +8,8 @@ CREATE TABLE IF NOT EXISTS public.tf_participants (
   city text NOT NULL CHECK (city = '' OR city ~ '^[A-Z0-9][A-Z0-9 -]{0,19}$'),
   age smallint CHECK (age BETWEEN 0 AND 120),
   owns_tfgun boolean NOT NULL,
-  gun_serial text CHECK (gun_serial ~ '^[0-9]{3}$' AND owns_tfgun),
+  gun_serial text CHECK (gun_serial IS NULL OR (owns_tfgun AND gun_serial ~ '^[0-9]{3}$')),
   consent_version smallint NOT NULL CHECK (consent_version = 1),
   created_at timestamptz NOT NULL DEFAULT now()
 );
+
