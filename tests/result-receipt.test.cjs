@@ -133,7 +133,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
   const ctx=vm.createContext({document:{getElementById:get,createElement:()=>new E(),querySelectorAll:()=>[],documentElement:{setAttribute(k,v){this[k]=v;}}},
     location:{search,hash,pathname:"/result.html"},history:{replaceState(...x){writes.push(x);}},
     localStorage:{getItem:k=>k==="trapfan-participant-recovery-v1"?stored:preferences.get(k)||null,setItem(k,v){
-      if(!k.startsWith("trapfan-profile-skin-v1:"))throw Error("unexpected storage write");
+      if(!k.startsWith("trapfan-profile-skin-v1:")&&!k.startsWith("trapfan-profile-avatar-v1:"))throw Error("unexpected storage write");
       preferences.set(k,v);
     }},
     URLSearchParams,structuredClone,fetch,Intl});
@@ -222,4 +222,23 @@ test("skin preferences are isolated by participant ID and do not read the demo p
   x.get("skin").value="fan";x.get("skin").onchange();
   const y=open("TF-100001");await y.ready;assert.equal(y.root["data-skin"],"play");
   const again=open("TF-100000");await again.ready;assert.equal(again.root["data-skin"],"fan");
+});
+test("avatar selection remembers only that participant's preference in this browser",async()=>{
+  const pref=new Map();
+  const open=id=>runPage("","",async()=>({ok:true,json:async()=>({profile:{name:"TEST",id,history:[],best:[]}})}),a,pref);
+  const x=open("TF-100000");await x.ready;
+  assert.equal(x.get("avatar-art")["data-avatar"],"silhouette");
+  for(const name of ["owl","fox","robot","clay"]){
+    x.get("avatar-select").value=name;x.get("avatar-select").onchange();
+    assert.equal(x.get("avatar-art")["data-avatar"],name);
+  }
+  const y=open("TF-100001");await y.ready;assert.equal(y.get("avatar-art")["data-avatar"],"silhouette");
+  const again=open("TF-100000");await again.ready;assert.equal(again.get("avatar-art")["data-avatar"],"clay");
+  again.get("avatar-select").value="bad";again.get("avatar-select").onchange();
+  assert.equal(again.get("avatar-art")["data-avatar"],"silhouette");
+  const demo=runPage("?demo=1","",undefined,null,pref);await demo.ready;
+  demo.get("avatar-select").value="owl";demo.get("avatar-select").onchange();
+  assert.equal(pref.get("trapfan-profile-avatar-v1:demo"),"owl");
+  assert.equal(pref.get("trapfan-profile-avatar-v1:TF-100000"),"silhouette");
+  const anon=runPage("");await anon.ready;assert.equal(anon.get("avatar-select").disabled,true);
 });

@@ -67,3 +67,14 @@ silhouette reserves a portrait slot without collecting images. Competition
 history and COACH are explicitly unconnected; JSON/HTML archives are not
 treated as validated scores. Changing the appearance cannot change the
 receipt/category, history, record, badges or credentials.
+
+## Avatar preference and identity
+
+Five built-in SVG avatars can be selected when a profile is resolved. The
+browser stores only an allowlisted avatar identifier per participant ID; demo
+state is separate. This is a local appearance preference, not server-side
+profile editing or image upload. The public participant ID does not authorize
+edits: the existing high-entropy recovery credential must resolve the owner's
+profile before any real server-side preferences are introduced. A private
+recovery flow is needed for recognition on a new browser/device. The page
+uses the existing site wordmark and the Olympic Trap simulator label.
