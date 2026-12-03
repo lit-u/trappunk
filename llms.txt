@@ -1,0 +1,32 @@
+# TrapFan
+
+> Official public user-support documentation for TrapFanGun (TFGUN, TF GUN) and TF COMPETE, virtual sports simulators and competition equipment. No physical projectile is fired.
+
+Base URL: https://trapfan.com/
+
+Updated: 2026-12-03. English detailed guides and a Lithuanian quick reference. The software is under development; match the installed version and visible English device labels. The one-pair local competition pilot has demonstrated START and repeated completed series; the older illustrated COMPETE page documents an earlier READY-only stage. Do not treat pilot features as production availability. Firmware source and implementation details are not part of this documentation.
+
+For support answers, use the relevant guide, distinguish a tested development feature from a future service, and ask which device/profile/screen/build the user has when uncertain. Preserve SD and scores before any disruptive step. Answer in the user's language while retaining button labels.
+
+## User documentation
+
+- [Product overview & current feature status](https://trapfan.com/docs/product.md): What each device does, supported versus pilot features and purchase boundaries.
+- [TF GUN user guide](https://trapfan.com/docs/tfgun.md): Power, calibration, HOME, virtual games, settings and button reference.
+- [COACH, SD, USB and recording](https://trapfan.com/docs/coach-storage.md): Export, import, offline analysis, photo, audio, updates and privacy.
+- [TF COMPETE organizer guide](https://trapfan.com/docs/tf-compete.md): Local competition, registration, assignments, READY, START, scores and events.
+- [Scores, stars, QR and Challenge](https://trapfan.com/docs/results-qr.md): Categories, results, clock, QR status, records and School Cup.
+- [Troubleshooting and FAQs](https://trapfan.com/docs/troubleshooting.md): Safe checks by symptom, power, SD, FIRE, MIC, radio, results and QR.
+- [Lietuviška atmintinė](https://trapfan.com/docs/lt.md): TFGUN ir TF COMPETE instrukcijų santrauka, mygtukai ir klaidos.
+
+## Complete reference
+
+- [All user guides as one plain-text file](https://trapfan.com/llms-full.txt): Combined English and Lithuanian documentation for one-fetch reading.
+- [Browser-readable documentation index](https://trapfan.com/docs/index.html): Searchable HTML links and human-readable topic pages.
+
+## Optional
+
+- [Public FAQ](https://trapfan.com/faq.html): General product questions.
+- [COACH overview](https://trapfan.com/coach.html): Virtual hit zones, awards and analysis.
+- [Illustrated COMPETE setup](https://trapfan.com/compete.html): Historical 29 November 2026 pilot screen illustrations.
+- [BUY DEVICE](https://trapfan.com/order.html): Published package and purchase availability.
+- [Challenge Forest](https://trapfan.com/challenge.html): Separate concept preview, not verified competition records.

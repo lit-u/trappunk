@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Export, import, offline analysis, photo, audio, updates and privacy."><title>COACH, SD, USB and recording · TrapFan Docs</title><link rel="canonical" href="https://trapfan.com/docs/coach-storage.html"><link rel="describedby" href="https://trapfan.com/llms.txt"><link rel="alternate" type="text/markdown" href="https://trapfan.com/docs/coach-storage.md"><link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../favicon.ico"></head>
+<body><header><div class="wrap top"><a class="brand" href="../index.html"><img class="brand-logo" src="../assets/trapfan-header-logo.webp" width="360" height="92" alt="TrapFan"></a><nav aria-label="Main menu"><a href="../index.html">HOME</a><a href="../faq.html">FAQ</a><a href="../coach.html">COACH</a><a href="../compete.html">COMPETE</a><a href="index.html">DOCS</a><a href="lt.html" lang="lt">LT</a></nav></div></header>
+<main class="wrap"><article class="section"><p class="eyebrow">TRAPFAN · USER DOCUMENTATION</p><p><a href="index.html">Documentation index</a> · <a href="../llms.txt">LLM index</a> · <a href="coach-storage.md">Plain Markdown</a></p>
+<h1>COACH, SD card, USB, photo and audio — TF GUN</h1>
+<p>Updated: 2026-12-03. Applies to supported standalone TRAINING builds. TF COMPETE has its own event storage.</p>
+<h2>Prepare a card</h2>
+<p>Normal play does not require microSD. For exports, screenshots and REC, use a supported, working FAT32 microSD card. A 32 GB FAT32 card with 32 KB allocation units was a successful configuration in development; this is not a guarantee for every card. Insert/remove the card only when the device is safely off and no files are being written. Back up files before formatting; do not format as the first troubleshooting step. exFAT/NTFS support is not established.</p>
+<h2>Save and copy a completed result</h2>
+<ol>
+<li>Complete a normal 25-target TRAP series; wait until the game has resolved the final target and displays RESULTS / SERIES COMPLETE.</li>
+<li>Open COACH (from completion or HOME), then the relevant RESULTS or export control. On builds with a dedicated EXPORT ALL / SAVE RESULTS action, use it to create a numbered RESULTS_ALL_*.JSON file. Do not interrupt the save. For detailed review use the visible COACH EXPORT HTML action.</li>
+<li>Wait for successful save confirmation. A missing card, SD ERROR, busy state or failed save is not successful export.</li>
+<li>If USB READ ONLY access is supported, connect the running controller to the computer with a data-capable USB cable while idle. Wait through PREPARE SD / USB CONNECTED; some cards need 20–30 seconds. The presented SD drive is read-only by design. Copy files from it to a computer, not onto it.</li>
+<li>Safely eject the drive on the computer and disconnect USB when safe. Let the device return to normal play. Alternatively power off safely and use an SD card reader. Keep backups. Do not remove the card or power off during writing.</li>
+</ol>
+<p>Different screens may expose the export button in COACH or RESULTS; do not press a nonexistent label. Export the detailed COACH data before a reset, new session or profile change. Volatile motion detail may be lost even when the ordinary saved score survives.</p>
+<h2>What files mean</h2>
+<div style="overflow-x:auto"><table><thead><tr><th scope="col">File</th><th scope="col">Contents</th></tr></thead><tbody>
+<tr><td>RESULTS_ALL_0001.JSON, later numbered files</td><td>Snapshot of locally retained series and practice data: outcomes, scores, available metadata; repeated exports may contain the same series. Not authenticated proof of a record</td></tr>
+<tr><td>COACH_0001.HTML, later numbered files</td><td>Standalone offline COACH page with a particular captured session and its available detailed data</td></tr>
+<tr><td>PHOTO folder, numbered JPG/BMP images</td><td>Simulator screen pictures in supported builds; not photo/video of the physical surroundings and not official score proof</td></tr>
+<tr><td>REC0001.WAV, later numbered WAV files</td><td>Local microphone recording. Current development audio is 12 kHz, 16-bit mono; no automatic transcription</td></tr>
+<tr><td>Timing / diagnostics files on some builds</td><td>Technical support data, not a required user export</td></tr>
+</tbody></table></div>
+<p>The existing numbered files are not meant to be overwritten. Older data may lack a real timestamp or exact settings; treat unknown values as unknown. Do not infer date from a file number. UTC and local time can differ; FAT timestamps may display UTC. Old files are not retroactively corrected after clock setup.</p>
+<h2>Use offline COACH on a computer</h2>
+<ol>
+<li>Copy your trusted TF GUN COACH HTML file to a computer and open it in a current browser. No internet account is needed for offline analysis.</li>
+<li>Use RESULTS for individual outcomes; TRAJECTORY for available clay and device movement paths; ANALYSIS for timing and movement metrics; HISTORY for saved sessions; CLASSES &amp; STARS for local class/star displays.</li>
+<li>To combine archives, use IMPORT JSON / HTML and choose the trusted exported RESULTS_ALL JSON or COACH HTML. Missing detailed data stay missing. Do not double-count repeated exports. Imports are into the offline browser document, not a write back to TF GUN.</li>
+<li>Use SAVE HTML to create a new standalone file with current imported data and notes. EXPORT JSON saves a portable archive. Keep the original file and the new download. A browser normally cannot silently overwrite the original.</li>
+<li>EXPORT CARD HTML, if present, creates a shareable achievement card from selected results. A card is not verified proof or an official title. DELETE SERIES changes the local browser archive; preserve an original copy before deleting anything.</li>
+</ol>
+<h3>What the measurements mean</h3>
+<ul>
+<li>Score is the count of virtual hits. First HIT and second HIT are counted separately; MISS is no resolved hit.</li>
+<li>Reaction / movement onset is an algorithmic estimate from visible target and motion data, not a medical reaction test.</li>
+<li>First/second shot time is measured in the simulator relative to target appearance as defined by the recording. Compare the same session settings and the same metric definition.</li>
+<li>Angular speed describes device motion (degrees per second). Linear speed in m/s is a derived virtual estimate, not the measured path of a real barrel.</li>
+<li>N/A means unavailable or not reliably calculated. Do not fill missing timing, trajectory or H/C data with invented numbers.</li>
+<li>COACH cannot directly measure eye movement, true trigger pressure, real-world gun path, diagnosis or range accuracy.</li>
+</ul>
+<h3>Update only the browser COACH</h3>
+<p>If CHECK UPDATE appears, connect the computer to the internet, open the trusted COACH file, click CHECK UPDATE and, if offered, UPDATE COACH. A new HTML copy is downloaded with current in-memory data. Open that copy and verify history. Old file is unchanged. The public manifest identifies the available COACH interface version; on 2026-12-03 it was 1.2.6. This is not a TF GUN firmware update; no device flashing is required to update an already compatible COACH file. If CHECK UPDATE is absent, do not flash yourself or send data to a third-party updater.</p>
+<h3>AI COACH and privacy</h3>
+<p>Open AI COACH, review the brief, then choose COPY COACH BRIEF or DOWNLOAD BRIEF. You can paste it into your chosen language model, optionally together with this product documentation. The local browser does not automatically transmit scores, notes or movement records to an AI service. Explicit sharing is the user's choice. The exported app does not contain the full training reference corpus; don't claim sources were retrieved unless they really were. Do not share private recordings or third-party personal information without permission.</p>
+<h2>Screen image</h2>
+<p>On firmware with screen capture, use the HOME camera icon or the short physical PHOTO button; the latter can capture the current game/results screen. Wait for SD saved confirmation. If no card or warning appears, resolve storage first. A capture is a screen image, not a certified result or camera photo.</p>
+<h2>Voice PULL, sound and audio REC are different</h2>
+<ul>
+<li>MIC ON listens for a sound/voice cue to release a virtual target in a ready play state. MIC OFF and touch PULL are available for silent operation.</li>
+<li>VOL + / VOL − adjust the speaker level (0 = muted, 1–4 in tested builds).</li>
+<li>REC is a separate local microphone recorder. Open REC from HOME or hold the PHOTO/REC physical control about 3 seconds on supported builds. Start the recording using the visible REC control, then STOP &amp; SAVE (label may appear as STOP/SAVE). Wait for the final WAV; BACK in tested builds finalizes an active recording. Make an audible short test and play back the copied WAV before relying on it.</li>
+<li>REC is not an always-on recording feature during COMPETE and does not transcribe speech. Obtain permission to record others.</li>
+</ul>
+</article></main><footer class="footer"><div class="wrap foot"><div>TrapFan · Independent virtual simulator project, not affiliated with IOC or ISSF.</div><div class="links"><a href="../index.html">Home</a><a href="index.html">Docs</a><a href="../community.html">Community</a></div></div></footer></body></html>
