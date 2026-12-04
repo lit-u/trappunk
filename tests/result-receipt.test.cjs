@@ -123,7 +123,7 @@ test("production remains disabled even with explicit preview flag",async()=>{
 function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},stored=null,preferences=new Map(),pathname="/result.html"){
   const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
   class E {
-    constructor(){this.children=[];this._text="";this.classList={toggle(){}};this.dataset={};}
+    constructor(){this.children=[];this._text="";this.classList={toggle(){},add(){}};this.dataset={};}
     set textContent(s){this._text=String(s);this.children=[];}
     get textContent(){return this._text+this.children.map(e=>e.textContent).join("");}
     setAttribute(k,v){this[k]=v;}
@@ -139,7 +139,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
       if(!k.startsWith("trapfan-profile-skin-v1:")&&!k.startsWith("trapfan-profile-avatar-v1:"))throw Error("unexpected storage write");
       preferences.set(k,v);
     }},
-    URLSearchParams,structuredClone,fetch,Intl,trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
+    URLSearchParams,structuredClone,fetch,Intl,TrapTraining:require("../assets/training-import.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
   const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
   return {get,ready,writes,root:ctx.document.documentElement,preferences,qrPayloads};
 }
@@ -303,10 +303,10 @@ test("public route ignores demo, fragment, and owner credential; no settings or 
     calls.push(JSON.parse(o.body));
     return {ok:true,json:async()=>({profile:{handle:"test-public",settings:{skin:"master",avatar:"robot"},best:[]}})};
   },a,new Map(),"/@test-public");
-  await ready;assert.deepEqual(calls,[{action:"publicProfile",handle:"test-public"}]);
+  await ready;assert.deepEqual(calls,[{action:"publicProfile",handle:"test-public"},{action:"public",handle:"test-public"}]);
   assert.equal(root["data-skin"],"master");assert.equal(get("profile-title").textContent,"@test-public");
   for(const id of ["skin-picker","avatar-picker","player-id","private-history","profile-settings","current","no-profile","member-card","profile-tabs","panel-profile"])assert.equal(get(id).hidden,true,id);
-  await get("profile-settings").onsubmit({preventDefault(){}});assert.equal(calls.length,1);assert.equal(preferences.size,0);
+  await get("profile-settings").onsubmit({preventDefault(){}});assert.equal(calls.length,2);assert.equal(preferences.size,0);
 });
 
 test("single authenticated profile update validates card fields and preserves immutable member identity",async()=>{
@@ -359,10 +359,11 @@ test("owner tabs default to achievements, preserve unsaved form, support keyboar
   const open=()=>runPage("","",async()=>({ok:true,json:async()=>({profile:p})}),a);
   const x=open();await x.ready;
   assert.equal(x.get("panel-achievements").hidden,false);assert.equal(x.get("panel-profile").hidden,true);assert.equal(x.get("tab-achievements")["aria-selected"],"true");
-  x.get("tab-achievements").onkeydown({key:"ArrowRight",preventDefault(){}});assert.equal(x.get("tab-profile").focused,true);assert.equal(x.get("tab-profile").tabIndex,0);
+  x.get("tab-achievements").onkeydown({key:"ArrowRight",preventDefault(){}});assert.equal(x.get("tab-training").focused,true);assert.equal(x.get("tab-training").tabIndex,0);
   x.get("card-name").value="PENDING";
   x.get("tab-achievements").onclick();x.get("tab-profile").onclick();assert.equal(x.get("card-name").value,"PENDING");
   x.get("lang").onclick();assert.equal(x.get("panel-profile").hidden,false);
   const y=open();await y.ready;assert.equal(y.get("panel-profile").hidden,true);
-  const demo=runPage("?demo=1");await demo.ready;assert.equal(demo.get("profile-tabs").hidden,true);assert.equal(demo.get("panel-achievements").hidden,false);
+  const demo=runPage("?demo=1");await demo.ready;assert.equal(demo.get("profile-tabs").hidden,false);assert.equal(demo.get("panel-achievements").hidden,false);
 });
+

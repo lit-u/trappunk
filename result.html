@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="theme-color" content="#37216d">
 <title>Olympic Trap – Mano pasiekimai</title>
-<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/result.js"></script>
+<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/assets/training-import.js"></script><script defer src="/result.js"></script>
 </head>
 <body>
 <main>
@@ -32,7 +32,7 @@
   <div class="section-top"><h2 id="latest" data-msg="latest">Nauja serija</h2><span class="tag" id="badge">TEST</span></div>
   <div class="score-wrap"><div class="score"><strong id="score">—</strong><span>/ 25</span></div><p id="score-message" class="score-message"></p></div>
   <div class="record-celebration" id="record-celebration" hidden><span aria-hidden="true">✦</span><strong id="record-message"></strong><span aria-hidden="true">✦</span></div>
-  <div class="details"><span id="category" class="category"></span><span id="preset"></span><span id="program"></span><span id="duration"></span></div>
+  <div class="details"><span id="category" class="category"></span><span id="preset"></span><span id="program"></span><span id="duration" hidden></span></div>
   <div id="target-section" hidden><h3 class="target-title" data-msg="targets">Tavo 25 lėkštelės</h3><div class="target-grid" id="targets" role="list"></div></div>
   <div class="hits"><div><strong id="first"></strong><small data-msg="first">Pirmu šūviu</small></div><div><strong id="second"></strong><small data-msg="second">Antru šūviu</small></div><div><strong id="miss"></strong><small data-msg="miss">Nepataikyta</small></div></div>
   <p id="owner" class="owner" hidden></p>
@@ -63,9 +63,11 @@
 </svg><span class="avatar-initial" id="initial">T</span></div><div><p class="eyebrow" id="profile-label" data-msg="profile">MANO PROFILIS</p><h2 id="profile-title">—</h2><p class="small" id="player-id"></p><label class="avatar-picker" id="avatar-picker"><span data-msg="avatarLabel">Keisti avatarą</span><select id="avatar-select" aria-label="Avataras / Avatar"><option value="silhouette" data-msg="avatar_silhouette">Trafaretas</option><option value="punk" data-msg="avatar_punk">Pankas</option><option value="goth" data-msg="avatar_goth">Gotė</option><option value="emo" data-msg="avatar_emo">Emo</option><option value="ghost" data-msg="avatar_ghost">Šmėkla</option><option value="neon" data-msg="avatar_neon">Neoninė mergina</option><option value="diva" data-msg="avatar_diva">Disco diva</option><option value="witch" data-msg="avatar_witch">Ragana</option><option value="rockabilly" data-msg="avatar_rockabilly">Rockabilly</option><option value="grandpa" data-msg="avatar_grandpa">Senis rokeris</option><option value="professor" data-msg="avatar_professor">Profesorius</option><option value="alien" data-msg="avatar_alien">Ateivis</option><option value="robot" data-msg="avatar_robot">Robotas</option><option value="vampire" data-msg="avatar_vampire">Vampyras</option></select></label></div></div>
   <div class="profile-tabs" id="profile-tabs" role="tablist" aria-label="Profile sections" hidden>
     <button id="tab-achievements" type="button" role="tab" aria-selected="true" aria-controls="panel-achievements" data-msg="tabAchievements">Pasiekimai</button>
+    <button id="tab-training" type="button" role="tab" aria-selected="false" aria-controls="panel-training" tabindex="-1" data-msg="tabTraining">Treniruotės</button>
     <button id="tab-profile" type="button" role="tab" aria-selected="false" aria-controls="panel-profile" tabindex="-1" data-msg="tabProfile">Profilis</button>
   </div>
   <div id="panel-profile" role="tabpanel" aria-labelledby="tab-profile" hidden>
+  <p id="demo-profile-note" class="small" hidden data-msg="demoProfileNote">Demonstracija. Tikras profilio redagavimas įjungiamas prisijungus.</p>
   <form id="profile-settings" class="profile-settings" hidden>
     <h3 data-msg="settingsTitle">Redaguoti profilį</h3>
     <div id="card-fields" class="card-fields" hidden>
@@ -94,9 +96,31 @@
   <div id="panel-achievements" role="tabpanel" aria-labelledby="tab-achievements" tabindex="0">
   <div id="collection"><h3 data-msg="collection">Mano ženkleliai</h3><p class="small collection-hint" data-msg="collectionHint">Maži pasiekimai, didelė pažanga!</p><div id="badges" class="badges"></div></div>
   <h3 data-msg="records">Asmeniniai rekordai</h3><div id="records" class="records"></div>
-  <div id="private-history"><h3 data-msg="history">Rezultatų istorija</h3><p class="small" id="history-empty" data-msg="empty">Dar nėra išsaugotų serijų.</p><div id="history" class="history"></div>
-  <div class="profile-future"><div><strong data-msg="competitionHistory">Varžybų istorija</strong><small data-msg="notConnected">Dar neprijungta</small></div><div><strong>COACH</strong><small data-msg="notConnected">Dar neprijungta</small></div></div>
+  <div id="private-history"><h3 data-msg="history">Rezultatų istorija</h3><p class="small" id="history-empty" data-msg="empty">Dar nėra išsaugotų serijų.</p><div class="series-legend"><span><i class="outcome-1">✓</i> HIT1</span><span><i class="outcome-2">2</i> HIT2</span><span><i class="outcome-3">×</i> MISS</span></div><div id="history" class="history"></div>
+  
   </div><p class="small footnote" data-msg="awards">Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.</p>
+  </div>
+  <div id="panel-training" role="tabpanel" aria-labelledby="tab-training" tabindex="0" hidden>
+    <p class="small" data-msg="trainingHint">Asmeninės JSON treniruotės, nepatvirtintos QR parašu.</p>
+    <div id="training-controls">
+      <label class="secondary import-label" for="training-file" data-msg="importJson">IMPORT JSON</label>
+      <input id="training-file" type="file" accept=".json,application/json" class="file-input">
+      <p class="small" id="training-status" role="status" aria-live="polite"></p>
+      <div id="import-preview" hidden>
+        <h3 data-msg="chooseRounds">Pasirink savo serijas</h3>
+        <p class="small" data-msg="chooseHint">Patikrink žaidėją ir pažymėk tik savo serijas.</p>
+        <label class="select-all"><input id="select-rounds" type="checkbox"> <span data-msg="selectAll">Pažymėti visas</span></label>
+        <div id="import-rows"></div>
+        <button id="save-training" class="primary" type="button" data-msg="importSave">Išsaugoti pasirinktas</button>
+        <button id="cancel-training" class="cancel-import" type="button" data-msg="cancelImport">Atšaukti</button>
+      </div>
+      <label id="training-visibility-label" class="training-visibility" hidden><input type="checkbox" id="training-public"><span data-msg="trainingPublic">Viešai rodyti JSON treniruotes (nepatvirtintos).</span></label>
+    </div>
+    <div class="training-metrics" id="training-metrics"></div>
+    <h3 data-msg="trainingBests">Asmeniniai treniruočių rekordai</h3><div id="training-best" class="records"></div>
+    <h3 data-msg="trainingHistory">Importuotos serijos</h3>
+    <p class="small" id="training-empty" data-msg="empty">Dar nėra išsaugotų serijų.</p>
+    <div class="series-legend"><span><i class="outcome-1">✓</i> HIT1</span><span><i class="outcome-2">2</i> HIT2</span><span><i class="outcome-3">×</i> MISS</span></div><div id="training-history" class="history"></div>
   </div>
 </section>
 <section class="panel" id="no-profile" hidden><h2 data-msg="getprofile">Tavo profilis</h2><p data-msg="profilehint">Vienas dalyvio kodas – treniruotėms ir varžyboms.</p><a class="secondary" id="register" href="/register.html" data-msg="register">Dalyvio kortelė</a></section>

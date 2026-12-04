@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const query=new URLSearchParams(location.search);
 const publicView=location.pathname.startsWith("/@");
-const demo=!publicView&&query.get("demo")==="1";
+const demo=!publicView&&query.get("demo")==="1";const profileDemo=demo&&query.get("profile")==="1";
 const KEY="trapfan-participant-recovery-v1";
 const lt={footerDocs:"ŽINYNAS",footerTree:"Iššūkių miškas",eyebrow:"MY TRAPFAN",title:"Mano pasiekimai",subtitle:"Tavo treniruotės. Tavo rekordai.",latest:"Nauja serija",first:"Pirmu šūviu",second:"Antru šūviu",miss:"Nepataikyta",nickname:"Vardas varžybose",consent:"Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.",save:"Išsaugoti rezultatą",saved:"✓ Rezultatas išsaugotas.",profile:"MANO PROFILIS",records:"Asmeniniai rekordai",history:"Treniruočių istorija",empty:"Dar nėra išsaugotų serijų.",awards:"Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.",getprofile:"Tavo TRAPFAN profilis",profilehint:"Vienas dalyvio kodas – treniruotėms ir varžyboms.",register:"Dalyvio kortelė",privacy:"QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.",loading:"Tikriname rezultatą…",test:"TESTINIS QR. Rodomi nuskaityti, bet nepatvirtinti duomenys. Į rekordus nepatenka.",demo:"DEMO. Visi rezultatai ir profilis išgalvoti, niekas nesaugoma serveryje.",ready:"Parašas patikrintas. Patvirtink, kam priklauso rezultatas.",closed:"Rezultatų priėmimas dar neatidarytas.",none:"Nuskenuok TFGUN QR RESULT arba atverk savo dalyvio kortelę.",invalid_qr:"Neteisingas arba nebaigtas QR kodas.",untrusted:"Įrenginio raktas nežinomas arba parašas neteisingas.",test_only:"Testinio rezultato išsaugoti negalima.",already_claimed:"Ši serija jau priskirta. Antrą kartą išsaugoti negalima.",profile_required:"Reikalinga tavo dalyvio kortelė.",school_enrollment:"Mokyklos rezultatui reikalingas mokytojo priskirtas profilis.",invalid_nickname:"Įrašyk 1–20 raidžių, skaičių, tarpų ar brūkšnelių ir patvirtink sutikimą.",unavailable:"Nepavyko pasiekti serverio. Bandyk vėliau.",saveDemo:"Išsaugoti DEMO rezultatą",for:"Išsaugoti žaidėjui",testBadge:"TEST · NEPATVIRTINTA",verifiedBadge:"PATVIRTINTA",demoBadge:"DEMO",done:"Išsaugota. Gali perduoti TFGUN kitam.",series:"ser.",duplicate:"Rezultatas jau išsaugotas tavo profilyje."};
 const en={footerDocs:"DOCS",footerTree:"Challenge Forest",eyebrow:"MY TRAPFAN",title:"My achievements",subtitle:"Your practice. Your personal bests.",latest:"New series",first:"First shot",second:"Second shot",miss:"Misses",nickname:"Competition name",consent:"I agree to create a test profile in this private pilot.",save:"Save result",saved:"✓ Result saved.",profile:"MY PROFILE",records:"Personal bests",history:"Practice history",empty:"No saved series yet.",awards:"Official stars follow the separate CHALLENGE rules.",getprofile:"Your TRAPFAN profile",profilehint:"One player code for practice and competitions.",register:"Player card",privacy:"A QR proof does not identify the shooter. School rankings will remain separate.",loading:"Checking result…",test:"TEST QR. Decoded but NOT authenticated data. Not eligible for records.",demo:"DEMO. All results and the player are fictional. Nothing is stored on the server.",ready:"Signature verified. Confirm the player before saving.",closed:"Result submission is not open yet.",none:"Scan TFGUN QR RESULT or open your player card.",invalid_qr:"Invalid or incomplete QR code.",untrusted:"Unknown device key or invalid signature.",test_only:"Test results cannot be saved.",already_claimed:"This attempt has already been claimed. It cannot be claimed again.",profile_required:"Your player card is required.",school_enrollment:"This school result requires a teacher-assigned profile.",invalid_nickname:"Enter 1–20 letters, numbers, spaces or hyphens and consent.",unavailable:"Server unavailable. Try again later.",saveDemo:"Save DEMO result",for:"Save for",testBadge:"TEST · UNVERIFIED",verifiedBadge:"VERIFIED",demoBadge:"DEMO",done:"Saved. You can hand TFGUN to the next player.",series:"series",duplicate:"Already saved to your profile."};
@@ -46,7 +46,11 @@ Object.assign(lt,{"avatar_silhouette":"Trafaretas","avatar_punk":"Pankas","avata
 Object.assign(en,{"avatar_silhouette":"Silhouette","avatar_punk":"Punk","avatar_goth":"Goth","avatar_emo":"Emo","avatar_ghost":"Ghost","avatar_neon":"Neon girl","avatar_diva":"Disco diva","avatar_witch":"Witch","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Rocking grandpa","avatar_professor":"Mad professor","avatar_alien":"Alien","avatar_robot":"Robot","avatar_vampire":"Vampire"});
 Object.assign(lt,{tabAchievements:"Pasiekimai",tabProfile:"Profilis",tabLabel:"Profilio skyriai"});
 Object.assign(en,{tabAchievements:"Achievements",tabProfile:"Profile",tabLabel:"Profile sections"});
-let activeTab="achievements";
+Object.assign(lt,{tabTraining:"Treniruotės",trainingHint:"JSON treniruotės · nepatvirtintos. Jos nekeičia QR rekordų, pasiekimų ar reitingų.",importJson:"IMPORT JSON",chooseRounds:"Pasirink savo serijas",chooseHint:"Patikrink žaidėją ir pažymėk tik savo serijas.",selectAll:"Pažymėti visas",importSave:"Išsaugoti pasirinktas",cancelImport:"Atšaukti",trainingPublic:"Viešai rodyti JSON treniruotes (nepatvirtintos).",trainingBests:"Asmeniniai treniruočių rekordai",trainingHistory:"Importuotos serijos",training_count:"Serijos",training_avg:"Vidurkis",training_format:"Nepalaikomas JSON formatas arba per didelis failas.",training_invalid:"Netinkami serijos duomenys.",training_closed:"Importas dar neatidarytas.",training_public_profile:"Pirma įjunk viešą profilį.",training_ignored:"Praleistos netinkamos ar nebaigtos serijos: ",training_added:"Naujai išsaugota: ",training_duplicate:"Pasikartojančios serijos neįrašytos.",training_private:"Treniruotės privačios. Viešumas galimas tik įjungus viešą profilį.",training_unknown:"Data nežinoma",confirmedHistory:"Patvirtintos QR serijos",targetLegend:"HIT1 · HIT2 · MISS"});
+Object.assign(en,{tabTraining:"Training",trainingHint:"JSON training · unverified. These do not change QR records, achievements or rankings.",importJson:"IMPORT JSON",chooseRounds:"Choose your series",chooseHint:"Check the player and select only your own series.",selectAll:"Select all",importSave:"Save selected",cancelImport:"Cancel",trainingPublic:"Share JSON training publicly (unverified).",trainingBests:"Personal training bests",trainingHistory:"Imported series",training_count:"Series",training_avg:"Average",training_format:"Unsupported JSON format or file too large.",training_invalid:"Invalid series data.",training_closed:"Import is not open yet.",training_public_profile:"Enable your public profile first.",training_ignored:"Invalid or incomplete series skipped: ",training_added:"Newly saved: ",training_duplicate:"Duplicate series were not saved.",training_private:"Training is private. Sharing requires a public profile.",training_unknown:"Unknown date",confirmedHistory:"Verified QR series",targetLegend:"HIT1 · HIT2 · MISS"});
+lt.demoProfileNote="Demonstracinis profilis. Tikri duomenys nesaugomi.";en.demoProfileNote="Demo profile. No real data is stored.";lt.history=lt.confirmedHistory;en.history=en.confirmedHistory;
+let activeTab="achievements",training=null,pending=[],trainingBusy=false,trainingLoadedFor=null;
+const tabs=["achievements","training","profile"];
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 const t=k=>(lang==="en"?en:lt)[k]||k;
@@ -129,7 +133,7 @@ function targetBoard(x){
     const e=node("div",v===1?"✓":v===2?"2":"×","target "+["","first","second","miss"][v]);
     e.setAttribute("role","listitem");
     e.setAttribute("aria-label",(i+1)+": "+t(["","first","second","miss"][v]));
-    e.title=(i+1)+": "+t(["","first","second","miss"][v]);
+    
     grid.append(e);
   });
 }
@@ -151,24 +155,25 @@ function renderBadges(){
 }
 function canEditProfile(){return !!profile?.settings&&!!credential&&!publicView&&!demo;}
 function syncTabs(){
-  const enabled=canEditProfile();
+  const enabled=canEditProfile()||demo||!!(publicView&&training);
   if(!enabled)activeTab="achievements";
   $("profile-tabs").hidden=!enabled;$("profile-tabs").setAttribute("aria-label",t("tabLabel"));
-  for(const name of ["achievements","profile"]){
+  for(const name of tabs){
     const selected=activeTab===name;
     $("tab-"+name).setAttribute("aria-selected",String(selected));$("tab-"+name).tabIndex=selected?0:-1;
-    $("panel-"+name).hidden=!selected||(name==="profile"&&!enabled);
+    $("panel-"+name).hidden=!selected||(name==="profile"&&!canEditProfile()&&!profileDemo);
+    $("tab-"+name).hidden=name==="profile"&&!canEditProfile()&&!profileDemo;
   }
   // With no visible tabs (demo/public), the achievements region is ordinary content.
   if(enabled){$("panel-achievements").setAttribute("role","tabpanel");$("panel-achievements").setAttribute("aria-labelledby","tab-achievements");}
   else{$("panel-achievements").setAttribute("role","region");$("panel-achievements").removeAttribute("aria-labelledby");$("panel-achievements").setAttribute("aria-label",t("tabAchievements"));}
 }
-function selectTab(name){if(!canEditProfile())return;activeTab=name;syncTabs();}
-for(const name of ["achievements","profile"]){
+function selectTab(name){if(!canEditProfile()&&!demo&&!(publicView&&training))return;if(publicView&&name==="profile")return;activeTab=name;syncTabs();if(name==="training")loadTraining();}
+for(const name of tabs){
   const button=$("tab-"+name);button.onclick=()=>selectTab(name);
   button.onkeydown=e=>{
     if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;
-    e.preventDefault();const next=e.key==="Home"?"achievements":e.key==="End"?"profile":name==="profile"?"achievements":"profile";
+    e.preventDefault();const available=tabs.filter(n=>!$("tab-"+n).hidden);const next=e.key==="Home"?available[0]:e.key==="End"?available.at(-1):available[(available.indexOf(name)+(e.key==="ArrowLeft"?-1:1)+available.length)%available.length];
     selectTab(next);$("tab-"+next).focus();
   };
 }
@@ -184,8 +189,8 @@ function syncSettings(){
     }
   }
   if(profile?.restrictedPilot){$("card-age").min=18;$("public-toggle").checked=false;$("public-toggle").disabled=true;$("public-toggle-label").textContent=t("pilotPublic");}
-  const owner=canEditProfile();
-  $("profile-settings").hidden=!owner;
+  const owner=canEditProfile()||profileDemo;
+  $("profile-settings").hidden=!owner;$("demo-profile-note").hidden=!profileDemo;$("save-settings").disabled=profileDemo;
   $("card-fields").hidden=!owner||!profile.card;
   $("card-name").disabled=!owner||!profile.card;
   if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
@@ -213,6 +218,75 @@ function drawMemberQR(){
 $("download-qr").onclick=()=>{if(publicView||demo||!profile?.card||qrId!==profile.id)return;const a=document.createElement("a");a.download=profile.id+".png";a.href=$("member-qr").toDataURL("image/png");a.click();};
 $("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential)return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
 function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
+function seriesRow(r,verified){
+ const el=node("div",null,"series-row"),meta=node("div",null,"series-meta");
+ const cat=categoryNode(r);meta.append(cat,node("small",preset(r)));
+ // Existing single-series threshold; never award stars for unsigned imports.
+ if(verified&&r.score>=16){const star=node("span","★","series-star");star.setAttribute("aria-label","1");meta.append(star);}
+ const strip=node("div",null,"series-strip");
+ if(Array.isArray(r.outcomes)&&r.outcomes.length===25){
+  for(const [i,v] of r.outcomes.entries()){const cell=node("span",v===1?"✓":v===2?"2":"×","series-target outcome-"+v);cell.setAttribute("aria-label",(i+1)+" "+["","HIT1","HIT2","MISS"][v]);strip.append(cell);}
+ }else{strip.append(node("span","—","missing-outcomes"));}
+ el.append(meta,strip,node("strong",r.score+"/25","series-score"));return el;
+}
+function renderSeries(container,rows,verified){
+ container.replaceChildren();let last=undefined;
+ for(const r of rows){const row=seriesRow(r,verified);if(last!==undefined&&last!==r.day)row.classList.add("day-start");last=r.day;container.append(row);}
+}
+async function trainingRequest(action,extra={}){
+ const b={action,...extra};if(action!=="public")b.recoveryToken=credential;
+ const response=await fetch("/api/training-profile",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b),cache:"no-store"});
+ const json=await response.json();if(!response.ok)throw Error(json.error||"unavailable");return json;
+}
+async function loadTraining(){
+ if(demo){if(!training)training={rows:[],stats:TrapTraining.stats([]),isPublic:false};renderTraining();return;}
+ if(!profile||(!publicView&&!credential)||trainingLoadedFor===(publicView?profile.handle:profile.id)||trainingBusy)return;
+ trainingBusy=true;try{const d=await trainingRequest(publicView?"public":"load",publicView?{handle:profile.handle}:{});if(!Array.isArray(d.rows)||!d.stats)throw Error("unavailable");training=d;trainingLoadedFor=publicView?profile.handle:profile.id;}
+ catch(e){if(!publicView)$("training-status").textContent=t(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+ finally{trainingBusy=false;renderTraining();syncTabs();}
+}
+function renderTraining(){
+ $("training-controls").hidden=publicView;
+ $("training-empty").hidden=!!training?.rows?.length;
+ $("training-metrics").replaceChildren();$("training-best").replaceChildren();
+ const data=training||{rows:[],stats:TrapTraining.stats([]),isPublic:false};
+ for(const [label,value] of [[t("training_count"),data.stats.count],[t("training_avg"),data.stats.average===null?"—":data.stats.average.toFixed(1)]]){const e=node("div",null,"record");e.append(node("span",label),node("strong",String(value)));$("training-metrics").append(e);}
+ for(const r of data.stats.best){const e=node("div",null,"record");e.append(categoryNode(r),node("strong",r.score+"/25"),node("small",preset(r)));$("training-best").append(e);}
+ renderSeries($("training-history"),data.rows,false);
+ $("training-visibility-label").hidden=publicView||demo||!profile?.settings;
+ $("training-public").disabled=!!profile?.restrictedPilot||!profile?.settings?.isPublic||!training||trainingBusy;
+ $("training-public").checked=!!data.isPublic&&!!profile?.settings?.isPublic;
+}
+function renderPending(){
+ $("import-preview").hidden=!pending.length;$("import-rows").replaceChildren();
+ for(const [i,item] of pending.entries()){const wrap=node("label",null,"import-item"),check=node("input");check.type="checkbox";check.checked=item.selected;check.onchange=()=>{item.selected=check.checked;syncSelection();};
+ const info=node("div");info.append(node("small",item.row.player+" · "+item.row.round),seriesRow({...item.row,score:TrapTraining.score(item.row)},false));wrap.append(check,info);$("import-rows").append(wrap);}
+ syncSelection();
+}
+function syncSelection(){const count=pending.filter(x=>x.selected).length;$("select-rounds").checked=!!pending.length&&count===pending.length;$("select-rounds").indeterminate=count>0&&count<pending.length;$("save-training").disabled=trainingBusy||count===0;}
+$("select-rounds").onchange=()=>{for(const r of pending)r.selected=$("select-rounds").checked;renderPending();};
+$("cancel-training").onclick=()=>{pending=[];$("training-file").value="";renderPending();};
+$("training-file").onchange=async()=>{
+ if(trainingBusy)return;pending=[];renderPending();const file=$("training-file").files[0];if(!file)return;
+ try{if(file.size>20*1024*1024)throw Error("training_format");const p=TrapTraining.parse(JSON.parse(await file.text()));
+ pending=p.rows.map(row=>({row,selected:false}));$("training-status").textContent=p.skipped?t("training_ignored")+p.skipped:"";renderPending();}
+ catch{$("training-status").textContent=t("training_format");}
+};
+$("save-training").onclick=async()=>{
+ if(trainingBusy)return;const rows=pending.filter(x=>x.selected).map(x=>x.row);if(!rows.length)return;
+ trainingBusy=true;syncSelection();
+ try{if(demo){const unique=new Map((training?.raw||[]).map(r=>[TrapTraining.identity(r),r]));const before=unique.size;for(const r of rows)unique.set(TrapTraining.identity(r),r);const raw=[...unique.values()];training={raw,rows:raw.map(r=>({...r,score:TrapTraining.score(r)})),stats:TrapTraining.stats(raw),inserted:raw.length-before,isPublic:false};}
+ else training=await trainingRequest("import",{rows});
+ $("training-status").textContent=t("training_added")+training.inserted+". "+t("training_duplicate");pending=[];$("training-file").value="";
+ }catch(e){$("training-status").textContent=t(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+ finally{trainingBusy=false;renderPending();renderTraining();}
+};
+$("training-public").onchange=async()=>{
+ if(trainingBusy||demo||publicView)return;trainingBusy=true;
+ try{training=await trainingRequest("visibility",{isPublic:$("training-public").checked});}
+ catch(e){$("training-status").textContent=t(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+ finally{trainingBusy=false;renderTraining();}
+};
 function renderProfile(){
   $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
   if(!profile)return;
@@ -230,13 +304,9 @@ function renderProfile(){
     $("records").append(item);
   }
   $("history").replaceChildren();
-  for(const x of profile.history||[]){
-    const row=node("div",null,"history-row"),left=node("div");
-    left.append(categoryNode(x),node("div",preset(x)),node("small",dateText(x.end)));
-    row.append(left,node("strong",x.score+"/25"));$("history").append(row);
-  }
+  renderSeries($("history"),(profile.history||[]).map(x=>({...x,day:x.end?new Date(x.end*1000).toISOString().slice(0,10):null})),true);
   $("history-empty").hidden=(profile.history||[]).length>0;
-  renderBadges();
+  renderBadges();renderTraining();
 }
 function render(){
   syncSettings();syncSkin();syncAvatar();syncTabs();
@@ -257,7 +327,7 @@ function render(){
     $("page-subtitle").textContent=t("publicReady");
     $("profile-label").textContent=t("publicReady");
   }
-  $("current").hidden=!data;
+  $("current").hidden=!data||profileDemo;
   if(data){
     const x=data.result;$("score").textContent=x.score;$("preset").textContent="H"+x.h+"C"+x.c;
     $("category").textContent=category(x);$("category").dataset.category=category(x);
@@ -305,7 +375,7 @@ $("profile-settings").onsubmit=async e=>{
       isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
     if(profile.card){const age=$("card-age").value;body.card={name:$("card-name").value,city:$("card-city").value,age:age===""?null:Number(age),gunSerial:$("card-serial").value.trim()||null};}
     const r=await request(body);
-    profile=r.profile;settingsStatus="settingsSaved";
+    profile=r.profile;settingsStatus="settingsSaved";trainingLoadedFor=null;
   }catch(e){settingsStatus=Object.hasOwn(lt,e.message)?e.message:"unavailable";}
   finally{$("save-settings").disabled=false;render();}
 };
@@ -337,12 +407,12 @@ $("claim").onsubmit=async e=>{
     try{
       const handle=location.pathname.match(/^\/@([a-z0-9][a-z0-9_-]{2,23})\/?$/i)?.[1];
       if(!handle)throw Error("public_not_found");
-      profile=(await request({action:"publicProfile",handle})).profile;setStatus("publicReady");
+      profile=(await request({action:"publicProfile",handle})).profile;setStatus("publicReady");await loadTraining();
     }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
     render();return;
   }
   // Keep the fragment available for a retry or refresh until saving succeeds.
-  if(demo){profile=structuredClone(demoProfile);data=structuredClone(demoData);setStatus("demo");render();return;}
+  if(demo){profile=structuredClone(demoProfile);if(profileDemo){profile.card={city:"VILNIUS",age:null,gunSerial:null};profile.settings={handle:"test-alpha",isPublic:false,skin:"play",avatar:"silhouette"};profile.handleChangesRemaining=3;}profile.history=profile.history.map((r,i)=>({...r,outcomes:Array.from({length:25},(_,j)=>j<r.score?((j+i)%7===0?2:1):3)}));data=structuredClone(demoData);setStatus("demo");render();return;}
   credential=readCredential();
   try{
     if(hash.has("p")){
