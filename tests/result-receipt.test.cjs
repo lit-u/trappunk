@@ -406,8 +406,22 @@ test("both tabs show only the top 25-target record per category in fixed order; 
  const {get,ready}=runPage("","",async(url)=>({ok:true,json:async()=>url==="/api/training-profile"?{rows:[],stats:{count:7,average:20,best},isPublic:false}:{profile}}),a);
  await ready;
  const expected=["PROH1C2 · ISSF 320/25","FANH2C1 · ISSF 224/25","FUNNYH3C2 · ISSF 725/25"];
- assert.deepEqual(get("records").children.map(r=>r.textContent),expected);
+ assert.deepEqual(get("records").children.map(r=>r.children.slice(0,3).map(c=>c.textContent).join("")),expected);
  get("tab-training").onclick();await new Promise(setImmediate);
- assert.deepEqual(get("training-best").children.map(r=>r.textContent),expected);
+ assert.deepEqual(get("training-best").children.map(r=>r.children.slice(0,3).map(c=>c.textContent).join("")),expected);
  assert.equal(get("training-metrics").children.length,2);
+});
+
+
+test("owner form uses 1–8 latest dated scores per category, not personal best or import order",async()=>{
+ const fan=Array.from({length:10},(_,i)=>({h:2,c:2,program:3,score:10+i,end:1796200300+i*60}));
+ const pro={h:1,c:2,program:3,score:21,end:1796200400};
+ const rows=[{h:2,c:2,program:3,score:25,day:"2026-12-04"},fan[9],pro,...fan.slice(0,9),{h:1,c:2,program:3,score:25}];
+ const best=[{h:2,c:2,program:3,score:25,series:11},{h:1,c:2,program:3,score:25,series:2}];
+ const trainingRows=rows.map(({end,...r})=>({...r,endedAt:end?new Date(end*1000).toISOString():null}));
+ const profile={id:"TF-100000",name:"TEST",history:rows,best,settings:{handle:"test-player",skin:"play",avatar:"silhouette",isPublic:false},card:{}};
+ const x=runPage("","",async(url)=>({ok:true,json:async()=>url==="/api/training-profile"?{rows:trainingRows,stats:{count:rows.length,average:20,best},isPublic:false}:{profile}}),a);
+ await x.ready;
+ const check=id=>{const [p,f]=x.get(id).children;assert.equal(p.children[3].children[1].textContent,"84%");assert.equal(f.children[3].children[1].textContent,"62%");assert.deepEqual(f.children[4].children[1].children.map(c=>c.textContent),["19/25","18/25","17/25","16/25","15/25","14/25","13/25","12/25"]);};
+ check("records");x.get("tab-training").onclick();await new Promise(setImmediate);check("training-best");
 });

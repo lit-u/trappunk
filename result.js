@@ -118,9 +118,25 @@ function categoryNode(x){
   return n;
 }
 function preset(x){return "H"+x.h+"C"+x.c+" · ISSF "+x.program;}
+Object.assign(lt,{formLabel:"FORMA",formRecent:"Paskutinės serijos · naujausia pirma",formUnknown:"Nėra serijų su patikimu laiku"});
+Object.assign(en,{formLabel:"FORM",formRecent:"Recent series · newest first",formUnknown:"No reliably timed series"});
+// Original completion time only; dates without an exact time and missing
+// timestamps cannot establish the latest series reliably.
+function recentForm(rows,key){
+  const dated=[];
+  for(const r of rows){
+    if(category(r)!==key||!Number.isInteger(r.score)||r.score<0||r.score>25)continue;
+    const time=typeof r.end==="number"&&r.end>0?r.end*1000:
+      typeof r.endedAt==="string"&&/T.*(?:Z|[+-]\d{2}:\d{2})$/i.test(r.endedAt)?Date.parse(r.endedAt):NaN;
+    if(Number.isFinite(time))dated.push({time,score:r.score});
+  }
+  dated.sort((a,b)=>b.time-a.time);
+  const recent=dated.slice(0,8).map(r=>r.score);
+  return {recent,percent:recent.length?Math.round(recent.reduce((sum,n)=>sum+n,0)*100/(25*recent.length)):null};
+}
 // Display-only category summary: do not change verified records, badge
 // counters or training storage. On a tied score prefer lower H/C/ISSF.
-function renderBests(container,records){
+function renderBests(container,records,history=null){
   const best=new Map();
   for(const r of records){
     const key=category(r);
@@ -134,6 +150,16 @@ function renderBests(container,records){
     const r=best.get(key);if(!r)continue;
     const item=node("div",null,"record");
     item.append(categoryNode(r),node("span",preset(r),"best-preset"),node("strong",r.score+"/25"));
+    if(history){
+      const f=recentForm(history,key);item.classList.add("with-form");
+      const form=node("div",null,"best-form");
+      form.append(node("small",t("formLabel")),node("strong",f.percent===null?"—":f.percent+"%"),node("small",f.recent.length+" "+t("series")));
+      item.append(form);
+      const recent=node("div",null,"best-recent");
+      recent.append(node("small",f.recent.length?t("formRecent"):t("formUnknown")));
+      if(f.recent.length){const chips=node("div",null,"recent-scores");for(const score of f.recent)chips.append(node("span",score+"/25","recent-score"));recent.append(chips);}
+      item.append(recent);
+    }
     container.append(item);
   }
 }
@@ -287,7 +313,7 @@ function renderTraining(){
  $("training-metrics").replaceChildren();$("training-best").replaceChildren();
  const data=training||{rows:[],stats:TrapTraining.stats([]),isPublic:false};
  for(const [label,value] of [[t("training_count"),data.stats.count],[t("training_avg"),data.stats.average===null?"—":data.stats.average.toFixed(1)]]){const e=node("div",null,"record");e.append(node("span",label),node("strong",String(value)));$("training-metrics").append(e);}
- renderBests($("training-best"),data.stats.best);
+ renderBests($("training-best"),data.stats.best,publicView?null:data.rows);
  renderSeries($("training-history"),data.rows,false);
  $("training-visibility-label").hidden=publicView||demo||!profile?.settings;
  $("training-public").disabled=!!profile?.restrictedPilot||!profile?.settings?.isPublic||!training||trainingBusy;
@@ -333,7 +359,7 @@ function renderProfile(){
   $("player-id").hidden=publicView;
   $("avatar-picker").hidden=publicView;
   $("private-history").hidden=publicView;
-  renderBests($("records"),profile.best||[]);
+  renderBests($("records"),profile.best||[],publicView?null:profile.history||[]);
   $("history").replaceChildren();
   renderSeries($("history"),(profile.history||[]).map(x=>({...x,day:x.end?new Date(x.end*1000).toISOString().slice(0,10):null})),true);
   $("history-empty").hidden=(profile.history||[]).length>0;
