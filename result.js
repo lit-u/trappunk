@@ -218,6 +218,16 @@ function drawMemberQR(){
 $("download-qr").onclick=()=>{if(publicView||demo||!profile?.card||qrId!==profile.id)return;const a=document.createElement("a");a.download=profile.id+".png";a.href=$("member-qr").toDataURL("image/png");a.click();};
 $("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential)return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
 function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
+// Display original completion time in the viewer's local timezone; never use import time.
+function seriesDate(r){
+ const d=r.end?new Date(r.end*1000):r.endedAt?new Date(r.endedAt):null;
+ if(d&&Number.isFinite(d.getTime())){
+  const pad=n=>String(n).padStart(2,"0");
+  const day=d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+  return {day,time:pad(d.getHours())+":"+pad(d.getMinutes())};
+ }
+ return {day:r.day||null,time:null};
+}
 function seriesRow(r,verified){
  const el=node("div",null,"series-row"),meta=node("div",null,"series-meta");
  const cat=categoryNode(r);meta.append(cat,node("small",preset(r)));
@@ -227,11 +237,13 @@ function seriesRow(r,verified){
  if(Array.isArray(r.outcomes)&&r.outcomes.length===25){
   for(const [i,v] of r.outcomes.entries()){const cell=node("span",v===1?"✓":v===2?"2":"×","series-target outcome-"+v);cell.setAttribute("aria-label",(i+1)+" "+["","HIT1","HIT2","MISS"][v]);strip.append(cell);}
  }else{strip.append(node("span","—","missing-outcomes"));}
- el.append(meta,strip,node("strong",r.score+"/25","series-score"));return el;
+ const right=node("div",null,"series-right");right.append(node("strong",r.score+"/25","series-score"));
+ const when=seriesDate(r);if(!publicView)right.append(node("small",when.time||"—","series-time"));
+ el.append(meta,strip,right);return el;
 }
 function renderSeries(container,rows,verified){
  container.replaceChildren();let last=undefined;
- for(const r of rows){const row=seriesRow(r,verified);if(last!==undefined&&last!==r.day)row.classList.add("day-start");last=r.day;container.append(row);}
+ for(const r of rows){const {day}=seriesDate(r);if(!publicView&&last!==day){const header=node("div",day||t("training_unknown"),"series-day");container.append(header);}last=day;container.append(seriesRow(r,verified));}
 }
 async function trainingRequest(action,extra={}){
  const b={action,...extra};if(action!=="public")b.recoveryToken=credential;
@@ -260,7 +272,7 @@ function renderTraining(){
 function renderPending(){
  $("import-preview").hidden=!pending.length;$("import-rows").replaceChildren();
  for(const [i,item] of pending.entries()){const wrap=node("label",null,"import-item"),check=node("input");check.type="checkbox";check.checked=item.selected;check.onchange=()=>{item.selected=check.checked;syncSelection();};
- const info=node("div");info.append(node("small",item.row.player+" · "+item.row.round),seriesRow({...item.row,score:TrapTraining.score(item.row)},false));wrap.append(check,info);$("import-rows").append(wrap);}
+ const info=node("div");info.append(node("small",item.row.player+" · "+item.row.round+" · "+(seriesDate(item.row).day||t("training_unknown"))),seriesRow({...item.row,score:TrapTraining.score(item.row)},false));wrap.append(check,info);$("import-rows").append(wrap);}
  syncSelection();
 }
 function syncSelection(){const count=pending.filter(x=>x.selected).length;$("select-rounds").checked=!!pending.length&&count===pending.length;$("select-rounds").indeterminate=count>0&&count<pending.length;$("save-training").disabled=trainingBusy||count===0;}

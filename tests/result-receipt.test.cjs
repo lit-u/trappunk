@@ -155,11 +155,11 @@ test("demo displays fictional profile; save updates record once; language toggle
   assert.equal(get("badges").children.filter(c=>c.className==="achievement earned").length,1);
   assert.equal(get("record-celebration").hidden,false);
   await get("claim").onsubmit({preventDefault(){}});
-  assert.match(get("records").textContent,/21\/25/);assert.equal(get("history").children.length,4);
+  assert.match(get("records").textContent,/21\/25/);assert.equal(get("history").children.filter(r=>r.className==="series-row").length,4);
   assert.equal(get("claim").hidden,true);
   assert.equal(get("badges").children.filter(c=>c.className==="achievement earned").length,3);
   assert.match(get("record-message").textContent,/NAUJAS ASMENINIS REKORDAS/);
-  await get("claim").onsubmit({preventDefault(){}});assert.equal(get("history").children.length,4);
+  await get("claim").onsubmit({preventDefault(){}});assert.equal(get("history").children.filter(r=>r.className==="series-row").length,4);
   get("lang").onclick();assert.match(get("saved").textContent,/DEMO/);
 });
 test("pilot page displays test warning with no save or fabricated profile",async()=>{
@@ -367,3 +367,5 @@ test("owner tabs default to achievements, preserve unsaved form, support keyboar
   const demo=runPage("?demo=1");await demo.ready;assert.equal(demo.get("profile-tabs").hidden,false);assert.equal(demo.get("panel-achievements").hidden,false);
 });
 
+
+test("private QR history groups by real completion day and compact time",async()=>{const {get,ready}=runPage("?demo=1");await ready;const row=get("history").children.find(e=>e.className==="series-row");assert(row);assert.match(row.textContent,/\d{2}:\d{2}/);assert.match(get("history").textContent,/\d{4}-\d{2}-\d{2}/);});

@@ -7,9 +7,11 @@ CREATE TABLE IF NOT EXISTS public.tf_training_series (
  program smallint NOT NULL CHECK(program BETWEEN 1 AND 10),
  outcomes smallint[] NOT NULL CHECK(cardinality(outcomes)=25 AND array_position(outcomes,NULL) IS NULL AND outcomes <@ ARRAY[1,2,3]::smallint[]),
  day date,
+ ended_at timestamptz,
  imported_at timestamptz NOT NULL DEFAULT now(),
  PRIMARY KEY(participant_id,fingerprint)
 );
+ALTER TABLE public.tf_training_series ADD COLUMN IF NOT EXISTS ended_at timestamptz;
 CREATE TABLE IF NOT EXISTS public.tf_training_visibility (
  participant_id integer PRIMARY KEY REFERENCES public.tf_participants(id),
  is_public boolean NOT NULL DEFAULT false

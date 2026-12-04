@@ -6,13 +6,13 @@ const outcomes=[...Array(17).fill(1),2,...Array(7).fill(3)];
 const raw={schema:"trap-coach-round",version:1,device_serial:"TFG001",player_id:"P01",id:"esp32-round-1",session_type:"SERIES",target_count:25,hits:18,outcomes,hit_code:"H2",clay_code:"C2",issf:6,ended_at:"2026-12-03T08:00:00Z",motion:{secret:"private"}};
 const doc={schema:"trap-coach-export",version:1,rounds:[raw],motion_archives:[{private:"do not store"}]};
 test("exact RESULTS_ALL schema, minimal projection, unknown date not guessed",()=>{
- const a=parse(doc).rows[0];assert.equal(a.day,"2026-12-03");assert.deepEqual(Object.keys(a),["device","player","round","h","c","program","outcomes","day"]);
+ const a=parse(doc).rows[0];assert.equal(a.day,"2026-12-03");assert.equal(a.endedAt,"2026-12-03T08:00:00.000Z");assert.deepEqual(Object.keys(a),["device","player","round","h","c","program","outcomes","day","endedAt"]);
  assert.equal(parse({...doc,rounds:[{...raw,ended_at:null}]}).rows[0].day,null);
  assert.equal(parse({...doc,rounds:[{...raw,hits:25},{...raw,outcomes:[1]},{...raw,session_type:"DRILL"}]}).skipped,3);
  assert.throws(()=>parse({schema:"wrong",rounds:[raw]}));
 });
 test("dedup overlapping and same round from COACH, distinguish another player/device",()=>{
- const a=parse(doc).rows[0];assert.equal(prepare([a,a,{...a,day:null}]).length,1);assert.equal(prepare([a,{...a,player:"P02"},{...a,device:"TFG002"}]).length,3);
+ const a=parse(doc).rows[0];assert.equal(prepare([a,a,{...a,day:null,endedAt:null}]).length,1);assert.equal(prepare([a,{...a,player:"P02"},{...a,device:"TFG002"}]).length,3);
  assert.deepEqual(stats([a]),{count:1,average:18,best:[{h:2,c:2,program:6,score:18}]});
  assert.throws(()=>prepare([{...a,outcomes:Array(25).fill(9)}]));
 });
@@ -28,3 +28,5 @@ test("public training requires both independent flags, returns no date or identi
  assert.equal(await execute(c,{action:"public",handle:"benino"}),null);
  assert.equal(await execute(c,{action:"public",handle:"benino"},{restricted:true}),null);assert.equal(count,1);
 });
+
+test("single round export keeps real timestamp, ignores export time and missing timezone",()=>{const d={...doc,saved_at:"2026-12-04T10:00:00Z"};assert.equal(parse(d).rows.length,1);assert.equal(parse({...d,rounds:[{...raw,ended_at:null}]}).rows[0].endedAt,null);assert.equal(parse({...d,rounds:[{...raw,ended_at:"2026-12-03T08:00:00"}]}).rows[0].endedAt,null);assert.equal(parse({...d,rounds:[{...raw,attempt_ended_utc:1796284800}]}).rows[0].endedAt,new Date(1796284800000).toISOString());});
