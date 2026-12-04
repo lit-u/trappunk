@@ -118,8 +118,8 @@ function categoryNode(x){
   return n;
 }
 function preset(x){return "H"+x.h+"C"+x.c+" · ISSF "+x.program;}
-Object.assign(lt,{formLabel:"FORMA",formRecent:"Paskutinės serijos · naujausia pirma",formUnknown:"Nėra serijų su patikimu laiku"});
-Object.assign(en,{formLabel:"FORM",formRecent:"Recent series · newest first",formUnknown:"No reliably timed series"});
+Object.assign(lt,{formRecent:"Paskutinės serijos · naujausia pirma",formUnknown:"Nėra serijų su patikimu laiku"});
+Object.assign(en,{formRecent:"Recent series · newest first",formUnknown:"No reliably timed series"});
 // Original completion time only; dates without an exact time and missing
 // timestamps cannot establish the latest series reliably.
 function recentForm(rows,key){
@@ -149,15 +149,16 @@ function renderBests(container,records,history=null){
   for(const key of ["MASTER","PRO","FAN","FUNNY"]){
     const r=best.get(key);if(!r)continue;
     const item=node("div",null,"record");
-    item.append(categoryNode(r),node("span",preset(r),"best-preset"),node("strong",r.score+"/25"));
+    item.append(categoryNode(r),node("span",preset(r),"best-preset"),node("strong",String(r.score)));
     if(history){
       const f=recentForm(history,key);item.classList.add("with-form");
       const form=node("div",null,"best-form");
-      form.append(node("small",t("formLabel")),node("strong",f.percent===null?"—":f.percent+"%"),node("small",f.recent.length+" "+t("series")));
+      form.setAttribute("aria-label",lang==="lt"?"Paskutinių serijų vidurkis procentais":"Recent series average in percent");
+      form.append(node("strong",f.percent===null?"—":f.percent+"%"),node("small",f.recent.length+" "+t("series")));
       item.append(form);
       const recent=node("div",null,"best-recent");
       recent.append(node("small",f.recent.length?t("formRecent"):t("formUnknown")));
-      if(f.recent.length){const chips=node("div",null,"recent-scores");for(const score of f.recent)chips.append(node("span",score+"/25","recent-score"));recent.append(chips);}
+      if(f.recent.length){const chips=node("div",null,"recent-scores");for(const score of f.recent)chips.append(node("span",String(score),"recent-score"));recent.append(chips);}
       item.append(recent);
     }
     container.append(item);

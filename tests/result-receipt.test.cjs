@@ -146,7 +146,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
 test("demo displays fictional profile; save updates record once; language toggles, no network/storage",async()=>{
   const {get,ready}=runPage("?demo=1");
   await ready;
-  assert.equal(get("score").textContent,"21");assert.match(get("records").textContent,/19\/25/);assert.equal(get("player-id").textContent,"ID 1 · DEMO");
+  assert.equal(get("score").textContent,"21");assert.ok(get("records").children.some(r=>r.children[2].textContent==="19"));assert.equal(get("player-id").textContent,"ID 1 · DEMO");
   assert.equal(get("claim").hidden,false);
   assert.equal(get("targets").children.length,25);
   assert.equal(get("targets").children.filter(c=>c.className==="target first").length,18);
@@ -155,7 +155,7 @@ test("demo displays fictional profile; save updates record once; language toggle
   assert.equal(get("badges").children.filter(c=>c.className==="achievement earned").length,1);
   assert.equal(get("record-celebration").hidden,false);
   await get("claim").onsubmit({preventDefault(){}});
-  assert.match(get("records").textContent,/21\/25/);assert.equal(get("history").children.filter(r=>r.className==="series-row").length,4);
+  assert.ok(get("records").children.some(r=>r.children[2].textContent==="21"));assert.equal(get("history").children.filter(r=>r.className==="series-row").length,4);
   assert.equal(get("claim").hidden,true);
   assert.equal(get("badges").children.filter(c=>c.className==="achievement earned").length,3);
   assert.match(get("record-message").textContent,/NAUJAS ASMENINIS REKORDAS/);
@@ -405,7 +405,7 @@ test("both tabs show only the top 25-target record per category in fixed order; 
  const profile={id:"TF-100000",name:"TEST",history:[],best,settings:{handle:"test-player",skin:"play",avatar:"silhouette",isPublic:false},card:{city:"",age:null,gunSerial:null}};
  const {get,ready}=runPage("","",async(url)=>({ok:true,json:async()=>url==="/api/training-profile"?{rows:[],stats:{count:7,average:20,best},isPublic:false}:{profile}}),a);
  await ready;
- const expected=["PROH1C2 · ISSF 320/25","FANH2C1 · ISSF 224/25","FUNNYH3C2 · ISSF 725/25"];
+ const expected=["PROH1C2 · ISSF 320","FANH2C1 · ISSF 224","FUNNYH3C2 · ISSF 725"];
  assert.deepEqual(get("records").children.map(r=>r.children.slice(0,3).map(c=>c.textContent).join("")),expected);
  get("tab-training").onclick();await new Promise(setImmediate);
  assert.deepEqual(get("training-best").children.map(r=>r.children.slice(0,3).map(c=>c.textContent).join("")),expected);
@@ -422,6 +422,6 @@ test("owner form uses 1–8 latest dated scores per category, not personal best 
  const profile={id:"TF-100000",name:"TEST",history:rows,best,settings:{handle:"test-player",skin:"play",avatar:"silhouette",isPublic:false},card:{}};
  const x=runPage("","",async(url)=>({ok:true,json:async()=>url==="/api/training-profile"?{rows:trainingRows,stats:{count:rows.length,average:20,best},isPublic:false}:{profile}}),a);
  await x.ready;
- const check=id=>{const [p,f]=x.get(id).children;assert.equal(p.children[3].children[1].textContent,"84%");assert.equal(f.children[3].children[1].textContent,"62%");assert.deepEqual(f.children[4].children[1].children.map(c=>c.textContent),["19/25","18/25","17/25","16/25","15/25","14/25","13/25","12/25"]);};
+ const check=id=>{const [p,f]=x.get(id).children;assert.equal(p.children[3].children[0].textContent,"84%");assert.equal(f.children[3].children[0].textContent,"62%");assert.deepEqual(f.children[4].children[1].children.map(c=>c.textContent),["19","18","17","16","15","14","13","12"]);};
  check("records");x.get("tab-training").onclick();await new Promise(setImmediate);check("training-best");
 });
