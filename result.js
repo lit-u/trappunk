@@ -28,20 +28,20 @@ Object.assign(en,{
 });
 Object.assign(lt,{
   settingsTitle:"Redaguoti profilį",handleLabel:"Viešo profilio adresas (@nick)",publicToggle:"Viešai rodyti mano slapyvardį, avatarą, rekordus ir ženklelius.",
-  settingsHint:"Vardas varžybose ir @nick gali skirtis. Amžius ir TFGUN numeris neviešinami.",
-  saveSettings:"Išsaugoti pakeitimus",settingsSaved:"✓ Profilis išsaugotas.",invalid_handle:"3–24 lotyniškos raidės, skaičiai, brūkšneliai ar pabraukimai. Pradėk raide arba skaičiumi.",
-  invalid_settings:"Patikrink slapyvardį ir pasirinkimus.",handle_taken:"Šis slapyvardis jau užimtas arba rezervuotas kitam dalyviui.",handle_reserved:"Šis @nick rezervuotas arba neleistinas. Pasirink kitą.",handle_limit:"Išnaudojai 3 @nick pakeitimus per 12 mėnesių. Palik ankstesnį adresą, jei nori išsaugoti kitus nustatymus.",handleQuota:"Liko @nick pakeitimų: ",handleQuotaPeriod:" / 12 mėn.",public_not_found:"Tokio viešo profilio nėra.",
+  settingsHint:"Adresas sukuriamas automatiškai pagal Nick. Amžius ir TFGUN numeris neviešinami.",
+  saveSettings:"Išsaugoti pakeitimus",settingsSaved:"✓ Profilis išsaugotas.",invalid_handle:"Nick turi būti 3–20 raidžių, skaičių, tarpų ar brūkšnelių. Pradėk raide arba skaičiumi.",
+  invalid_settings:"Patikrink slapyvardį ir pasirinkimus.",handle_taken:"Šis slapyvardis jau užimtas arba rezervuotas kitam dalyviui.",handle_reserved:"Šis @nick rezervuotas arba neleistinas. Pasirink kitą.",handle_limit:"Išnaudojai 3 Nick pakeitimus per 12 mėnesių. Palik esamą Nick, jei nori išsaugoti kitus nustatymus.",handleQuota:"Liko Nick pakeitimų: ",handleQuotaPeriod:" / 12 mėn.",public_not_found:"Tokio viešo profilio nėra.",
   publicReady:"Vieši pasiekimai",goToProfile:"Mano pasiekimai",ownerReady:"Tavo asmeninis profilis."
 });
 Object.assign(en,{
   settingsTitle:"Edit profile",handleLabel:"Public profile address (@nick)",publicToggle:"Show my handle, avatar, personal bests and badges publicly.",
-  settingsHint:"Competition name and @nick may differ. Age and TFGUN serial stay private.",
-  saveSettings:"Save changes",settingsSaved:"✓ Profile saved.",invalid_handle:"3–24 Latin letters, numbers, hyphens or underscores. Start with a letter or digit.",
-  invalid_settings:"Check your nickname and preferences.",handle_taken:"That handle is taken or reserved for another participant.",handle_reserved:"This @nick is reserved or not allowed. Choose another.",handle_limit:"You have used your 3 @nick changes in 12 months. Keep your previous address to save other settings.",handleQuota:"@nick changes remaining: ",handleQuotaPeriod:" / 12 months",public_not_found:"Public profile not found.",
+  settingsHint:"Your address follows your Nick automatically. Age and TFGUN serial stay private.",
+  saveSettings:"Save changes",settingsSaved:"✓ Profile saved.",invalid_handle:"Nick must be 3–20 letters, digits, spaces or hyphens. Start with a letter or digit.",
+  invalid_settings:"Check your nickname and preferences.",handle_taken:"That handle is taken or reserved for another participant.",handle_reserved:"This @nick is reserved or not allowed. Choose another.",handle_limit:"You have used your 3 Nick changes in 12 months. Keep your current Nick to save other settings.",handleQuota:"Nick changes remaining: ",handleQuotaPeriod:" / 12 months",public_not_found:"Public profile not found.",
   publicReady:"Public achievements",goToProfile:"My achievements",ownerReady:"Your private profile."
 });
-Object.assign(lt,{cardName:"Vardas varžybose",optionalDetails:"Papildomi duomenys (neprivalomi)",cardCity:"Miestas",cardAge:"Amžius (neviešas)",cardSerial:"TFGUN numeris",invalid_card:"Patikrink vardą, miestą, amžių ir TFGUN numerį.",extraActions:"Papildomi veiksmai",downloadQr:"Atsisiųsti QR (PNG)",backupRecovery:"Išsisaugoti privačią atkūrimo nuorodą",backupHint:"Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.",backupCopied:"Privati nuoroda nukopijuota.",register:"Dalyvio QR kortelė"});
-Object.assign(en,{cardName:"Competition name",optionalDetails:"Additional details (optional)",cardCity:"City",cardAge:"Age (private)",cardSerial:"TFGUN serial",invalid_card:"Check your name, city, age and TFGUN serial.",extraActions:"Additional actions",downloadQr:"Download QR (PNG)",backupRecovery:"Save private recovery link",backupHint:"Treat the recovery link like a password. Do not share it.",backupCopied:"Private link copied.",register:"Player QR card"});
+Object.assign(lt,{cardName:"Nick",optionalDetails:"Papildomi duomenys (neprivalomi)",cardCity:"Miestas",cardAge:"Amžius (neviešas)",cardSerial:"TFGUN numeris",invalid_card:"Patikrink vardą, miestą, amžių ir TFGUN numerį.",extraActions:"Papildomi veiksmai",downloadQr:"Atsisiųsti QR (PNG)",backupRecovery:"Išsisaugoti privačią atkūrimo nuorodą",backupHint:"Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.",backupCopied:"Privati nuoroda nukopijuota.",register:"Dalyvio QR kortelė"});
+Object.assign(en,{cardName:"Nick",optionalDetails:"Additional details (optional)",cardCity:"City",cardAge:"Age (private)",cardSerial:"TFGUN serial",invalid_card:"Check your name, city, age and TFGUN serial.",extraActions:"Additional actions",downloadQr:"Download QR (PNG)",backupRecovery:"Save private recovery link",backupHint:"Treat the recovery link like a password. Do not share it.",backupCopied:"Private link copied.",register:"Player QR card"});
 Object.assign(lt,{"avatar_silhouette":"Trafaretas","avatar_punk":"Pankas","avatar_goth":"Gotė","avatar_emo":"Emo","avatar_ghost":"Šmėkla","avatar_neon":"Neoninė mergina","avatar_diva":"Disco diva","avatar_witch":"Ragana","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Senis rokeris","avatar_professor":"Profesorius","avatar_alien":"Ateivis","avatar_robot":"Robotas","avatar_vampire":"Vampyras"});
 Object.assign(en,{"avatar_silhouette":"Silhouette","avatar_punk":"Punk","avatar_goth":"Goth","avatar_emo":"Emo","avatar_ghost":"Ghost","avatar_neon":"Neon girl","avatar_diva":"Disco diva","avatar_witch":"Witch","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Rocking grandpa","avatar_professor":"Mad professor","avatar_alien":"Alien","avatar_robot":"Robot","avatar_vampire":"Vampire"});
 Object.assign(lt,{tabAchievements:"Pasiekimai",tabProfile:"Profilis",tabLabel:"Profilio skyriai"});
@@ -184,7 +184,7 @@ function syncSettings(){
   if(s&&profile!==settingsProfile){
     settingsProfile=profile;
     applySkin(s.skin);applyAvatar(s.avatar);
-    if(!publicView){$("handle").value=s.handle??"";$("public-toggle").checked=s.isPublic===true;
+    if(!publicView){$("public-toggle").checked=s.isPublic===true;
       if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";}
     }
   }
@@ -192,7 +192,7 @@ function syncSettings(){
   const owner=canEditProfile()||profileDemo;
   $("profile-settings").hidden=!owner;$("demo-profile-note").hidden=!profileDemo;$("save-settings").disabled=profileDemo;
   $("card-fields").hidden=!owner||!profile.card;
-  $("card-name").disabled=!owner||!profile.card;
+  $("card-name").disabled=!owner||!profile.card||profile.handleChangesRemaining===0;
   if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
   updateAddressPreview();
   const quota=profile?.handleChangesRemaining;$("handle-quota").hidden=!owner||!Number.isInteger(quota);$("handle-quota").textContent=Number.isInteger(quota)?t("handleQuota")+quota+t("handleQuotaPeriod"):"";
@@ -200,8 +200,13 @@ function syncSettings(){
   if(s?.isPublic&&s.handle&&!publicView){$("public-link").href="/@"+s.handle;$("public-link").textContent="/@"+s.handle;}
   $("settings-status").textContent=settingsStatus?t(settingsStatus):"";
 }
-function updateAddressPreview(){const handle=String($("handle").value||"").trim().toLowerCase();$("address-preview").textContent=handle?"trapfan.com/@"+handle:"";}
-$("handle").oninput=updateAddressPreview;
+function updateAddressPreview(){
+  const slug=name=>String(name??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase().replace(/ +/g,"-");
+  const nick=slug($("card-name").value??profile?.name),previous=slug(profile?.name);
+  const handle=nick===previous&&profile?.settings?.handle?profile.settings.handle:nick;
+  $("handle").textContent=/^[a-z0-9][a-z0-9_-]{2,23}$/.test(handle)?"trapfan.com/@"+handle:"—";
+}
+$("card-name").oninput=updateAddressPreview;
 function drawMemberQR(){
   const show=!!profile?.card&&!publicView&&!demo&&/^TF-\d{6}$/.test(profile.id);
   $("member-card").hidden=!show;
@@ -381,9 +386,9 @@ async function request(body){
 $("profile-settings").onsubmit=async e=>{
   e.preventDefault();
   if(publicView||demo||!profile?.settings||!credential)return;
-  $("save-settings").disabled=true;
+  $("save-settings").disabled=true;settingsStatus=null;$("settings-status").textContent="";
   try{
-    const body={action:"updateProfile",recoveryToken:credential,handle:$("handle").value.trim(),
+    const body={action:"updateProfile",recoveryToken:credential,
       isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
     if(profile.card){const age=$("card-age").value;body.card={name:$("card-name").value,city:$("card-city").value,age:age===""?null:Number(age),gunSerial:$("card-serial").value.trim()||null};}
     const r=await request(body);
@@ -419,7 +424,7 @@ $("claim").onsubmit=async e=>{
     try{
       const handle=location.pathname.match(/^\/@([a-z0-9][a-z0-9_-]{2,23})\/?$/i)?.[1];
       if(!handle)throw Error("public_not_found");
-      profile=(await request({action:"publicProfile",handle})).profile;setStatus("publicReady");await loadTraining();
+      profile=(await request({action:"publicProfile",handle})).profile;if(profile.handle!==handle)history.replaceState(null,"","/@"+profile.handle+location.search);setStatus("publicReady");await loadTraining();
     }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
     render();return;
   }

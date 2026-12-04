@@ -53,6 +53,10 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({participants:r.rows.map(publicProfile)});
     }
     if (body.action === "update") {
+      // The unified editor owns nickname + address updates and quota. Older
+      // card clients cannot bypass the quota while profiles are enabled.
+      if (pilotEnabled(process.env,"TF_RESULT_RECEIPTS_ENABLED"))
+        return res.status(409).json({error:"Use the profile editor"});
       // Only the private recovery credential authorizes a change. Never insert,
       // modify the permanent identity, event snapshots, receipts or device registry.
       const r = await db.query("UPDATE public.tf_participants SET name=$2,city=$3,age=$4,owns_tfgun=$5,gun_serial=$6 WHERE recovery_hash=$1 RETURNING "+fields,

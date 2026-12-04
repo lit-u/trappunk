@@ -71,15 +71,14 @@
   <form id="profile-settings" class="profile-settings" hidden>
     <h3 data-msg="settingsTitle">Redaguoti profilį</h3>
     <div id="card-fields" class="card-fields" hidden>
-      <label for="card-name" data-msg="cardName">Vardas varžybose</label><input id="card-name" maxlength="20" autocomplete="off" required disabled>
+      <label for="card-name" data-msg="cardName">Nick</label><input id="card-name" minlength="3" maxlength="20" autocomplete="off" required disabled>
       <details class="optional-fields"><summary data-msg="optionalDetails">Papildomi duomenys (neprivalomi)</summary>
       <label for="card-city" data-msg="cardCity">Miestas</label><input id="card-city" maxlength="20" autocomplete="off">
       <div class="card-two"><div><label for="card-age" data-msg="cardAge">Amžius (neviešas)</label><input id="card-age" type="number" min="0" max="120" step="1"></div>
       <div><label for="card-serial" data-msg="cardSerial">TFGUN numeris</label><input id="card-serial" inputmode="numeric" pattern="[0-9]{1,3}" maxlength="3"></div></div></details>
     </div>
     <label for="handle" data-msg="handleLabel">Profilio adresas (@nick)</label>
-    <input id="handle" type="text" maxlength="24" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="mano-nick" pattern="[A-Za-z0-9][A-Za-z0-9_\-]{2,23}">
-    <p class="small" id="address-preview"></p>
+    <output id="handle" for="card-name" class="derived-handle" aria-live="polite"></output>
     <p class="small" id="handle-quota" hidden></p>
     <label class="agreement public-agreement"><input id="public-toggle" type="checkbox"><span id="public-toggle-label" data-msg="publicToggle">Rodyti viešai mano slapyvardį, avatarą, rekordus ir ženklelius.</span></label>
     <div id="style-options" class="style-options"></div>
