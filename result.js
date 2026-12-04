@@ -118,6 +118,25 @@ function categoryNode(x){
   return n;
 }
 function preset(x){return "H"+x.h+"C"+x.c+" · ISSF "+x.program;}
+// Display-only category summary: do not change verified records, badge
+// counters or training storage. On a tied score prefer lower H/C/ISSF.
+function renderBests(container,records){
+  const best=new Map();
+  for(const r of records){
+    const key=category(r);
+    if(!key||!Number.isInteger(r.score)||r.score<0||r.score>25)continue;
+    const previous=best.get(key);
+    if(!previous||r.score>previous.score||
+       (r.score===previous.score&&(r.h-previous.h||r.c-previous.c||r.program-previous.program)<0))best.set(key,r);
+  }
+  container.replaceChildren();
+  for(const key of ["MASTER","PRO","FAN","FUNNY"]){
+    const r=best.get(key);if(!r)continue;
+    const item=node("div",null,"record");
+    item.append(categoryNode(r),node("span",preset(r),"best-preset"),node("strong",r.score+"/25"));
+    container.append(item);
+  }
+}
 function timeText(seconds){return Math.floor(seconds/60)+":"+String(seconds%60).padStart(2,"0");}
 function dateText(epoch){return new Intl.DateTimeFormat(lang==="en"?"en-GB":"lt-LT",{dateStyle:"medium",timeStyle:"short",timeZone:"UTC"}).format(new Date(epoch*1000))+" UTC";}
 function previousBest(x){return (profile?.best||[]).find(b=>preset(b)===preset(x))?.score??null;}
@@ -268,7 +287,7 @@ function renderTraining(){
  $("training-metrics").replaceChildren();$("training-best").replaceChildren();
  const data=training||{rows:[],stats:TrapTraining.stats([]),isPublic:false};
  for(const [label,value] of [[t("training_count"),data.stats.count],[t("training_avg"),data.stats.average===null?"—":data.stats.average.toFixed(1)]]){const e=node("div",null,"record");e.append(node("span",label),node("strong",String(value)));$("training-metrics").append(e);}
- for(const r of data.stats.best){const e=node("div",null,"record");e.append(categoryNode(r),node("strong",r.score+"/25"),node("small",preset(r)));$("training-best").append(e);}
+ renderBests($("training-best"),data.stats.best);
  renderSeries($("training-history"),data.rows,false);
  $("training-visibility-label").hidden=publicView||demo||!profile?.settings;
  $("training-public").disabled=!!profile?.restrictedPilot||!profile?.settings?.isPublic||!training||trainingBusy;
@@ -314,12 +333,7 @@ function renderProfile(){
   $("player-id").hidden=publicView;
   $("avatar-picker").hidden=publicView;
   $("private-history").hidden=publicView;
-  $("records").replaceChildren();
-  for(const x of profile.best||[]){
-    const item=node("div",null,"record");
-    item.append(categoryNode(x),node("strong",x.score+"/25"),node("span",preset(x)),node("span",x.series+" "+t("series")));
-    $("records").append(item);
-  }
+  renderBests($("records"),profile.best||[]);
   $("history").replaceChildren();
   renderSeries($("history"),(profile.history||[]).map(x=>({...x,day:x.end?new Date(x.end*1000).toISOString().slice(0,10):null})),true);
   $("history-empty").hidden=(profile.history||[]).length>0;

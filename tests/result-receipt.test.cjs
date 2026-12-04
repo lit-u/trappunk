@@ -391,3 +391,23 @@ test("public alias resolves canonical address; private alias is still hidden",as
  assert.match(sql,/tf_profile_handle_registry/);
  assert.match(sql,/p\.is_public/);
 });
+
+
+test("both tabs show only the top 25-target record per category in fixed order; omit empty categories",async()=>{
+ const best=[
+  {h:3,c:2,program:7,score:25,series:1},
+  {h:2,c:2,program:9,score:24,series:1},
+  {h:1,c:2,program:6,score:11,series:1},
+  {h:2,c:1,program:2,score:24,series:1},
+  {h:1,c:2,program:3,score:20,series:1},
+  {h:3,c:1,program:2,score:18,series:1},
+  {h:2,c:2,program:1,score:18,series:1}];
+ const profile={id:"TF-100000",name:"TEST",history:[],best,settings:{handle:"test-player",skin:"play",avatar:"silhouette",isPublic:false},card:{city:"",age:null,gunSerial:null}};
+ const {get,ready}=runPage("","",async(url)=>({ok:true,json:async()=>url==="/api/training-profile"?{rows:[],stats:{count:7,average:20,best},isPublic:false}:{profile}}),a);
+ await ready;
+ const expected=["PROH1C2 · ISSF 320/25","FANH2C1 · ISSF 224/25","FUNNYH3C2 · ISSF 725/25"];
+ assert.deepEqual(get("records").children.map(r=>r.textContent),expected);
+ get("tab-training").onclick();await new Promise(setImmediate);
+ assert.deepEqual(get("training-best").children.map(r=>r.textContent),expected);
+ assert.equal(get("training-metrics").children.length,2);
+});
