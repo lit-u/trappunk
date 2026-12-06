@@ -4,7 +4,7 @@
   const AGE_GROUPS=ages.groups,ageGroup=ages.fromAge;
   const modeFor=hc=>Object.keys(MODES).find(k=>MODES[k].includes(hc))||null;
   const RECORD_SERIES=8;
-  const SCOPES=Object.freeze(["world","events","schools","competitions"]);
+  const SCOPES=Object.freeze(["world","teams","events","schools","competitions"]);
   const EVENTS=Object.freeze([
     {slug:"palanga-pool-demo",scope:"events",title:{lt:"PALANGOS BASEINAS · DEMO",en:"PALANGA SWIMMING POOL · DEMO"},place:{lt:"Palanga, Lietuva",en:"Palanga, Lithuania"},date:"2026-12-06",description:{lt:"Išgalvotas renginio scenarijus, ne tikras paskelbtas renginys.",en:"Fictional event scenario, not an announced real event."}},
     {slug:"school-cup-demo",scope:"schools",title:{lt:"MOKYKLŲ TAURĖ · DEMO",en:"SCHOOL CUP · DEMO"},place:{lt:"Demo mokykla",en:"Demo school"},date:"2026-12-05",description:{lt:"Išgalvotos mokyklos įskaita. Tikrų mokinių duomenys nenaudojami.",en:"Fictional school division. No real student data."}},
@@ -68,7 +68,7 @@
   const rows=fixtureRows.map(project).filter(Boolean);
   function contextRows(context){
     if(context.notFound)return [];
-    return rows.filter(r=>context.event?r.event===context.event.slug:context.scope==="world"?r.scope==="world"&&r.event===null:r.scope===context.scope);
+    return rows.filter(r=>context.event?r.event===context.event.slug:(context.scope==="world"||context.scope==="teams")?r.scope==="world"&&r.event===null:r.scope===context.scope);
   }
   const hasClayChoice=mode=>(MODES[mode]?.length??0)>1;
   const clayFor=hc=>hc.endsWith("C1")?"C1":"C2";
