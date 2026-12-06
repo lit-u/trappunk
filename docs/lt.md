@@ -10,6 +10,8 @@ TRAP: pasirinkite AIM nustatymus, prireikus LOOK peržiūrėkite trajektorijas, 
 
 MASTER H1C1, PRO H1C2, FAN H2C1/C2, FUNNY H3C1/C2. H1 griežčiausias, H3 atlaidesnis; C1 mažesnis, C2 didesnis virtualus taikinys. Lyginkite tik tuos pačius H/C. 1★ už 16/25, 2★ už bendrą 42/50 per dvi iš eilės užbaigtas įprastas vienodų H/C serijas; 3–5 lygiai priklauso nuo build, viešame COACH puslapyje pažymėti planuojami. Krypties pratimai ir UNTIL MISS nėra įprastos serijos. Oficialaus 200 taikinių Challenge kryptis — tik H1C1 arba H1C2, aštuonios gretimos serijos, galutinės įrodymo taisyklės dar nepatvirtintos.
 
+TRAP režime virtualių lėkštelių trajektorijos paremtos dešimčia ISSF schemų. Pasirinktoje schemoje skrydžio trajektorijos visais sunkumo lygiais – nuo MASTER iki FUNNY – vienodos. Keičiasi lėkštelės dydis ir pataikymo zona, o ne skrydžio trajektorija. Paspauskite taikiklio (AIM) ženkliuką su kryželiu ir pradėkite nuo lengviausio lygio FUNNY (Hit3 Clay2). Kai priprasite, rinkitės sudėtingesnius nustatymus.
+
 ## Kaip išsaugoti ir analizuoti?
 
 Palaikomuose build įdėkite veikiančią FAT32 microSD kortelę (tik išjungę maitinimą). Išbandyta 32 GB, 32 KB allocation unit. Baigę seriją atverkite COACH ir RESULTS eksportą / EXPORT ALL arba EXPORT HTML, palaukite išsaugojimo patvirtinimo. RESULTS_ALL_*.JSON — rezultatų kopija; COACH_*.HTML — savarankiškas analizės puslapis su tuo metu užfiksuotais duomenimis. Foto — ekrano vaizdas, REC*.WAV — garso įrašas.
