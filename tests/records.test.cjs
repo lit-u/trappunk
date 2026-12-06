@@ -26,12 +26,38 @@ test("category, location and demographic filters combine; unset demographics exc
   assert.ok(R.options(world,f).cities.every(x=>x.startsWith("LT|")));
   assert.ok(R.filterRows(world,{...R.defaults(),gender:"female"}).every(r=>r.gender==="female"));
 });
-test("distinction by H/C and event, same participant across programs, exact ties and average, total outcomes",()=>{
-  const base={...world[0],playerId:"a",nick:"A",score:20,first:18,second:2,miss:5,hc:"H1C1",mode:"MASTER",program:1};
-  const rows=[base,{...base,score:10,first:10,second:0,miss:15},{...base,playerId:"b",nick:"B"},{...base,playerId:"c",nick:"C",score:19,first:19,second:0,miss:6},{...base,program:2},{...base,hc:"H1C2",mode:"PRO"},{...base,event:"some-event",scope:"events"}];
-  const groups=R.aggregate(rows);assert.equal(groups.length,3);
-  const g=groups.find(g=>g.hc==="H1C1"&&!g.event);assert.deepEqual(g.results.map(r=>[r.nick,r.rank,r.best,r.series,r.avg]),[["A",1,20,3,50/3],["B",1,20,1,20],["C",3,19,1,19]]);
-  assert.deepEqual(g.results.map(r=>r.nick),["A","B","C"]); // A has lower AVG but shares BEST rank with B
+const series=(nick,scores,hc="H1C1",scope="world",event=null,baseDay="2026-12-01")=>scores.map((score,i)=>({...world[0],id:nick+"-"+hc+"-"+scope+"-"+event+"-"+i,playerId:nick,nick,score,first:score,second:0,miss:25-score,hc,mode:R.modeFor(hc),program:i%2?1:3,scope,event,date:baseDay,playedAt:baseDay+"T08:"+String(i*2).padStart(2,"0")+":00Z"}));
+test("best historical block remains when later form drops; improves on higher consecutive block",()=>{
+  const past=series("A",[23,21,24,20,22,25,23,24]);
+  const down=series("A",[23,21,24,20,22,25,23,24,10,10]);
+  assert.equal(R.aggregate(past)[0].results[0].best,182);
+  const a=R.aggregate(down.reverse())[0].results[0]; // upload order must not matter
+  assert.equal(a.best,182);assert.deepEqual(a.record.series.map(x=>x.score),[23,21,24,20,22,25,23,24]);
+  assert.equal(a.record.first+a.record.second+a.record.miss,200);
+  const up=series("A",[23,21,24,20,22,25,23,24,25,25,25,25,25,25,25,25]);
+  const improved=R.aggregate(up)[0].results[0];assert.equal(improved.best,200);
+  assert.equal(improved.record.series.length,8);assert.ok(improved.record.series.every(x=>x.score===25));
+});
+test("never cherry-pick top 8; incomplete chronology and duplicate QR cannot qualify",()=>{
+  const rows=series("A",[25,25,25,25,0,25,25,25,25]);
+  assert.equal(R.aggregate(rows)[0].results[0].best,175); // not 200 by cherry-picking
+  const seven=series("B",[25,25,25,25,25,25,25]);const partial=R.aggregate([...seven,seven[0]])[0].results[0];
+  assert.equal(partial.best,null);assert.equal(partial.rank,null);assert.equal(partial.series,7);
+  const unknown=series("U",Array(8).fill(25));unknown[3].playedAt=null;
+  assert.equal(R.aggregate(unknown)[0].results[0].best,null);
+  const tied=series("T",Array(8).fill(25));tied[3].playedAt=tied[4].playedAt;
+  assert.equal(R.aggregate(tied)[0].results[0].rank,null);
+  const eight=series("Z",Array(8).fill(0));
+  assert.equal(R.aggregate(eight)[0].results[0].best,0);
+});
+test("exact divisions, ranks and ties; 25-target event demo stays independent",()=>{
+  const a=series("A",Array(8).fill(20)),b=series("B",Array(8).fill(20)),c=series("C",Array(8).fill(19)),d=series("D",Array(7).fill(25));
+  const groups=R.aggregate([...a,...b,...c,...d,...series("A",Array(7).fill(25),"H1C2"),...series("A",[23,25],"H1C1","events","some-event")]);
+  assert.equal(groups.length,3);
+  const g=groups.find(g=>g.hc==="H1C1"&&!g.event);assert.equal(g.targetCount,200);assert.deepEqual(g.results.map(r=>[r.nick,r.rank,r.best,r.series]),[["A",1,160,8],["B",1,160,8],["C",3,152,8],["D",null,null,7]]);
+  assert.equal(g.ranked,3);assert.equal(g.pending,1);
+  assert.equal(groups.find(g=>g.hc==="H1C2").results[0].best,null);
+  const event=groups.find(g=>g.event==="some-event");assert.equal(event.targetCount,25);assert.equal(event.results[0].best,25);
   const n=R.totals(world);assert.equal(n.first+n.second+n.miss,n.targets);assert.equal(n.targets,25*n.series);
 });
 test("clay controls only FAN and FUNNY; correct mapping and separate ranks",()=>{
@@ -54,7 +80,7 @@ test("clay controls only FAN and FUNNY; correct mapping and separate ranks",()=>
   }
   const dated=R.filterRows(world,{...R.defaults(),year:"2026",metric:"avg"});
   assert.ok(dated.some(r=>r.date.startsWith("2025"))&&dated.some(r=>r.date.startsWith("2026")));
-  for(const g of R.aggregate(dated))assert.ok(g.results.every((r,i)=>i===0||g.results[i-1].best>=r.best));
+  for(const g of R.aggregate(dated)){const ranked=g.results.filter(r=>r.rank!==null);assert.ok(ranked.every((r,i)=>i===0||ranked[i-1].best>=r.best));assert.ok(g.results.every(r=>r.rank===null||r.record.series.length===8));}
 });
 test("static routes and CSP, no exact age input in profile",()=>{
   const html=fs.readFileSync("records.html","utf8");assert.match(html,/DEMO/);assert.match(html,/records-page\.js/);assert.doesNotMatch(html,/id="(?:summary|program|hc|year|metric)"/);for(const key of ["program","hc","year","metric"])assert.ok(!Object.hasOwn(R.defaults(),key));

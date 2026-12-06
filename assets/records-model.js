@@ -3,6 +3,7 @@
   const MODES=Object.freeze({MASTER:["H1C1"],PRO:["H1C2"],FAN:["H2C1","H2C2"],FUNNY:["H3C1","H3C2"]});
   const AGE_GROUPS=ages.groups,ageGroup=ages.fromAge;
   const modeFor=hc=>Object.keys(MODES).find(k=>MODES[k].includes(hc))||null;
+  const RECORD_SERIES=8;
   const SCOPES=Object.freeze(["world","events","schools","competitions"]);
   const EVENTS=Object.freeze([
     {slug:"palanga-pool-demo",scope:"events",title:{lt:"PALANGOS BASEINAS · DEMO",en:"PALANGA SWIMMING POOL · DEMO"},place:{lt:"Palanga, Lietuva",en:"Palanga, Lithuania"},date:"2026-12-06",description:{lt:"Išgalvotas renginio scenarijus, ne tikras paskelbtas renginys.",en:"Fictional event scenario, not an announced real event."}},
@@ -41,13 +42,14 @@
         for(const [mi,hc] of Object.values(MODES).flat().entries()){
           if(ci===3&&hc!=="H1C1"&&hc!=="H1C2")continue;
           if((pi+mi+ci)%5===0)continue;
-          for(let si=0;si<4;si++){
-            const program=si===3?1:3;
-            const score=Math.min(25,12+((pi*7+mi*5+si*3+ci*2)%14));
+          const count=ci===0?[12,10,9,8,7,12,10,6,8,9,12,7][pi]:4;
+          for(let si=0;si<count;si++){
+            const program=si%4===3?1:3;
+            const score=Math.min(25,12+((pi*7+mi*5+si*(3+(ci===0?pi%3:0))+ci*2)%14));
             const second=hc.endsWith("C1")?0:Math.min(score,(pi+mi+si)%6);
-            const day=String(3+(pi+si)%4).padStart(2,"0");
-            const date=ctx.slug?EVENTS.find(e=>e.slug===ctx.slug).date:(si===3?"2025-11-18":"2026-12-"+day);
-            out.push({id:"demo-series-"+out.length,player:p,hc,program,first:score-second,second,score,date,event:ctx.slug,scope:ctx.scope,source:ctx.source,verified:true,synthetic:true});
+            const date=ctx.slug?EVENTS.find(e=>e.slug===ctx.slug).date:si===0?"2025-11-18":"2026-12-"+String(1+Math.floor((si-1)/2)).padStart(2,"0");
+            const playedAt=date+"T"+String(8+mi).padStart(2,"0")+":"+String(si*4).padStart(2,"0")+":00Z";
+            out.push({id:"demo-series-"+out.length,player:p,hc,program,first:score-second,second,score,date,playedAt,event:ctx.slug,scope:ctx.scope,source:ctx.source,verified:true,synthetic:true});
           }
         }
       }
@@ -61,7 +63,7 @@
     const p=row.player;
     if(!row.verified||!row.synthetic||!p.publicProfile)return null;
     const country=p.countryPublic?p.country:null;
-    return {id:row.id,playerId:p.id,nick:p.nick,country,city:country&&p.cityPublic?p.city:null,gender:p.genderPublic&&["male","female"].includes(p.gender)?p.gender:null,ageGroup:p.agePublic?ageGroup(p.age):null,hc:row.hc,mode:modeFor(row.hc),program:row.program,first:row.first,second:row.second,score:row.score,miss:25-row.score,date:row.date,event:row.event,scope:row.scope,source:row.source};
+    return {id:row.id,playerId:p.id,nick:p.nick,country,city:country&&p.cityPublic?p.city:null,gender:p.genderPublic&&["male","female"].includes(p.gender)?p.gender:null,ageGroup:p.agePublic?ageGroup(p.age):null,hc:row.hc,mode:modeFor(row.hc),program:row.program,first:row.first,second:row.second,score:row.score,miss:25-row.score,date:row.date,playedAt:row.playedAt,event:row.event,scope:row.scope,source:row.source};
   }
   const rows=fixtureRows.map(project).filter(Boolean);
   function contextRows(context){
@@ -80,22 +82,47 @@
     const cities=[...new Set(source.filter(r=>f.country==="all"||r.country===f.country).map(cityValue).filter(Boolean))].sort();
     return {countries,cities,clays:hasClayChoice(f.mode)?["C1","C2"]:[]};
   }
+  // The history is the chronological sequence of submitted and verified series
+  // in one exact H/C division. A missing physical attempt cannot be detected
+  // from voluntarily uploaded standalone QR receipts. Do not select top 8.
+  function bestEight(history){
+    if(history.length<RECORD_SERIES)return null;
+    const series=history.map(r=>({...r,time:typeof r.playedAt==="string"?Date.parse(r.playedAt):NaN})).sort((a,b)=>a.time-b.time);
+    // Do not guess order or rank unknown/tied timestamps.
+    if(series.some((r,i)=>!Number.isFinite(r.time)||(i>0&&r.time===series[i-1].time)))return null;
+    let sum=0,best=-1,start=0;
+    for(let i=0;i<series.length;i++){
+      sum+=series[i].score;
+      if(i>=RECORD_SERIES)sum-=series[i-RECORD_SERIES].score;
+      if(i>=RECORD_SERIES-1&&sum>best){best=sum;start=i-RECORD_SERIES+1;}
+    }
+    const block=series.slice(start,start+RECORD_SERIES).map(({time,...r})=>r);
+    return {score:best,series:block,first:block.reduce((n,r)=>n+r.first,0),second:block.reduce((n,r)=>n+r.second,0),miss:block.reduce((n,r)=>n+r.miss,0)};
+  }
   function aggregate(source){
-    const byGroup=new Map();
+    const byGroup=new Map(),seen=new Set();
     for(const r of source){
+      if(seen.has(r.id))continue;seen.add(r.id);
       const key=[r.hc,r.scope,r.event||"world"].join("|");let group=byGroup.get(key);
-      if(!group){group={key,mode:r.mode,hc:r.hc,event:r.event,scope:r.scope,players:new Map()};byGroup.set(key,group);}
+      if(!group){group={key,mode:r.mode,hc:r.hc,event:r.event,scope:r.scope,targetCount:r.scope==="world"?200:25,players:new Map()};byGroup.set(key,group);}
       let p=group.players.get(r.playerId);
       if(!p){p={playerId:r.playerId,nick:r.nick,country:r.country,city:r.city,gender:r.gender,ageGroup:r.ageGroup,best:0,sum:0,series:0,first:0,second:0,miss:0,history:[]};group.players.set(r.playerId,p);}
-      p.best=Math.max(p.best,r.score);p.sum+=r.score;p.series++;p.first+=r.first;p.second+=r.second;p.miss+=r.miss;p.history.push({date:r.date,score:r.score,first:r.first,second:r.second,miss:r.miss});
+      p.best=Math.max(p.best,r.score);p.sum+=r.score;p.series++;p.first+=r.first;p.second+=r.second;p.miss+=r.miss;p.history.push({id:r.id,date:r.date,playedAt:r.playedAt,score:r.score,first:r.first,second:r.second,miss:r.miss});
     }
-    const compare=(a,b)=>b.best-a.best;
     return [...byGroup.values()].sort((a,b)=>a.hc.localeCompare(b.hc)||String(a.event).localeCompare(String(b.event))).map(g=>{
-      const sorted=[...g.players.values()].sort((a,b)=>compare(a,b)||a.nick.localeCompare(b.nick));let rank=0;
-      const results=sorted.map((p,i)=>{if(i===0||compare(sorted[i-1],p)!==0)rank=i+1;return {...p,rank,avg:p.sum/p.series,history:p.history.sort((a,b)=>b.date.localeCompare(a.date))};});
-      const {players,...rest}=g;return {...rest,results:results.slice(0,100),total:results.length};
+      const world=g.targetCount===200;
+      const players=[...g.players.values()].map(p=>{
+        const record=world?bestEight(p.history):null;
+        return {...p,best:world?(record?.score??null):p.best,record,avg:p.sum/p.series,history:p.history.sort((a,b)=>String(b.playedAt??b.date).localeCompare(String(a.playedAt??a.date)))};
+      });
+      const ranked=players.filter(p=>p.best!==null).sort((a,b)=>b.best-a.best||a.nick.localeCompare(b.nick));
+      const pending=players.filter(p=>p.best===null).sort((a,b)=>b.series-a.series||a.nick.localeCompare(b.nick));
+      let rank=0;
+      const results=ranked.map((p,i)=>{if(i===0||ranked[i-1].best!==p.best)rank=i+1;return {...p,rank};});
+      const {players:_,...rest}=g;
+      return {...rest,results:[...results,...pending.map(p=>({...p,rank:null}))].slice(0,100),total:players.length,ranked:ranked.length,pending:pending.length};
     });
   }
   const totals=source=>({players:new Set(source.map(r=>r.playerId)).size,series:source.length,targets:25*source.length,first:source.reduce((n,r)=>n+r.first,0),second:source.reduce((n,r)=>n+r.second,0),miss:source.reduce((n,r)=>n+r.miss,0)});
-  return {MODES,AGE_GROUPS,ageGroup,modeFor,hasClayChoice,clayFor,EVENTS,SCOPES,eventBySlug,route,contextRows,defaults,filterRows,options,aggregate,totals,project,cityValue};
+  return {MODES,RECORD_SERIES,AGE_GROUPS,ageGroup,modeFor,hasClayChoice,clayFor,EVENTS,SCOPES,eventBySlug,route,contextRows,defaults,filterRows,options,bestEight,aggregate,totals,project,cityValue};
 });
