@@ -430,12 +430,18 @@ test("owner form uses 1–8 latest dated scores per category, not personal best 
 
 test("demographics are optional, validated, independently clearable and do not consume Nick quota",async()=>{
   const {normalizeDemographics}=require("../lib/result-receipt.cjs");
+  const genderField=require("node:fs").readFileSync(require("node:path").join(__dirname,"../result.html"),"utf8").match(/<select id="card-gender">([\s\S]*?)<\/select>/)[1];
+  assert.deepEqual([...genderField.matchAll(/<option value="([^"]*)"/g)].map(m=>m[1]),["","male","female"]);
   const member={gender:"female",country_code:"LT",country_public:true};
   assert.deepEqual(normalizeDemographics({},{}),{gender:null,country:null,countryPublic:false});
   assert.deepEqual(normalizeDemographics({},member),{gender:"female",country:"LT",countryPublic:true});
   assert.deepEqual(normalizeDemographics({gender:null,country:null},member),{gender:null,country:null,countryPublic:false});
   assert.throws(()=>normalizeDemographics({country:"ZZ"},member),{code:"invalid_card"});
   assert.throws(()=>normalizeDemographics({gender:"anything"},member),{code:"invalid_card"});
+  assert.throws(()=>normalizeDemographics({gender:"other"},member),{code:"invalid_card"});
+  assert.equal(normalizeDemographics({gender:"male"},member).gender,"male");
+  assert.equal(normalizeDemographics({gender:"female"},member).gender,"female");
+  assert.equal(normalizeDemographics({gender:null},member).gender,null);
   assert.throws(()=>normalizeDemographics({countryPublic:"true"},member),{code:"invalid_card"});
   const calls=[];
   const db={member:async()=>({...member,id:7,name:"TEST"}),savedHandle:async()=>"test",
