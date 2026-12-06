@@ -219,3 +219,10 @@ h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.65rem,5.5vw,5rem);line-height:1.06;
 .help-tabs a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .help-tabs + .section,.help-tabs + .page-intro{padding-top:30px}
 @media(max-width:580px){.help-tabs{padding-top:15px;gap:4px}.help-tabs a{flex:1 1 0;min-width:0;padding:9px 4px;font-size:.75rem;letter-spacing:0;white-space:nowrap}.help-tabs + .section,.help-tabs + .page-intro{padding-top:24px}}
+
+/* Quick Tips: lighter blue panels distinguish hands-on advice from FAQ. */
+#quick-tips h2{color:#a7d8f2}
+#quick-tips .faq-item{background:linear-gradient(115deg,#24485c,#1b3749);border-color:#4c7187}
+#quick-tips .faq-item summary:hover{background:#2b5066}
+#quick-tips .faq-number,#quick-tips .faq-item summary::after{color:#ffc096}
+#quick-tips .faq-answer{color:#dce9f0}
