@@ -8,7 +8,7 @@
   const EVENTS=Object.freeze([
     {slug:"palanga-pool-demo",scope:"events",title:{lt:"PALANGOS BASEINAS · DEMO",en:"PALANGA SWIMMING POOL · DEMO"},place:{lt:"Palanga, Lietuva",en:"Palanga, Lithuania"},date:"2026-12-06",description:{lt:"Išgalvotas renginio scenarijus, ne tikras paskelbtas renginys.",en:"Fictional event scenario, not an announced real event."}},
     {slug:"school-cup-demo",scope:"schools",title:{lt:"MOKYKLŲ TAURĖ · DEMO",en:"SCHOOL CUP · DEMO"},place:{lt:"Demo mokykla",en:"Demo school"},date:"2026-12-05",description:{lt:"Išgalvotos mokyklos įskaita. Tikrų mokinių duomenys nenaudojami.",en:"Fictional school division. No real student data."}},
-    {slug:"compete-demo",scope:"competitions",title:{lt:"TF COMPETE · DEMO",en:"TF COMPETE · DEMO"},place:{lt:"Demo varžybos",en:"Demo competition"},date:"2026-12-04",description:{lt:"Sintetinis TF COMPETE vaizdas. Tai ne oficialios varžybos ir ne asmeniniai QR.",en:"Synthetic TF COMPETE view. Not an official competition and not personal QR."}}
+    {slug:"compete-demo",scope:"competitions",title:{lt:"TF COMPETE · DEMO",en:"TF COMPETE · DEMO"},place:{lt:"Demo varžybos",en:"Demo competition"},date:"2026-12-04",description:{lt:"Gyvų TF COMPETE pasaulio rekordų įskaitos demonstracija. Ne tikri oficialūs rezultatai ir ne asmeniniai QR.",en:"Live TF COMPETE world-record division demo. Not actual official results or personal QR."}}
   ]);
   const eventBySlug=slug=>EVENTS.find(e=>e.slug===slug)||null;
   function route(path,params){

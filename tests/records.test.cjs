@@ -88,3 +88,13 @@ test("static routes and CSP, no exact age input in profile",()=>{
   for(const path of ["/records","/events/:slug"]){assert.equal(cfg.rewrites.find(r=>r.source===path).destination,"/records.html");assert.ok(cfg.headers.find(r=>r.source===path).headers.some(h=>h.key==="Content-Security-Policy"&&h.value.includes("connect-src 'none'")));}
   const profile=fs.readFileSync("result.html","utf8");assert.match(profile,/id="card-age-group"/);assert.doesNotMatch(profile,/id="card-age"/);
 });
+test("playful NOTFORMAL QR label is distinct from official live COMPETE world records in both languages",()=>{
+  const page=fs.readFileSync("assets/records-page.js","utf8"),html=fs.readFileSync("records.html","utf8");
+  assert.equal((page.match(/world:"NOTFORMAL \:\) WORLD RECORDS"/g)||[]).length,2);
+  assert.equal((page.match(/competitions:"COMPETE · WORLD RECORDS"/g)||[]).length,2);
+  assert.match(page,/Neoficialus QR reitingas/);assert.match(page,/Unofficial QR rankings/);
+  assert.match(page,/gyvose TF COMPETE varžybose/);assert.match(page,/live TF COMPETE competition/);
+  assert.match(html,/id="page-title">NOTFORMAL \:\) WORLD RECORDS/);
+  assert.equal(R.route("/records",new URLSearchParams("scope=world")).scope,"world");
+  assert.equal(R.route("/records",new URLSearchParams("scope=competitions")).scope,"competitions");
+});
