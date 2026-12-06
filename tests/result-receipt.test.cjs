@@ -123,12 +123,13 @@ test("production remains disabled even with explicit preview flag",async()=>{
 function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},stored=null,preferences=new Map(),pathname="/result.html"){
   const vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
   class E {
-    constructor(){this.children=[];this._text="";this.classList={toggle(){},add(){}};this.dataset={};}
+    constructor(){this.children=[];this._text="";this.classList={toggle(){},add(){}};this.dataset={};this.value="";}
     set textContent(s){this._text=String(s);this.children=[];}
     get textContent(){return this._text+this.children.map(e=>e.textContent).join("");}
     setAttribute(k,v){this[k]=v;}
     removeAttribute(k){delete this[k];}
     getContext(){return {fillRect(){}};}
+    add(e){this.children.push(e);}
     focus(){this.focused=true;}
     append(...e){this.children.push(...e);} replaceChildren(...e){this.children=e;}
   }
@@ -139,7 +140,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
       if(!k.startsWith("trapfan-profile-skin-v1:")&&!k.startsWith("trapfan-profile-avatar-v1:"))throw Error("unexpected storage write");
       preferences.set(k,v);
     }},
-    URLSearchParams,structuredClone,fetch,Intl,TrapTraining:require("../assets/training-import.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
+    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileCountries:require("../assets/profile-countries.js"),TrapTraining:require("../assets/training-import.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
   const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
   return {get,ready,writes,root:ctx.document.documentElement,preferences,qrPayloads};
 }
@@ -274,7 +275,7 @@ test("public profile explicitly strips private fields, private handle returns 40
   const db={publicProfile:async h=>h==="some-nick"?{id:1,name:"PRIVATE",handle:h,skin:"fan",avatar:"punk",
     history:[{end:123}],best:[{h:2,c:2,program:3,score:21,series:1,device:"secret",end:123}]}:null};
   const r=await loadPublicProfile(db,"SOME-NICK");
-  assert.deepEqual(r,{profile:{handle:"some-nick",settings:{skin:"fan",avatar:"punk"},best:[{h:2,c:2,program:3,score:21,series:1}]}});
+  assert.deepEqual(r,{profile:{handle:"some-nick",settings:{skin:"fan",avatar:"punk"},country:null,best:[{h:2,c:2,program:3,score:21,series:1}]}});
   await assert.rejects(loadPublicProfile(db,"not-public"),{code:"public_not_found",status:404});
 });
 test("server settings override local preferences; owner submits exact change",async()=>{
@@ -293,8 +294,8 @@ test("server settings override local preferences; owner submits exact change",as
   get("skin").value="funny";get("skin").onchange();get("avatar-select").value="punk";get("avatar-select").onchange();
   get("lang").onclick();assert.equal(get("handle").textContent,"trapfan.com/@benino");
   await get("profile-settings").onsubmit({preventDefault(){}});
-  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,isPublic:true,skin:"funny",avatar:"punk",card:{name:"Benino",city:"VILNIUS",age:null,gunSerial:"003"}});
-  assert.equal(get("public-link").href,"/@benino");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"Nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-title").textContent,"BENINO");assert.equal(get("panel-profile").hidden,false);get("tab-achievements").onclick();assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
+  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,isPublic:true,skin:"funny",avatar:"punk",card:{name:"Benino",city:"VILNIUS",age:null,gunSerial:"003",gender:null,country:null,countryPublic:false}});
+  assert.equal(get("public-link").href,"/@benino");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"Nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-nick").textContent,"BENINO");assert.equal(get("panel-profile").hidden,false);get("tab-achievements").onclick();assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
   assert.equal(preferences.get("trapfan-profile-skin-v1:TF-100000"),"master");
 });
 test("public route ignores demo, fragment, and owner credential; no settings or private history",async()=>{
@@ -304,7 +305,7 @@ test("public route ignores demo, fragment, and owner credential; no settings or 
     return {ok:true,json:async()=>({profile:{handle:"test-public",settings:{skin:"master",avatar:"robot"},best:[]}})};
   },a,new Map(),"/@test-public");
   await ready;assert.deepEqual(calls,[{action:"publicProfile",handle:"test-public"},{action:"public",handle:"test-public"}]);
-  assert.equal(root["data-skin"],"master");assert.equal(get("profile-title").textContent,"@test-public");
+  assert.equal(root["data-skin"],"master");assert.equal(get("profile-nick").textContent,"@test-public");
   for(const id of ["skin-picker","avatar-picker","player-id","private-history","profile-settings","current","no-profile","member-card","profile-tabs","panel-profile"])assert.equal(get(id).hidden,true,id);
   await get("profile-settings").onsubmit({preventDefault(){}});assert.equal(calls.length,2);assert.equal(preferences.size,0);
 });
@@ -424,4 +425,45 @@ test("owner form uses 1–8 latest dated scores per category, not personal best 
  await x.ready;
  const check=id=>{const [p,f]=x.get(id).children;assert.equal(p.children[3].children[0].textContent,"84%");assert.equal(f.children[3].children[0].textContent,"62%");assert.deepEqual(f.children[4].children[1].children.map(c=>c.textContent),["19","18","17","16","15","14","13","12"]);};
  check("records");x.get("tab-training").onclick();await new Promise(setImmediate);check("training-best");
+});
+
+
+test("demographics are optional, validated, independently clearable and do not consume Nick quota",async()=>{
+  const {normalizeDemographics}=require("../lib/result-receipt.cjs");
+  const member={gender:"female",country_code:"LT",country_public:true};
+  assert.deepEqual(normalizeDemographics({},{}),{gender:null,country:null,countryPublic:false});
+  assert.deepEqual(normalizeDemographics({},member),{gender:"female",country:"LT",countryPublic:true});
+  assert.deepEqual(normalizeDemographics({gender:null,country:null},member),{gender:null,country:null,countryPublic:false});
+  assert.throws(()=>normalizeDemographics({country:"ZZ"},member),{code:"invalid_card"});
+  assert.throws(()=>normalizeDemographics({gender:"anything"},member),{code:"invalid_card"});
+  assert.throws(()=>normalizeDemographics({countryPublic:"true"},member),{code:"invalid_card"});
+  const calls=[];
+  const db={member:async()=>({...member,id:7,name:"TEST"}),savedHandle:async()=>"test",
+    nickBaseline:async()=>{throw Error("quota should not be used");},updateSettings:async()=>{},
+    updateCard:async(m,p)=>{calls.push(p);return m;},profile:async m=>({id:m.id})};
+  const prefs={recoveryToken:a,skin:"pro",avatar:"punk",isPublic:false,card:{name:"TEST",city:"VILNIUS",age:null,gunSerial:null,gender:"male",country:"LT",countryPublic:true}};
+  assert.deepEqual(await updateProfile(db,prefs),{profile:{id:7}});
+  assert.equal(calls[0].countryPublic,false);assert.equal(calls[0].gender,"male");
+});
+test("public country filter validates country and exposes only explicit record projection",async()=>{
+  const {loadPublicResults}=require("../lib/result-receipt.cjs");
+  const db={publicResults:async country=>{assert.equal(country,"LT");return [{handle:"benino",h:1,c:2,program:3,score:23,series:2,gender:"male",age:42,id:7,city:"PRIVATE"}];}};
+  assert.deepEqual(await loadPublicResults(db,"LT"),{country:"LT",results:[{handle:"benino",h:1,c:2,program:3,score:23,series:2}]});
+  await assert.rejects(loadPublicResults(db,"ZZ"),{code:"invalid_country"});
+  const countries=require("../assets/profile-countries.js");assert.equal(countries.codes.length,249);assert.equal(countries.flag("LT"),"🇱🇹");assert.equal(countries.name("LT","lt"),"Lietuva");
+});
+test("profile editor persists and clears optional fields, private flag visible to owner",async()=>{
+  let p={name:"TEST",id:"TF-100000",handleChangesRemaining:3,card:{city:"VILNIUS",age:null,gunSerial:null,gender:null,country:null,countryPublic:false},history:[],best:[],settings:{handle:"test",skin:"play",avatar:"silhouette",isPublic:false}};
+  const {get,ready}=runPage("","",async(url,o)=>{
+    const req=JSON.parse(o.body);
+    if(req.action==="updateProfile")p={...p,card:req.card,settings:{...p.settings,isPublic:req.isPublic}};
+    return {ok:true,json:async()=>({profile:p})};
+  },a,new Map(),"/me");
+  await ready;assert.equal(get("card-country").children.length,250);assert.equal(get("profile-flag").hidden,true);
+  get("tab-profile").onclick();get("card-country").value="LT";get("card-country").onchange();get("card-gender").value="female";get("card-age").value="33";
+  await get("profile-settings").onsubmit({preventDefault(){}});
+  assert.equal(p.card.gender,"female");assert.equal(p.card.age,33);assert.equal(p.card.country,"LT");assert.equal(p.card.countryPublic,false);assert.equal(get("profile-flag").textContent,"🇱🇹");
+  get("card-gender").value="";get("card-country").value="";get("card-country").onchange();get("card-age").value="";
+  await get("profile-settings").onsubmit({preventDefault(){}});
+  assert.equal(p.card.gender,null);assert.equal(p.card.age,null);assert.equal(p.card.country,null);assert.equal(get("profile-flag").hidden,true);
 });

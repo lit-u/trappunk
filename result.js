@@ -49,6 +49,8 @@ Object.assign(en,{tabAchievements:"Achievements",tabProfile:"Profile",tabLabel:"
 Object.assign(lt,{tabTraining:"Treniruotės",trainingHint:"JSON treniruotės · nepatvirtintos. Jos nekeičia QR rekordų, pasiekimų ar reitingų.",importJson:"IMPORT JSON",chooseRounds:"Pasirink savo serijas",chooseHint:"Patikrink žaidėją ir pažymėk tik savo serijas.",selectAll:"Pažymėti visas",importSave:"Išsaugoti pasirinktas",cancelImport:"Atšaukti",trainingPublic:"Viešai rodyti JSON treniruotes (nepatvirtintos).",trainingBests:"Asmeniniai treniruočių rekordai",trainingHistory:"Importuotos serijos",training_count:"Serijos",training_avg:"Vidurkis",training_format:"Nepalaikomas JSON formatas arba per didelis failas.",training_invalid:"Netinkami serijos duomenys.",training_closed:"Importas dar neatidarytas.",training_public_profile:"Pirma įjunk viešą profilį.",training_ignored:"Praleistos netinkamos ar nebaigtos serijos: ",training_added:"Naujai išsaugota: ",training_duplicate:"Pasikartojančios serijos neįrašytos.",training_private:"Treniruotės privačios. Viešumas galimas tik įjungus viešą profilį.",training_unknown:"Data nežinoma",confirmedHistory:"Patvirtintos QR serijos",targetLegend:"HIT1 · HIT2 · MISS"});
 Object.assign(en,{tabTraining:"Training",trainingHint:"JSON training · unverified. These do not change QR records, achievements or rankings.",importJson:"IMPORT JSON",chooseRounds:"Choose your series",chooseHint:"Check the player and select only your own series.",selectAll:"Select all",importSave:"Save selected",cancelImport:"Cancel",trainingPublic:"Share JSON training publicly (unverified).",trainingBests:"Personal training bests",trainingHistory:"Imported series",training_count:"Series",training_avg:"Average",training_format:"Unsupported JSON format or file too large.",training_invalid:"Invalid series data.",training_closed:"Import is not open yet.",training_public_profile:"Enable your public profile first.",training_ignored:"Invalid or incomplete series skipped: ",training_added:"Newly saved: ",training_duplicate:"Duplicate series were not saved.",training_private:"Training is private. Sharing requires a public profile.",training_unknown:"Unknown date",confirmedHistory:"Verified QR series",targetLegend:"HIT1 · HIT2 · MISS"});
 lt.demoProfileNote="Demonstracinis profilis. Tikri duomenys nesaugomi.";en.demoProfileNote="Demo profile. No real data is stored.";lt.history=lt.confirmedHistory;en.history=en.confirmedHistory;
+Object.assign(lt,{cardGender:"Lytis (nevieša)",genderMale:"Vyras",genderFemale:"Moteris",genderOther:"Kita",notSpecified:"Nenurodyta",cardCountry:"Šalis",countryPublic:"Viešai rodyti šalį ir įtraukti į šalies filtrą.",countryResults:"Vieši patvirtinti rekordai pagal šalį",countryResultsHint:"Ne oficialus varžybų reitingas. Rodoma iki 100 įrašų.",countrySearch:"Rodyti",countryEmpty:"Viešų rekordų nėra.",invalid_country:"Pasirink šalį.",settingsHint:"Adresas sukuriamas pagal Nick. Amžius, lytis ir TFGUN numeris neviešinami."});
+Object.assign(en,{cardGender:"Gender (private)",genderMale:"Male",genderFemale:"Female",genderOther:"Other",notSpecified:"Not specified",cardCountry:"Country",countryPublic:"Show my country publicly and include it in country filters.",countryResults:"Public verified bests by country",countryResultsHint:"Not official competition rankings. Up to 100 entries.",countrySearch:"Show",countryEmpty:"No public bests.",invalid_country:"Choose a country.",settingsHint:"Your address follows your Nick. Age, gender and TFGUN serial stay private."});
 let activeTab="achievements",training=null,pending=[],trainingBusy=false,trainingLoadedFor=null;
 const tabs=["achievements","training","profile"];
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
@@ -225,13 +227,29 @@ for(const name of tabs){
 }
 Object.assign(lt,{pilot_invite:"Privatus bandymas. Pirmiausia atverk savo asmeninę kvietimo nuorodą ir sukurk kortelę.",pilot_private:"Šiame bandyme vieši profiliai ir vaikų registracija išjungti.",pilotPublic:"Viešas profilis kol kas išjungtas (privatus bandymas)."});
 Object.assign(en,{pilot_invite:"Private pilot. Open your invitation and create your player card first.",pilot_private:"Public profiles and child registration are disabled during this pilot.",pilotPublic:"Public profile is disabled during the private pilot."});
+function countryOptions(){
+  for(const id of ["card-country","country-filter"]){
+    const select=$(id),previous=select.value;
+    select.replaceChildren(new Option(t("notSpecified"),""));
+    const options=ProfileCountries.codes.map(code=>[code,ProfileCountries.name(code,lang)]).sort((a,b)=>a[1].localeCompare(b[1],lang));
+    for(const [code,name] of options)select.add(new Option(name,code));
+    select.value=previous;
+  }
+}
+function syncCountryConsent(){
+  const allowed=$("public-toggle").checked&&!!$("card-country").value&&!profile?.restrictedPilot;
+  $("country-public").disabled=!allowed;
+  if(!allowed)$("country-public").checked=false;
+}
+$("public-toggle").onchange=syncCountryConsent;
+$("card-country").onchange=()=>{$("country-public").checked=false;syncCountryConsent();};
 function syncSettings(){
   const s=profile?.settings;
   if(s&&profile!==settingsProfile){
     settingsProfile=profile;
     applySkin(s.skin);applyAvatar(s.avatar);
     if(!publicView){$("public-toggle").checked=s.isPublic===true;
-      if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";}
+      if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";$("card-gender").value=profile.card.gender||"";$("card-country").value=profile.card.country||"";$("country-public").checked=profile.card.countryPublic===true;}
     }
   }
   if(profile?.restrictedPilot){$("card-age").min=18;$("public-toggle").checked=false;$("public-toggle").disabled=true;$("public-toggle-label").textContent=t("pilotPublic");}
@@ -240,6 +258,7 @@ function syncSettings(){
   $("card-fields").hidden=!owner||!profile.card;
   $("card-name").disabled=!owner||!profile.card||profile.handleChangesRemaining===0;
   if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
+  syncCountryConsent();
   updateAddressPreview();
   const quota=profile?.handleChangesRemaining;$("handle-quota").hidden=!owner||!Number.isInteger(quota);$("handle-quota").textContent=Number.isInteger(quota)?t("handleQuota")+quota+t("handleQuotaPeriod"):"";
   $("public-link").hidden=!s?.isPublic||!s?.handle||publicView||demo;
@@ -354,7 +373,9 @@ function renderProfile(){
   $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
   if(!profile)return;
   const displayName=publicView?"@"+profile.handle:profile.name;
-  $("profile-title").textContent=displayName;
+  $("profile-nick").textContent=displayName;
+  const code=publicView?profile.country:profile.card?.country;
+  const flag=$("profile-flag");flag.hidden=!ProfileCountries.valid(code);flag.textContent=ProfileCountries.flag(code);flag.title=ProfileCountries.name(code,lang);flag.setAttribute("aria-label",flag.title);
   $("initial").textContent=(publicView?profile.handle:profile.name).slice(0,1);
   $("player-id").textContent=publicView?"":visibleId(profile.id);
   $("player-id").hidden=publicView;
@@ -367,7 +388,7 @@ function renderProfile(){
   renderBadges();renderTraining();
 }
 function render(){
-  syncSettings();syncSkin();syncAvatar();syncTabs();
+  countryOptions();syncSettings();syncSkin();syncAvatar();syncTabs();
   document.documentElement.lang=lang;
   document.title=lang==="lt"?"Olympic Trap – Mano pasiekimai":"Olympic Trap – My achievements";
   $("lang").textContent=lang==="lt"?"EN":"LT";
@@ -379,6 +400,7 @@ function render(){
   $("status").textContent=t(statusKey);
   $("skin-picker").hidden=publicView;
   $("own-profile-link").hidden=!publicView;
+  $("country-results").hidden=demo||!profile||!!profile.restrictedPilot;
   $("privacy-footer").hidden=publicView;
   if(publicView){
     $("page-title").textContent=profile?"@"+profile.handle:t("publicReady");
@@ -424,6 +446,22 @@ async function request(body){
   const res=await fetch("/api/result-receipt",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),cache:"no-store"});
   const json=await res.json();if(!res.ok)throw Error(json.error==="pilot_closed"?"closed":json.error||"unavailable");return json;
 }
+$("country-filter-form").onsubmit=async e=>{
+  e.preventDefault();const country=$("country-filter").value;if(!ProfileCountries.valid(country))return;
+  $("country-list").replaceChildren();$("country-status").textContent=t("loading");
+  try{
+    const response=await request({action:"publicResults",country});
+    if($("country-filter").value!==country)return;
+    for(const row of response.results){
+      const line=document.createElement("div");line.className="country-result-row";
+      const link=document.createElement("a");link.href="/@"+encodeURIComponent(row.handle);link.textContent=ProfileCountries.flag(country)+" @"+row.handle;
+      const score=document.createElement("span");score.textContent="H"+row.h+"C"+row.c+" · ISSF "+row.program+" · "+row.score+"/25";
+      line.append(link,score);$("country-list").append(line);
+    }
+    $("country-status").textContent=response.results.length?"":t("countryEmpty");
+  }catch(e){$("country-status").textContent=t(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+};
+$("country-filter").onchange=()=>{$("country-list").replaceChildren();$("country-status").textContent="";};
 $("profile-settings").onsubmit=async e=>{
   e.preventDefault();
   if(publicView||demo||!profile?.settings||!credential)return;
@@ -431,7 +469,7 @@ $("profile-settings").onsubmit=async e=>{
   try{
     const body={action:"updateProfile",recoveryToken:credential,
       isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
-    if(profile.card){const age=$("card-age").value;body.card={name:$("card-name").value,city:$("card-city").value,age:age===""?null:Number(age),gunSerial:$("card-serial").value.trim()||null};}
+    if(profile.card){const age=$("card-age").value;body.card={name:$("card-name").value,city:$("card-city").value,age:age===""?null:Number(age),gunSerial:$("card-serial").value.trim()||null,gender:$("card-gender").value||null,country:$("card-country").value||null,countryPublic:$("country-public").checked};}
     const r=await request(body);
     profile=r.profile;settingsStatus="settingsSaved";trainingLoadedFor=null;
   }catch(e){settingsStatus=Object.hasOwn(lt,e.message)?e.message:"unavailable";}
@@ -485,4 +523,5 @@ $("claim").onsubmit=async e=>{
   }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
   render();
 })();
+
 

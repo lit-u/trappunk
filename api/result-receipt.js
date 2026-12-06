@@ -1,5 +1,5 @@
 "use strict";
-const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
+const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,loadPublicResults,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
 const {withTransaction}=require("../lib/result-receipt-db.cjs");
 const {restrictedPilot,pilotEnabled,pilotAuthorized}=require("../lib/participant-registration.cjs");
 function enabled(){return pilotEnabled(process.env,"TF_RESULT_RECEIPTS_ENABLED");}
@@ -24,7 +24,7 @@ module.exports=async function handler(req,res){
     body=publicGet?{action:"publicProfile",handle:req.query.handle}:typeof req.body==="string"?JSON.parse(req.body):req.body;
     if(!body||typeof body!=="object"||Array.isArray(body)||JSON.stringify(body).length>2048)
       throw Error("body");
-    if(!["inspect","claim","profile","updateProfile","publicProfile"].includes(body.action))throw Error("action");
+    if(!["inspect","claim","profile","updateProfile","publicProfile","publicResults"].includes(body.action))throw Error("action");
   }catch{return res.status(400).json({error:"invalid_request"});}
   let db;
   try{
@@ -39,7 +39,7 @@ module.exports=async function handler(req,res){
     }
     if(!enabled())return res.status(503).json({error:"pilot_closed"});
     if(restricted){
-      if(body.action==="publicProfile")return res.status(404).json({error:"public_not_found"});
+      if(["publicProfile","publicResults"].includes(body.action))return res.status(404).json({error:"public_not_found"});
       if(!pilotAuthorized(process.env,body.recoveryToken))return res.status(403).json({error:"pilot_invite"});
       if(body.action==="updateProfile"&&(body.isPublic!==false ||
           (body.card?.age!=null && body.card.age!=="" && Number(body.card.age)<18)))
@@ -55,6 +55,7 @@ module.exports=async function handler(req,res){
       if(body.action==="profile")return loadProfile(tx,body.recoveryToken);
       if(body.action==="updateProfile")return updateProfile(tx,body);
       if(body.action==="publicProfile")return loadPublicProfile(tx,body.handle);
+      if(body.action==="publicResults")return loadPublicResults(tx,body.country);
       return claim(tx,body);
     },{restricted,previewScoped:process.env.VERCEL_ENV==="preview"&&process.env.TF_TRAINING_ENABLED==="1"});
     if(restricted&&body.action==="inspect"&&!response.profile)return res.status(404).json({error:"profile_required"});
@@ -66,4 +67,5 @@ module.exports=async function handler(req,res){
     return res.status(503).json({error:"unavailable"});
   }finally{if(db)await db.end().catch(()=>{});}
 };
+
 
