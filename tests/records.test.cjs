@@ -17,12 +17,12 @@ test("world contains only separate verified synthetic QR context, privacy projec
   }
   assert.deepEqual(R.contextRows(R.route("/events/missing",new URLSearchParams())),[]);
 });
-test("all seven filters combine, country limits city choices and unset demographics are excluded",()=>{
+test("category, location and demographic filters combine; unset demographics excluded",()=>{
   const candidate=world.find(r=>r.country==="LT"&&r.city==="Palanga"&&r.gender==="female"&&r.ageGroup==="22+"&&r.date.startsWith("2026"));
   assert.ok(candidate);
-  const f={...R.defaults(),mode:candidate.mode,hc:candidate.hc,country:candidate.country,city:R.cityValue(candidate),gender:candidate.gender,ageGroup:candidate.ageGroup,year:"2026"};
+  const f={...R.defaults(),mode:candidate.mode,country:candidate.country,city:R.cityValue(candidate),gender:candidate.gender,ageGroup:candidate.ageGroup};
   const selected=R.filterRows(world,f);
-  assert.ok(selected.some(r=>r.id===candidate.id));assert.ok(selected.every(r=>r.mode===f.mode&&r.hc===f.hc&&r.country===f.country&&R.cityValue(r)===f.city&&r.gender===f.gender&&r.ageGroup===f.ageGroup&&r.date.startsWith(f.year)));
+  assert.ok(selected.some(r=>r.id===candidate.id));assert.ok(selected.every(r=>r.mode===f.mode&&r.country===f.country&&R.cityValue(r)===f.city&&r.gender===f.gender&&r.ageGroup===f.ageGroup));
   assert.ok(R.options(world,f).cities.every(x=>x.startsWith("LT|")));
   assert.ok(R.filterRows(world,{...R.defaults(),gender:"female"}).every(r=>r.gender==="female"));
 });
@@ -31,11 +31,33 @@ test("distinction by H/C and event, same participant across programs, exact ties
   const rows=[base,{...base,score:10,first:10,second:0,miss:15},{...base,playerId:"b",nick:"B"},{...base,playerId:"c",nick:"C",score:19,first:19,second:0,miss:6},{...base,program:2},{...base,hc:"H1C2",mode:"PRO"},{...base,event:"some-event",scope:"events"}];
   const groups=R.aggregate(rows);assert.equal(groups.length,3);
   const g=groups.find(g=>g.hc==="H1C1"&&!g.event);assert.deepEqual(g.results.map(r=>[r.nick,r.rank,r.best,r.series,r.avg]),[["A",1,20,3,50/3],["B",1,20,1,20],["C",3,19,1,19]]);
-  const avg=R.aggregate(rows,"avg").find(g=>g.hc==="H1C1"&&!g.event);assert.deepEqual(avg.results.map(r=>r.nick),["B","C","A"]);
+  assert.deepEqual(g.results.map(r=>r.nick),["A","B","C"]); // A has lower AVG but shares BEST rank with B
   const n=R.totals(world);assert.equal(n.first+n.second+n.miss,n.targets);assert.equal(n.targets,25*n.series);
 });
+test("clay controls only FAN and FUNNY; correct mapping and separate ranks",()=>{
+  assert.deepEqual(R.MODES,{MASTER:["H1C1"],PRO:["H1C2"],FAN:["H2C1","H2C2"],FUNNY:["H3C1","H3C2"]});
+  for(const mode of ["all","MASTER","PRO"]){
+    const f={...R.defaults(),mode,clay:"C1"};
+    assert.deepEqual(R.options(world,f).clays,[]);
+    const rows=R.filterRows(world,f);
+    assert.deepEqual(rows,R.filterRows(world,{...f,clay:"all"}));
+  }
+  for(const mode of ["FAN","FUNNY"]){
+    const f={...R.defaults(),mode};
+    assert.deepEqual(R.options(world,f).clays,["C1","C2"]);
+    const both=R.filterRows(world,f);
+    const small=R.filterRows(world,{...f,clay:"C1"}),large=R.filterRows(world,{...f,clay:"C2"});
+    assert.ok(small.length&&large.length);assert.equal(small.length+large.length,both.length);
+    assert.ok(small.every(r=>r.mode===mode&&r.hc.endsWith("C1")));
+    assert.ok(large.every(r=>r.mode===mode&&r.hc.endsWith("C2")));
+    assert.equal(R.aggregate(both).length,2);
+  }
+  const dated=R.filterRows(world,{...R.defaults(),year:"2026",metric:"avg"});
+  assert.ok(dated.some(r=>r.date.startsWith("2025"))&&dated.some(r=>r.date.startsWith("2026")));
+  for(const g of R.aggregate(dated))assert.ok(g.results.every((r,i)=>i===0||g.results[i-1].best>=r.best));
+});
 test("static routes and CSP, no exact age input in profile",()=>{
-  const html=fs.readFileSync("records.html","utf8");assert.match(html,/DEMO/);assert.match(html,/records-page\.js/);assert.doesNotMatch(html,/id="(?:summary|program)"/);assert.ok(!Object.hasOwn(R.defaults(),"program"));
+  const html=fs.readFileSync("records.html","utf8");assert.match(html,/DEMO/);assert.match(html,/records-page\.js/);assert.doesNotMatch(html,/id="(?:summary|program|hc|year|metric)"/);for(const key of ["program","hc","year","metric"])assert.ok(!Object.hasOwn(R.defaults(),key));
   const cfg=JSON.parse(fs.readFileSync("vercel.json","utf8"));
   for(const path of ["/records","/events/:slug"]){assert.equal(cfg.rewrites.find(r=>r.source===path).destination,"/records.html");assert.ok(cfg.headers.find(r=>r.source===path).headers.some(h=>h.key==="Content-Security-Policy"&&h.value.includes("connect-src 'none'")));}
   const profile=fs.readFileSync("result.html","utf8");assert.match(profile,/id="card-age-group"/);assert.doesNotMatch(profile,/id="card-age"/);

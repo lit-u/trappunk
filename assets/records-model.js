@@ -68,17 +68,19 @@
     if(context.notFound)return [];
     return rows.filter(r=>context.event?r.event===context.event.slug:context.scope==="world"?r.scope==="world"&&r.event===null:r.scope===context.scope);
   }
-  const defaults=()=>({mode:"all",hc:"all",country:"all",city:"all",gender:"all",ageGroup:"all",year:"all",metric:"best",view:"table"});
+  const hasClayChoice=mode=>(MODES[mode]?.length??0)>1;
+  const clayFor=hc=>hc.endsWith("C1")?"C1":"C2";
+  const defaults=()=>({mode:"all",clay:"all",country:"all",city:"all",gender:"all",ageGroup:"all",view:"table"});
   const cityValue=r=>r.country&&r.city?r.country+"|"+r.city:null;
   function filterRows(source,f){
-    return source.filter(r=>(f.mode==="all"||r.mode===f.mode)&&(f.hc==="all"||r.hc===f.hc)&&(f.country==="all"||r.country===f.country)&&(f.city==="all"||cityValue(r)===f.city)&&(f.gender==="all"||r.gender===f.gender)&&(f.ageGroup==="all"||r.ageGroup===f.ageGroup)&&(f.year==="all"||r.date.slice(0,4)===f.year));
+    return source.filter(r=>(f.mode==="all"||r.mode===f.mode)&&(!hasClayChoice(f.mode)||f.clay==="all"||clayFor(r.hc)===f.clay)&&(f.country==="all"||r.country===f.country)&&(f.city==="all"||cityValue(r)===f.city)&&(f.gender==="all"||r.gender===f.gender)&&(f.ageGroup==="all"||r.ageGroup===f.ageGroup));
   }
   function options(source,f){
     const countries=[...new Set(source.map(r=>r.country).filter(Boolean))].sort();
     const cities=[...new Set(source.filter(r=>f.country==="all"||r.country===f.country).map(cityValue).filter(Boolean))].sort();
-    return {countries,cities,years:[...new Set(source.map(r=>r.date.slice(0,4)))].sort().reverse(),hc:f.mode==="all"?Object.values(MODES).flat():MODES[f.mode]||[]};
+    return {countries,cities,clays:hasClayChoice(f.mode)?["C1","C2"]:[]};
   }
-  function aggregate(source,metric="best"){
+  function aggregate(source){
     const byGroup=new Map();
     for(const r of source){
       const key=[r.hc,r.scope,r.event||"world"].join("|");let group=byGroup.get(key);
@@ -87,7 +89,7 @@
       if(!p){p={playerId:r.playerId,nick:r.nick,country:r.country,city:r.city,gender:r.gender,ageGroup:r.ageGroup,best:0,sum:0,series:0,first:0,second:0,miss:0,history:[]};group.players.set(r.playerId,p);}
       p.best=Math.max(p.best,r.score);p.sum+=r.score;p.series++;p.first+=r.first;p.second+=r.second;p.miss+=r.miss;p.history.push({date:r.date,score:r.score,first:r.first,second:r.second,miss:r.miss});
     }
-    const compare=(a,b)=>metric==="avg"?b.sum*a.series-a.sum*b.series:metric==="series"?b.series-a.series:b.best-a.best;
+    const compare=(a,b)=>b.best-a.best;
     return [...byGroup.values()].sort((a,b)=>a.hc.localeCompare(b.hc)||String(a.event).localeCompare(String(b.event))).map(g=>{
       const sorted=[...g.players.values()].sort((a,b)=>compare(a,b)||a.nick.localeCompare(b.nick));let rank=0;
       const results=sorted.map((p,i)=>{if(i===0||compare(sorted[i-1],p)!==0)rank=i+1;return {...p,rank,avg:p.sum/p.series,history:p.history.sort((a,b)=>b.date.localeCompare(a.date))};});
@@ -95,5 +97,5 @@
     });
   }
   const totals=source=>({players:new Set(source.map(r=>r.playerId)).size,series:source.length,targets:25*source.length,first:source.reduce((n,r)=>n+r.first,0),second:source.reduce((n,r)=>n+r.second,0),miss:source.reduce((n,r)=>n+r.miss,0)});
-  return {MODES,AGE_GROUPS,ageGroup,modeFor,EVENTS,SCOPES,eventBySlug,route,contextRows,defaults,filterRows,options,aggregate,totals,project,cityValue};
+  return {MODES,AGE_GROUPS,ageGroup,modeFor,hasClayChoice,clayFor,EVENTS,SCOPES,eventBySlug,route,contextRows,defaults,filterRows,options,aggregate,totals,project,cityValue};
 });
