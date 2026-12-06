@@ -68,10 +68,10 @@
     if(context.notFound)return [];
     return rows.filter(r=>context.event?r.event===context.event.slug:context.scope==="world"?r.scope==="world"&&r.event===null:r.scope===context.scope);
   }
-  const defaults=()=>({mode:"all",hc:"all",program:"all",country:"all",city:"all",gender:"all",ageGroup:"all",year:"all",metric:"best",view:"table"});
+  const defaults=()=>({mode:"all",hc:"all",country:"all",city:"all",gender:"all",ageGroup:"all",year:"all",metric:"best",view:"table"});
   const cityValue=r=>r.country&&r.city?r.country+"|"+r.city:null;
   function filterRows(source,f){
-    return source.filter(r=>(f.mode==="all"||r.mode===f.mode)&&(f.hc==="all"||r.hc===f.hc)&&(f.program==="all"||String(r.program)===f.program)&&(f.country==="all"||r.country===f.country)&&(f.city==="all"||cityValue(r)===f.city)&&(f.gender==="all"||r.gender===f.gender)&&(f.ageGroup==="all"||r.ageGroup===f.ageGroup)&&(f.year==="all"||r.date.slice(0,4)===f.year));
+    return source.filter(r=>(f.mode==="all"||r.mode===f.mode)&&(f.hc==="all"||r.hc===f.hc)&&(f.country==="all"||r.country===f.country)&&(f.city==="all"||cityValue(r)===f.city)&&(f.gender==="all"||r.gender===f.gender)&&(f.ageGroup==="all"||r.ageGroup===f.ageGroup)&&(f.year==="all"||r.date.slice(0,4)===f.year));
   }
   function options(source,f){
     const countries=[...new Set(source.map(r=>r.country).filter(Boolean))].sort();
@@ -81,14 +81,14 @@
   function aggregate(source,metric="best"){
     const byGroup=new Map();
     for(const r of source){
-      const key=[r.hc,r.program,r.scope,r.event||"world"].join("|");let group=byGroup.get(key);
-      if(!group){group={key,mode:r.mode,hc:r.hc,program:r.program,event:r.event,scope:r.scope,players:new Map()};byGroup.set(key,group);}
+      const key=[r.hc,r.scope,r.event||"world"].join("|");let group=byGroup.get(key);
+      if(!group){group={key,mode:r.mode,hc:r.hc,event:r.event,scope:r.scope,players:new Map()};byGroup.set(key,group);}
       let p=group.players.get(r.playerId);
       if(!p){p={playerId:r.playerId,nick:r.nick,country:r.country,city:r.city,gender:r.gender,ageGroup:r.ageGroup,best:0,sum:0,series:0,first:0,second:0,miss:0,history:[]};group.players.set(r.playerId,p);}
       p.best=Math.max(p.best,r.score);p.sum+=r.score;p.series++;p.first+=r.first;p.second+=r.second;p.miss+=r.miss;p.history.push({date:r.date,score:r.score,first:r.first,second:r.second,miss:r.miss});
     }
     const compare=(a,b)=>metric==="avg"?b.sum*a.series-a.sum*b.series:metric==="series"?b.series-a.series:b.best-a.best;
-    return [...byGroup.values()].sort((a,b)=>a.hc.localeCompare(b.hc)||a.program-b.program||String(a.event).localeCompare(String(b.event))).map(g=>{
+    return [...byGroup.values()].sort((a,b)=>a.hc.localeCompare(b.hc)||String(a.event).localeCompare(String(b.event))).map(g=>{
       const sorted=[...g.players.values()].sort((a,b)=>compare(a,b)||a.nick.localeCompare(b.nick));let rank=0;
       const results=sorted.map((p,i)=>{if(i===0||compare(sorted[i-1],p)!==0)rank=i+1;return {...p,rank,avg:p.sum/p.series,history:p.history.sort((a,b)=>b.date.localeCompare(a.date))};});
       const {players,...rest}=g;return {...rest,results:results.slice(0,100),total:results.length};
