@@ -1,0 +1,3071 @@
+Lagos	NG
+Lahore	PK
+London	GB
+Lima	PE
+Lanzhou	CN
+Los Angeles	US
+Lueliang	CN	Lüliang
+Luanda	AO
+Linyi	CN
+Lucknow	IN
+Lubumbashi	CD
+Lusaka	ZM
+Lome	TG	Lomé
+La Paz	BO
+Lianyungang	CN
+Ludhiana	IN
+Leon de los Aldama	MX	León de los Aldama
+Liuzhou	CN
+Luoyang	CN
+Lianjiang	CN
+Liupanshui	CN
+Luohe	CN
+Liaocheng	CN
+Luohu District	CN
+Lilongwe	MW
+Longyan	CN
+Luzhou	CN
+Laiwu	CN
+Lviv	UA
+Linfen	CN
+Laibin	CN
+Laiyang	CN
+Langfang	CN
+Lhasa	CN
+Libreville	GA
+Latakia	SY
+Liaoyang	CN
+Leshan	CN
+Lingyuan	CN
+Las Vegas	US
+Lodz	PL	Łódź
+Likasi	CD
+Louisville	US
+Las Pinas	PH	Las Piñas
+Lubango	AO
+Luancheng	CN
+Londrina	BR
+Leeds	GB
+Lyon	FR
+Lisbon	PT
+Loni	IN
+Lipetsk	RU
+Leipzig	DE
+Lapu-Lapu City	PH
+Loudi	CN
+Liverpool	GB
+Long Beach	US
+Longshan	CN
+Lishui	CN
+Laval	CA
+Luxor	EG
+London	CA
+Lekki	NG
+Luhansk	UA
+Liaozhong	CN
+Lobito	AO
+Latur	IN
+Leicester	GB
+Larkana	PK
+Lhoka	CN
+Long Bien	VN
+Logan City	AU
+Laixi	CN
+Lublin	PL
+Lincang	CN
+Lexington	US
+Lexington-Fayette	US
+Lianshan	CN
+Linqu	CN
+Lincoln	US
+Limeira	BR
+Long Xuyen	VN	Long Xuyên
+Lichinga	MZ
+Linxia Chengguanzhen	CN
+Loja	EC
+Luena	AO
+Ljubljana	SI
+Longling County	CN
+Lal Bahadur Nagar	IN
+Latina	ES
+Los Mochis	MX
+Laredo	US
+Los Teques	VE
+Libertad	PH
+La Paz	MX
+Lubbock	US
+Laferrere	AR
+Laohekou	CN
+Lille	FR
+Lubuklinggau	ID
+Longueuil	CA
+Lucena	PH
+Luton	GB
+La Ceiba	HN
+Luziania	BR	Luziânia
+Lutsk	UA
+Longgang	CN
+Linz	AT
+Loa Janan	ID
+Lipa City	PH
+Lanus	AR	Lanús
+Luebeck	DE	Lübeck
+Luojiang	CN
+Lijiang	CN
+La Romana	DO
+Latacunga	EC
+Las Tunas	CU
+Lauro de Freitas	BR
+Little Rock	US
+La Pintana	CL
+Lhokseumawe	ID
+Lang Son	VN	Lạng Sơn
+Lusail	QA
+Lengshuijiang	CN
+Lushui	CN
+Laayoune	EH
+La Plata	AR
+Liege	BE	Liège
+Luanshya	ZM
+Labuan Bajo	ID
+Leganes	ES	Leganés
+Laizhou	CN
+Le Havre	FR
+Langsa	ID
+Linhares	BR
+Lembang	ID
+Legaspi	PH
+La Rioja	AR
+Livingstone	ZM
+Lander	VE
+Latkrabang	TH
+Licheng	CN
+Lages	BR
+Lyublino	RU
+Long Khanh	VN	Long Khánh
+Linkoeping	SE	Linköping
+Lajeado	BR
+Lat Krabang	TH
+Leverkusen	DE
+Lancaster	US
+La Gi	VN
+Limuru	KE
+Livorno	IT
+Lizhi	CN
+Lampang	TH
+Lianghu	CN
+Lyubertsy	RU
+La Serena	CL
+Limassol	CY
+Lakewood	US
+Longfeng	CN
+Layyah	PK
+Logrono	ES	Logroño
+La Laguna	ES
+Larisa	GR	Lárisa
+Leon	NI	León
+Le Mans	FR
+Lodhran	PK
+Ladysmith	ZA
+Levis	CA	Lévis
+La Trinidad	PH
+Limoges	FR
+Lleida	ES
+Lakhimpur	IN	Lakhīmpur
+Lausanne	CH
+Liuzhi	CN
+Liangping	CN
+Larache	MA
+Le Vieux-Longueuil	CA
+Laghouat	DZ
+Leogane	HT	Léogâne
+Langley	CA
+Limbe	CM
+Lashio	MM
+Lao Cai	VN	Lào Cai
+Lugazi	UG
+Leiyang	CN
+Leiria	PT
+Lafia	NG
+La Victoria	VE
+Lalitpur	IN
+Lambare	PY	Lambaré
+Les Cayes	HT
+Los Angeles	CL	Los Ángeles
+Leon	ES	León
+Leeuwarden	NL
+Lecheng	CN
+Lumajang	ID
+Lat Phrao	TH
+Livoberezhnyi	UA
+Lahti	FI
+Longshui	CN
+Lafayette	US
+Lianhe	CN
+Lichuan	CN
+La Concepcion	VE	La Concepción
+Leiden	NL
+Lira	UG
+Luodian	CN
+Lisala	CD
+Longjing	CN
+Los Banos	PH	Los Baños
+Lasnamaee	EE	Lasnamäe
+Lower Hutt	NZ
+Louga	SN
+Lansing	US
+Lawang	ID
+Laoag	PH
+Lomas de Zamora	AR
+Lowell	US
+Lavras	BR
+Lucapa	AO
+Linshui	CN
+Lak Si	TH
+Leninsk-Kuznetsky	RU
+La Cite-Limoilou	CA	La Cité-Limoilou
+Labe	GN	Labé
+Longjiang	CN
+Legnica	PL
+Lahad Datu	MY
+Lakeland	US
+Lo Prado	CL
+Lewisville	US
+Lincoln	GB
+Lida	BY
+Lethbridge	CA
+Lahan	NP	Lahān
+Liberec	CZ
+Lafiagi	NG
+Lyon 03	FR
+La Vega	DO
+Limerick	IE
+Lampa	CL
+Las Cruces	US
+Lagarto	BR
+Leme	BR
+Lahijan	IR	Lāhījān
+Leuven	BE
+Los Rastrojos	VE
+Linxi	CN
+Luckeesarai	IN
+Linghe	CN
+Landstrasse	AT	Landstraße
+League City	US
+Lagos de Moreno	MX
+Lugo	ES
+Lujan	AR	Luján
+Lawton	US
+Limpio	PY
+Lubu	CN
+Las Rozas de Madrid	ES
+La Habana Vieja	CU
+Labuan	MY
+Lindi	TZ
+Leskovac	RS
+Livonia	US
+Lod	IL
+Lawrence	US
+Lysychansk	UA
+Lere	NG
+La Spezia	IT
+Lorca	ES
+La Marsa	TN
+Lianzhou	CN
+Lynn	US
+Lucas do Rio Verde	BR
+Longonjo	AO
+Longmont	US
+Longquan	CN
+Lodja	CD
+Luenen	DE	Lünen
+Lefortovo	RU
+Launceston	AU
+Lueleburgaz	TR	Lüleburgaz
+Lqoliaa	MA
+Luomen	CN
+Lillestrom	NO	Lillestrøm
+Lankaran	AZ
+Lorena	BR
+Lucheng	CN
+Lengshuitan	CN
+Linjiacun	CN
+Le Kram	TN
+Laem Chabang	TH
+Livermore	US
+Lidu	CN
+Ludwigsburg	DE
+Lisovyi Masyv	UA
+Lund	SE
+Lerik	AZ
+Louis Trichardt	ZA
+Lehigh Acres	US
+Le Sud-Ouest	CA
+Lyon 08	FR
+Lianozovo	RU
+Lichterfelde	DE
+Longnan	CN
+Lakang	MM
+Los Reyes Acaquilpan	MX
+Lido di Ostia	IT
+Laojunmiao	CN
+Liaolan	CN
+Lingdong	CN
+La Piedad de Cabadas	MX
+Lodwar	KE
+La Villa del Rosario	VE
+Liping	CN
+Lyon 07	FR
+Lake Forest	US
+Limao	BR	Limão
+Lueshun	CN	Lüshun
+Laksham	BD	Lākshām
+Longview	US
+Les Corts	ES
+Limay	PH
+La Dorada	CO
+Le Tampon	RE
+Lucca	IT
+Luzern	CH
+Lagoa Santa	BR
+Lambayong	PH
+Lalupon	NG
+Largo	US
+Lecce	IT
+Lai Vung	VN
+Loushanguan	CN
+Lynchburg	US
+Lelystad	NL
+Lerdo	MX
+Langarud	IR	Langarūd
+Luedenscheid	DE	Lüdenscheid
+Lins	BR
+Linping	CN
+Lulea	SE	Luleå
+Linkou	CN
+Lubin	PL
+Lisburn	GB
+Les Rivieres	CA	Les Rivières
+La Rochelle	FR
+Liangxiang	CN
+Luxembourg	LU
+La Louviere	BE	La Louvière
+Latina	IT
+Lae	PG
+Lake Charles	US
+Lintong	CN
+La Libertad	EC
+Lapa	BR
+Loveland	US
+Layton	US
+Lanxi	CN
+Logan Square	US
+Luocheng	CN
+Lost Mountain	US
+Lappeenranta	FI
+Larnaca	CY
+Lynwood	US
+La Paz	PH
+Le Bardo	TN
+Landshut	DE
+Livyi Bereh	UA
+Lauderhill	US
+Luohuang	CN
+Lowestoft	GB
+Lueneburg	DE	Lüneburg
+Linjiang	CN
+Lahraouyine	MA
+Lamezia Terme	IT
+Linares	MX
+Linh GJam	VN	Linh Đàm
+Las Piedras	UY
+Linares	CL
+Luquembo	AO
+Las Cumbres	PA
+Lencois Paulista	BR	Lençóis Paulista
+Libon	PH
+Lupon	PH
+La Carlota	PH
+Luorong	CN
+Liepaja	LV	Liepāja
+Lippstadt	DE
+Lushar	CN
+Liuhe	CN
+Lincoln Park	US
+Lishi	CN
+La Mohammedia	TN
+Lianyuan	CN
+Leninogorsk	RU
+Loures	PT
+Liberdade	BR
+Lesosibirsk	RU
+Lahat	ID
+Lichtenburg	ZA
+Laguna Niguel	US
+Ligezhuang	CN
+Ladnun	IN	Lādnūn
+Liuxin	CN
+Lala Musa	PK
+Lalmonirhat	BD
+Loughborough	GB
+Lingao	CN
+Lodi	US
+Lulou	CN
+Lorain	US
+Leszno	PL
+Lugano	CH
+Lushnje	AL	Lushnjë
+Limon	CR	Limón
+Liuku	CN
+Los Andes	CL
+La Seyne-sur-Mer	FR
+Levallois-Perret	FR
+La Habra	US
+Lar	IR	Lār
+Lomza	PL	Łomża
+Lake Elsinore	US
+Labinsk	RU
+Long My	VN	Long Mỹ
+Lobnya	RU
+Lakshmipur	BD	Lakshmīpur
+Lishu	CN
+La Fria	VE	La Fría
+La Chorrera	PA
+Lakeville	US
+Lokoja	NG
+Langzhong	CN
+Liancheng	CN
+Laascaanood	SO
+La Mesa	US
+Limoeiro do Norte	BR
+La Roche-sur-Yon	FR
+Lamongan	ID
+Leander	US
+Langenfeld	DE
+Longgu	CN
+Langtoucun	CN
+Littlehampton	GB
+Los Patios	CO
+Lonavla	IN
+Loum	CM
+Lehi	US
+Lixian	CN
+Larbaa	DZ	Larbaâ
+Los Dos Caminos	VE
+Lorient	FR
+Longtan	CN
+Lop Buri	TH
+Legnano	IT
+Linares	ES
+Lohardaga	IN	Lohārdagā
+Langxiang	CN
+Lunglei	IN
+La Dolorita	VE
+Livingston	GB
+Lingayen	PH
+Limoeiro	BR
+Linghai	CN
+Longshi	CN
+Liski	RU
+Laharpur	IN	Lāharpur
+Lubao	PH
+Linqiong	CN
+Lanshan	CN
+Luau	AO
+Licha	CN
+Lesnoy	RU
+Luang Prabang	LA
+Liguo	CN
+Liuji	CN
+Liangzhai	CN
+Leytonstone	GB
+Luputa	CD
+Luojing	CN
+Lozova	UA
+Lagoa da Prata	BR
+Lingcheng	CN
+Lake Havasu City	US
+Les Abymes	GP
+Little Havana	US
+Laxmangarh	IN
+Los Polvorines	AR
+Lahbab	AE
+Levittown	US
+Lingwu	CN
+Lyon 06	FR
+Lalian	PK
+Lautoka	FJ
+Lenexa	US
+La Crosse	US
+Lichtenrade	DE
+Liangji	CN
+Lamia	GR	Lamía
+Levoberezhnyy	RU
+Lyon 09	FR
+Louveira	BR
+Lower Sackville	CA
+Leo	BF	Léo
+Liuquan	CN
+Lingen	DE
+Las Aguilas	ES	Las Águilas
+Lakewood	CA
+Leesburg	US
+Leopoldina	BR
+la Vila de Gracia	ES	la Vila de Gràcia
+Legionowo	PL
+Lahr	DE
+Lytkarino	RU
+Lhuenzhub	CN	Lhünzhub
+Laval	FR
+Langenhagen	DE
+Logan	US
+La Calera	CL
+LOHAS Park	HK
+Likhobory	RU
+Letlhabile	ZA
+Lingotto	IT
+Labuhan Deli	ID
+Lyon 05	FR
+Lydenburg	ZA
+Llanelli	GB
+La Mirada	US
+Leonberg	DE
+La Estrella	CO
+Lusambo	CD
+Leidsche Rijn	NL
+Lashibi	GH
+Liloan	PH
+Luwero	UG
+Liutuan	CN
+Leticia	CO
+Le Blanc-Mesnil	FR
+Long Eaton	GB
+Lecherias	VE	Lecherías
+Luwuk	ID
+Lota	CL
+Lokossa	BJ
+Lancaster	GB
+Loerrach	DE	Lörrach
+Labrea	BR	Lábrea
+Livny	RU
+Laguna	US
+Lambarene	GA	Lambaréné
+Langford	CA
+Lecco	IT
+Lukula	CD
+Lucaya	BS
+Lacey	US
+Littleton	US
+Lumiar	PT
+Langenhorn	DE
+Limache	CL
+La Lima	HN
+La Goulette	TN
+Lohja	FI
+Luebo	CD
+Liberia	CR
+Lundazi	ZM
+Linden	GY
+Lavapies	ES	Lavapiés
+Lubny	UA
+Loreto	IT
+Lukavac	BA
+Lago da Pedra	BR
+Libaspur	IN	Libāspur
+Lagunillas	VE
+Lompoc	US
+Lashkar Gah	AF	Lashkar Gāh
+Lehrte	DE
+Llefia	ES	Llefià
+Lombard	US
+Lambayeque	PE
+Leigh	GB
+Lankwitz	DE
+Leatherhead	GB
+Las Tejerias	VE	Las Tejerías
+Le Cannet	FR
+Luntai	CN
+Lugoj	RO
+Lamphun	TH
+Lai Chau	VN	Lai Châu
+Lakhdaria	DZ
+La Jolla	US
+Laguna	BR
+Limbdi	IN
+Leighton Buzzard	GB
+Lytham St Annes	GB
+Las Choapas	MX
+Luobuqiongzi	CN
+Lomonosov	RU
+Lidingoe	SE	Lidingö
+Lucena	ES
+Lalmohan	BD	Lālmohan
+Luobei	CN
+Lebowakgomo	ZA
+Linden	US
+Lajedo	BR
+Lemgo	DE
+Laatzen	DE
+La Orotava	ES
+Lago Norte	BR
+Lesozavodsk	RU
+Linshi	CN
+Lubero	CD
+Landau in der Pfalz	DE
+Leominster	US
+Lokeren	BE
+Lyudinovo	RU
+Laisu	CN
+Lichtenberg	DE
+Lat Yao	TH
+Liwonde	MW
+Lake Ridge	US
+La Union	CO	La Unión
+Loma Bonita	MX
+Lugulu	KE
+Lodi	IT
+Lincoln Square	US
+La Puente	US
+Luolong	CN
+Lorica	CO
+Le Lamentin	MQ
+Lordegan	IR	Lordegān
+La Quinta	US
+Luga	RU
+Langepas	RU
+Lisakovsk	KZ
+Ladhewala Waraich	PK
+Lakkanahalli	IN
+Liji	CN
+Lumut	MY
+Loehne	DE	Löhne
+Livry-Gargan	FR
+Leslie	ZA
+Libano	CO	Líbano
+Luong Bang	VN	Lương Bằng
+Lequn	CN
+Los Reyes de Salgado	MX
+Lalibela	ET
+Letpandan	MM
+Langen	DE
+Leningradskaya	RU
+Lake Oswego	US
+Leuben	DE
+Little Elm	US
+Linden	DE
+Lens	FR
+Lyantor	RU
+Limbang	MY
+Lasoano	ET
+Las Guacamayas	MX
+La Chaux-de-Fonds	CH
+Lepaera	HN
+Lima	US
+Lubao	CD
+Los Rosales	ES
+Loralai	PK
+Leblon	BR
+Leyland	GB
+La Grita	VE
+Lake Worth Beach	US
+Leh	IN
+Los Banos	US
+Lukwatini	ZA
+Lissone	IT
+Lloret de Mar	ES
+Libenge	CD
+La Courneuve	FR
+Lalganj	IN	Lālganj
+Lagkadas	GR	Lagkadás
+Lynnwood	US
+Lunavada	IN	Lūnāvāda
+Laval-des-Rapides	CA
+Luoqi	CN
+Lanka	IN
+Lakshmeshwar	IN
+Lucero	ES
+Liufeng	CN
+La Ceja	CO
+Licata	IT
+Lurup	DE
+Los Realejos	ES
+Letlhakane	BW
+Lakki	PK
+Luhuan	MO
+La Troncal	EC
+Lufkin	US
+Longxing	CN
+Lewiston	US
+Liben	CZ	Libeň
+Lodi - Corvetto	IT
+Llucmajor	ES
+Lyon 04	FR
+Leavenworth	US
+La Rinconada	ES
+Labranza	CL
+Leamington	CA
+Linton Hall	US
+Lobos	AR
+Longhe	CN
+Lahar	IN	Lahār
+Lingsugur	IN	Lingsugūr
+Langao Chengguanzhen	CN
+Loei	TH
+La Possession	RE
+La Barca	MX
+Lebork	PL	Lębork
+La Porte	US
+Laranjal do Jari	BR
+La Asuncion	VE	La Asunción
+Lage	DE
+La Union	PE	La Unión
+Los Angeles	ES
+Lauderdale Lakes	US
+La Vergne	US
+Lanciano	IT
+Lichfield	GB
+Le Plateau	SN
+La Guardia	VE
+La Vela de Coro	VE
+Lawson	CA
+Leawood	US
+Longqiao	CN
+Logiya	ET	Logīya
+Lianhua	CN
+Lower West Side	US
+Lievin	FR	Liévin
+Lalsot	IN	Lālsot
+Lautaro	CL
+Ladispoli	IT
+La Presa	US
+Lushoto	TZ
+Liushan	CN
+Luefeng	CN	Lüfeng
+Leer	DE
+Limburg an der Lahn	DE
+Luuq	SO
+Lebaksiu	ID
+Labuan	ID
+Lagdo	CM
+Lagos	PT
+Lawndale	US
+La Sebala du Mornag	TN
+Loughton	GB
+La Oroya	PE
+Le Port	RE
+Lier	BE
+Lakhyabad	IN
+La Ciotat	FR
+Laattaouia	MA	Laâttaouia
+Lukaya	UG
+Lincoln	AR
+LaSalle	CA
+Lere	TD	Léré
+La Verne	US
+Lenbe	HT
+Lola	GN
+Lampertheim	DE
+Lukhovitsy	RU
+Lakota	CI
+Landskrona	SE
+Lucera	IT
+La Paz	ES
+Laramie	US
+Laranjeiras do Sul	BR
+Les Mureaux	FR
+La Ligua	CL
+Limbiate	IT
+Langendreer	DE
+Le Perreux-sur-Marne	FR
+Lower Earley	GB
+Lommel	BE
+Longju	CN
+Laguna Hills	US
+Leku	ET
+Lloydminster	CA
+Lebohang	ZA
+Lavras da Mangabeira	BR
+Lewiston Orchards	US
+Lukyanivka	UA
+Lohmar	DE
+Lyon 02	FR
+Lang Thuong	VN	Láng Thượng
+Leioa	ES
+Lend	AT
+Likino-Dulevo	RU
+Lazdynai	LT
+Liverpool	AU
+Lucban	PH
+Lakeside	US
+Long Branch	US
+Ladybrand	ZA
+Lake Stevens	US
+Los Gatos	US
+Lahat	MY
+Lokbatan	AZ
+Los Altos	US
+Longsheng	CN
+Levice	SK
+Lawrenceville	US
+Lupeni	RO
+Lukow	PL	Łuków
+Liberty	US
+Luis Correia	BR	Luís Correia
+la Marina de Port	ES
+Lumbang	PH
+Lebanon	US
+Lewe	MM
+Liptovsky Mikulas	SK	Liptovský Mikuláš
+Lewoleba	ID
+Lardjem	DZ
+Las Animas	CL
+Lazarevskoye	RU
+Leninskiye Gory	RU
+Leonovo	RU
+Luzhniki	RU
+Luoyu	CN
+Lomme	FR
+Laplace	US
+Lowicz	PL	Łowicz
+Levittown	PR
+Lobatse	BW
+Lukuledi	TZ
+Layla	SA	Laylá
+La Rinconada	PE
+Labutta	MM
+Lyon 01	FR
+LaGrange	US
+Lakheri	IN	Lākheri
+Lawksawk	MM
+Latour	SR
+Louvain-la-Neuve	BE
+Lamerd	IR
+Longfellow Community	US
+Limoeiro do Ajuru	BR
+la Verneda i la Pau	ES
+Leusden	NL
+Leighton Hill	HK
+Le Chesnay	FR
+Layka	CN
+Lake in the Hills	US
+Lillehammer	NO
+Lasem	ID
+Ladwa	IN	Lādwa
+La Salud	CU
+La Sagrera	ES
+Le Gosier	GP
+Laon	FR
+Lambersart	FR
+Lake Magdalene	US
+Losal	IN
+Lamin	GM
+Longavi	CL	Longaví
+Lalgola	IN	Lālgola
+Luwingu	ZM
+Leppaevaara	FI	Leppävaara
+La Garde	FR
+Longsha	CN
+Lennestadt	DE
+Lipkovo	MK
+Lohne	DE
+Leichlingen	DE
+Llallagua	BO
+Leifeng	CN
+Labasa	FJ
+Lovech	BG
+Le Kremlin-Bicetre	FR	Le Kremlin-Bicêtre
+Livingston	US
+Longhua	CN
+Loutete	CG	Loutété
+Lijun	CN
+Luotian	CN
+Lucas	BR
+Lagoa Vermelha	BR
+Luruaco	CO
+Lagoa Seca	BR
+Lake Jackson	US
+Lancy	CH
+Liangshui	CN
+Lindenhurst	US
+Lapao	BR	Lapão
+La Teste-de-Buch	FR
+Laitumkhrah	IN
+Longton	GB
+Leimen	DE
+La Tebaida	CO
+Long Thanh	VN	Long Thành
+Lai	TD	Laï
+Labytnangi	RU
+La Peca	PE
+Landsberg am Lech	DE
+Latehar	IN	Lātehār
+Las Brenas	AR	Las Breñas
+Lerum	SE
+La Joya	MX
+Luebbecke	DE	Lübbecke
+La Union	SV	La Unión
+La Iguala	HN
+Lemon Grove	US
+La Mesa	CO
+Lar	IN
+Lunel	FR
+Le Grand-Quevilly	FR
+Las Pintitas	MX
+Lebrija	ES
+Lubon	PL	Luboń
+Lauf an der Pegnitz	DE
+La Garenne-Colombes	FR
+Liwa	OM	Liwá
+Lundu	MY
+Lei Tung	HK
+Leisure City	US
+La Union	CL	La Unión
+Laranjal Paulista	BR
+Lago Sul	BR
+Laurel	US
+Livoberezhnyi Masyv	UA
+la Prosperitat	ES
+Lubalo	AO
+Lawas	MY
+Leiderdorp	NL
+Longchi	CN
+La Virginia	CO
+Lepe	ES
+La Oliva	ES
+Luotang	CN
+Les Ulis	FR
+La Bonanova	ES
+Lopez	PH
+Lujan de Cuyo	AR	Luján de Cuyo
+Los Palacios	CU
+Lemoore	US
+Long Island City	US
+Le Creusot	FR
+Luzilandia	BR	Luzilândia
+Luenoufla	CI	Luénoufla
+Limonar	CU
+Lamu	KE
+Lochearn	US
+La Guaira	VE
+Luanda	GW
+Limoeiro de Anadia	BR
+Lucenec	SK	Lučenec
+Lockport	US
+Luchingu	TZ
+Las Flores	AR
+Lushan	CN
+Longcheng	CN
+Lady Frere	ZA
+Lempaeaelae	FI	Lempäälä
+Lainate	IT
+Liwale	TZ
+Lucento	IT
+Liliha - Kapalama	US
+Lagoa Grande	BR
+La Banda	PE
+Luoping	CN
+La Calera	AR
+Lanaken	BE
+Las Heras	AR
+La Paz	AR
+Lustenau	AT
+Laredo	PE
+Lami	FJ
+Lisen	CZ	Líšeň
+La Isla	MX
+Lindau	DE
+Litomerice	CZ	Litoměřice
+Lahewa	ID
+Lisieux	FR
+Laitan	CN
+Lixi	CN
+La Castellana	PH
+Lanester	FR
+La Union	AR	La Unión
+Loreto	MX
+Libourne	FR
+Le Bouscat	FR
+Ligang	CN
+Ludwigsfelde	DE
+Loha	IN
+Lentini	IT
+Luedinghausen	DE	Lüdinghausen
+Loma Linda	US
+Laje	BR
+La Gomera	GT
+Laranjeiras	BR
+Lebedyn	UA
+Linfeng	CN
+Luhe	CN
+Longowal	IN
+Le Robert	MQ
+Lubliniec	PL
+Lalgudi	IN
+Latri Kunda	GM
+Lumezzane	IT
+Lanyang	CN
+Lensk	RU
+Limbach-Oberfrohna	DE
+La Madeleine	FR
+Lyskovo	RU
+Lazarevac	RS
+Los Barrios	ES
+Lobeda	DE
+La Paz Centro	NI
+Lofthouse	GB
+Loves Park	US
+Laukkai	MM
+Lonar	IN
+Luninyets	BY
+Lahij	YE	Laḩij
+Lermontov	RU
+Laguna Beach	US
+La Prairie	CA
+Librazhd	AL
+Ladang Seri Kundang	MY
+Lihe	CN
+Loanda	BR
+Lalor	AU
+Loandjili	CG
+La Valette-du-Var	FR
+Larvik	NO
+La Mornaghia	TN
+Landover	US
+Luetgendortmund	DE	Lütgendortmund
+Lintan Chengguanzhen	CN
+Ladner	CA
+Loon op Zand	NL
+Lidkoeping	SE	Lidköping
+Ladera Ranch	US
+Lliria	ES	Llíria
+Litherland	GB
+Labuleng	CN
+Lisle	US
+Lafey	KE
+Lincolnia	US
+Lubartow	PL	Lubartów
+Las Pintas de Arriba	MX
+Lennox	US
+Lathi	IN	Lāthi
+Laguna City	HK
+Le Puy-en-Velay	FR
+Lerma de Villada	MX
+Lengerich	DE
+Le Moule	GP
+Le Petit-Quevilly	FR
+Lohara	IN	Lohāra
+Llaillay	CL
+Lama	BD	Lāma
+Lormont	FR
+Lajas	CU
+Lehragaga	IN
+Lalago	TZ
+Letterkenny	IE
+Le Plessis-Robinson	FR
+Lunsar	SL
+Ladyzhyn	UA
+Losser	NL
+Laajasalo	FI
+Leutkirch	DE
+Lebu	CL
+Lisse	NL
+Lordelo do Ouro	PT
+Litvinov	CZ	Litvínov
+Lolodorf	CM
+Luban	PL	Lubań
+Lingiadih	IN	Lingiādīh
+Ludlow	US
+Ly Son	VN	Lý Sơn
+Lodeynoye Pole	RU
+Langwarrin	AU
+Lai Chi Van	MO
+Losino-Petrovskiy	RU
+Loos	FR
+Le Mee-sur-Seine	FR	Le Mée-sur-Seine
+Lauri	IN
+Loma de Gato	PH
+Laziska Gorne	PL	Łaziska Górne
+Los Reyes Acozac	MX
+Labis	MY
+Laungowal	IN	Laungowāl
+Lavradio	PT
+Luchegorsk	RU
+Linevo	RU	Linëvo
+Las Matas de Farfan	DO	Las Matas de Farfán
+Lake Sebu	PH
+Laguna de Duero	ES
+Leczna	PL	Łęczna
+Letnany	CZ	Letňany
+Lumberton	US
+Lindlar	DE
+Lusaka West	ZM
+Legnago	IT
+Luckenwalde	DE
+Luneville	FR	Lunéville
+Loja	ES
+La Celle-Saint-Cloud	FR
+Ladario	BR	Ladário
+Lusan	DE
+Livadeia	GR	Livadeiá
+Lannion	FR
+Loncoche	CL
+Liuping	CN
+Lalru	IN	Lālru
+La Jagua de Ibirico	CO
+Lichtenfels	DE
+Lugo	IT
+Lenger	KZ
+Loebtau	DE	Löbtau
+Lephalale	ZA
+Les Lilas	FR
+Lebedinovka	KG
+Laurelton	US
+Lino Lakes	US
+La Felguera	ES
+Laventille	TT
+Laranjeiro	PT
+Lista	ES
+Langue	HN
+Lumame	ET	Lumamē
+Linda-a-Velha	PT
+Lathrop	US
+Lajinha	BR
+Lawngtlai	IN
+Las Margaritas	MX
+Lomita	US
+Longjumeau	FR
+Leerdam	NL
+Liberal	US
+Latham	US
+Linh Nam	VN	Lĩnh Nam
+Loschwitz	DE
+Lieto	FI
+Lons-le-Saunier	FR
+Linstead	JM
+Lagny-sur-Marne	FR
+Lake Worth Corridor	US
+Lawa	PK
+Lieu Giai	VN	Liễu Giai
+Lwakyomba	UG
+Libertyville	US
+La Pobla de Vallbona	ES
+Lambari	BR
+Loudima	CG
+Lindsay	CA
+La Canada Flintridge	US	La Cañada Flintridge
+Las Vegas	VE
+Levanger	NO
+Lalin	ES	Lalín
+Lents	US
+Lynn Haven	US
+Lake Ronkonkoma	US
+La Orilla	MX
+Lyman	UA
+Lucelia	BR	Lucélia
+Liubotyn	UA
+La Defense	FR
+Lauttasaari	FI
+Lavinio	IT
+Limhamn	SE
+Lyndhurst	US
+Lake Zurich	US
+La Paz	UY
+Laboulaye	AR
+Lealman	US
+Les Pennes-Mirabeau	FR
+Lagoa do Itaenga	BR
+Llazice	XK	Llazicë
+Likak	IR	Līkak
+Lirang	CN
+Lidcombe	AU
+Levin	NZ
+Lagymanyos	HU	Lágymányos
+Lower Lonsdale	CA
+La Ermita	MX
+Lichuan Zhen	CN
+Lochristi	BE
+Le Francois	MQ	Le François
+Leek	NL
+Lichtenvoorde	NL
+Lynbrook	US
+Lawar Khas	IN	Lāwar Khās
+Langgar	CN
+Loznica	RS
+Los Alamos	CL	Los Álamos
+Lake Shore	US
+Lebach	DE
+Legazpi	ES
+Longkong	CN
+Lucala	AO
+Liversedge	GB
+Lomas del Sur	MX
+Leek	GB
+Longmen	CN
+Laqiyya	IL
+Lora del Rio	ES	Lora del Río
+Lukulu	ZM
+Lutz	US
+La Plata	CO
+Laksar	IN
+Louviers	FR
+Laur	PH
+Lumphat	KH
+Linguere	SN	Linguère
+Laela	TZ
+Lagawe	PH
+Limeil-Brevannes	FR	Limeil-Brévannes
+Laupheim	DE
+Leposaviq	XK
+Likisa	TL	Likisá
+Lumbala	AO
+Lauchhammer	DE
+Lagoa Formosa	BR
+Laukaa	FI
+Lateri	IN
+Lagoa da Canoa	BR
+Las Rosas	MX
+Langley Park	US
+Lahnstein	DE
+Latri Sabiji	GM
+Lonand	IN
+Lerdo de Tejada	MX
+Lobakuya	CI
+Lezhe	AL	Lezhë
+Lancing	GB
+Lam Tin	HK
+Las Varillas	AR
+Le Plessis-Trevise	FR	Le Plessis-Trévise
+Lorton	US
+Lom	BG
+La Paragua	VE
+Lask	PL	Łask
+Lei Tung Estate	HK
+Longchang	CN
+Limay	FR
+Lachi	PK
+La Fleche	FR	La Flèche
+La Bordeta	ES
+Lali	IR	Lālī
+Larne	GB
+Loebau	DE	Löbau
+Lingquan	CN
+Labrador	AU
+Llodio	ES	Laudio / Llodio
+Lilienthal	DE
+Los Vilos	CL
+Lancut	PL	Łańcut
+Lunas	MY
+Lelydorp	SR
+Lanham-Seabrook	US
+Longlin	CN
+Lavasan	IR	Lavāsān
+Lop	CN
+Labo	PH
+Lypky	UA
+Long Dien	VN	Long Diền
+Laguna Verde	HK
+Limerick	US
+Louny	CZ
+La Baie	CA
+Laja	BO
+Lubata	TZ
+Leca da Palmeira	PT	Leça da Palmeira
+Lagoa do Carro	BR
+La Cabima	PA
+Lackawanna	US
+Loule	PT	Loulé
+Leland	US
+Livingston	GT	Lívingston
+La Crau	FR
+Lenoir	US
+Luz	BR
+la Nucia	ES
+Libiaz	PL	Libiąż
+Leer	SS
+Logansport	US
+La Pomme	FR
+Le Pre-Saint-Gervais	FR	Le Pré-Saint-Gervais
+Lasarte	ES
+Luce	FR	Lucé
+Les Clayes-sous-Bois	FR
+La Baule-Escoublac	FR
+Linda	US
+Laguilayan	PH
+Los Toldos	AR
+Lugu	TW
+Labattoir	YT
+La Union	ES	La Unión
+Liulin	CN
+Luganville	VU
+La Concepcion	PA	La Concepción
+La Breita	PE
+Lessines	BE
+Lindenwold	US
+La Paz	HN
+Liuyin	CN
+Lafleche	CA	Laflèche
+Le Roux	ZA
+Lansdowne	ZA
+Les Coteaux	CA
+Lattes	FR
+Louth	GB
+Lebbeke	BE
+Lasalgaon	IN	Lāsalgaon
+Lilydale	AU
+La Cruz	CL
+Lom Sak	TH
+La Pineda	ES
+Lakhnadon	IN	Lakhnādon
+Lewes	GB
+Loikaw	MM
+Lingolsheim	FR
+Lincoln	NZ
+Lima Duarte	BR
+Lalla Mimouna	MA
+Laem Ngop	TH
+Lerida	CO	Lérida
+Lospalos	TL
+Ludus	RO	Luduş
+Longshe	CN
+Live Oak	US
+La Azulita	VE
+Lutuhyne	UA
+Londuimbali	AO
+La Sierpe	CU
+La Vista	US
+Lakemba	AU
+Lugoba	TZ
+Linnei	TW
+La Libertad	SV
+Leaside-Bennington	CA
+Lede	BE
+Liang	BN
+Longfield	GB
+Lemont	US
+Lixin	CN
+Lillerod	DK	Lillerød
+Le Vesinet	FR	Le Vésinet
+Laoang	PH
+Linhe	CN
+Lakinsk	RU
+Los Reyes de Juarez	MX	Los Reyes de Juárez
+Losheim	DE
+Lemay	US
+Le Camas	FR
+Lalpettai	IN	Lālpettai
+Lidzbark Warminski	PL	Lidzbark Warmiński
+Le Pecq	FR
+Las Tres Torres	ES
+Lansdale	US
+Langru	CN
+Lower Moyamensing	US
+La Esperanza	GT
+Loma Plata	PY
+La Mana	EC	La Maná
+Lukut	MY
+Lapai	NG
+Lapy	PL	Łapy
+Laguna Woods	US
+Loxstedt	DE
+Lochapada	IN
+Las Gabias	ES
+Lice	TR
+Laxou	FR
+Loboc	PH
+Lutes Mountain	CA
+Ledziny	PL	Lędziny
+Longxi	CN
+La Algaba	ES
+Lyantonde	UG
+Lazaro Cardenas	MX	Lázaro Cárdenas
+Llanquihue	CL
+Laconia	US
+Leopoldshohe	DE	Leopoldshöhe
+Le Pontet	FR
+Lansing-Westgate	CA
+Lang Suan	TH
+Linden-Nord	DE
+Lohr am Main	DE
+Lindenholt	NL
+Littau	CH
+Logouale	CI	Logoualé
+Leca do Bailio	PT	Leça do Bailio
+Laem Sing	TH
+La Roda	ES
+Landerneau	FR
+Leeudoringstad	ZA
+Lake Mary	US
+Lembeni	TZ
+Longsight	GB
+Loboville	CI
+Limehouse	GB
+Lijia	CN
+Lara	AU
+La Marque	US
+La Palma	US
+les Escaldes	AD
+Locarno	CH
+Lake Country	CA
+Lutherville-Timonium	US
+Lianhu	CN
+Lourdes	FR
+Ljungby	SE
+Longmeadow	US
+Lubnjow	DE
+Lagoa Real	BR
+La Grange	US
+Lido	IT
+Los Alcazares	ES	Los Alcázares
+Les Herbiers	FR
+Le Hochet	MU
+La Cruz	MX
+Lakhipur	IN
+les Roquetes	ES
+Lee On	HK
+Lagoa Nova	BR
+Leduc	CA
+Little Portugal	CA
+Logoysk	BY
+Lake Wales	US
+Libres	MX
+Leczyca	PL	Łęczyca
+La Solana	ES
+Leteri	IN
+Lognes	FR
+Laurinburg	US
+Leixlip	IE
+Lithia Springs	US
+Las Delicias	MX
+Les Moulins	FR
+Lille	BE
+Landsdale	AU
+Lake Butler	US
+Llandudno	GB
+Latchmere	GB
+Loyang	SG
+Los Lunas	US
+Lomianki	PL	Łomianki
+La Carolina	ES
+Lougheed	CA
+La Blancarde	FR
+Lauda-Konigshofen	DE	Lauda-Königshofen
+Leuwiliang	ID
+Lucan	IE
+Lancenigo-Villorba	IT
+Loimaa	FI
+Lilio	PH
+Ludvika	SE
+Ledyard	US
+la Barceloneta	ES
+Les Olives	FR
+Lawrence Park South	CA
+Leninsk	RU
+Lormi	IN
+la Guineueta	ES
+Luderitz	NA	Lüderitz
+Lamont	US
+La Falda	AR
+Lwengo	UG
+Lalpur	IN	Lālpur
+La Trinite	MQ	La Trinité
+Larkhall	GB
+La Punta	AR
+Le Plateau	CA
+Lukolela	CD
+Lyasny	BY
+Lubsko	PL
+la Garriga	ES
+La Gloria	CO
+Loniya	IN
+Luoyun	CN
+Lalejin	IR	Lālejīn
+Ladozhskaya	RU
+Lamentin	GP
+Lusacan	PH
+Lymington	GB
+Lipno	PL
+Luehouan	CI	Luéhouan
+Landau an der Isar	DE
+Lago Verde	BR
+Langwedel	DE
+La Quiaca	AR
+La Entrada	HN
+Limanowa	PL
+Lalig	PH
+Lady Lake	US
+Lubin	DE
+Longwy	FR
+Latiano	IT
+Laba	CN
+Lawrence Park North	CA
+Lee	GB
+Las Amapolas	MX
+Lake Saint Louis	US
+Laensisatama	FI	Länsisatama
+Lakhtar	IN
+Ladywell	GB
+Lenyenye	ZA
+Lauterbach	DE
+Landen	BE
+Liebenau	AT
+Lagoa	PT
+Llantrisant	GB
+Limon	HN	Limón
+Las Varas	MX
+Lastoursville	GA
+Los Palmitos	CO
+Llantwit Major	GB
+Ladainha	BR
+Lauro Mueller	BR	Lauro Müller
+Lanja	IN	Lānja
+Lindley	ZA
+Leichhardt	AU
+Lovisa	FI
+Lorenteggio	IT
+Las Nazarenas	PE
+Leova	MD
+Los Osos	US
+Lacombe	CA
+Lopatinskiy	RU
+Lakeway	US
+Loberia	AR	Lobería
+Las Matas	ES
+Luchenza	MW
+Langenthal	CH
+Leyton	GB
+Langenau	DE
+Lok Fu	HK
+Luk Yeung	HK
+Leopoldsburg	BE
+Leirvik	NO
+Lusciano	IT
+Longwood	US
+Lagoa dos Gatos	BR
+Lobatera	VE
+Langerwehe	DE
+Lapua	FI
+Lopik	NL
+Lugones	ES
+Levada	UA
+Levoca	SK	Levoča
+Lezajsk	PL	Leżajsk
+Llanera	ES
+Loharu	IN	Lohāru
+Levelland	US
+Leninkent	RU
+Lan Sak	TH
+Laterza	IT
+Lons	FR
+Lima	AR
+Longuenesse	FR
+La Rose	FR
+Linnich	DE
+Lohfelden	DE
+La Llagosta	ES
+Littleborough	GB
+Lys-lez-Lannoy	FR
+Ladson	US
+Lombardijen	NL
+Leonforte	IT
+Loudaya	MA
+Leinefelde-Worbis	DE
+Lamas	PE
+Lummen	BE
+Lopatino	RU
+Lagoa da Confusao	BR	Lagoa da Confusão
+La Islita	CL
+Leini	IT
+Leverano	IT
+Llanes	ES
+Lianga	PH
+Likhovskoy	RU
+La Grange Park	US
+Lobogba	CI
+Lakhi	PK
+Lotte	DE
+Lubbeek	BE
+Lanji	IN	Lānjī
+Lich	DE
+Lohogaon	IN
+Lynden	US
+La Motte-Servolex	FR
+Little Hulton	GB
+Lazurnyi	UA
+Lalo	BJ
+Lockhart	US
+Laxmidevipally	IN
+La Mira	MX
+Litein	KE
+La Democracia	GT
+Layang Layang	MY
+Lingjiao	CN
+Las Lajitas	AR
+Luanda	KE
+la Salut	ES
+Longtanzi	CN
+Libertad	VE
+La Paz	CO
+Le Raincy	FR
+Lake Forest Park	US
+Lindsay	US
+Lucena	BR
+La Carlota	ES
+Lea Hill	US
+Lone Tree	US
+Langtang	NG
+Langelsheim	DE
+Liuli	TZ
+Loeningen	DE	Löningen
+Lavello	IT
+Lymanka	UA
+Lenggeng	MY
+Lutayan	PH
+La Grande	US
+Lowshan	IR	Lowshān
+Lengede	DE
+Ladhaura	IN
+Labuan	PH
+Lakeland North	US
+Les Ponts-de-Ce	FR	Les Ponts-de-Cé
+Lukoyanov	RU
+Liangshan	CN
+Lariano	IT
+Lontras	BR
+Lao Bao	VN	Lao Bảo
+Lac	AL	Laç
+Linlithgow	GB
+Liestal	CH
+Lowertown	CA
+Luming	CN
+Las Rosas	AR
+Landeh	IR
+Lagoa Dourada	BR
+Lappersdorf	DE
+Lorsch	DE
+Lenggong	MY
+Laurentides	CA
+Librazhd-Qender	AL	Librazhd-Qendër
+Le Bourget	FR
+Lokichar	KE
+Langenselbold	DE
+Lau	NG
+Lilburn	US
+Livadiya	RU
+Lakshminarayanapuram	IN	Lakshmīnārāyanapuram
+Lincolnwood	US
+Lubwe	ZM
+Lees	GB
+Lyangasovo	RU
+Lombardia	MX	Lombardía
+Lubaczow	PL	Lubaczów
+Liubao	CN
+La Julia	DO
+Lunteren	NL
+Los Arabos	CU
+La Tijera	MX
+Lake Arrowhead	US
+Larkspur	US
+Leopold	AU
+Lomma	SE
+Lane Cove	AU
+Lochem	NL
+Lamballe	FR
+Le Pradet	FR
+Lavington	AU
+Lake Los Angeles	US
+Langgons	DE	Langgöns
+Luis Antonio	BR	Luís Antônio
+Lianwu	CN
+Laguna Paiva	AR
+Losning	DK	Løsning
+Loreto	BR
+Liliani	PK
+Linden-Mitte	DE
+La Condamine	MC
+Lake City	US
+Luino	IT
+Lanqiao	CN
+Luling	US
+Ludwigslust	DE
+Lonigo	IT
+La Guata	HN
+Lingxia	CN
+Lake Station	US
+Lipotvaros	HU	Lipótváros
+Los Alamos	US
+La Montagne	RE
+Lessiri	CI
+La Homa	US
+Liedekerke	BE
+Le Pont-de-Claix	FR
+Leeds	US
+Luza	RU
+Lagoa do Ouro	BR
+Liperi	FI
+Le Relecq-Kerhuon	FR
+Lallmatie	MU
+Labbaikkudikkadu	IN	Labbaikkudikkādu
+La Puebla del Rio	ES	La Puebla del Río
+Lomas de San Agustin	MX	Lomas de San Agustín
+Licinio de Almeida	BR	Licínio de Almeida
+La Queue-en-Brie	FR
+Lauenburg	DE
+Lienz	AT
+Las Toscas	AR
+Long	TH
+Lovington	US
+Lehre	DE
+Lala	IN	Lāla
+Lower Burrell	US
+Landenberg	US
+Livno	BA
+Las Lomas	PA
+Lido Town	IN
+Lakkampatti	IN
+Lahaina	US
+Libog	PH
+Luiz Alves	BR
+Lenvik	NO
+Lunetten	NL
+Lianghekou	CN
+Larkird	AF
+Lexington Park	US
+Lokichokio	KE
+Lymm	GB
+Laarne	BE
+Lynnfield	US
+Lindenberg	DE
+Lakeland South	US
+Loutraki	GR	Loutráki
+Las Palmas	MX
+Laren	NL
+Lakeland Village	US
+Lun Pequeno	PH	Lun Pequeño
+Limpertsberg	LU
+Luoli	CN
+Lauingen	DE
+Lastra a Signa	IT
+Lencois	BR	Lençóis
+La Carlota	AR
+Lewisburg	US
+Ladenburg	DE
+Lebon Regis	BR	Lebon Régis
+Levski	BG
+Lavagna	IT
+Los Alamitos	US
+Lousa	PT	Lousã
+Les Avirons	RE
+Lupiro	TZ
+Lakes by the Bay	US
+Lorch	DE
+LexeibaUn	MR	Lexeiba Un
+Lumaco	CL
+la Teixonera	ES
+Lakhna	IN	Lakhnā
+Levokumskoye	RU
+Lyndon	US
+Lane Cove North	AU
+Lakewood Park	US
+Lakshettipet	IN
+Laaksolahti	FI
+Las Parejas	AR
+Luna	PH
+Laracha	ES
+Lima Campos	BR
+Luegde	DE	Lügde
+Limavady	GB
+Lichtenau	DE
+Lewis Center	US
+Lei Cheng Uk Estate	HK
+Loganville	US
+La Colonia	AR
+Lake Grove	US
+Lavandevil	IR	Lavandevīl
+La Resolana	MX
+Leon Valley	US
+Lourdes	PH
+Laredo	ES
+Leiwang	CN
+Lantana	US
+Laja	CL
+Lighthouse Point	US
+Lawrenceburg	US
+Le Portel	FR
+Laranja da Terra	BR
+Lauffen am Neckar	DE
+La Victoria	CO
+Leicester	US
+Longtai	CN
+La Baneza	ES	La Bañeza
+Lakeland Highlands	US
+Lipova	RO
+Londonderry	US
+Lajosmizse	HU
+La Puebla de Cazalla	ES
+Largs	GB
+Little Chute	US
+Le Gros-Morne	MQ
+Loano	IT
+Lokhvytsya	UA
+La Tuque	CA
+Lupao	PH
+Lentate sul Seveso	IT
+Little Ferry	US
+Lonate Pozzolo	IT
+Liesti	RO	Lieşti
+Longford	IE
+Lancaster Gate	GB
+Le Cabot	FR
+Lindome	SE
+Leominster	GB
+Lyss	CH
+Lamego	PT
+Lincolnton	US
+Laytown	IE
+Leeming	AU
+Lichtenstein	DE
+Laichingen	DE
+Limoux	FR
+Las Cortes	ES
+Longdong	CN
+Lang Co	VN	Lăng Cô
+Lindon	US
+La Riviera	US
+Labangan	PH
+La Palma del Condado	ES
+Liure	HN
+Lankow	DE
+Lowes Island	US
+Limburgerhof	DE
+La Latina	ES
+Lyons	US
+Leutenbach	DE
+Laives	IT
+La Merced	AR
+Laukaha	IN	Laukāha
+Little Falls	US
+Limulunga	ZM
+Lauterach	AT
+Lokomotivnyy	RU
+Lalmatie	MU
+Lansdowne	US
+Lambton Shores	CA
+Langenzenn	DE
+Laurentian Hills	CA
+Lobez	PL	Łobez
+Lamshang	IN
+Leingarten	DE
+Lejanias	CO	Lejanías
+Lagoa do Mato	BR
+Lenzburg	CH
+Lintuvaara	FI
+Loudeac	FR	Loudéac
+Lasht-e Nesha	IR	Lasht-e Neshā
+Limin Mesoyaias	GR	Limín Mesoyaías
+Lido di Jesolo	IT
+La Tour-de-Peilz	CH
+Ludlow	GB
+La Canada	MX	La Cañada
+Loc Ninh	VN	Lộc Ninh
+Locri	IT
+Las Veredas	MX
+Lyakhovichi	BY
+Luckau	DE
+Lyubinskiy	RU
+La Agustina	DO
+La Capelette	FR
+Lai Tsui Court	HK
+Landsmeer	NL
+Loessnitz	DE	Lößnitz
+Luanco	ES
+Lugovoy	KZ
+Litomysl	CZ	Litomyšl
+Lima	PY
+Little Venice	GB
+Lohian	IN	Lohiān
+Lilia	IN
+Las Lomitas	AR
+Letychiv	UA
+Linthicum	US
+Little Canada	US
+La Maddalena	IT
+Ligao	PH
+Lyuboml	UA
+la Trinitat Vella	ES
+La Calamine	BE
+Lassodyameri	IN	Lassodyāmeri
+Lysogorskaya	RU
+Lahauran Bara	IN	Lāhauran Bara
+Le Locle	CH
+La Roca del Valles	ES	La Roca del Vallès
+Laubach	DE
+La Ferte-Bernard	FR	La Ferté-Bernard
+La Calera	CO
+Leno	IT
+Libertad	UY
+Liminka	FI
+Lanham	US
+Lavaur	FR
+Lake Bonavista	CA
+Lollar	DE
+Lucon	FR	Luçon
+La Trinite	FR	La Trinité
+Lower Valley	KY
+Lizzano	IT
+Lystrup	DK
+Longji	CN
+Lillers	FR
+Little Lever	GB
+Long Branch	CA
+Lapseki	TR
+La Pradera	PE
+La Leonesa	AR
+London	US
+Lemmer	NL
+Little Neck	US
+Lordelo	PT
+La Roche-sur-Foron	FR
+Lentvaris	LT
+Lieksa	FI
+Labuan Lombok	ID
+Lakhtinskiy	RU
+Leesten	NL
+Legian	ID
+Lembar	ID
+Lovina	ID
+Luzanivka	UA
+Lodhikheda	IN	Lodhīkheda
+Ljubuski	BA	Ljubuški
+Leones	AR
+Little Mountain	AU
+Linden-Sued	DE	Linden-Süd
+Lambertville	US
+Lingwu Nongchang	CN
+Lok Fu Estate	HK
+Langebaan	ZA
+La Sierra	CO
+Lim	VN
+Lake Monticello	US
+Lake Mohawk	US
+Lutterworth	GB
+Luzino	RU
+Lajes	BR
+Lanskroun	CZ	Lanškroun
+La Labor	HN
+Leninskiy	RU
+Liteni	RO
+Leers	FR
+Lubombo	ZM
+London Colney	GB
+Lillebonne	FR
+Lukovit	BG
+Le Grand-Saconnex	CH
+La Gangosa Vistasol	ES
+Lokbonoun	CI
+Lake Arbor	US
+Lurate Caccivio	IT
+Leeuwfontein-C	ZA
+Leumeah	AU
+Liesveld	NL
+Le Mars	US
+La Valbarelle	FR
+Les Caillols	FR
+Laakirchen	AT
+Laurel	PH
+Llano Bonito	PA
+Lescar	FR
+Lykovrysi	GR	Lykóvrysi
+Leverstock Green	GB
+La Primavera	CO
+Lavender	SG
+Lavinia	BR	Lavínia
+Las Vigas de Ramirez	MX	Las Vigas de Ramírez
+Luechow	DE	Lüchow
+Lwowek Slaski	PL	Lwówek Śląski
+Les Andelys	FR
+Lavra	PT
+Leibnitz	AT
+Lourosa	PT
+Lindfield	AU
+Lorraine	CA
+La Salle	US
+Latokartano	FI
+Longveaek	KH
+Lock Haven	US
+Lopou	CI
+Las Guaranas	DO	Las Guáranas
+Lindesberg	SE
+La Consulta	AR
+Lachute	CA
+Linjat	FI
+Lake Barcroft	US
+Lu-uk	PH
+Ladik	TR
+Lubok Antu	MY
+Larbert	GB
+Longvic	FR
+Lujiao	CN
+La Conception	FR
+Lago do Junco	BR
+Liebenburg	DE
+La Cabucelle	FR
+Limbodi	IN
+Loon	PH
+La Londe-les-Maures	FR
+Las Lomas	PE
+Litovel	CZ
+Limal	BE
+Le Passage	FR
+Lenggries	DE
+Lamesa	US
+Loc Binh	VN	Lộc Bình
+Lure	FR
+Loosdrecht	NL
+Longido	TZ
+La Huacana	MX
+Lisbon	US
+Laruara	IN	Laruāra
+Luoba	CN
+Lake Hiawatha	US
+Louvres	FR
+Laprida	AR
+Lubawa	PL
+Lebamba	GA	Lébamba
+Lamarque	AR
+Lurnea	AU
+Los Lagos	CL
+Lala	PH
+Les Chartreux	FR
+Lovendegem	BE
+Lana	IT
+Landazuri	CO	Landázuri
+Liskeard	GB
+Lititz	US
+Leonia	US
+Leiba	CN
+Loharda	IN
+Luxeuil-les-Bains	FR
+Lagunas	PE
+Lourinha	PT	Lourinhã
+Larchmont	US
+Lambakin	PH
+Leidong	CN
+Luangwa	ZM
+Laurens	US
+Loga	NE
+Lent	NL
+Larmor-Plage	FR
+Lynfield	NZ
+La Plata	US
+Le Merlan	FR
+Lenoir City	US
+Luis Gomes	BR	Luís Gomes
+La Resurreccion	MX	La Resurrección
+Lewisville	CA
+Lexiu	CN
+Lyubashivka	UA
+Lake Hopatcong	US
+Lipljan	XK
+Lake Lucerne	US
+Lagonglong	PH
+La Trinitaria	MX
+Lezignan-Corbieres	FR	Lézignan-Corbières
+Las Juntas	MX
+Lincoln Village	US
+Lamarao	BR	Lamarão
+La Alameda	MX
+Locate di Triulzi	IT
+Lien Quan	VN	Liên Quan
+Lunao	PH
+Landstuhl	DE
+Lawan	IN
+Leppaevirta	FI	Leppävirta
+Linares	CO
+Liuduzhai	CN
+Leven	GB
+Little River	US
+La Malbaie	CA
+Lev Tolstoy	RU
+Loviguie I	CI	Loviguié I
+Lebrija	CO
+Logatec	SI
+Las Tablas	PA
+La Riche	FR
+La Junta	MX
+Lomas de Barrillas	MX
+Launceston	GB
+Liberty Lake	US
+Languyan	PH
+Latisana	IT
+Lukhovka	RU
+Leognan	FR	Léognan
+Landquart	CH
+Larkfield-Wikiup	US
+Lanark	GB
+Le Haillan	FR
+Lepa	PH
+Liushun	CN
+Longdendale	GB
+Ledbury	GB
+Liman	RU
+Lincoln Heights	US
+Lapinlahti	FI
+Lovrin	RO
+Lake Wylie	US
+Landvetter	SE
+Lokken	DK	Løkken
+La Venta	MX
+Lake Villa	US
+Lekoni	GA	Lékoni
+Labunista	MK
+Laman Permai	MY
+Lienen	DE
+Lerici	IT
+Lapeer	US
+Lontra	BR
+Liutang	CN
+Langnau	CH
+Llandaff	GB
+Lydney	GB
+Lutry	CH
+Lobuche	NP
+Lincoln	CA
+Lavaltrie	CA
+Lachen	CH
+La Cruz	CO
+Leisure World	US
+Landivisiau	FR
+Leopoldo de Bulhoes	BR	Leopoldo de Bulhões
+Liaozi	CN
+Lovosice	CZ
+Lesnica-Ratyn-Pustki	PL	Leśnica-Ratyń-Pustki
+Langcangan	PH
+Lok Man Sun Chuen	HK
+Loua	CI
+Limeira do Oeste	BR
+Lacombe	US
+Lefkada	GR	Lefkáda
+Liangzeng	CN
+Lodi	FR
+Luba	GQ
+La Libertad	GT
+Leninskiy	KZ
+La Joliette	FR
+Langres	FR
+Leeton	AU
+Laensi-Herttoniemi	FI	Länsi-Herttoniemi
+Logten	DK	Løgten
+Le Teil	FR
+Liederbach	DE
+Leavesden Green	GB
+Lyubymivka	UA
+Ladue	US
+La Cruz	AR
+Linwood	GB
+Lenzie	GB
+Lalam	IN	Lālam
+Le Beausset	FR
+Lavachha	IN
+Lycksele	SE
+Linganore	US
+Lamorlaye	FR
+Ladismith	ZA
+Lake Park	US
+Ladysmith	CA
+Lincoln City	US
+Lochdale	CA
+Laufenburg	DE
+Loudun	FR
+Laouamra	MA
+Le Taillan-Medoc	FR	Le Taillan-Médoc
+Laitila	FI
+Lodelinsart	BE
+Lyaskovets	BG
+Lynbrook	AU
+Le Muy	FR
+La Huaca	PE
+Ledeberg	BE
+Libercourt	FR
+Livron-sur-Drome	FR	Livron-sur-Drôme
+Lanivtsi	UA
+La Loggia	IT
+Ligaya	PH
+Lesigny	FR	Lésigny
+Los Altos Hills	US
+Lady Grey	ZA
+Lake Elmo	US
+Lobva	RU
+Lenti	HU
+Lauwe	BE
+Lugagnano	IT
+Las Cabras	CL
+Lei Yue Mun	CN
+Lakes	US
+Levuka	FJ
+Letlhakeng	BW
+Le Lorrain	MQ
+Luquillo	PR
+Lagoa Salgada	BR
+Lasang	PH
+Les Angles	FR
+Lempdes	FR
+Leoben	AT
+La Villette	FR
+Litchfield	US
+Lypovets	UA
+Lake Carmel	US
+Lerma	MX
+Lipki	RU
+Lewistown	US
+Lagoa Alegre	BR
+Lehurutshe	ZA
+Les Anglais	HT
+Lorgues	FR
+La Pointe Rouge	FR
+Loenen aan de Vecht	NL
+Lunino	RU
+Livorno	SR
+Lelanga	IN
+Langenberg	DE
+Leiva	CO
+Lansdowne	IN
+Langenzersdorf	AT
+La Bruyere	BE	La Bruyère
+Lysa nad Labem	CZ	Lysá nad Labem
+Lonato	IT
+Lidzbark	PL
+Lichtervelde	BE
+Long Grove	US
+Laage	DE
+Lesmurdie	AU
+Lengenfeld	DE
+Lequile	IT
+Laveno	IT
+Laminusa	PH
+La Negreta	MX
+Liliyo	CI
+Lambesc	FR
+Latrobe	US
+Lyubimets	BG
+Ludington	US
+Lumapas	BN
+Linselles	FR
+Lindenheuvel	NL
+Lingzhi Town	CN
+Laihia	FI
+Londontowne	US
+Lapanga	IN	Lāpangā
+Little Bray	IE
+Legacy	CA
+La Ricamarie	FR
+Lakeview	CA
+Little Bookham	GB
+Lambton Baby Point	CA
+Lezhnevo	RU
+Le Roeulx	BE
+Lillesand	NO
+Lesmo	IT
+Lenningen	DE
+Lipnik nad Becvou	CZ	Lipník nad Bečvou
+Le Luc	FR
+Le Marin	MQ
+Lichang	CN
+Lizi	CN
+Loffingen	DE	Löffingen
+Littleport	GB
+Laurentino	BR
+Liborina	CO
+Llorente	PH
+Ludenberg	DE
+Lugau	DE
+Lake Dallas	US
+La Huerta	MX
+Lamac	SK	Lamač
+Los Muermos	CL
+Lumbia	PH
+Lake Purdy	US
+Lanchyn	UA
+Laguna Larga	AR
+Los Aquijes	PE
+Le Krib	TN
+Las Praderas	NI
+Lefka	CY	Léfka
+La Mojonera	ES
+Lagoa de Dentro	BR
+Levashi	RU
+Le Vauclin	MQ
+Lulindi	TZ
+Limmen	NL
+Lusk	IE
+La Ribera	MX
+Lake Geneva	US
+Lake Stickney	US
+Long Mountain	MU
+La Pesa	PA
+Lomazzo	IT
+Landeck	AT
+Laishevo	RU
+Lysyanka	UA
+Liberation	FR	Libération
+Lysekil	SE
+La Californie	FR
+La Sarre	CA
+Las Terrenas	DO
+Losoncinegyed	HU
+Larreynaga	NI
+Lissewege	BE
+La Selva	MX
+Lembeek	BE
+Lampasas	US
+Lander	US
+Likoma	MW
+Ladyville	BZ
+Langweid	DE
+Los Olivos	MX
+La Concordia	MX
+Lilyfield	AU
+Lalor Park	AU
+Lan Krabue	TH
+Loppi	FI
+Le Cres	FR	Le Crès
+Longleng	IN
+Loukolela	CG	Loukoléla
+Laguna Salada	DO
+Lisses	FR
+Leck	DE
+La Couronne	FR
+Laje do Muriae	BR	Laje do Muriaé
+Les Grands Carmes	FR
+Lascahobas	HT
+Le Coteau	FR
+Labodougou	CI
+Lazzate	IT
+Lamar	US
+Lanco	CL
+Lomas de Sargentillo	EC
+Listowel	CA
+La Fourragere	FR	La Fourragère
+Longridge	GB
+Louveciennes	FR
+Lodeve	FR	Lodève
+Langenargen	DE
+Laiya	PH
+Leninaul	RU
+Lysyye Gory	RU
+Lacchiarella	IT
+Lian	PH
+Lajedo do Tabocal	BR
+Los Ruisenores	MX	Los Ruiseñores
+Langdorp	BE
+Lendinara	IT
+Ligettelek	HU
+Locorotondo	IT
+la Trinitat Nova	ES
+Ledjean	CI
+LaFollette	US
+Louvroil	FR
+Lavras do Sul	BR
+Lemoore Station	US
+Lugoff	US
+Le Canet	FR
+Lulaman	IR	Lūlamān
+Lapovo	RS
+Le Plessis-Bouchard	FR
+Lauchringen	DE
+La Hulpe	BE
+Lathikata	IN
+Latokaha	CI
+Larose	US
+Lusikisiki	ZA
+Lavelanet	FR
+Lataha	CI
+Lucea	JM
+La Rambla	ES
+La Ferte-Mace	FR	La Ferté-Macé
+Lugait	PH
+Lajere	NG
+Lengshuiguan	CN
+La Feria	US
+Lagoa de Pedras	BR
+Lengnau	CH
+Lurugan	PH
+La Grande-Motte	FR
+Lamberts Bay	ZA
+Ludza	LV
+Lemvig	DK
+Lexington	CA
+Liuxiangdong	CN
+Lagonoy	PH
+Laughlin	US
+Luetzelbach	DE	Lützelbach
+Lothair	ZA
+Langping	CN
+Latifi	IR	Laţīfī
+Les Baumettes	FR
+Loganlea	AU
+Lincolnshire	US
+Longboat Key	US
+La Aguada	VE
+Ljusdal	SE
+Lekeitio	ES
+La Tour-du-Pin	FR
+Liren	CN
+Lucky Hills	SG
+La Cumbre	AR
+Latnaya	RU
+Lee-on-the-Solent	GB
+Leyte	PH
+Labrador City	CA
+Leola	US
+la Massana	AD
+Losice	PL	Łosice
+Lerala	BW
+Lashkarabad	IR	Lashkarābād
+Lomo de Arico	ES
+La Mulatiere	FR	La Mulatière
+Lares	PR
+La Ferte-Saint-Aubin	FR	La Ferté-Saint-Aubin
+Lake of the Woods	US
+La Arena	PA
+Lavrinhas	BR
+Lodi Vecchio	IT
+La Bouverie	BE
+Los Sauces	CL
+Lumina	RO
+Lugus	PH
+Lazy	PL	Łazy
+Lichtentanne	DE
+Luis Domingues	BR	Luís Domingues
+Letavertes	HU	Létavértes
+Loos-en-Gohelle	FR
+Lesneven	FR
+Loches	FR
+Los Barreros	ES
+La Tronche	FR
+Lemwerder	DE
+Lassance	BR
+Letovice	CZ
+Lymanske	UA
+Lamani	HN	Lamaní
+Les Trois-Bassins	RE
+Loevgaerdet	SE	Lövgärdet
+Langon	FR
+Los Serranos	US
+Luabo	MZ
+Leuze	BE
+La Rousse	MC
+La Pobla de Farnals	ES
+Le Chapitre	FR
+Lalsingi	IN
+Lavrio	GR	Lávrio
+La Chamba	CO
+Labuha	ID
+Lumbangan	PH
+Laouda	CI
+La Cocha	AR
+Lajeado Novo	BR
+Luzino	PL
+Le Thor	FR
+Luncavita	RO	Luncaviţa
+Luisant	FR
+Liptovsky Hradok	SK	Liptovský Hrádok
+Lymanivka	UA
+Liffre	FR	Liffré
+Luque	AR
+Lancon-Provence	FR	Lançon-Provence
+Le Blanc	FR
+Lieusaint	FR
+Lindoia	BR	Lindóia
+Lake Lorraine	US
+Laensi-Pakila	FI	Länsi-Pakila
+Langley Green	GB
+Langnau am Albis	CH
+Languidic	FR
+Larkfield	GB
+Lixouri	GR	Lixoúri
+La Colle-sur-Loup	FR
+Lagord	FR
+Las Pedroneras	ES	Las Pedroñeras
+Longtian	CN
+Lascano	UY
+Leguevin	FR	Léguevin
+Ludres	FR
+Linwood	US
+Leisnig	DE
+Luisburgo	BR
+La Junta	US
+La Concepcion	NI	La Concepción
+Las Khorey	SO
+Leuna	DE
+Lanot	PH
+Los Corralitos	AR
+Lodygowice	PL	Łodygowice
+La Alianza	HN
+Lobozoa	CI
+La Farlede	FR	La Farlède
+Ladrawan	IN	Ladrāwan
+Lalogo	CI
+Latina Scalo	IT
+Lucas	US
+Livramento	BR
+Leitchfield	US
+Leleble	CI	Léléblé
+Laufen	DE
+Laurel Hill	US
+Linamon	PH
+Leforest	FR
+Lossiemouth	GB
+Loomis	US
+Livada	RO
+Leninskoye	RU
+Langueux	FR
+Leipheim	DE
+Legnaro	IT
+Lipayran	PH
+Laguna Carapa	BR	Laguna Carapã
+Lillydale	ZA
+Lockwood	US
+La Talaudiere	FR	La Talaudière
+Lightwater	GB
+Livani	LV	Līvāni
+Laingsburg	ZA
+La Viste	FR
+Licab	PH
+Landen	US
+La Ravoire	FR
+Ljungsbro	SE
+Lerwick	GB
+Liancourt	FR
+Lohaghat	IN	Lohaghāt
+Lutang	CN
+La Reforma	MX
+Lemberge	BE
+Legden	DE
+La Pila	MX
+Ladan	UA
+Llagostera	ES
+Lochau	AT
+Litochoro	GR	Litóchoro
+Lame	NG
+Longwa	MM
+Laborie	LC
+Les Sorinieres	FR	Les Sorinières
+Laza	RO
+Lower Allen	US
+Luiziana	BR
+Lvea Leu	KH
+Lercara Friddi	IT
+Lastrup	DE
+Loma de Cabrera	DO
+La Toma	AR
+Las Piedras	PR
+Lentsweletau	BW
+Lityn	UA
+La Fare-les-Oliviers	FR
+Letcani	RO	Leţcani
+Loon-Plage	FR
+Lagamar	BR
+Les Aygalades	FR
+La Gaude	FR
+Llorente	CR
+Lakeshore Village	CA
+La Pradera	MX
+Lettelingen	BE
+Los Frentones	AR
+Lannemezan	FR
+Lacy-Lakeview	US
+Lomas de Santa Anita	MX
+Le Rheu	FR
+Lawa Sardargarh	IN	Lāwa Sardārgarh
+Lochgelly	GB
+Lomas Verdes	MX
+Los Fresnos	US
+Lipovtsy	RU
+Lallaing	FR
+Lower Allston	US
+Lysterfield	AU
+La Cabecera	MX
+Lemsahl-Mellingstedt	DE
+Lago Vista	US
+Lung Poon Court	HK
+Leegebruch	DE
+Lehliu-Gara	RO	Lehliu-Gară
+Laurence Harbor	US
+Lake Hallie	US
+Lossburg	DE	Loßburg
+Laholm	SE
+Loshnitsa	BY
+Limbazi	LV	Limbaži
+Los Barriales	AR
+Le Mesnil-le-Roi	FR
+Liozno	BY
+Litija	SI
+Lutherville	US
+Liverdun	FR
+Ladera Heights	US
+Leiston	GB
+Liezen	AT
+Lovejoy	US
+Lochow	PL	Łochów
+Lunca	RO
+Loeddekoepinge	SE	Löddeköpinge
+Liphook	GB
+Leval-Trahegnies	BE
+Lanuvio	IT
+Louhans	FR
+Lichtenegg	AT
+Laktasi	BA	Laktaši
+Lihue	US
+Lagnieu	FR
+Linnainmaa	FI
+Lanett	US
+Lipany	SK
+Leinburg	DE
+Leedon Park	SG
+Landing	US
+Licey al Medio	DO
+La Verriere	FR	La Verrière
+Lesquin	FR
+Lehavim	IL
+Ladbergen	DE
+Limours	FR
+Lozuvatka	UA
+Lamba	PH
+Lavis	IT
+Lubawka	PL
+Lingig	PH
+Long Jetty	AU
+La Lira	MX
+Lei King Wan	HK
+Le Grazie di Ancona	IT
+Leersum	NL
+Le Mesnil-Esnard	FR
+Le Soler	FR
+Loacan	PH
+Le Grau-du-Roi	FR
+Leylan	IR	Leylān
+Luebz	DE	Lübz
+Lemhaya	MA
+Lasam	PH
+Loanhead	GB
+La Croix-Rouge	FR
+Long Ditton	GB
+Luis Moya	MX
+Linglestown	US
+Leesville	US
+Lennox Head	AU
+La Calade	FR
+Lozen	BG
+Lorqui	ES	Lorquí
+Lipnik	PL
+Lucieni	RO
+Limmer	DE
+Le Poire-sur-Vie	FR	Le Poiré-sur-Vie
+La Herradura	PA
+Lakhanpur	IN
+Lutzville	ZA
+Las Jarretaderas	MX
+Laer	DE
+Las Trojes	HN
+Lindolfo Collor	BR
+Liss	GB
+Lengshui	CN
+La Ville-du-Bois	FR
+Los Yebenes	ES	Los Yébenes
+Loganholme	AU
+Loisinga	IN
+Lanchkhuti	GE
+Lardero	ES
+Les Essarts-le-Roi	FR
+Lichtaart	BE
+Lai Tak Tsuen	HK
+Luislandia	BR	Luislândia
+La Verpilliere	FR	La Verpillière
+Lai Kok Estate	HK
+Larroque	AR
+Letohrad	CZ
+Lionville	US
+Lutterbach	FR
+Loncura	CL
+Laventure	MU
+Levico Terme	IT
+La Aldea	MX
+Luqa	MT
+Lucrezia	IT
+Le Pharo	FR
+Longpont-sur-Orge	FR
+Laudenbach	DE
+Loqueb Este	PH
+Ladek-Zdroj	PL	Lądek-Zdrój
+Lespezi	RO
+Lincroft	US
+Londa	IN
+Lomara	CI
+Leun	DE
+Lizzanello	IT
+Lamitan City	PH
+Leksand	SE
+Lambsheim	DE
+Litzendorf	DE
+Littlefield	US
+Lorinci	HU	Lőrinci
+Luis Gil Perez	MX	Luis Gil Pérez
+Latimer	US
+Luoda	CN
+Losone	CH
+La Delorme	FR
+Le Treport	FR	Le Tréport
+Lucija	SI
+Lyubim	RU
+Lolgorien	KE
+Linas	FR
+Lobao	PT	Lobão
+Ledec nad Sazavou	CZ	Ledeč nad Sázavou
+Lotlhakane	BW
+Las Flores	US
+Liboro	PH
+Loyev	BY
+La Bassee	FR	La Bassée
+Leordeni	RO
+Lakemoor	US
+La Montagne	FR
+Lake Mohegan	US
+Liberte	HK
+Lucerna	HN
+Linz am Rhein	DE
+Lindenhorst	DE
+Lambeth	GB
+Lewin Brzeski	PL
+Lommatzsch	DE
+Lluta	PE
+La Estancia	MX
+Lindisfarne	AU
+Los Santos	PA
+Lavagno	IT
+Laranjal	BR
+Locharbriggs	GB
+Lomnice nad Popelkou	CZ
+Lesina	IT
+Le Palais-sur-Vienne	FR
+Lechinta	RO	Lechinţa
+Larsmo	FI
+Lau	IN	Lāu
+Laveen	US
+Leondarion	GR	Leondárion
+Ludweiler-Warndt	DE
+Lymburn	CA
+Little Silver	US
+Los Zacatones	MX
+Linn	DE
+Les Arcs	FR
+Lake Albert	AU
+Le Lavandou	FR
+Le Pian-Medoc	FR	Le Pian-Médoc
+Langhirano	IT
+Laurel Bay	US
+Logan Central	AU
+Lecanto	US
+Lenah Valley	AU
+Lielvarde	LV	Lielvārde
+Langgar	MY
+Long Lama	MY
+Lezo	ES
+Laensimaeki	FI	Länsimäki
+Lesnikovo	RU
+Lee Acres	US
+Linabo	PH
+La Tola	CO
+Labruguiere	FR	Labruguière
+La Canonja	ES
+Lancusi-Penta-Bolano	IT
+Lignano Sabbiadoro	IT
+La Matanza	PE
+Lekana	CG	Lékana
+Louiseville	CA
+Luetjenburg	DE	Lütjenburg
+Lucerne Valley	US
+Lesogorsk	RU
+Labin	HR
+Lorengau	PG
+Lachendorf	DE
+Loriol-sur-Drome	FR	Loriol-sur-Drôme
+Lloren	PH
+Lake Mills	US
+Luzerna	BR
+Lasologo	CI
+Lemta	TN
+Locust Grove	US
+Lunas	PH
+Louterwater	ZA
+Lejamani	HN	Lejamaní
+Lohra	DE
+Longuyon	FR
+Lucapon	PH
+Laahen	AT
+Ludlow	ZA
+La Wantzenau	FR
+Lanton	FR
+Loukhi	RU
+Llanharan	GB
+Lathen	DE
+Lubang	PH
+Lac-Megantic	CA	Lac-Mégantic
+Leona Vicario	MX
+Loudon	US
+Les Avanchets	CH
+Loreto	PH
+Lipsko	PL
+Lunguletu	RO	Lunguleţu
+Llerena	ES
+Libona	PH
+Lindsdal	SE
+La Vega	CO
+Lomas de Altavista	MX
+Liubeshiv	UA
+Lesko	PL
+La Mitra	PA
+Launaguet	FR
+Lido Adriano	IT
+Lindale	US
+Lendak	SK
+Loison-sous-Lens	FR
+Luco dei Marsi	IT
+Lake Bluff	US
+Los Berros	AR
+Lanzara	IT
+La Ronge	CA
+Les Trois-Ilets	MQ	Les Trois-Îlets
+Liuxiang	CN
+La Curva	MX
+Levokumka	RU
+Lefkimmi	GR	Lefkímmi
+Lokossou	CI
+La Lima	MX
+Lammi	FI
+La Libertad	PH
+Lac-Brome	CA
+Loma la Paz	MX
+Lamas	PT
+Lakeview	US
+Laufen	CH
+Leader	CU
+Limbourg	BE
+Loch Raven	US
+Los Altos	AR
+Lively	CA
+Lagodekhi	GE
+Libungan	PH
+Lenauheim	RO
+Lettere	IT
+La Valla	MX
+Leutershausen	DE
+Luminarias	BR	Luminárias
+Leopoldsdorf	AT
+Little Bay	SX
+Los Gabatos	ES
+Langford	AU
+Lopez Jaena	PH
+Lawnton	AU
+Lake Fenton	US
+Loughrea	IE
+Livingstonia	MW
+Lockleys	AU
+Libus	CZ	Libuš
+Litchfield Park	US
+Langtad	PH
+Ladpur	IN	Lādpur
+Los Llanos	DO
+La Descubierta	DO
+Lugarno	AU
+Leomidouo	CI	Léomidouo
+Lipomo	IT
+Le Trait	FR
+La Panouse	FR
+La Belgica	BO	La Bélgica
+Lambunao	PH
+La Llave	MX
+Laborde	AR
+Linda	RU
+La Muela	ES
+Lake Alfred	US
+Lachen-Speyerdorf	DE
+Le Morne-Rouge	MQ
+Lobbes	BE
+Libode	ZA
+La Charite-sur-Loire	FR	La Charité-sur-Loire
+Lindenfels	DE
+La Habra Heights	US
+Limena	IT
+Los Arcos	MX
+Los Chavez	US
+Le Pouliguen	FR
+Lyneham	GB
+Lentaevaenniemi	FI	Lentävänniemi
+Lingenfeld	DE
+Lien Son	VN	Liên Sơn
+La Guancha	ES
+Lidgetton	ZA
+Limelette	BE
+Laensi-Pasila	FI	Länsi-Pasila
+Leongatha	AU
+Lesparre-Medoc	FR	Lesparre-Médoc
+Los Copeles	NI
+Leu	RO
+Lendelede	BE
+Lochbuie	US
+Liukuaizhuang	CN
+Les Arnavaux	FR
+Lay Nua	VN	Lay Nưa
+Lesznowola	PL
+Langxi	CN
+Lakatos-lakotelep	HU	Lakatos-lakótelep
+Lyndhurst	CA
+Los Dolores	ES
+Leobersdorf	AT
+Lionel Town	JM
+Lolobo	CI
+Lare	KE
+Labatlan	HU	Lábatlan
+Leszczyny	PL
+Laufach	DE
+Lochgau	DE	Löchgau
+Lakhi Nepali	IN
+La Pintada	CO
+Lagoao	BR	Lagoão
+Lelouma	GN	Lélouma
+Livadia	CY	Livádia
+La Gorgue	FR
+Le Loroux-Bottereau	FR
+Laposdulo	HU	Laposdűlő
+La Esperanza	HN
+Laboe	DE
+Lehighton	US
+La Souterraine	FR
+Llandrindod Wells	GB
+Luster	NO
+Larim	IR	Lārīm
+Lozivskyi	UA
+Lloseta	ES
+Litayan	PH
+Lichk	AM
+Los Villares	ES
+Liwan	PH
+Lotoshino	RU
+Lawson Heights	CA
+Linton	US
+Las Higueras	AR
+Lijie	CN
+La Campana	ES
+Lasjan	IN
+Longtang	CN
+La Granja	PH
+Lapuyan	PH
+Lebachhara	IN
+Le Mont-sur-Lausanne	CH
+Lavena Ponte Tresa	IT
+Luc-la-Primaube	FR
+Lenina	RU
+Lajas	PR
+Livezi-Vale	RO
+Lovere	IT
+Long Ashton	GB
+Lind	AT
+Ligny-en-Barrois	FR
+LMS	RU
+Landskron	AT
+Lazuri	RO
+Le Teich	FR
+Linguaglossa	IT
+Lord Roberts	CA
+La Union	PH
+La Chevroliere	FR	La Chevrolière
+Lapithos	CY	Lápithos
+Landri Sales	BR
+Lone Grove	US
+Leusden-Zuid	NL
+Labarthe-sur-Leze	FR	Labarthe-sur-Lèze
+Lagoa	BR
+Lidiyivka	UA
+Lypova Dolyna	UA
+Loiyangalani	KE
+La Mure	FR
+Lyubokhna	RU
+La Poveda	ES
+Longueau	FR
+Lamporecchio	IT
+Lindoeste	BR
+Leon	PH
+Lezoux	FR
+Layhill	US
+Leua	AO	Léua
+Laagri	EE
+Larino	IT
+Lakhsas	MA
+Luebars	DE	Lübars
+Langquaid	DE
+Lunca de Jos	RO
+Lakehills	US
+Laurelwood	CA
+Lixianghu	CN
+Libacao	PH
+Languedoc	ZA
+Lunzenau	DE
+La Pastoria	MX	La Pastoría
+Lake Munmorah	AU
+La Timone	FR
+Lithgow	AU
+La Bouilladisse	FR
+Liqvan	IR	Līqvān
+Llanera	PH
+Le Poinconnet	FR	Le Poinçonnet
+La Glacerie	FR
+Ladovskaya Balka	RU
+Les Trois-Lucs	FR
+Looe	GB
+Lenzkirch	DE
+Longba	CN
+La Casualidad	CU
+La Voulte-sur-Rhone	FR	La Voulte-sur-Rhône
+La Perle	CA
+La Bresse	FR
+Leffrinckoucke	FR
+Lido Tikok	IN
+Los Tuzos	MX
+Lensahn	DE
+Lourical	PT	Louriçal
+Lyneham	AU
+Lakema	IN
+Lagoinha	BR
+Langemark	BE
+Lentilly	FR
+Le Cendre	FR
+Lungani	RO
+Lambres-lez-Douai	FR
+Lagonegro	IT
+Lesnoy Gorodok	RU
+Langmusi	CN
+Laisamis	KE
+La Grand-Croix	FR
+Luynes	FR
+Linden	BE
+Ludwin	PL
+Lemmon Valley	US
+Lakkha Nevre	RU	Lakkha Nëvre
+Lisarow	AU
+Lauter	DE
+Lampazos de Naranjo	MX
+Lantapan	PH
+Lamme	DE
+Lakeburn	CA
+Ludesti	RO	Ludeşti
+La Esperanza	AR
+Laverton	AU
+La Cuesta	ES
+Lougang	CN
+Lyamino	RU
+Lazdijai	LT
+Longyearbyen	SJ
+Linkuva	LT
+Leipalingis	LT
+Linksmakalnis	LT
+Lavoriskes	LT	Lavoriškės

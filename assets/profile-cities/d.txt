@@ -1,0 +1,2213 @@
+Delhi	IN
+Dhaka	BD
+Dongguan	CN
+Dalian	CN
+Dar es Salaam	TZ
+Dubai	AE
+Durban	ZA
+Datong	CN
+Dakar	SN
+Daegu	KR
+Depok	ID
+Davao	PH
+Diyarbakir	TR	Diyarbakır
+Daqing	CN
+Dazhou	CN
+Damascus	SY
+Daejeon	KR
+Douala	CM
+Dallas	US
+Da Nang	VN
+Dammam	SA
+Dombivali	IN
+Dhanbad	IN
+Dublin	IE
+Dongying	CN
+Dnipro	UA
+Donetsk	UA
+Daye	CN
+Duque de Caxias	BR
+Dandong	CN
+Dodoma	TZ
+Dera Ismail Khan	PK
+Deyang	CN
+Denver	US
+Dharavi	IN	Dhārāvi
+Dezhou	CN
+Dushanbe	TJ
+Denpasar	ID
+Dongcun	CN
+Detroit	US
+Djibouti	DJ
+Duesseldorf	DE	Düsseldorf
+Dortmund	DE
+Dongsheng	CN
+Dresden	DE
+Dehradun	IN
+Durgapur	IN
+Duisburg	DE
+Dera Ghazi Khan	PK
+Donghe	CN
+Di An	VN	Dĩ An
+Dasmarinas	PH	Dasmariñas
+Davangere	IN
+Daloa	CI
+Dingxi	CN
+Diadema	BR
+Dayrah	AE
+Delmas	HT
+Dhule	IN
+Dachang	CN
+Desna	UA
+Dniprovskyi	UA
+Diepsloot	ZA
+Dumai	ID
+Doha	QA
+Darnytsya	UA
+Dire Dawa	ET
+Dihok	IQ
+Damanhur	EG
+Denizli	TR
+Damietta	EG
+Darbhanga	IN
+Dindigul	IN
+Dewas	IN
+Dengzhou	CN
+Demra	BD
+Deir ez-Zor	SY
+Derby	GB
+Dessie	ET
+Durg	IN
+Djelfa	DZ
+Dezful	IR
+Donghai	CN
+Dourados	BR
+Dongtai	CN
+Da Lat	VN	Ðà Lạt
+Durham	US
+Dali	CN
+Digri	PK
+Danli	HN	Danlí
+Dzerzhinsk	RU
+Divinopolis	BR	Divinópolis
+Diez de Octubre	CU
+Des Moines	US
+Daliang	CN
+Dosquebradas	CO
+Dinajpur	BD
+Dhangadhi	NP	Dhangaḍhi̇̄
+Deoghar	IN
+Debrecen	HU
+Dasoguz	TM	Daşoguz
+Dadu	PK
+Dajal	PK
+Dudley	GB
+Duyun	CN
+Durres	AL	Durrës
+Dhirkot	PK
+Duezce	TR	Düzce
+Danshui	TW
+Donaustadt	AT
+Dixinn	GN
+Dunhuang	CN
+Dinapur Nizamat	IN
+Dubreka	GN	Dubréka
+Dessalines	HT
+Desnyanskyi	UA
+Dundo	AO
+Daule	EC
+Dharan	NP	Dharān
+Dongling	CN
+Dagupan	PH
+Deoli	IN
+Darmstadt	DE
+Deer Valley	US
+Dar Bouazza	MA
+Dong Ha	VN	Ðông Hà
+Dhamar	YE	Dhamār
+Dijon	FR
+Dila	ET	Dīla
+Diourbel	SN
+Dalupura	IN	Dalūpura
+Dinapore	IN
+Dingzhou	CN
+Dili	TL
+Disuq	EG	Disūq
+Dunhua	CN
+Dundee	GB
+Debre Birhan	ET
+Dibrugarh	IN
+Darwin	AU
+Damoh	IN
+Dabou	CI
+Doilungdeqen	CN	Doilungdêqên
+Dawei	MM
+Divo	CI
+Dimapur	IN	Dimāpur
+Dayton	US
+Dhaulpur	IN
+Dunedin	NZ
+Dimitrovgrad	RU
+Dawukou	CN
+Denton	US
+Dongyang	CN
+Din Daeng	TH
+Dongxing	CN
+Deoria	IN
+Daur	PK
+Daska	PK
+Danshui	CN
+Derince	TR
+Debre Tabor	ET
+Dokri	PK
+Darjiling	IN	Dārjiling
+Dos Hermanas	ES
+Dam Dam	IN
+Dharmavaram	IN
+Dorud	IR	Dorūd
+Dolisie	CG
+Dubai Marina	AE
+Daito	JP	Daitō
+Dordrecht	NL
+Dohad	IN
+Duekoue	CI	Duekoué
+Dabrowa Gornicza	PL	Dąbrowa Górnicza
+Dinaig	PH
+Dasha	CN
+Digos	PH
+Downey	US
+Doncaster	GB
+Dumaguete	PH
+Dharashiv	IN
+Duma	SY	Dūmā
+Deesa	IN
+Delicias	ES
+Delhi Cantonment	IN
+Datun	CN
+Dchira El Jihadia	MA
+Didao	CN
+Dehui	CN
+Dagenham	GB
+Douliu	TW
+Dusit	TH
+Dera Murad Jamali	PK
+Daly City	US
+Dakhla	EH
+Drammen	NO
+Derbent	RU
+Daxing	CN
+Davenport	US
+Darnah	LY
+Dayrut	EG	Dayrūţ
+Dhamtari	IN
+Delta	CA
+Dartmouth	CA
+Daoukro	CI
+Donghae City	KR
+Dikirnis	EG
+Davie	US
+Datia	IN
+Dipalpur	PK
+Dschang	CM
+Dhahran	SA
+Dukuhturi	ID
+Dorchester	US
+Deventer	NL
+Dijkot	PK
+Dogonbadan	IR
+Ducheng	CN
+Dearborn	US
+Daanbantayan	PH
+Delft	NL
+Djougou	BJ
+Dunhou	CN
+Daxi	TW
+Dhar	IN	Dhār
+Daotian	CN
+Dipolog	PH
+Dueren	DE	Düren
+Dalai	CN
+Doddaballapura	IN
+Darlington	GB
+Delmas	ZA
+Duitama	CO
+Danjiangkou	CN
+Daisen	JP
+Duobao	CN
+Daharki	PK
+Dubai Silicon Oasis	AE
+Dinga	PK
+Deltona	US
+Deoband	IN
+Dapitan	PH
+Deqing	CN
+Dunkirk	FR
+Duluth	US
+Dausa	IN
+Damansara Damai	MY
+Dien Bien Phu	VN
+Danbury	US
+Dacheng	CN
+Dhoraji	IN
+Dundee	ZA
+Dazhong	CN
+Dongxia	CN
+Degan	CN
+Darhan	MN
+Derry	GB
+David	PA
+Dali Old Town	CN
+Douar Hicher	TN
+Dondo	MZ
+Dogubayazit	TR	Doğubayazıt
+Diyarb Najm	EG
+Dholka	IN
+Dashiqiao	CN
+Dushan	CN
+Dorsten	DE
+Deerfield Beach	US
+Dosso	NE
+Deurne	BE
+Danane	CI	Danané
+Denov	UZ
+Daura	NG
+Daet	PH
+Daugavpils	LV
+Donggongon	MY
+Damiao	CN
+Dhulian	IN	Dhuliān
+Dubai Festival City	AE
+Dangkao	KH
+Delmenhorst	DE
+Doral	US
+Dhrangadhra	IN	Dhrāngadhra
+Doebling	AT	Döbling
+Dawbon	MM
+Drohobych	UA
+Detmold	DE
+Don Carlos	PH
+Decatur	US
+Dazaifu	JP
+Dongdu	CN
+Dachnoye	RU
+Dongkan	CN
+Daytona Beach	US
+Dharapuram	IN
+Darayya	SY	Dārayyā
+Delgado	SV
+Don Torcuato	AR
+Doba	TD
+Dialakorodji	ML
+Dadri	IN	Dādri
+Danao	PH
+Darab	IR	Dārāb
+Dimbokro	CI
+Duyen Hai	VN	Duyên Hải
+Dougnane	SN
+Dobrich	BG
+Darnytskyi Masyv	UA
+Darya Khan	PK
+Dharmapuri	IN
+Dothan	US
+Downtown Winnipeg	CA
+Dolgoprudnyy	RU
+Dorogomilovo	RU
+Dongfeng	CN
+Deva	RO
+Dessau	DE
+Damghan	IR	Dāmghān
+Davis	US
+Dhenkanal	IN	Dhenkānāl
+Dolores Hidalgo	MX
+Dinslaken	DE
+Duoba	CN
+Dambulla	LK
+Dinalupihan	PH
+Daxu	CN
+Delray Beach	US
+Dale City	US
+Durame	ET	Duramē
+Dashitou	CN
+Dar Kulayb	BH	Dār Kulayb
+Dancheng	CN
+Dishna	EG	Dishnā
+Dondo	AO
+Dengbu	CN
+Dedougou	BF	Dédougou
+Dundalk	US
+Dormagen	DE
+Dhubri	IN
+Dovzhansk	UA
+Drancy	FR
+Deqen	CN	Dêqên
+Dom Eliseu	BR
+Dabwali	IN	Dabwāli
+Downtown Vancouver	CA
+Diphu	IN
+Daraw	EG	Darāw
+Dmitrov	RU
+Djibo	BF
+Dongning	CN
+Dashi	CN
+Dabra	IN
+Dembi Dolo	ET	Dembī Dolo
+Dar Naim	MR
+Dewsbury	GB
+Dayr Mawas	EG	Dayr Mawās
+Dubna	RU
+Dingjia	CN
+District of Taher	DZ
+Douane	TN
+Dazeshan	CN
+Dai Mo	VN	Dại Mỗ
+Date	JP
+Den Helder	NL
+Dayr al Balah	PS	Dayr al Balaḩ
+Drummondville	CA
+Dhone	IN
+Dilling	SD
+Dubuque	US
+Des Plaines	US
+Dingtao	CN
+Dongxi	CN
+Dapaong	TG
+Dublin	US
+Dehdasht	IR
+Diamond Bar	US
+Daokou	CN
+Doertyol	TR	Dörtyol
+Dabhoi	IN
+Dongola	SD
+Dearborn Heights	US
+Duong Noi	VN	Dương Nội
+Dangila	ET
+Dalianwan	CN
+Dibaya-Lubwe	CD
+Dakhla	MA
+Dorbod	CN
+Djemmal	TN
+Dhuri	IN	Dhūri
+Drean	DZ
+Dunfermline	GB
+Dompu	ID
+Derbendixan	IQ	Derbendîxan
+Dumyat al Jadidah	EG	Dumyāţ al Jadīdah
+Deglur	IN
+Durbanville	ZA
+Dullewala	PK
+Dhanmondi	BD
+Diffa	NE
+Deolali	IN	Deolāli
+Domodedovo	RU
+Didwana	IN	Dīdwāna
+Dumraon	IN
+Delmiro Gouveia	BR
+Delano	US
+Dianbu	CN
+Dabhel	IN
+Downtown DC	US
+DeSoto	US
+Daudnagar	IN
+Dandeli	IN
+Dornbirn	AT
+Dapeng	CN
+Dobo	ID
+Davtashen	AM
+Dunstable	GB
+Dashahe	CN
+Duzhou	CN
+Devakottai	IN
+Dianzi	CN
+Dartford	GB
+Donetsk	RU
+Decan	XK	Deçan
+Dahanu	IN	Dāhānu
+Deressia	TD	Déressia
+Dunaujvaros	HU	Dunaújváros
+Dogondoutchi	NE
+Dhampur	IN	Dhāmpur
+Doetinchem	NL
+Downers Grove	US
+Daund	IN
+Dongcheng	CN
+Dyane	IN	Dyāne
+Dehu Road	IN
+Dollard-Des Ormeaux	CA
+Dunwoody	US
+Dome	GH
+Doropo	CI
+Dalu	CN
+Damxung	CN
+Durham	GB
+Diamniadio	SN
+Donggang	TW
+Dungarpur	IN	Dūngarpur
+Diamantina	BR
+Dumka	IN
+Damoujia	CN
+Duelmen	DE	Dülmen
+Debica	PL	Dębica
+Diaoyucheng	CN
+Degeh Bur	ET
+Dzerzhinsky	RU
+Draper	US
+Dondaicha	IN
+Douai	FR
+Dori	BF
+Dumfries	GB
+Decin	CZ	Děčín
+Douera	DZ	Douéra
+Dehloran	IR	Dehlorān
+Damaturu	NG
+Dracena	BR
+Dendermonde	BE
+Dohar	BD	Dohār
+Dara	SN
+Dangjiang	CN
+Drachten	NL
+Dhanpuri	IN
+Devinuwara	LK
+Diobahika	TZ
+Dig	IN	Dīg
+Dededo Village	GU
+Dois Vizinhos	BR
+Drama	GR	Dráma
+Damyang	KR
+Dahuangshan	CN
+Digras	IN
+Dowleswaram	IN
+Danville	US
+Dalli Rajhara	IN	Dalli Rājhara
+Daman	IN
+Drogheda	IE
+Dubbo	AU
+Diegonefla	CI	Diégonéfla
+DeKalb	US
+Dodola	ET
+Dundalk	IE
+Diglipur	IN
+Dunkwa	GH
+Dahegam	IN	Dahegām
+Daizhuang	CN
+Dinhata	IN	Dīnhāta
+Durian Tunggal	MY
+Dar Chabanne	TN
+Dhaka	IN	Dhāka
+Desio	IT
+Diamond Harbour	IN
+Denia	ES
+Dzhankoy	UA
+Diwek	ID
+Dover	GB
+Dreieich	DE
+Dunyapur	PK
+Djugu	CD
+Dolo	ET
+Dogbo	BJ
+Draa el Mizan	DZ
+Dhupgari	IN	Dhupgāri
+Dzerzhinskiy	RU
+Dungu	CD
+Dharmanagar	IN
+Djenne	ML	Djenné
+Durazno	UY
+Dohazari	BD	Dohazāri
+Dumila	TZ
+Duncanville	US
+Dachau	DE
+Djapadji	CI
+Duaca	VE
+Dakoro	NE
+Despatch	ZA
+Dimona	IL
+Dilbeek	BE
+Dover	US
+Dwarka	IN	Dwārka
+Draguignan	FR
+Daik-u	MM
+Dalnegorsk	RU
+Dej	RO
+Dimitrovgrad	BG
+Dar as Salam	EG	Dār as Salām
+Dhi as Sufal	YE	Dhī as Sufāl
+Delaware	US
+Dukuria	BD
+Dibai	IN
+Damaia	PT
+Dorcheh Piaz	IR	Dorcheh Pīāz
+Duvernay	CA
+Dongargarh	IN
+Domaa-Ahenkro	GH
+Del Pilar	PH
+Dar el Beida	DZ	Dar el Beïda
+Dubno	UA
+Don Benito	ES
+Douentza	ML
+Dom Pedrito	BR
+Dunhao	CN
+Debila	DZ
+Dargaz	IR
+Dadamtu	CN
+Dashtobod	UZ
+Daryapur	IN	Daryāpur
+Datteln	DE
+Dunedin	US
+Del Rio	US
+Dubti	ET
+Dhabad	SO
+Duong Minh Chau	VN	Dương Minh Châu
+Develi	TR
+Dindarpur	IN	Dīndārpur
+Dieppe	FR
+Det Udom	TH
+Dubravka	SK	Dúbravka
+Domingos Martins	BR
+Dwarsloop	ZA
+Dharangaon	IN
+Dinar	TR
+Dubrajpur	IN	Dubrājpur
+Downsview-Roding-CFB	CA
+Diriamba	NI
+Denai Alam	MY
+Dragash	XK
+Djamaa	DZ
+Dedza	MW
+Dungun	MY
+Dupnitsa	BG
+Dinskaya	RU
+Derry Village	US
+Dyker Heights	US
+Douz	TN
+Dana Point	US
+Dzierzoniow	PL	Dzierżoniów
+Divandarreh	IR	Dīvāndarreh
+Dipayal	NP
+Dakota Ridge	US
+Dalton	US
+Deer Park	US
+Dharmabad	IN	Dharmābād
+Dowlatabad	IR	Dowlatābād
+Dianra	CI
+Delijan	IR	Delījān
+Darsi	IN
+Dupax Del Norte	PH
+Dobryanka	RU
+Dietzenbach	DE
+Didy	MG
+Douglasville	US
+Dikhil	DJ
+Dighwara	IN	Dighwāra
+Darwen	GB
+Dhandhuka	IN
+Desnogorsk	RU
+Danderyd	SE
+Drozhzhino	RU
+Dagze	CN	Dagzê
+De Aar	ZA
+Demnate	MA
+Dajin	CN
+Dhamnod	IN	Dhāmnod
+Deeside	GB
+Danai	MM
+Djidiouia	DZ
+Donskoy	RU
+Dasheng	CN
+Descalvado	BR
+Dursh Khela	PK
+Dade	CN
+Dania Beach	US
+Dire	ML	Diré
+Dun Laoghaire	IE	Dún Laoghaire
+Daocheng	CN
+Dyurtyuli	RU
+Deggendorf	DE
+Dreux	FR
+Daye	ET	Dayē
+Doncaster East	AU
+Deal	GB
+Dzodze	GH
+Deulgaon Raja	IN	Deūlgaon Rāja
+Dharmadam	IN
+Dorohoi	RO
+Dharamsala	IN
+Dahmani	TN
+Dois Irmaos	BR	Dois Irmãos
+Dera	ET	Dēra
+Diema	ML	Diéma
+Dolores	AR
+Dharuhera	IN	Dhāruhera
+Dunakeszi	HU
+Dalung	ID
+DeLand	US
+Dandenong	AU
+Divnogorsk	RU
+Davydkovo	RU
+Dibba Al-Fujairah	AE
+Dlhe diely	SK	Dlhé diely
+Delbrueck	DE	Delbrück
+Deinze	BE
+Devarkonda	IN
+Dachang Shandao	CN
+Desmarchais-Crawford	CA
+Dzyarzhynsk	BY
+Dhanera	IN
+Dassa-Zoume	BJ	Dassa-Zoumè
+Dabola	GN
+Draa Ben Khedda	DZ
+Dhari	IN	Dhāri
+Didcot	GB
+Draveil	FR
+Demiyivka	UA
+Damavand	IR	Damāvand
+Dongwenquan	CN
+Dikwa	NG
+Devadurga	IN
+Dayr Hafir	SY	Dayr Ḩāfir
+Dracut	US
+Desaiganj	IN	Desāīganj
+Dinapur Cantonment	IN
+Delfzijl	NL
+Duliajan	IN
+Duliajan Oil Town	IN
+Desert Hot Springs	US
+Dabat	ET
+Dalnerechensk	RU
+Dhanaura	IN
+Durango	ES
+Dobropillya	UA
+Driefontein	ZA
+Daventry	GB
+Dabajuro	VE
+Dronten	NL
+Devanahalli	IN
+Drexel Hill	US
+Dich Vong	VN	Dịch Vọng
+Deli Tua	ID
+Dasna	IN	Dāsna
+Dodge City	US
+Dagestanskiye Ogni	RU
+Drexel Heights	US
+Dogomet	GN
+Dorstfeld	DE
+Dotzheim	DE
+Denton	GB
+Dieppe	CA
+Demak	ID
+Doboj	BA
+Doreen	AU
+Don Valley Village	CA
+Dedovsk	RU
+Dhamas	SO
+Dubrovnik	HR
+Deder	ET
+Dix Hills	US
+Douglas	IE
+Dushi	CN
+Driyorejo	ID
+Den Den	TN
+Dar Chioukh	DZ
+Dalfsen	NL
+Diourou	ML
+Dhrol	IN
+Danvers	US
+Dafengdong	CN
+Dougabougou	ML
+Daud Khel	PK
+Dibba Al-Hisn	AE
+Dellys	DZ
+Durlesti	MD	Durleşti
+Dar el Haj Taieb	TN	Dar el Haj Taïeb
+Douglas	IM
+Diawala	CI
+Diaoube	SN	Diaoubé
+Devonport	AU
+Dimbaza	ZA
+Damad	SA	Ḑamad
+Dardoq	UZ
+Didim	TR
+Dano	BF
+Delitzsch	DE
+Dunga Bunga	PK
+Dole	FR
+Darwha	IN	Dārwha
+Didouche Mourad	DZ
+Diebougou	BF	Diébougou
+Dakor	IN	Dākor
+Deori Khas	IN	Deori Khās
+Downtown Halifax	CA
+Duiven	NL
+Dongen	NL
+Doraha	IN	Dorāha
+Diego Martin	TT
+Dolynska	UA
+Dimtu	ET
+Donghol-Sigon	GN
+Dasuya	IN	Dasūya
+Doncaster	AU
+Dorset Park	CA
+Daliyat al Karmel	IL
+Dombe Grande	AO
+Darreh Shahr	IR
+Devarshola	IN
+Daphne	US
+Dalandzadgad	MN
+Dedham	US
+De Pere	US
+Decines-Charpieu	FR	Décines-Charpieu
+Damua	IN
+Duiwelskloof	ZA
+Dataganj	IN	Dātāganj
+Devrek	TR
+Dois Corregos	BR	Dois Córregos
+Delanggu	ID
+Diemen	NL
+Denkanikota	IN
+Debaltseve	UA
+Dharampur	IN
+Dianella	AU
+Ditzingen	DE
+Dubai Internet City	AE
+Diu	IN
+Dinanagar	IN	Dīnānagar
+Davlekanovo	RU
+Dalsingh Sarai	IN
+Droitwich	GB
+Dok Kham Tai	TH
+Doebeln	DE	Döbeln
+Djidja	BJ
+Dickinson	US
+Dinuba	US
+Dokolo	UG
+Droylsden	GB
+Dalyoni Bolo	TJ
+Dudinka	RU
+Daruba	ID
+Dergano	IT
+Damongo	GH
+Dioila	ML	Dioïla
+Derby	US
+Douako	GN
+Dejvice	CZ
+Deneysville	ZA
+Damnoen Saduak	TH
+Dubasari	MD	Dubăsari
+Divichibazar	AZ
+Duncan	US
+Dupont Circle	US
+Dolton	US
+Denison	US
+Dampit	ID
+Dom Pedro	BR
+Dillenburg	DE
+Dooru Verinag	IN
+Dixiana	US
+Dhamanagar	IN
+Dankov	RU
+Dhafni	GR	Dhafní
+Duderstadt	DE
+Dar	KH
+Dalmine	IT
+Dokuchayevsk	UA
+Danghara	TJ
+Droichead Nua	IE
+Dugda	IN
+Dunajska Streda	SK	Dunajská Streda
+Dabeiba	CO
+Da Nyin Kone	MM
+Desenzano del Garda	IT
+Drzetowo-Grabowo	PL
+Dandenong North	AU
+Diest	BE
+Dawan	CN
+Diamantino	BR
+Dambai	GH
+Dianopolis	BR	Dianópolis
+Deogarh	IN
+Dax	FR
+Demba	CD
+Darien	US
+Dasnapur	IN
+Duncan	CA
+De Meern	NL
+Dhankuta	NP	Dhankutā
+Dutsen Wai	NG
+Dagbao I	CI
+Dongta	CN
+Del City	US
+Derry	US
+Digih Habar Es	ET
+Duba	SA
+Duarte	US
+Dubnica nad Vahom	SK	Dubnica nad Váhom
+Dayang	CN
+Damboya	ET
+Dashu	CN
+Dattapur	IN	Dattāpur
+Dagana	SN
+Digboi	IN
+Dum Duma	IN
+Dien Thanh	VN	Diễn Thành
+Doda	IN
+Donaueschingen	DE
+Dhekiajuli	IN
+Damboa	NG
+Deuil-la-Barre	FR
+Dillingen	DE
+Denain	FR
+Demirci	TR
+Darton	GB
+Dagadji	CI
+Dindori	IN
+Dibate	ET
+Dunbar-Southlands	CA
+Dupax del Sur	PH
+Dippa Kunda	GM
+Dukinfield	GB
+Dalat	MY
+Dee Why	AU
+Dzialdowo	PL	Działdowo
+Dronfield	GB
+Dhulagari	IN
+Dammarie-les-Lys	FR
+Devgadh Bariya	IN	Devgadh Bāriya
+Dinguiraye	GN
+Dugulubgey	RU
+Dailekh	NP
+Dietikon	CH
+Dura	PS	Dūrā
+Douar Toulal	MA
+Dhing	IN
+Dargecit	TR	Dargeçit
+Dombovar	HU	Dombóvár
+Damanskyi	UA
+Divino	BR
+Dragasani	RO	Drăgăşani
+Dhariwal	IN	Dhāriwāl
+Dayal Pur	IN
+Daguan	CN
+Dharur	IN	Dhārūr
+Dolyna	UA
+Darende	TR
+Douglas	US
+Dalap-Uliga-Dorrit	MH
+Dean Funes	AR	Deán Funes
+Dhaurahra	IN
+Daran	IR	Dārān
+Dergaon	IN
+Dagomys	RU
+Desa Petaling	MY
+Diinsoor	SO
+DeBary	US
+Dumbarton	GB
+Dhanaula	IN
+Dhoro Naro	PK
+Dubendorf	CH	Dübendorf
+Dareda	TZ
+Dhaunkal	PK
+Dinnington	GB
+Doka	SD
+Deoranian	IN	Deoraniān
+Dekoa	CF
+Diamante	AR
+Dingshi	CN
+Deception Bay	AU
+Djakotome	BJ	Djakotomé
+Daro	MY
+Dixon	US
+Dumbea	NC	Dumbéa
+Discovery Bay	HK
+Dalaman	TR
+Dayal	PK
+Doukouya	CI
+Devadanapatti	IN
+Dizangue	CM	Dizangué
+Degema Hulk	NG
+Dharmkot	IN
+Deerfield	US
+Digne-les-Bains	FR
+Dorval	CA
+Diyadin	TR
+Dizicheh	IR	Dīzīcheh
+Dongobesh	TZ
+Dashun	CN
+Dzuunharaa	MN	Dzüünharaa
+Dingolfing	DE
+Dongjia	CN
+Dewdney East	CA
+Dourbali	TD
+Douar Tindja	TN
+Daimiel	ES
+Driekoppies	ZA
+Downtown Eastside	CA
+Deshnoke	IN
+Darazo	NG
+Donauwoerth	DE	Donauwörth
+Dabakala	CI
+Drunen	NL
+Danzi	CN
+Darchula	NP	Dārchulā
+Daboh	IN
+Dianshui	CN
+Deer Park	AU
+Dera Bugti	PK
+Dikodougou	CI
+Debar	MK
+Diosgyor	HU	Diósgyőr
+Dudelange	LU
+Durango	US
+Dumont	US
+Dalserf	GB
+Dongchuan	CN
+Delta del Tigre	UY
+Dumjor	IN
+Dehaqan	IR	Dehāqān
+Dobrush	BY
+Del Remedio	PH
+Dormentes	BR
+Didam	NL
+Domodossola	IT
+Dastgerd	IR
+Deblin	PL	Dęblin
+Damnagar	IN	Dāmnagar
+Dorking	GB
+Dniprorudne	UA
+Don Antonio	MX
+Diepenbeek	BE
+Deba	NG
+Dolny Kubin	SK	Dolný Kubín
+Devgarh	IN
+Darzciems	LV	Dārzciems
+Dunbage	CN
+Dursunbey	TR
+Denizciler	TR
+Dharmapuram	IN
+Depalpur	IN	Depālpur
+Delcevo	MK
+Deux-Montagnes	CA
+Ducos	MQ
+Detroit-Shoreway	US
+Discovery Park	HK
+Durant	US
+Dadhar	PK
+Deori	IN
+Danforth East York	CA
+Dolores	UY
+Devinska Nova Ves	SK	Devínska Nová Ves
+Derhachi	UA
+Dutse	NG
+Den Chai	TH
+Dulsberg	DE
+Duayaw-Nkwanta	GH
+Dunaharaszti	HU
+Denderleeuw	BE
+Dukku	NG
+Dzuunmod	MN
+Dirba	IN
+Dukli	IN
+Dalain Hob	CN
+Dahlem	DE
+Dorchester	GB
+Dour	BE
+Destelbergen	BE
+Devizes	GB
+Dongjiang	CN
+Danilov	RU
+Druzhba	UZ
+Diepholz	DE
+Dyersburg	US
+Defiance	US
+Duomo	IT
+Dera Mandi	IN	Dera Māndi
+Domont	FR
+Denville	US
+Diourouzon	CI
+Dabas	HU
+Douarnenez	FR
+Donna	US
+Desa Parkcity	MY
+Dajabon	DO	Dajabón
+Dharampuri	IN
+Demerval Lobao	BR	Demerval Lobão
+Dhulikhel	NP
+Dazhuang	CN
+Driouch	MA
+Drochia	MD
+Dyer	US
+Damme	DE
+Duffel	BE
+Dianga	CN
+Duncraig	AU
+Dashan	CN
+Dilijan	AM
+Domchanch	IN	Domchānch
+Daggakraal	ZA
+Dumra	IN
+Darien	CO
+Dharni	IN	Dhārni
+Daigo	JP
+Dapoli	IN	Dāpoli
+Dunayivtsi	UA
+Divnoye	RU
+Dhanot	PK
+Dignago	CI
+Danta	IN
+Desarmes	HT	Désarmes
+Dan Khun Thot	TH
+Diadi	PH
+Diapaga	BF
+Diksmuide	BE
+Docklands	AU
+Dom Feliciano	BR
+Donskoye	RU
+Daxie	CN
+Daenew	TM	Dänew
+Donghui	CN
+Djambala	CG
+Dickson	US
+Davorlim	IN
+Dornakal	IN
+Dzaoudzi	YT
+Darasuram	IN	Dārāsuram
+Donaghmede	IE
+Degtyarsk	RU
+Dalkola	IN
+Drensteinfurt	DE
+Damascus	US
+Diehiba	CI	Diéhiba
+Dure	CN
+Deutz	DE
+Dubovka	RU
+Daru	PG
+Dieburg	DE
+Depew	US
+Dologon	PH
+Domalanoan	PH
+Doma	NG
+Duxbury	US
+Dysselsdorp	ZA
+Dionisio Cerqueira	BR	Dionísio Cerqueira
+Dumas	US
+Darras Hall	GB
+Dubai Sports City	AE
+Duong GJong	VN	Dương Đông
+Duuban	ET
+Dursley	GB
+Dongshi	TW
+Duping	CN
+Darfo Boario Terme	IT
+Diyodar	IN
+Daira Din Panah	PK
+Diancun	CN
+Dieren	NL
+Dakpadou	CI
+Dogansehir	TR	Doğanşehir
+Douglaston	US
+Dokpodon	CI
+Dongargaon	IN
+Doembang Nangbuat	TH
+Drogichin	BY
+Dalbandin	PK
+Daulatpur	PK
+Druid Hills	US
+Deolimet	IN
+Dos de Mayo	AR
+Dalmatovo	RU
+Dargahan	IR	Dargahān
+Deming	US
+Dandu	CN
+Dariya	IN
+Desamparados	CR
+Dhasa	IN
+Demre	TR
+Davinopolis	BR	Davinópolis
+Dewa	IN	Dewā
+Dharamjaigarh	IN
+Didsbury	GB
+Darmanesti	RO	Dărmăneşti
+Dalipuga	PH
+Donmatias	CO	Donmatías
+Dikili	TR
+Dunda	TZ
+Dapchi	NG
+Dentsville	US
+Dianra-Village	CI
+Duvernay-Est	CA
+Dundonald	GB
+Dapeoua	CI	Dapéoua
+Diego de Almagro	CL
+Dalican	PH
+Daireaux	AR
+Damodarpur	IN
+Damasak	NG
+Derzhavinsk	KZ
+Drapetsona	GR	Drapetsóna
+Dabiran	IR	Dabīrān
+Debno	PL	Dębno
+Darganata	TM
+Davie Village	CA
+Detva	SK
+Deodapolis	BR	Deodápolis
+Dostluk	TM
+Dison	BE
+Dabuleni	RO	Dăbuleni
+Dantewara	IN	Dantewāra
+Doehren	DE	Döhren
+Dulwich Hill	AU
+Destin	US
+Denzlingen	DE
+Dhakuakhana	IN	Dhakuākhanā
+Dorfen	DE
+Dundigal	IN
+Diagonal Mar	ES
+Daporijo	IN
+Duverge	DO	Duvergé
+Dunmore	US
+Dindima	NG
+Doonside	AU
+Discovery Bay	US
+Dungas	NE
+Darlowo	PL	Darłowo
+Daxi	CN
+Dabie	PL	Dąbie
+Dutywa	ZA
+Dingle	GB
+Diangobo	CI
+Domzale	SI	Domžale
+Downtown Dubai	AE
+Digapahandi	IN
+Dafrahinou Darinsala	CI
+Divrigi	TR	Divriği
+Doboka	IN
+Dorado	PR
+Dedemsvaart	NL
+Driffield	GB
+Dalcahue	CL
+Dhemaji	IN	Dhemāji
+Dadra	IN
+Dankaur	IN
+Dicle	TR
+Drongen	BE
+Daulatpur	IN
+Drug Mulla	IN
+Douglasdale	CA
+Dolbeau-Mistassini	CA
+Dardenne Prairie	US
+Dinant	BE
+Dahlhausen	DE
+Devendranagar	IN
+Doese	DE	Döse
+Douping	CN
+Dalby	AU
+Dudhi	IN	Dūdhi
+Delareyville	ZA
+Dudhani	IN
+Digboi Oil Town	IN
+Dalkeith	GB
+Diping	CN
+Devrukh	IN
+Dostpur	IN
+Delemont	CH	Delémont
+De Doorns	ZA
+Dokkum	NL
+Dorog	HU
+Dueville	IT
+Donvale	AU
+Dores do Indaia	BR	Dores do Indaiá
+Dinklage	DE
+Deir el Asad	IL
+Dommasandra	IN
+Dutsin-Ma	NG
+Dennery	LC
+Dakingari	NG
+Dar Ould Zidouh	MA
+Dame	CI	Damé
+Diamond Creek	AU
+Demmin	DE
+Darling	ZA
+Dunetha	IN
+Downtown	CA
+Don Sak	TH
+Derinkuyu	TR
+Dragor	DK	Dragør
+Downtown	US
+Dange	NG
+Drochtersen	DE
+Dar el Barka	MR
+Dali	CY	Dáli
+Duartina	BR
+Dawson Creek	CA
+Dagua	CO
+Drolshagen	DE
+Dorogobuzh	RU
+Dordrecht	ZA
+Delice	TR
+Domoni	KM
+Dinkelsbuehl	DE	Dinkelsbühl
+Dinan	FR
+Davidson	US
+Dundrum	IE
+Dunkirk	US
+Darlinghurst	AU
+Draganesti-Olt	RO	Drăgăneşti-Olt
+Druskininkai	LT
+Douague	CI	Douagué
+Damba	AO
+Dayapar	IN
+Digora	RU
+Dinard	FR
+Dolinsk	RU
+Dungannon	GB
+Distraccion	CO	Distracción
+Dongmazar	CN
+Dranesville	US
+Delvada	IN	Delvāda
+Darabani	RO
+Drouin	AU
+Dom Basilio	BR	Dom Basílio
+Diavata	GR	Diavatá
+Dehrud	IR	Dehrūd
+Dubinino	RU
+De Lier	NL
+Darvisheh	IR	Darvīsheh
+Daultala	PK
+Dufferin Grove	CA
+De Haan	BE
+Deltebre	ES
+Dejen	ET
+Drummoyne	AU
+Dzitbalche	MX	Dzitbalché
+Durmersheim	DE
+Duragan	TR	Durağan
+Dossenheim	DE
+Devipattinam	IN
+Diplo	PK
+Dharmaram	IN
+Destrehan	US
+Dolneni	MK
+Dadaab	KE
+Doon South	CA
+Danguira	CI
+Doesburg	NL
+Devon	ZA
+Dhuwaran	IN
+Dumarkunda	IN
+Dalmau	IN
+Dar Pein South	MM
+Drezna	RU
+Dewetsdorp	ZA
+Dariawad	IN	Dariāwad
+Drobak	NO	Drøbak
+Duas Barras	BR
+Dawlish	GB
+Diofior	SN
+Deerlijk	BE
+Dabrowa Tarnowska	PL	Dąbrowa Tarnowska
+Dover	SG
+Dassel	DE
+Drawsko Pomorskie	PL
+Diwakari	IN	Diwākari
+Dohrighat	IN	Dohrighāt
+Deshun	CN
+Dudley	US
+Divinolandia	BR	Divinolândia
+Dobbs Ferry	US
+Dugo Selo	HR
+Dekina	NG
+Donzdorf	DE
+Diabo	CI
+Diamond Springs	US
+Del Monte	PH
+Dolhasca	RO
+Damilag	PH
+Doctor Phillips	US
+Domazlice	CZ	Domažlice
+Dippoldiswalde	DE
+Damme	BE
+Daurala	IN	Daurāla
+Diliskelesi	TR
+Davos	CH
+Doraville	US
+DeRidder	US
+Dahiri	CI
+Downham Market	GB
+Daromehar	PK
+Dever Inder Bug	IN
+Diez	DE
+Dario Meira	BR	Dário Meira
+Diarabana	CI
+Dispur	IN
+Dover	CA
+Dofteana	RO
+Deir Hanna	IL	Deir Ḥannā
+Delhi	US
+Degollado	MX
+Dao	PH
+Diss	GB
+Dugny	FR
+Desborough	GB
+Darby	US
+Darb-e Behesht	IR
+Davenstedt	DE
+Donnybrook	IE
+Dhana	IN	Dhāna
+Dongshan	CN
+Davydovo	RU
+Dracevo	MK	Dračevo
+Dolores	GT
+Dashkasan	AZ
+Dapto	AU
+Dierkow-Neu	DE
+Deville-les-Rouen	FR	Déville-lès-Rouen
+Drezdenko	PL
+Debschwitz	DE
+Dobre Miasto	PL
+Diedrou	CI	Diédrou
+Downpatrick	GB
+Dent	US
+Dingley Village	AU
+Delta	BR
+Deleni	RO
+Daheli	IN
+Dnestrovsc	MD
+Dona Ines	BR	Dona Inês
+Dabo	ID
+Dannhauser	ZA
+Denkendorf	DE
+Devsar	IN
+Doorn	NL
+Douchy-les-Mines	FR
+Dibobli	CI
+Doctor Arroyo	MX
+Dvubratskiy	RU
+Dunbar	GB
+Didievi	CI	Didiévi
+Dourdan	FR
+Durbuy	BE
+Dimaruguri	IN
+Douglas-Gilpin	CA
+Duque Bacelar	BR
+Divisopolis	BR	Divisópolis
+Dongou	CG
+Doberlug-Kirchhain	DE
+Dulag	PH
+Dolna Banjica	MK
+Dembeni	YT
+Denham Springs	US
+Danielskuil	ZA	Daniëlskuil
+Datca	TR	Datça
+Diriomo	NI
+Darnall	ZA
+Datta	CI
+Dobrinka	RU
+Diessen am Ammersee	DE	Dießen am Ammersee
+Dayou	CN
+Dariun	IR	Dārīūn
+Daniel Flores	CR
+De Pinte	BE
+Deodora	IN
+Dores de Campos	BR
+Diedorf	DE
+Del Aire	US
+Dancu	MD
+Daulatabad	IN	Daulatābād
+Dhekelia	GB
+Dalakovo	RU
+Driftwood Village	KY
+Dishman	US
+Dhamda	IN
+Daugavgriva	LV	Daugavgrīva
+Dubove	UA
+Diafla	CI
+Dangriga	BZ
+Dalaba	GN
+Dois Riachos	BR
+Deanwood	US
+Dancalan	PH
+Doganhisar	TR	Doğanhisar
+Dalgety Bay	GB
+Dhanegaon	IN
+Devikapuram	IN	Devikāpuram
+Digah	AZ
+De Panne	BE
+Dubliany	UA
+Dajia	CN
+Derventa	BA
+Derazhnya	UA
+Dapperbuurt	NL
+Danja	NG
+Dunn	US
+Dorverden	DE	Dörverden
+Dahira	CI
+Deohra	IN
+Devapur	IN	Devāpur
+Damusi	CN
+Danforth	CA
+Darzab	AF	Darzāb
+Dong Khilek	TH
+Debipur	IN	Debīpur
+Dno	RU
+Dedovichi	RU
+Doveton	AU
+Dabao	CN
+Daqiao	CN
+Dazuocun	CN
+Dergachi	RU
+Dombarovskiy	RU
+Dongan Hills	US
+Dossor	KZ
+Dananyu	CN
+Diassa	CI
+Davutlar	TR
+Dumar Kachhar	IN
+Dumont	BR
+Dhahaban	SA	Dhahabān
+Donduseni	MD	Donduşeni
+Danesfahan	IR	Dānesfahān
+Deganwy	GB
+Dalumangcob	PH
+Djigbagui	CI
+Debre Sina	ET	Debre Sīna
+Deutsch-Wagram	AT
+DuPont	US
+Dubrovytsya	UA
+Dongxi Zhen	CN	Dōngxī Zhèn
+Dorchester	CA
+Dunblane	GB
+Dolores	PH
+Dola	IN
+Dos Hermanas	PH
+Dissen	DE
+Dombasle-sur-Meurthe	FR
+Dasiripuram	IN	Dāsiripuram
+Derecske	HU
+Dayr al Ghusun	PS	Dayr al Ghuşūn
+Dodong-ri	KR
+Didoko	CI
+Douradina	BR
+Dom Inocencio	BR	Dom Inocêncio
+Dabhol	IN	Dābhol
+Damrei Phong	KH
+Denekamp	NL
+Damara	CF
+Donkamokam	IN
+Dunafoldvar	HU	Dunaföldvár
+Dion	GR	Díon
+Darnetal	FR	Darnétal
+Durga Nagar Part-V	IN
+Dediapada	IN	Dediāpāda
+Domerat	FR	Domérat
+Detroit Lakes	US
+Dhuusamarreeb	SO
+Dielheim	DE
+Delligsen	DE
+Dialakoro	CI
+Druzhny	BY
+Darya Khan Marri	PK
+Dumangas	PH
+De Bilt	NL
+Dandi	IN
+Digoin	FR
+Dambatta	NG
+DeForest	US
+Dalmuir	GB
+Doaba	PK
+Donets	UA
+Damonojodi	IN
+Djursholm	SE
+Dobris	CZ	Dobříš
+Dapa	PH
+Dunn Loring	US
+Devavanya	HU	Dévaványa
+Delta	US
+Damulog	PH
+Dake-onsen	JP
+Dolianova	IT
+Dhanwar	IN	Dhanwār
+Dharmaragar	IN
+Dobrada	BR
+Duchcov	CZ
+Dorentrup	DE	Dörentrup
+Dalyellup	AU
+Dusti	TJ	Dŭstí
+Dragalina	RO
+Deols	FR	Déols
+Desaguadero	BO
+Dardilly	FR
+Dehri	IN
+Doumbiadougou	CI
+Des Peres	US
+Dubai Motor City	AE
+Dammartin-en-Goele	FR	Dammartin-en-Goële
+Dachne	UA
+Dobele	LV
+Dalhousie	CA
+Descanso	BR
+Daun	DE
+Douglas	AU
+Demidov	RU
+Diby	CI
+Denbigh	GB
+Dahi	IN
+Dornstadt	DE
+Dimako	CM
+Dereli	TR
+Dormont	US
+Darapur	IN	Dārapur
+Dauphin	CA
+Deutschlandsberg	AT
+Dhilwan	IN
+Drumheller	CA
+Dubrovka	RU
+Dannenberg	DE
+Delogozda	MK	Delogožda
+Dolo	IT
+Dusak	TM	Duşak
+Dahedian	CN
+Dahali	IN
+Dingshan	CN
+Delfinopolis	BR	Delfinópolis
+Delavan	US
+Dalhart	US
+Duferebo	CI	Duférébo
+Desamangalam	IN	Dēsamangalam
+Dryanovo	BG
+Dahe	CN
+Dunavarsany	HU	Dunavarsány
+Dommaranandyala	IN	Dommaranandyāla
+Didymoteicho	GR	Didymóteicho
+Dalingxia	CN
+Dabburiya	IL	Dabbūrīya
+Deogiri	IN
+Doylestown	US
+Dottignies	BE
+Djiguenni	MR
+Delahey	AU
+Dizaj Diz	IR	Dīzaj Dīz
+Darley	AU
+Delyatyn	UA
+Dehaq	IR
+Dasht-e Archi	AF	Dasht-e Archī
+Discovery Bay	JM
+Dougodou	CI
+Doiwala	IN	Doiwāla
+Darfield	GB
+Dinxperlo	NL
+Dongdai	CN
+Druento	IT
+Dornstetten	DE
+Dhola	IN
+Derrimut	AU
+Delmar	US
+Dryden	CA
+Dragomiresti	RO	Dragomireşti
+Dhannabah	PS	Dhannābah
+Dioundiou	NE
+Datu Piang	PH
+Devnya	BG
+Dumbraveni	RO	Dumbrăveni
+Dzepciste	MK	Džepčište
+Doubleview	AU
+Dunoon	GB
+Dubi	CZ	Dubí
+Djalabango	GM
+Dalaguete	PH
+Degache	TN
+Dulayti	CN
+Diamondhead	US
+Dourado	BR
+Dharapur	IN
+Darque	PT
+Duezkoey	TR	Düzköy
+Doue-la-Fontaine	FR	Doué-la-Fontaine
+Djelisso	CI	Djélisso
+Dylym	RU
+Desterro	BR
+Dowa	MW
+Dahbed	UZ
+Dietmannsried	DE
+Dondi	IN
+Diape	CI	Diapé
+De Kruiskamp	NL
+Dubovskoye	RU
+Duku	NG
+DAMAC Hills	AE
+Dahab	EG
+Davidsonville	US
+Dexter	US
+Donji Vakuf	BA
+Dunajska Luzna	SK	Dunajská Lužná
+Delfim Moreira	BR
+Dekan	IN
+Downingtown	US
+Dema	CI	Déma
+Derbent	TR
+Dom Aquino	BR
+Dania	CI
+Dan Gora	NG
+Debak	MY
+Decorah	US
+Ditang	CN
+Dehari	IN
+Dedifla	CI	Dédifla
+Dumbarton	US
+Douglas	CA
+Dairy Farm	SG
+Denny	GB
+Downtown Moncton	CA
+Drosia	GR	Drosiá
+Dalton in Furness	GB
+Durande	BR	Durandé
+Dorridge	GB
+Deniliquin	AU
+Donaldsonville	US
+Duminichi	RU
+Don Wun	MM
+Dzerzhinskoye	RU
+Dandedih	IN	Dāndedih
+Darasun	RU
+Dinas Powys	GB
+Darakokaha	CI
+Dalavaipatti	IN
+Dock Junction	US
+Dar Ouled Khalifa	TN
+Duvall	US
+Dengkil	MY
+Dykanka	UA
+Donnycarney	IE
+Dunbar	US
+Doha	IN
+Detmerode	DE
+Drenova	HR
+Dinghaicun	CN
+Dittelbrunn	DE
+Dalhousie	IN
+DuBois	US
+Dyatlovo	BY
+Dobanovci	RS
+Djowol	MR
+Dan Sadau	NG
+Dahay	PH
+Djebibina	TN
+Daryanah	LY	Daryānah
+Dungarvan	IE
+Diawara	SN
+Donihue	CL	Doñihue
+Dala	AO
+Dinan Bashnoian Wala	PK
+Dighomi	GE
+Dural	AU
+Dera Nanak	IN	Derā Nānak
+De Greiden	NL
+Dagotiere	MU	Dagotière
+Draa Esmar	DZ	Draâ Esmar
+Donabate	IE
+Daruvar	HR
+Dallgow-Doeberitz	DE	Dallgow-Döberitz
+Dunellen	US
+Durack	AU
+Dass	NG
+Dulao	PH
+Devin	BG
+Dzidzantun	MX
+Dusheti	GE
+Donaghadee	GB
+Doljesti	RO	Doljeşti
+Devils Lake	US
+Dharchula	IN	Dhārchula
+Devonshire Parish	BM
+Delson	CA
+Dilek	TR
+Dingalan	PH
+Desula	IN	Desūla
+Djebel Abiod	TN
+Diekirch	LU
+Divion	FR
+Dry Run	US
+Dunboyne	IE
+Decazeville	FR
+Dih	IN
+Darovskoy	RU
+Drewitz	DE
+Danbao	CN
+Divicani	BA	Divičani
+Dokuchayevske	UA
+Dukhan	QA	Dukhān
+Daganzo de Arriba	ES
+Dornapal	IN
+Delfshaven	NL
+Donnacona	CA
+Dodoni	GR	Dodóni
+Dolzhanskaya	RU
+Degerfors	SE
+Djebeniana	TN
+Delafield	US
+Dhanaid	BD	Dhanāid
+Dolni Chiflik	BG
+Decimomannu	IT
+Dacice	CZ	Dačice
+Dudingen	CH	Düdingen
+Dadiya	NG
+Demopolis	US
+Dolores	ES
+Dreilini	LV	Dreiliņi
+Daneti	RO	Dăneţi
+Dumbrava Rosie	RO	Dumbrava Roşie
+Diamarakro	CI
+Doke	CI	Doké
+Dobruska	CZ	Dobruška
+Diangbanasso	CI
+Doxey	MX
+Dolores	NI
+Dinahican	PH
+Dirceu Arcoverde	BR
+Downtown Brooklyn	US
+Dunlop	AU
+Doutor Severiano	BR
+Duntocher	GB
+Delphos	US
+Dairo	CI
+Dixcove	GH
+Dogana	SM
+Daringbarhi	IN	Dāringbārhi
+Damrei Choan Khla	KH
+Dolgoderevenskoye	RU
+Dianoufla	CI
+Darch	AU
+Dunay	RU
+Doverlandia	BR	Doverlândia
+Dade City	US
+Derne	DE
+Dubrowna	BY
+Diekholzen	DE
+Delden	NL
+Dragodana	RO
+Durcal	ES	Dúrcal
+Daspalla	IN
+Dancu	RO
+Diacohou-Sud	CI
+Dettelbach	DE
+Demirkoeprue	TR	Demirköprü
+Dores do Rio Preto	BR
+Domene	FR	Domène
+Dernekpazari	TR	Dernekpazarı
+Dhromolaxia	CY
+Dingras	PH
+Don Bosco	FR
+Dionisio	BR	Dionísio
+Dobroslav	UA
+Dehua	CN
+Domat	CH
+Denise	BR
+Digal	PH
+Dor Marunt	RO	Dor Mărunt
+Darnestown	US
+Dulovo	BG
+Doftana	RO
+Divonne-les-Bains	FR
+Dallas	AU
+Donges	FR
+Dinkelscherben	DE
+Dampremy	BE
+Delbaran	IR	Delbarān
+Divjake	AL	Divjakë
+De Queen	US
+Demirtas	TR	Demirtaş
+Dabolim	IN
+Dmitriyevka	RU
+Dayr Dibwan	PS	Dayr Dibwān
+Downtown Dieppe	CA
+Dillon	US
+Durach	DE
+Danbury	GB
+Donimalai Township	IN
+Daraga	PH
+Dolores	HN
+Deomali	IN
+Domobly	CI
+Devrekani	TR
+Dagumba-an	PH
+Dietenheim	DE
+Dalkey	IE
+Dust Mohammad Khan	IR	Dūst Moḩammad Khān
+Dondukovskaya	RU
+Deizisau	DE
+Decize	FR
+Dokshytsy	BY
+Djidoubaye	CI
+Dobroesti	RO	Dobroeşti
+Dahili	CI
+Domna	RU
+Downside	GB
+Daisy Hill	AU
+Deh Pahn	IR
+Devon	CA
+Dovhe	UA
+Departure Bay	CA
+Dumingag	PH
+Dankama	NG
+Diosig	RO
+Dealesville	ZA
+Dhorimanna	IN	Dhorīmanna
+Denton Holme	GB
+Dorgali	IT
+De Soto	US
+Dhali	IN
+Dromore	GB
+Den Burg	NL
+Dieouzon	CI	Diéouzon
+Dedenevo	RU	Dedenëvo
+Dazkiri	TR	Dazkırı
+Dornach	CH
+Dalaki	IR	Dālakī
+Davoren Park	AU
+Daroot-Korgon	KG
+Debeljaca	RS	Debeljača
+Dari	IN
+Davudabad	IR	Dāvūdābād
+Dahlonega	US
+Domnesti-Sarbi	RO	Domneşti-Sârbi
+Dalhem	BE
+Diveyevo	RU
+Duki	PK
+Damnak Khchas	KH
+Dobrotvir	UA
+Dedebit	ET
+Deokar	IN
+Drabiv	UA
+Dukhnah	SA
+De Doornakkers	NL
+Dunluce	CA
+Dhanal	IN	Dhānal
+Drebkau	DE
+Doganyol	TR	Doğanyol
+Doutor Camargo	BR
+Divisa Alegre	BR
+Dom Expedito Lopes	BR
+Daryapur Kalan	IN	Daryāpur Kalān
+De Drait	NL
+Dzhalka	RU
+Dalby	SE
+Dongchong	CN
+Downtown Dartmouth	CA
+Diamante	BR
+Doullens	FR
+Dighton	US
+Diaguily	MR
+Dengi	NG
+Drayo	CI
+Dog City	KY
+Dungamal	IN
+Druten	NL
+Duarte	MX
+Dullstroom	ZA
+De Heeg	NL
+Deta	RO
+Driemanspolder	NL
+Dunlap	US
+Deryneia	CY	Derýneia
+Diogountourou	MR
+Dayr Yusuf	JO	Dayr Yūsuf
+Dzialoszyn	PL	Działoszyn
+Darregueira	AR
+Dauwendaele	NL
+Donsol	PH
+Delacombe	AU
+Delle	FR
+Dubnany	CZ	Dubňany
+Domusnovas	IT
+Dingle	PH
+Dmitriyev	RU
+Dobczyce	PL
+Diosd	HU	Diósd
+Delvine	AL	Delvinë
+Dietfurt	DE
+Digvijaygram	IN
+Dornhan	DE
+Darlington	US
+Dayr Samit	PS	Dayr Sāmit
+District Heights	US
+Dohna	DE
+Dehu	IN
+Deisslingen	DE	Deißlingen
+Dotlingen	DE	Dötlingen
+Denmead	GB
+De Reit	NL
+Dongyuan	CN
+Dilsen	BE
+Drayton Valley	CA
+Derendingen	CH
+Dona Euzebia	BR	Dona Euzébia
+Dossobuono	IT
+Dianambroufla	CI
+Dzumogne	YT
+Dabo	SN
+Dynow	PL	Dynów
+Darcinopolis	BR	Darcinópolis
+Daraj	LY
+Daundi Lohara	IN
+Dabrowa Bialostocka	PL	Dąbrowa Białostocka
+Doornkop	ZA
+Dame-Marie	HT
+Dunningen	DE
+Dassun	PH
+Dierdorf	DE
+Duvenstedt	DE
+Diasson	CI
+Dabai	NG
+De Blaak	NL
+Denderhoutem	BE
+Dudley Park	AU
+Dundonald	CA
+Duegrek	TR	Düğrek
+Domanivka	UA
+Diboke	CI	Diboké
+Dunyamalilar	AZ	Dünyamalılar
+Dulce Grande	MX
+Dyougouble	CI	Dyougoublé
+Dhin	IN
+Daru	SL
+Danilovka	RU
+Dhodra Mohar	IN	Dhodra Mohār
+Dighawani	IN	Dighāwāni
+Du Quoin	US
+Deir el Ahmar	LB	Deïr el Ahmar
+Dukhovnitskoye	RU
+Domsod	HU	Dömsöd
+Dappar	IN
+Duindorp	NL
+Dongditou	CN
+Dahme	DE
+Diouloulou	SN
+Dunnville	CA
+Dives-sur-Mer	FR
+Durena	IN
+Divnomorskoye	RU
+Dickson City	US
+Dzilam Gonzalez	MX	Dzilam González
+Draganesti	RO	Drăgăneşti
+Dodworth	GB
+Domingo Arenas	MX
+Ditrau	RO	Ditrău
+Dasinayakkanpatti	IN	Dāsināyakkanpatti
+Divisa Nova	BR
+Dowagiac	US
+Danyi-Apeyeme	TG	Danyi-Apéyémé
+Davydovka	RU
+Disina	NG
+Dabizhuang	CN
+Dakoutun	CN
+Duonfla	CI
+Debesy	RU	Debësy
+DeFuniak Springs	US
+Dishmuk	IR	Dīshmūk
+Dosson	IT
+Dobrany	CZ	Dobřany
+Doun Yay	KH
+Digaru Gaon	IN
+Dourges	FR
+Duba-Yurt	RU
+Dudestii Vechi	RO	Dudeştii Vechi
+Divenie	CG	Divenié
+Didizo	CI
+Dowzeyn	IR
+Dankalwa	NG
+Dyce	GB
+Dachuan	CN
+Dietenhofen	DE
+Dudenhofen	DE
+Doutor Ulysses	BR
+Djidjikro	CI
+Douba	CN
+Demyansk	RU
+Damwald	NL	Damwâld
+Douglass Hills	US
+Darndale	IE
+Duivendrecht	NL
+Drajna de Jos	RO
+Davyd-Haradok	BY
+Dhar Souk	MA
+Darkhovin	IR	Dārkhovīn
+Dionysos	GR	Diónysos
+Dromana	AU
+Dibaj	IR	Dībāj
+Despenaderos	AR	Despeñaderos
+Dannevirke	NZ
+Dunholme	GB
+Dymer	UA
+Deggingen	DE
+Dimawso	MM
+Dartmouth	GB
+Dresher	US
+Diakopto	GR	Diakoptó
+Dolgorukovo	RU
+Devoto	AR
+Dainville	FR
+Doume	CM	Doumé
+Dusi	IN	Dūsi
+Dubki	RU
+Dobrovelychkivka	UA
+Dobresti	RO	Dobreşti
+Dettingen unter Teck	DE
+Donja Mahala	BA
+Dalry	GB
+Dniprovske	UA
+Deuchendorf	AT
+Dobroye	RU
+Dwaraka Tirumala	IN	Dwāraka Tirumala
+Duquesne	US
+Daiba	JP
+Dairago	IT
+Dzierzgon	PL	Dzierzgoń
+Douekpe	CI	Douékpé
+Dibao	CN
+Dina Huapi	AR
+Dehdez	IR
+Dokmoka	IN
+Dalavaypuram	IN
+Demikhovo	RU
+Dawesville	AU
+Dworp	BE
+Datas	BR
+Dedoplistsqaro	GE
+Dronero	IT
+Dechy	FR
+Dobrota	ME
+Domnesti	RO	Domnești
+Debdou	MA
+Dumpay	PH
+Diepoldsau	CH
+Dallar	AZ
+Diboll	US
+Doornsteeg	NL
+Dol-de-Bretagne	FR
+Djibrosso	CI
+Dundori	KE
+Dettenhausen	DE
+Davrapada	IN	Dāvrapāda
+Duga Resa	HR
+Dundas Valley	AU
+Donske	UA
+Dingwall	GB
+Dowsett Highlands	US
+Dolni Lutyne	CZ	Dolní Lutyně
+Dundarave	CA
+Delhi	CA
+Domampot	PH
+Dulangan	PH
+Dorongan Punta	PH
+Dacula	US
+Donji Miholjac	HR
+Desaguadero	PE
+Dasing	DE
+Deer Lake	CA
+Dzhubga	RU
+Desur	IN	Desūr
+Daine II	CI	Dainé II
+Donovans	CA
+Dalimammadli	AZ
+Draguseni	RO	Drăguşeni
+Differdange	LU
+Dompierre-sur-Mer	FR
+Dembankane	SN	Dembankané
+Daouo	CI
+Donsohouo	CI
+Dusslingen	DE
+Digheli	IN
+Dosrius	ES
+Delong	CN
+Dalgopol	BG
+Darling Heights	AU
+Darab Kola	IR	Dārāb Kolā
+Delhi Hills	US
+Dolni Dabnik	BG
+Deba	ES
+Dietramszell	DE
+Debrzno	PL
+Damalerimuttur	IN	Dāmalerimuttūr
+Dove Valley	US
+De Witt	US
+Desselgem	BE
+Dom Silverio	BR	Dom Silvério
+De Westereen	NL
+Dingden	DE
+Dumfries	US
+Deh-e Mohsen	IR	Deh-e Moḩsen
+Domeikava	LT
+Driedorf	DE
+Dahlen	DE
+Danilovgrad	ME
+Dojo	JP	Dōjō
+Daday	TR
+Douvrin	FR
+Dawangtai	CN
+Davydiv	UA
+Downtown Fredericton	CA
+Dorgeli	RU
+Dado	PH
+Decima	IT
+Delta	MX
+Dmitrovsk	RU
+Dargaville	NZ
+Diguvametta	IN
+Dangyang	CN
+Djekanou	CI	Djékanou
+Duncans	JM
+Dornheim	DE
+Dursunlu	TR
+Dobsina	SK	Dobšiná
+Diamante do Norte	BR
+Daleville	US
+Devecser	HU
+Doctor Mora	MX
+Diano Marina	IT
+Dogankent	TR	Doğankent
+Dragutesti	RO	Drăguţeşti
+Dos Palos	US
+Doschatoye	RU
+Delesti	RO	Deleşti
+Dvurechensk	RU
+Daghagheleh	IR	Daghāgheleh
+Damerdjog	DJ	Damêrdjôg
+Dayu	CN
+Dridu	RO
+Desvres	FR
+Dersca	RO
+Dinteloord	NL
+Dioulabougou-Boleko	CI	Dioulabougou-Boléko
+Dobrotesti	RO	Dobroteşti
+Dayap	PH
+Doffing	US
+Dairy Flat	NZ
+Dudpatil I	IN
+Djidji	CI
+Dollymount	IE
+Dananon	CI
+Dar Ali Ben Hassene	TN
+Dhatau	IN
+Demarest	US
+Donoratico	IT
+Dollyar-Dzhagir	AZ
+Duda	RO
+Derebucak	TR
+Dondon	HT
+Dores de Guanhaes	BR	Dores de Guanhães
+Doksy	CZ
+Dhrosia	GR	Dhrosiá
+Dona Mencia	ES	Doña Mencía
+Domanic	TR	Domaniç
+Dvory nad Zitavou	SK	Dvory nad Žitavou
+Dellwood	US
+Daigyoji	JP	Daigyōji
+Dadhapatna	IN
+Draai	NL
+Diegem	BE
+Donington le Heath	GB
+Dalyan	TR
+Dhobley	SO
+Dib Dibba	OM
+Draa Klalouche	DZ
+Dubrovitsy	RU
+Daugai	LT
+Dukstas	LT	Dūkštas
+Dusetos	LT
+Dotnuva	LT

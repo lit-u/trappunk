@@ -1,0 +1,724 @@
+Yantai	CN
+Yangzhou	CN
+Yangon	MM
+Yokohama	JP
+Yinchuan	CN
+Yunfu	CN
+Yancheng	CN
+Yekaterinburg	RU
+Yiwu	CN
+Yichang	CN
+Yaounde	CM	Yaoundé
+Yangjiang	CN
+Yixing	CN
+Yangpu	CN
+Yerevan	AM
+Yulin	CN
+Yichun	CN
+Yongzhou	CN
+Yishui	CN
+Yueyang	CN
+Yibin	CN
+Yangquan	CN
+Yuncheng	CN
+Yaroslavl	RU
+Yingkou	CN
+Yuanping	CN
+Yazd	IR
+Yola	NG
+Yongji	CN
+Yokosuka	JP
+Yogyakarta	ID
+Yanzhou	CN
+Yenagoa	NG
+Yangsan	KR
+Yunusobod	UZ
+Yunlong	CN
+Yanji	CN
+Yokkaichi	JP
+Yangshuo	CN
+Yamoussoukro	CI
+Yao	JP
+Yeosu	KR
+Yoshkar-Ola	RU
+Yei	SS
+Yamagata	JP
+Yamato	JP
+Yuci	CN
+Yakutsk	RU
+Yongkang	TW
+Yishun New Town	SG
+Yintai	CN
+Yamuna Nagar	IN
+Yingtan	CN
+Yunjinghong	CN
+Yanghang	CN
+Yonkers	US
+Yanbu	SA
+Yuen Long	HK
+Yuen Long San Hui	HK
+Yachiyo	JP
+Yuzhno-Sakhalinsk	RU
+Yamaguchi	JP
+Yongchuan	CN
+Yawnghwe	MM
+Yangcheng	CN
+Yasenevo	RU
+Yangju	KR
+Yuen Long Kau Hui	HK
+Yopal	CO
+York	GB
+Yizhou	CN
+Yangchun	CN
+Yonago	JP
+Yima	CN
+Yushu	CN
+Yaizu	JP
+Yuepu	CN
+Yavatmal	IN	Yavatmāl
+Yevlakh	AZ
+Yuanlin	TW
+Yelahanka	IN
+Yakeshi	CN
+Yelets	RU
+Yuyao	CN
+Yaritagua	VE
+Youkaichi	JP
+Yeoju	KR
+Yenangyaung	MM
+Yen Vinh	VN	Yên Vinh
+Yevpatoriya	UA
+Yautepec	MX
+Yidu	CN
+Yezhou	CN
+Yuxi	CN
+Yono	JP
+Yen Bai	VN	Yên Bái
+Yanjia	CN
+Yeyuan	CN
+Yasuj	IR
+Yuma	US
+Yotsukaido	JP	Yotsukaidō
+Yonezawa	JP
+Yuzivskyi	UA
+Yilan	TW
+Yakima	US
+Yunnanyi	CN
+Yala	TH
+Yashio	JP
+Yingqiu	CN
+Yatou	CN
+Yaroslavskiy	RU
+Yulinshi	CN
+Yoff	SN
+Yuzhou	CN
+Yingge	TW
+Yozgat	TR
+Yeysk	RU
+Yokote	JP
+Yeongju	KR
+Yurga	RU
+Yinma	CN
+Yamatokoriyama	JP	Yamatokōriyama
+Yacuiba	BO
+Yan Nawa	TH
+Yudong	CN
+Yessentuki	RU
+Yingjiang	CN
+Yanta	CN
+Yishan	CN
+Youhao	CN
+Yen Hoa	VN	Yên Hòa
+Yalta	UA
+Yenakiyeve	UA
+Yaxing	CN
+Yuktae-dong	KP
+Yangliuqing	CN
+Yurihonjo	JP	Yurihonjō
+Yinzhu	CN
+Yotsuya	JP
+Yanggu	CN
+Yadgir	IN
+Yuanshang	CN
+Yunyang	CN
+Youssoufia	MA
+Yoshikawa	JP
+Yelabuga	RU
+Yueksekova	TR	Yüksekova
+Yawata	JP
+Yumbo	CO
+Yukuhashi	JP
+Yalova	TR
+Yilan	CN
+Yongfeng	CN
+Yokota	JP
+Yachimata	JP
+Yunmen	CN
+Yorba Linda	US
+Yanghe	CN
+Yan Besar	MY
+Yuba City	US
+Yaoji	CN
+Yebaishou	CN
+Yendi	GH
+Youngstown	US
+Yanagawa	JP
+Yangcun	CN
+Yambol	BG
+Youxi	CN
+Yucheng	CN
+Yangambi	CD
+Yamato-Takada	JP
+Yangiyul	UZ	Yangiyŭl
+Yongning	CN
+Yicheng	CN
+Yanliang	CN
+Yazman	PK
+Yaowan	CN
+Yame	JP
+Yuxia	CN
+Yongbei	CN
+Yamethin	MM
+Yigou	CN
+Yagoua	CM
+Yavne	IL	Yavné
+Yantongshan	CN
+Yingli	CN
+Yashan	CN
+Yanam	IN
+Yongqing	CN
+Yutan	CN
+Yecheon	KR
+Yunjin	CN
+Yongjian	CN
+Yangtun	CN
+Yucaipa	US
+Yousuo	CN
+Yartsevo	RU
+Yunshan	CN
+Yeonggwang	KR
+Yeongam	KR
+Yerba Buena	AR
+Yasu	JP
+Yuki	JP	Yūki
+Yeovil	GB
+Yongxin	CN
+Yeola	IN
+Yen Nghia	VN	Yên Nghĩa
+Yamaga	JP
+Yuexi	CN
+Yumbe	UG
+Yuqunweng	CN
+Yefremov	RU
+Yanguan	CN
+Youting	CN
+Yuzawa	JP
+Yangiyer	UZ
+York	US
+Yellandu	IN
+Yeongdong	KR
+Yatomi	JP
+Yaguajay	CU
+Yinggen	CN
+Yurimaguas	PE
+Yatta	PS	Yaţţā
+Yomitan	JP
+Yelizovo	RU
+Yabrud	SY	Yabrūd
+Yambio	SS
+Yuntai	CN
+Yagry	RU
+Yesan	KR
+Yalvac	TR	Yalvaç
+Yew Tee	SG
+Yasugicho	JP	Yasugichō
+Yoshinogawa	JP
+Yako	BF
+Yonsa-up	KP	Yŏnsa-ŭp
+Yoloeten	TM	Yolöten
+Yasynuvata	UA
+Yingpan	CN
+Yihe	CN
+Yeadon	GB
+Yuanyang	CN
+Yaval	IN	Yāval
+Yylanly	TM
+Yabelo	ET	Yabēlo
+Yaita	JP
+Yamarugley	ET
+Yalutorovsk	RU
+Yongjing	TW
+Yerkoey	TR	Yerköy
+Yakami	JP
+Yecla	ES
+Yizhuang	CN
+Yepocapa	GT
+Yau Tong	HK
+Yeonil	KR
+Ye	MM
+Yanamalakuduru	IN
+Yawa	CN
+Yloejaervi	FI	Ylöjärvi
+Yamanashi	JP
+Yablonovskiy	RU
+Yarim	YE	Yarīm
+Yokadouma	CM
+Yorii	JP
+Yufu	JP
+Yokaichiba	JP	Yōkaichiba
+Yongxing	CN
+Yubileyny	RU
+Yanai	JP
+Yamashita	JP
+Yesilli	TR	Yeşilli
+Yamoto	JP
+Yawatahama	JP
+Yanqi	CN
+Youri Kourtere	NE	Youri Kourtéré
+Yby Yau	PY	Yby Yaú
+Yengisar	CN
+Yaring	TH
+Yurigaoka	JP
+Yushan	CN
+Yaese	JP
+Yugorsk	RU
+Ywar Ma West	MM
+Yany Kapu	UA
+Yujia	CN
+Yanwo	CN
+Yegyi	GH
+Yverdon-les-Bains	CH
+Yebao	CN
+Ypenburg	NL
+Yishikuli	CN
+Yemanzhelinsk	RU
+Yau Ma Tei	HK
+Yamaguma	JP
+Yehud-Monosson	IL
+Yara	CU
+Yerres	FR
+Yakuplu	TR
+Yoshioka	JP
+Yenisehir	TR	Yenişehir
+Yio Chu Kang	SG
+Yahaba	JP
+Yinqiao Zhen	CN
+Yitang	CN
+Yanaul	RU
+Yaguachi Nuevo	EC
+Yunji	CN
+Yong Peng	MY
+Yalgo	BF
+Yabayo	CI
+Yukon	US
+Yanzibu	CN
+Yoshii	JP
+Yehud Monosson	IL
+Yoshida-kasugacho	JP	Yoshida-kasugachō
+Yushkovo	RU
+Yarmouth	US
+Yuriria	MX
+Yahyali	TR	Yahyalı
+Yonmu	KR	Yŏnmu
+Yangiobod	UZ
+Yaypan	UZ
+Yengitam	CN
+Yanjing	CN
+Yedashe	MM
+Yanfolila	ML
+Yoyogi	JP
+Yanacancha	PE
+Ytrebygda	NO
+Yanggu	KR
+Yusuf as-Siddiq	EG	Yūsuf aṣ-Ṣiddīq
+Yen Phu	VN	Yên Phụ
+Yufengshan	CN
+Yauri	PE
+Yurecuaro	MX	Yurécuaro
+Yate	GB
+Yershov	RU
+Yugawara	JP
+Yesagyo	MM
+Yakinca	TR	Yakınca
+Yafran	LY
+Yonan-up	KP	Yŏnan-ŭp
+Yuli	CN
+Yongle	CN
+Yongjia	CN
+Yarumal	CO
+Yabu	JP
+Yokoshiba	JP
+Yonggwang-up	KP	Yŏnggwang-ŭp
+Yaloke	CF	Yaloké
+Yasothon	TH
+Yamaranguila	HN
+Yucca Valley	US
+Yashiro	JP
+Yarovoye	RU
+Yigo Village	GU
+Ye-u	MM
+Yellapur	IN	Yellāpur
+Yende Millimou	GN
+Yellowknife	CA
+Yateley	GB
+Yauco	PR
+Yotsutsuji	JP
+Yessentukskaya	RU
+Ypsilanti	US
+Yeniseysk	RU
+Yorito	HN
+Yomra	TR
+Yamata	JP
+Yonabaru	JP
+Yajiang	CN
+Yaransk	RU
+Yuzhnyy	RU
+Yelizavetinskaya	RU
+Yarm	GB
+Yatagan	TR	Yatağan
+Yahotyn	UA
+Yoichi	JP
+Yafa	IL	Yāfā
+Ystad	SE
+Yinping	CN
+Yorkville	US
+Yongping	CN
+Yasnogorsk	RU
+Yegorlykskaya	RU
+Yagoona	AU
+Yae	JP
+Youchou	CN
+Yumurtalik	TR	Yumurtalık
+Yachi	JP
+Yongcheng	CN
+Yangjiaying	CN
+Yondo	CO	Yondó
+Yovon	TJ
+Yorosso	ML
+Yasnyy	RU
+Yabuki	JP
+Yirka	IL	Yirkā
+Yangirabot	UZ
+Yecapixtla	MX
+Young	UY
+Yajalon	MX	Yajalón
+Yanqul	OM
+Yujing	TW
+Yemva	RU
+Ywar Ma East	MM
+Yabase	JP
+Yorkton	CA
+Yaiza	ES
+Yeung Uk Tsuen	HK
+Yeang	KH
+Yeni Suraxani	AZ	Yeni Suraxanı
+Yulong	CN
+Yakumo	JP
+Yoga	JP	Yōga
+Yoro	HN
+Yerkhera	IN
+Yamjal	IN	Yamjāl
+Yumare	VE
+Yutz	FR
+Yarraville	AU
+Yumen	CN	Yùmén
+Ylivieska	FI
+Yesilova	TR	Yeşilova
+Yadagirigutta	IN
+Yongxi	CN
+Yashkino	RU
+Yamada	JP
+Yiu Tung Estate	HK
+Yenikoey	TR	Yeniköy
+Yu Chui	HK
+Yellareddi	IN	Yellāreddi
+Yakasse-Attobrou	CI	Yakassé-Attobrou
+Yelbarga	IN
+Yinxingshu	CN
+Yorkdale-Glen Park	CA
+Yuzha	RU
+Yangjiao	CN
+Yaletown	CA
+Yankton	US
+Yen Vien	VN	Yên Viên
+Yashikira	NG
+Yesilhisar	TR	Yeşilhisar
+Yongrong	CN
+Yura	JP
+Yupan	CN
+Yereymentau	KZ
+Yau Yat Chuen	HK
+Yunak	TR
+Yakage	JP
+Yesilyurt	TR	Yeşilyurt
+Yamanobe	JP
+Yongcong	CN
+Yuza	JP
+Yaguaraparo	VE
+Yaoude	CI	Yaoudé
+Yliskylae	FI	Yliskylä
+Yiju	CN
+Yildizli	TR	Yıldızlı
+Yzeure	FR
+Yang Talat	TH
+Yengema	SL
+Yaya	RU
+Yeghvard	AM
+Yelwa	NG
+Yundum	GM
+Yanxi	CN
+York Beach	US
+Yamabuki	JP
+Yavoriv	UA
+Yakasseme	CI	Yakassémé
+Yokine	AU
+Yakhroma	RU
+Yongsan-dong	KR
+Yuet Wu	HK
+Yuelai	CN
+Yagoori	SO
+Yocon	HN	Yocón
+Yamakiya	JP
+Yaripur	IN	Yāripur
+Yol Cantonment	IN
+Yemetsk	RU
+Yeroham	IL	Yeroẖam
+Youngsville	US
+Yuasa	JP
+Yunguyo	PE
+Yelur	IN
+Yonge-Eglinton	CA
+Yirol	SS
+Yamasa	DO	Yamasá
+Yabe	JP
+Yangba	CN
+Yercaud	IN
+Yeadon	US
+Yulee	US
+Yuezuencue Yil	TR	Yüzüncü Yıl
+Yenifakili	TR	Yenifakılı
+Yol	IN
+Yazoo City	US
+Yvetot	FR
+Yorktown	US
+Yalikavak	TR	Yalıkavak
+Yungay	CL
+Yumbel	CL
+Yakymivka	UA
+Yaotsu	JP
+Ymittos	GR
+Yampil	UA
+Ywar Ma Middle	MM
+Yacopi	CO	Yacopí
+Yadrin	RU
+Yuzhno-Sukhokumsk	RU
+Yayva	RU
+Yenugonda	IN
+Yuchi	CN
+Yingwusitang	CN
+Yacuanquer	CO
+Yandong	CN
+Yagtyyol	TM	Ýagtyýol
+Yenumalapalle	IN
+Yamchi	IR	Yāmchī
+Yakakent	TR
+Yacheng	CN
+Yatton	GB
+Ystalyfera	GB
+Yekaterinoslavka	RU
+Young	AU
+Yermolino	RU
+Yuye shequ	CN
+Yangri	CN
+Yeliguan	CN
+Yangliujie	CN
+Yangshi	CN
+Yunoo	JP
+Yamuna Vihar	IN
+Yaou	CI
+Yantzaza	EC
+Yakasse-Feyasse	CI	Yakassé-Feyassé
+Yanshan	CN
+Yuanmen	CN
+Yushima	JP
+Yanhanshan	CN
+Yamakita	JP
+Yuehai Residential	CN
+Ypacarai	PY
+Yuanjue	CN
+Yongbyon	KP	Yŏngbyŏn
+Yairipok	IN
+Yuli	NG
+Yomju	KP	Yŏmju
+Yershovo	RU
+Yarula	HN
+Yaxley	GB
+Yacoeoua	CI	Yacoéoua
+Yauya	PE
+Yengibag	CN
+Yermakovskoye	RU
+Yelandur	IN	Yelandūr
+Yavornytske	UA
+Yoshino-cho	JP	Yoshino-chō
+Yuehai	CN
+Yutsa	RU
+Yokokawa	JP
+Yanwan	CN
+Yomou	GN
+Yangala	TM	Ýaňgala
+Yelanskiy	RU
+Yanchep	AU
+Yasinya	UA
+Ye Su	MM
+Yapleu	CI
+Yayci	AZ	Yaycı
+Yuhuang	CN
+Yelm	US
+Yeed	SO
+Yerbabuena	MX
+Yotoco	CO
+Yayladagi	TR	Yayladağı
+Yagunovskiy	RU
+Yaslyk	TM	Ýaşlyk
+Yavuzeli	TR
+Yvoir	BE
+Yuzaki	JP	Yūzaki
+Yaremche	UA
+Yarega	RU
+Yasnohirka	UA
+Yue Wan Estate	HK
+Yenotayevka	RU
+Yokoze	JP
+Youghal	IE
+Youkounkoun	GN
+Yukhnov	RU
+Yachigoya	JP
+Yurgamysh	RU
+Yangyong	CN
+Yeang Dangkum	KH
+Yerrabalem	IN
+Yasnaya	RU
+Yavas	RU
+Yugo-Kamskiy	RU
+Yuzhno-Kurilsk	RU
+Yandev	NG
+Yuto	AR
+Yahiko	JP
+Yallahs	JM
+Yongdong	CN
+Yao	TD
+Yarrawonga	AU
+Yardimli	AZ	Yardımlı
+Yreka	US
+Yabassi	CM
+Yorkshire	US
+Yechagam	IN	Yechagām
+Yedy-Kuyu	UA
+Yarmolyntsi	UA
+Ypsonas	CY	Ýpsonas
+Yuvacik	TR	Yuvacık
+Yubari	JP	Yūbari
+Yangebup	AU
+Yeghegnadzor	AM
+Yssingeaux	FR
+Yardville	US
+Yaguaron	PY	Yaguarón
+Yar	RU
+Yennadon	CA
+Yamrat	NG
+Yeppoon	AU
+Yuzaixue	CN
+Yabucoa	PR
+Yarkovo	RU
+Yamba	AU
+Yehualtepec	MX
+Yajiwa	NG
+Yoshitomi	JP
+Yenicaga	TR	Yeniçağa
+Yusufeli	TR
+Yarmouth	CA
+Yanuah Jat	IL
+Yeni	TR
+Ylae-Malmi	FI	Ylä-Malmi
+Yanuh-Jat	IL
+Youngtown	US
+Yasyldepe	TM	Ýaşyldepe
+Yzgant	TM
+Yerseke	NL
+Yingkiong	IN
+Yorketown	US
+Yokoboue	CI	Yokoboué
+Yenipazar	TR
+Yona Village	GU
+Yass	AU
+Yeppoon city centre	AU
+Yekaterinovka	RU
+Yildizeli	TR	Yıldızeli
+Yaprakli	TR	Yapraklı
+Ytterby	AX
+Yeronga	AU
+Yermolayevo	RU
+Yala	CI
+Yudi	CN
+Yingwusitangcun	CN
+Yalga	RU
+Yalintas	TR	Yalıntaş
+Yemilchyne	UA
+Yerzovka	RU	Yërzovka
+Yalihueyuek	TR	Yalıhüyük
+Yangsha	CN
+Yolombo	CO	Yolombó
+Yoakum	US
+Yakoruda	BG
+Yoshino	JP
+Yonedacho Sendo	JP
+Yougu	PK
+Yung Shue Wan	HK
+Yorodougou	CI
+Yanahuanca	PE
+Yizhivtsi	UA
+Yaphank	US
+Yazykovo	RU
+Yanda Bayo	NG
+Yurty	RU
+Yorobodi	CI
+Yrozon	CI
+Yomala	AX
+Yavuz	TR
+Yaguara	CO	Yaguará
+Yuni	PH
+Yura	PE
+Yayas de Viajama	DO
+Yuguan	CN
+Yuncos	ES
+Yaguate	DO
+Yanga	MX
+Yelovo	RU
+Yantarnyy	RU
+Yaobou	CI
+Ylaestoe	FI	Ylästö
+Yapton	GB
+Yaroslavskaya	RU
+Yanhe	CN
+Yuni	JP
+Yerofey Pavlovich	RU
+Yolbasi	TR	Yolbaşı
+Yildiz	TR	Yıldız
+Yumaguzino	RU
+Yeranos	AM
+Yarmouth Port	US
+Yusefabad	IR	Yūsefābād
+Yoko	CM
+Yungay	PE
+Yagoshima	JP
+Yopohua	CI
+Yunusemre	TR
+Yenisarbademli	TR	Yenişarbademli
+Yamanaka	JP
+Yue On Court	HK
+Yazihan	TR	Yazıhan
+Yasnaya Polyana	RU
+Yuquanying	CN
+Ye Mun	MM
+Yamky	UA
+Yaren	NR

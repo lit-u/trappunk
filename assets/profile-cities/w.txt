@@ -1,0 +1,1548 @@
+Wuhan	CN
+Weifang	CN
+Wuzhong	CN
+Wuxi	CN
+Wenzhou	CN
+Warsaw	PL
+Wuhu	CN
+Wanzhou	CN
+Weinan	CN
+Wuchang	CN
+Wuwei	CN
+Warri	NG
+Wuchuan	CN
+Wanxian	CN
+Weihai	CN
+Wuzhou	CN
+Winnipeg	CA
+Warangal	IN
+Washington	US
+Wroclaw	PL	Wrocław
+Wenchang	CN
+Wanning	CN
+Wafangdian	CN
+Warder	ET
+Wenshan City	CN
+Welkom	ZA
+Wong Tai Sin	HK
+Wandsbek	DE
+Wah Cantt	PK
+West Jerusalem	IL
+Wichita	US
+Windhoek	NA
+Wellington	NZ
+Wuppertal	DE
+Wakayama	JP
+West Raleigh	US
+Wonju	KR	Wŏnju
+Wad Medani	SD
+Wonsan	KP	Wŏnsan
+Winejok	SS
+Wiesbaden	DE
+Wollongong	AU
+Wolverhampton	GB
+Woodlands	SG
+Winston-Salem	US
+Windsor	CA
+Wuxue	CN
+Wuhai	CN
+Wangsa Maju	MY
+Worcester	US
+Wadi as Sir	JO	Wādī as Sīr
+Wigan	GB
+Warrington	GB
+Walsall	GB
+Watthana	TH
+Wan Chai	HK
+Westonaria	ZA
+Wujiaqu	CN
+Wazirabad	PK
+Washington Heights	US
+Watampone	ID
+Wola	PL
+Weru	ID
+Wudan	CN	Wūdān
+Whitby	CA
+Wuyishan	CN
+West Valley City	US
+Warren	US
+Wuerzburg	DE	Würzburg
+Wugang	CN
+Waco	US
+Worcester	ZA
+Walbrzych	PL	Wałbrzych
+Wau	SS
+Watford	GB
+Willemstad	CW
+Wolfsburg	DE
+Wuda	CN
+West Palm Beach	US
+Wloclawek	PL	Włocławek
+Wushan	CN
+Westminster	US
+Wilmington	US
+Wang Thonglang	TH
+Worthing	GB
+Wardha	IN
+Wansheng	CN
+Wayaobu	CN
+Wuzhishan	CN
+West Jordan	US
+Winterthur	CH
+Wakefield	GB
+Walthamstow	GB
+Waterbury	US
+Warisan	AE	Warīsān
+West Covina	US
+Waterloo	CA
+Wichita Falls	US
+Weldiya	ET
+Woking	GB
+West Bromwich	GB
+Whalley	CA
+Wilmersdorf	DE
+Worcester	GB
+Wangkui	CN
+Wabu	KR
+West Albany	US
+Wonosobo	ID
+Wukari	NG
+Witten	DE
+Wajir	KE
+Wembley	GB
+Wangqing	CN
+Waukegan	US
+Wakiso	UG
+Wonosari	ID
+Whittier	US
+West Town	US
+Wedding	DE
+Wilhelmshaven	DE
+Wanju	KR
+Wako	JP
+Wensu	CN
+Weston-super-Mare	GB
+Westland	US
+Warwick	US
+Worms	DE
+Willowdale	CA
+Wuyang	CN
+Waliso	ET
+Washim	IN	Wāshīm
+Wulong	CN
+Wa	GH
+Wawer	PL
+Waterford	US
+Warabi	JP
+Wyoming	US
+Wattenscheid	DE
+Walvis Bay	NA
+Warner Robins	US
+Wusu	CN
+West Ridge	US
+Waukesha	US
+West Gulfport	US
+Winneba	GH
+Woodland Hills	US
+Weston	US
+Walnut Creek	US
+Waterloo	US
+Wenjiang	CN
+Wimbledon	GB
+Woodbury	US
+Waldorf	US
+Wenling	CN
+Wanggou	CN
+Washington	GB
+Wacheng Neighborhood	CN
+Wamena	ID
+Wrexham	GB
+Wadgaon Kolhati	IN
+Wufeng	TW
+West Lynchburg	US
+Wrzeszcz	PL
+Weimar	DE
+Waterlooville	GB
+West Des Moines	US
+Waltham	US
+West Hartford	US
+Wellington	US
+West Coon Rapids	US
+Wesel	DE
+Widnes	GB
+Wanparti	IN
+West Hollywood	US
+West Allis	US
+Wujing	CN
+Wucheng	CN
+Waterford	IE
+Wuzhen	CN
+Wenshang	CN
+Wendo	ET
+Wanchaq	PE
+Wani	IN
+Wallasey	GB
+Woodland	US
+White Plains	US
+Weleri	ID
+Wayne	US
+Wenxing	CN
+Weining	CN
+Woluwe-Saint-Lambert	BE
+Wellingborough	GB
+Winterhude	DE
+Wellington	ZA
+Wedi	ID
+Waterloo	SL
+West Haven	US
+Wolfenbuettel	DE	Wolfenbüttel
+Wangji	CN
+Weymouth	US
+Wari	IN	Wāri
+Wokha	IN
+Wheaton	US
+Watsonville	US
+Woburn	CA
+Weymouth	GB
+West New York	US
+Wat Tha Phra	TH
+Wilhelmsburg	DE
+Waiblingen	DE
+West Sacramento	US
+Wulingyuan	CN
+Wetzlar	DE
+Welland	CA
+Wakefield	US
+Willich	DE
+Weimiao	CN
+Wanguru	KE
+Welwyn Garden City	GB
+Waehring	AT	Währing
+Whangarei	NZ
+Willowdale East	CA
+Werribee	AU
+Wiener Neustadt	AT
+Wharton	US
+Whitman	US
+Wilson	US
+Willenhall	GB
+Wodzislaw Slaski	PL	Wodzisław Śląski
+Wolmaransstad	ZA
+Whanganui	NZ
+Weert	NL
+Woerden	NL
+Wakasugi	JP
+West Orange	US
+Weiji	CN
+Wangfen	CN
+Warud	IN
+Wankaner	IN	Wānkāner
+Werota	ET
+Weissensee	DE	Weißensee
+Wauwatosa	US
+Walajapet	IN
+Watsa	CD
+West End	CA
+Winnetka	US
+Wejherowo	PL
+Wylie	US
+Warora	IN
+Winchester	GB
+Wankyi	GH
+Waalwijk	NL
+West Lafayette	US
+West Vancouver	CA
+Wismar	DE
+Worksop	GB
+West Seneca	US
+Willesden	GB
+Wesley Chapel	US
+Weinheim	DE
+West Babylon	US
+Warin Chamrap	TH
+Wong Sawang	TH
+Wattrelos	FR
+Wallsend	GB
+Wakema	MM
+Webuye	KE
+Wesselsbron	ZA
+Weiden	DE
+Wum	CM
+Wangyuan	CN
+Woodside	US
+Wuduan	CN
+Westfield	US
+Woonsocket	US
+West Hills	US
+Wilrijk	BE
+Westend	DE
+Welisara	LK
+Wunstorf	DE
+Wokingham	GB
+Washuk	PK
+Welling	GB
+Wilkes-Barre	US
+Wilhelmstadt	DE
+Woodstock	CA
+Winter Garden	US
+Woburn	US
+Weslaco	US
+Wiradesa	ID
+Wenquan	CN
+Wichian Buri	TH
+Whampoa	HK
+Wausau	US
+Wodonga	AU
+Warendorf	DE
+Wichit	TH
+West Oak Lane	US
+Whitney	US
+Wonopringgo	ID
+Westerville	US
+Waipahu	US
+Wake Forest	US
+Weixinghu	CN
+Wheeling	US
+Whitley Bay	GB
+Wadi	IN	Wādi
+Weissenfels	DE	Weißenfels
+Woodlawn	US
+Winter Haven	US
+Wanadongri	IN	Wānādongri
+Warwick	GB
+Wigston Magna	GB
+Wayao	CN
+Wuerselen	DE	Würselen
+Whitestone	US
+Wermelskirchen	DE
+Wolomin	PL	Wołomin
+Woodhaven	US
+Washinomiya	JP
+West Bridgford	GB
+Wlochy	PL	Włochy
+Weituo	CN
+Wai	IN
+West Torrington	US
+Willowbrook	US
+Wete	TZ
+Waingapu	ID
+Wildwood	US
+Waregem	BE
+Wesseling	DE
+Wildomar	US
+Walkden	GB
+Wentzville	US
+Wangon	ID
+Wageningen	NL
+Waris Aliganj	IN	Wāris Alīganj
+Wedel	DE
+Winter Springs	US
+West Little River	US
+Wujia	CN
+Wuying	CN
+Wavre	BE
+West Lake Sammamish	US
+Wakkanai	JP
+Wembesi	ZA
+Whittlesea	ZA
+Wenatchee	US
+West Fargo	US
+Wednesfield	GB
+Watari	JP
+Waxahachie	US
+Woodridge	US
+Williamsburg	US
+Washwood Heath	GB
+Warrnambool	AU
+Wuhe	CN
+West Lawn	US
+Windsor	US
+Wijchen	NL
+Winsen	DE
+Wundwin	MM
+West Village	US
+Wisbech	GB
+Westlake	US
+Walla Walla	US
+Weil am Rhein	DE
+Whitstable	GB
+Wernigerode	DE
+West Englewood	US
+Werl	DE
+Watertown	US
+Westmont	US
+West Bend	US
+Willingboro	US
+Windsor	GB
+Wudalike	CN
+Wenfeng	CN
+Willoughby	CA
+Wheat Ridge	US
+Wobulenzi	UG
+Wevelgem	BE
+Wanghong	CN
+Werne	DE
+Wattala	LK
+West Roxbury	US
+Winsford	GB
+Walnut	US
+Waltrop	DE
+West Warwick	US
+Wishaw	GB
+Whampoa Garden	HK
+Wittenberg	DE
+Winter Park	US
+Woodstock	US
+Winnenden	DE
+Westchester	US
+Wangaratta	AU
+Waterloo	BE
+Waegwan	KR
+Walwadi	IN
+Winterswijk	NL
+West Falls Church	US
+Wutan	CN
+Williamsport	US
+Wonji	ET
+Wongsorejo	ID
+Wetter	DE
+Witney	GB
+Wadayama	JP
+Wangu	CN
+West Kelowna	CA
+Weatherford	US
+West Elkridge	US
+Wrzesnia	PL	Września
+Warstein	DE
+Wood Green	GB
+West Islip	US
+Wacha	ET
+Whitehorse	CA
+Wegberg	DE
+Wellesley	US
+Winchester	US
+West Springfield	US
+Watamu	KE
+Welingara	GM
+Wiesloch	DE
+West Scarborough	US
+Wickford	GB
+Waraseoni	IN	Wārāseonī
+West Chicago	US
+Wilmette	US
+West Hill	CA
+Wersten	DE
+Wamba	NG
+Winona	US
+Washington	IT
+Wangen	DE
+Williston	US
+West Milford	US
+Weidian	CN
+Wooster	US
+Wethersfield	US
+West Linn	US
+Weiterstadt	DE
+Waka	ET
+Wyszkow	PL	Wyszków
+Westport	US
+Wiehl	DE
+Wasco	US
+Wah Fu	HK
+Westminster-Branson	CA
+Westhoughton	GB
+Wanaraja	ID
+Weinstadt-Endersbach	DE
+Welahan	ID
+Walcz	PL	Wałcz
+Wuma	CN
+Wexford	US
+Wilmslow	GB
+Walnut Grove	CA
+Wadgaon	IN
+Wagrowiec	PL	Wągrowiec
+White River	ZA
+Worabe	ET
+Wassenaar	NL
+Witham	GB
+Wierden	NL
+Waddinxveen	NL
+Wolfen	DE
+White Bear Lake	US
+Woodburn	US
+Watermael-Boitsfort	BE
+Wyandotte	US
+Wendou Borou	GN
+West Memphis	US
+Woodbridge	US
+Whitehall Township	US
+Wertheim	DE
+Wetzikon	CH
+Wittenau	DE
+Waldkraiburg	DE
+Walker	US
+Wuling	CN
+Wajima	JP
+Williamnagar	IN
+Watauga	US
+Wenceslau Guimaraes	BR	Wenceslau Guimarães
+Walsrode	DE
+Wollert	AU
+Waterdown	CA
+Warburg	DE
+Wangwu	CN
+Wofo	CN
+Wallenhorst	DE
+Waal	ET
+Wil	CH
+Waverly	US
+Weingarten	DE
+Wipperfuerth	DE	Wipperfürth
+White Rock	CA
+Wondelgem	BE
+Whitefield	GB
+Wu Kai Sha	HK
+Wangpu	CN
+Weilheim	DE
+Wegeda	ET
+Webster Groves	US
+Waw	MM
+Wright	US
+Windham	US
+Wudil	NG
+Westpark	US
+Whitehaven	GB
+Wetteren	BE
+Waltham Abbey	GB
+Walton-on-Thames	GB
+Wellington	GB
+Willebroek	BE
+Woodford Green	GB
+Wenago	ET
+Wilsonville	US
+West Odessa	US
+West Puente Valley	US
+Willoughby	US
+Westerlo	BE
+Waisai	ID
+Wahiawa-Whitmore	US	Wahiawā-Whitmore
+Waldshut-Tiengen	DE
+Werder	DE
+Wanshun	CN
+Weligama	LK
+Wangyin	CN
+Warnes	BO
+Wanlaweyn	SO
+Wekiwa Springs	US
+Westerstede	DE
+Walin	NP	Wāliṅ
+Wadsworth	US
+Westchase	US
+West Carson	US
+Wrzeszcz Dolny	PL
+Wielun	PL	Wieluń
+Westford	US
+Wexford	IE
+Wilnsdorf	DE
+Waynesboro	US
+Waren	DE
+Wissinoming	US
+Wittmund	DE
+West Pensacola	US
+Workington	GB
+West Lake Stevens	US
+Woodrow	US
+Whyalla	AU
+Wallington	GB
+Wrzeszcz Gorny	PL	Wrzeszcz Górny
+Wanqiao Zhen	CN
+Watte	CI	Watté
+Wantirna South	AU
+Wuelfrath	DE	Wülfrath
+West Melbourne	US
+Wasaga Beach	CA
+Wuqiao	CN
+Wheelers Hill	AU
+Winter Gardens	US
+Wade Hampton	US
+Were Ilu	ET	Were Īlu
+Wenheng	CN
+Werdau	DE
+Wyndham Vale	AU
+Wutongshu	CN
+Westmount	CA
+Wainuiomata	NZ
+Werdohl	DE
+Wednesbury	GB
+Wellington	IN
+Waluj Buzurg	IN
+Waghausel	DE	Waghäusel
+Wittenberge	DE
+Waldkirch	DE
+West Mifflin	US
+Wachtberg	DE
+Wesola	PL	Wesoła
+Woodlawn	CA
+Warrensburg	US
+Wandlitz	DE
+Waikiki	US	Waikīkī
+Wujian	CN
+Warragul	AU
+West Chester	US
+Westwood Plateau	CA
+Wote	KE
+Wakabayashi	JP
+Willmar	US
+West Saint Paul	US
+Waldbroel	DE	Waldbröl
+Wisch	NL
+Weybridge	GB
+Weirton Heights	US
+Waina	CN
+Wenceslau Braz	BR
+Weir	IN
+Wazirganj	IN	Wazīrganj
+Weil der Stadt	DE
+Wasquehal	FR
+Welgelegen	SR
+Willetton	AU
+Wadowice	PL
+West Elsdon	US
+Weirton	US
+White Oak	US
+Wiset Chaichan	TH
+Waukee	US
+Wantagh	US
+West Hempstead	US
+Warah	PK
+Whitehall	US
+Wieliczka	PL
+Whakatane	NZ
+West Molesey	GB
+Winschoten	NL
+Wealdstone	GB
+Wadgassen	DE
+Wushipai	CN
+Wewak	PG
+Wallingford Center	US
+Wettingen	CH
+Wihkwentowin	CA	Wîhkwêntôwin
+Wildeshausen	DE
+Wels	AT
+Wilton	US
+Weston	CA
+Westbrook	US
+Warrenton	ZA
+Westerly	US
+Wangyao	CN
+Wisconsin Rapids	US
+Wittlich	DE
+Wao	PH
+Westmead	AU
+Wahiawa	US	Wahiawā
+Weesp	NL
+West Garfield Park	US
+Willimantic	US
+Wallingford	US
+Wakimachi	JP
+Wahroonga	AU
+Winthrop	US
+Ware	GB
+Wo Che	HK
+Wilten	AT
+Walcourt	BE
+Warminster	GB
+Wijk bij Duurstede	NL
+Walton-on-the-Naze	GB
+Wamba	CD
+Wittstock	DE
+Wervik	BE
+Woerth am Rhein	DE	Wörth am Rhein
+Wolfratshausen	DE
+Wudong	CN
+Wanshui	CN
+Wyckoff	US
+Woodmere	US
+Wenji	ET	Wenjī
+White Settlement	US
+Wakaf Baharu	MY
+Westbury	GB
+Wath upon Dearne	GB
+Wang Tau Hom	HK
+Willowdale West	CA
+Winburg	ZA
+Wang Tau Hom Estate	HK
+Wassenberg	DE
+Wolcott	US
+Whickham	GB
+Wadern	DE
+Wendelstein	DE
+Weilerswist	DE
+Wong Chuk Hang	HK
+Wang Nam Yen	TH
+Waterville	US
+West Pennant Hills	AU
+Wolf Trap	US
+West Columbia	US
+Witzenhausen	DE
+Weg naar Zee	SR
+Worcester Park	GB
+Wardenburg	DE
+Walnut Park	US
+Wang Noi	TH
+Wakuya	JP
+Warichaphum	TH
+Wang Saphung	TH
+Wittenheim	FR
+Wilkinsburg	US
+Wendlingen am Neckar	DE
+Willow Grove	US
+Wadi Halfa	SD
+Weener	DE
+Wetzelsdorf	AT
+Williamstown	US
+Wimborne Minster	GB
+West Ham	GB
+Wombwell	GB
+Winnie Mandela	ZA
+Wangjia	CN
+Winder	US
+Warwick	AU
+Westbury	US
+West Bay	KY
+Wailuku	US
+Warren Township	US
+Washougal	US
+Wurzen	DE
+Wickede	DE
+Wanmu	CN
+West Ealing	GB
+Wilmington Island	US
+West Park	US
+Wallan	AU
+Weisswasser	DE	Weißwasser
+Wendouree	AU
+Wuustwezel	BE
+Wladyslawowo	PL	Władysławowo
+Wangoi	IN
+Whitechapel	GB
+Welby	US
+Walldorf	DE
+Wiefelstede	DE
+Wattignies	FR
+West Norriton	US
+Whitewater	US
+Weilong	CN
+Walajabad	IN	Wālājābād
+Wujiahe	CN
+Wau	PG
+Winterberg	DE
+West Nipissing	CA
+Wolseley	ZA
+Warrington	US
+Wendong	CN
+Worthington	US
+Warsaw	US
+Wschowa	PL
+Williamstown	AU
+Wemmel	BE
+Woergl	AT	Wörgl
+West Drayton	GB
+Wychwood	CA
+Woodcrest	US
+West Wodonga	AU
+West Wickham	GB
+Wavertree	GB
+Wantirna	AU
+Wake	JP
+Williams Lake	CA
+Wykagyl	US
+Wennigsen	DE
+Whitefish Bay	US
+Weehawken	US
+Wat Arun	TH
+Waycross	US
+Wilanow	PL	Wilanów
+Westwood	US
+Wadi Musa	JO	Wādī Mūsá
+Whitchurch	GB
+Willowick	US
+Wood Dale	US
+Wabrzezno	PL	Wąbrzeźno
+Wezep	NL
+Wohlen	CH
+Walebo	CI	Walébo
+Weno	FM
+Woolston	GB
+West Derby	GB
+Wauconda	US
+Weilburg	DE
+Wilsdruff	DE
+West Richland	US
+Wixom	US
+Waremme	BE
+Waimalu	US
+Woippy	FR
+Wolsztyn	PL
+Whiston	GB
+Wanseko	UG
+West Freehold	US
+Waikanae	NZ
+Wetherby	GB
+Warrensville Heights	US
+Wombourne	GB
+Waxhaw	US
+White Center	US
+Washington Square	US
+Weissenhorn	DE	Weißenhorn
+Western Springs	US
+Waeng	TH
+Warrenville	US
+Waunakee	US
+Wah Kwai	HK
+West Carrollton City	US
+West Ryde	AU
+Waedenswil	CH	Wädenswil
+Wolfhagen	DE
+Wezembeek-Oppem	BE
+Whitby	GB
+Wanaka	NZ
+Waianae	US
+Wormer	NL
+Wiesmoor	DE
+Wayland	US
+Warden	ZA
+Wlodawa	PL	Włodawa
+Wantage	GB
+West Clayton	CA
+Wettbergen	DE
+Wolvega	NL
+Wurno	NG
+Wu King	HK
+West Point Grey	CA
+Worthi	IN
+Wehr	DE
+Wadi al-Joz	PS
+Woodward	US
+Wanderley	BR
+West Monroe	US
+Wicklow	IE
+Wawarsing	US
+Woolton	GB
+Wanze	BE
+Wingene	BE
+Weigelstown	US
+West Watford	GB
+Whittlesey	GB
+West End	BS
+Wolgast	DE
+Winkler	CA
+West Valley	US
+Wynnum	AU
+West Mount Airy	US
+Winter Hill	US
+Wetaskiwin	CA
+Woodridge	AU
+Wickliffe	US
+Woodbine Corridor	CA
+Wernau	DE
+Woodland Park	US
+Wegrow	PL	Węgrów
+Wundanyi	KE
+Westerland	DE
+Windsor Locks	US
+Waechtersbach	DE	Wächtersbach
+Willingdon Heights	CA
+Wolin	PL
+Wenhua	CN
+Wittingen	DE
+Wanghe	CN
+Wilton Manors	US
+Wasserburg am Inn	DE
+Wallsend	AU
+West Plains	US
+Wolow	PL	Wołów
+Wigram	NZ
+West Cambie	CA
+Whitby	NZ
+Winfield	US
+Weststadt	DE
+Wells Branch	US
+Walldurn	DE	Walldürn
+Wanneroo	AU
+Westhill	GB
+Wentorf bei Hamburg	DE
+Wanchao	CN
+Wembley	AU
+West Harbour	NZ
+Wellington Point	AU
+Wanfeng	CN
+Wynnum West	AU
+Waikiki	AU
+Woonona	AU
+Waconia	US
+Waltendorf	AT
+Wagar	SD
+Wangqi	CN
+Wiang Sa	TH
+Wommelgem	BE
+Wenigenjena	DE
+Wegorzewo	PL	Węgorzewo
+Weinsberg	DE
+Wilkau-Hasslau	DE	Wilkau-Haßlau
+Wanaque	US
+Westwood Lake	US
+Woodinville	US
+Wanderlandia	BR	Wanderlândia
+Wasmes	BE
+West Footscray	AU
+Wald-Michelbach	DE
+Wallington	US
+Wallisellen	CH
+West Henrietta	US
+Westbourne	GB
+Waipio	US
+Wyandanch	US
+Wallingford	GB
+Werther	DE
+Winston Hills	AU
+West Springs	CA
+Wanstead	GB
+West End	GB
+West Kensington	US
+Whitburn	GB
+Wronki	PL
+Wekerletelep	HU
+Wepener	ZA
+Waltershausen	DE
+Webster	US
+Westerkappeln	DE
+Wisla	PL	Wisła
+Waupun	US
+Wentworthville	AU
+Woodcroft	AU
+Welzheim	DE
+Woudenberg	NL
+Walker Mill	US
+West Sedona	US
+Woods Cross	US
+Wrentham	US
+White House	US
+Warner	AU
+Werkendam	NL
+Woodbridge	GB
+Wimbledon Park	GB
+Wuku	CN
+Webb City	US
+Wells	GB
+Weston-Pellam Park	CA
+Wakasu	JP
+Waidmannslust	DE
+Whitehorn	CA
+Wardamah	LY	Wardāmah
+Worb	CH
+Warka	PL
+Wichelen	BE
+West Point	US
+Wolnzach	DE
+Waku Kungo	AO
+Warman	CA
+Wellingsbuettel	DE	Wellingsbüttel
+Wietmarschen	DE
+Weixin	CN
+Weyburn	CA
+Wolmirstedt	DE
+Winchester Center	US
+Warnbro	AU
+Wuping	CN
+Worth	US
+Whitehall Estates	KY
+Waldkirchen	DE
+Westsyde	CA
+Woy Woy	AU
+Wloszczowa	PL	Włoszczowa
+Wanling	CN
+Winton	US
+Winzerla	DE
+West Perrine	US
+West End of London	GB
+Weddington	US
+Wapienica	PL
+Wishart	AU
+Wyomissing	US
+Waasmunster	BE
+Weinbohla	DE	Weinböhla
+Warr Acres	US
+West Haverstraw	US
+Wabash	US
+We	NC	Wé
+Wad Rawah	SD	Wad Rāwah
+Wallaceburg	CA
+Wangchang	CN
+Wunsiedel	DE
+Wood River	US
+Whatcom	CA
+Wittelsheim	FR
+Wangba	CN
+Watervliet	US
+Wawa	NG
+Wapi Pathum	TH
+Worringen	DE
+Wildberg	DE
+Wells Beach Station	US
+Wieseck	DE
+Waddan	LY	Waddān
+Wendeburg	DE
+Weeze	DE
+Wannsee	DE
+Wiley Park	AU
+Waldwick	US
+Werneck	DE
+Weil im Schonbuch	DE	Weil im Schönbuch
+Waggaman	US
+Wielki Kack	PL
+Waltham Cross	GB
+Wellawaya	LK
+Wagini	NG
+West Hoxton	AU
+Western Heights	NZ
+Wadhraf	TN
+Wyoming	AU
+Watton	GB
+Warrenton	US
+Waldstadt II	DE
+Waiuku	NZ
+Woodley Park	US
+Wilsele	BE
+Wattle Downs	NZ
+Wapakoneta	US
+Waynesville	US
+Weiz	AT
+Walnut Grove	US
+Wyndham	US
+Westergate	GB
+Wajegaon	IN	Wājegaon
+Warsop	GB
+Wagana	CI
+Wallerfangen	DE
+War Net Kone	MM
+Wanouchi	JP
+Westview	US
+Wiener Neudorf	AT
+Weilheim an der Teck	DE
+Wolfersheim	DE	Wölfersheim
+Winslow	US
+Wivenhoe	GB
+Wahlstedt	DE
+Wan Tsui Estate	HK
+White Marsh	US
+Wagner	BR
+White Horse	US
+Woodlyn	US
+Wavell Heights	AU
+Winterville	US
+Wasilkow	PL	Wasilków
+Worpswede	DE
+Weinfelden	CH
+Walni	IN
+Wehrheim	DE
+Willoughby Hills	US
+Ward 1	MM
+West Newton	US
+Wah Kwai Estate	HK
+Waldfeucht	DE
+Woodfield	US
+Wasilla	US
+Wad az Zaki	SD	Wad az Zāki
+West End	AU
+Werlte	DE
+Waseca	US
+Wasa	JP
+Waimea	US
+Westhagen	DE
+Wysokie Mazowieckie	PL
+Warnsveld	NL
+Willowmore	ZA
+Wuyo	NG
+Washington Terrace	US
+Wolbrom	PL
+Woodvale	AU
+Winfield	CA
+Willstaett	DE	Willstätt
+Winston	US
+Waltenhofen	DE
+Wolfurt	AT
+Welkenraedt	BE
+Willowgrove	CA
+Waldheim	DE
+Wideopen	GB
+Wertingen	DE
+Wangdue Phodrang	BT
+Wijnegem	BE
+Westerleigh	US
+Wojkowice	PL
+Weinberg	DE
+Wang Sai Phun	TH
+Wattle Grove	AU
+Wellard	AU
+Waihee-Waiehu	US
+White Meadow Lake	US
+Wielsbeke	BE
+Whippany	US
+Willebadessen	DE
+Wingles	FR
+Waldenbuch	DE
+Wissembourg	FR
+Woodway	US
+Whitecourt	CA
+Woodbine	CA
+Woodmoor	US
+West Athens	US
+Wagoner	US
+Whistler	CA
+Weilmuenster	DE	Weilmünster
+Wambrechies	FR
+Wieruszow	PL	Wieruszów
+Warwick Parish	BM
+Weare	US
+Wissen	DE
+Westwego	US
+Wittenbach	CH
+Weida	DE
+Westlake Village	US
+Wangmo	CN
+Wakefield-Peacedale	US
+Warnemuende	DE	Warnemünde
+Water Eaton	GB
+Wufu	CN
+Wonsealy	CI	Wonséaly
+Wilhelmitor - Sued	DE	Wilhelmitor - Süd
+Woodside	CA
+Wugui	CN
+Wildwood	CA
+Wail	IN
+Wollstonecraft	AU
+Wakerley	AU
+Wetzendorf	DE
+Westfort	CA
+Wood-Ridge	US
+Wietze	DE
+Wriezen	DE
+Wakkerstroom	ZA
+Wattens	AT
+Wynne	US
+Whitehouse	US
+Weenen	ZA
+Westmalle	BE
+Ward 5	MM
+Wasagu	NG
+Wilhelmsruh	DE
+Wytheville	US
+Wenzenbach	DE
+Wattwil	CH
+West Busselton	AU
+West Livingston	US
+West Frankfort	US
+Wangjing	IN	Wāngjing
+Woodwards	CA
+West Gate	US
+Wolvertem	BE
+Wild Rose	CA
+Wuli	CN
+West Haven-Sylvan	US
+Wattegama	LK
+Woodside	GB
+West Long Branch	US
+Wetumpka	US
+Walkerville	ZA
+White City	US
+Warlingham	GB
+Waller	US
+Wahpeton	US
+Wettringen	DE
+Wilmington Manor	US
+Winnemucca	US
+Woodbine-Lumsden	CA
+Wintzenheim	FR
+Winterbach	DE
+Witkowo	PL
+Wachtendonk	DE
+Walferdange	LU
+Waounde	SN	Waoundé
+Webster City	US
+West Thurrock	GB
+Waldeck	DE
+Willisau	CH
+Wavrin	FR
+Werneuchen	DE
+Windermere	GB
+Waarschoot	BE
+Waitara	NZ
+Wustermark	DE
+Wading River	US
+Wada	JP
+Wali Djantang	MR
+Weissach	DE
+Winsted	US
+Wabern	DE
+Wendover	GB
+Wahn-Heide	DE
+Wagga Wagga	AU
+West Kirby	GB
+West Helena	US
+Walnut Village	US
+Warrenpoint	GB
+Worrstadt	DE	Wörrstadt
+Wimereux	FR
+Woodlake	US
+Walden	CA
+Weissenthurm	DE	Weißenthurm
+Waghoda	IN	Wāghoda
+Wangan	PH	Wañgan
+West Boylston	US
+Wynn Vale	AU
+Welverdiend	ZA
+Wynnefield Heights	US
+Wareham	GB
+Woltersdorf	DE
+Wambel	DE
+Willow Street	US
+Weikersheim	DE
+Waterboro	US
+Waite Park	US
+Waldsassen	DE
+Warners Bay	AU
+Waziers	FR
+West Dundee	US
+Waldmunchen	DE	Waldmünchen
+Wilderness	ZA
+Wanniassa	AU
+Williston Park	US
+Waldstetten	DE
+Wauseon	US
+Whyte Ridge	CA
+Wojszyce	PL
+Westmere	US
+Woollahra	AU
+Windsor	AU
+Westphalia	US
+Warriewood	AU
+Wardle	GB
+Wanfercee-Baulet	BE	Wanfercée-Baulet
+Winterton	ZA
+Wora	CI
+Winooski	US
+Wellinghofen	DE
+Wick	GB
+West Vero Corridor	US
+Wagenfeld	DE
+Walled Lake	US
+Westwood	CA
+Whitefish	US
+West Glens Falls	US
+West Mersea	GB
+Wanewa	CI	Wanéwa
+Wehl	NL
+Winters	US
+Withamsville	US
+Watargam	IN	Watargām
+Westerfilde	DE
+Warkworth	NZ
+Wiwili	NI	Wiwilí
+Wentworth Point	AU
+Wadomari	JP
+Wenfu	CN
+Wachtebeke	BE
+Wollerau	CH
+West Coast Village	SG
+Wangzang	CN
+White Hills	CA
+Walden	US
+Witnica	PL
+Walkinstown	IE
+Winthrop Harbor	US
+Wickenburg	US
+Wellen	BE
+Whitemarsh Island	US
+Wollmatingen	DE
+Wustenrot	DE	Wüstenrot
+Welshpool	GB
+Whyalla Norrie	AU
+Wiri	NZ
+West Bridgewater	US
+Willow Oak	US
+Westvale	CA
+Winterlingen	DE
+Waghai	IN	Waghāi
+Watford City	US
+Wedgefield	US
+Whitinsville	US
+Wallersdorf	DE
+Warmbad	NA
+Windisch	CH
+West View	US
+Wutoeschingen	DE	Wutöschingen
+Welcome	US
+Waajid	SO
+Waimes	BE
+Wollochet	US
+Whampoa Estate	HK
+West Hillhurst	CA
+Willington	GB
+Wusterhausen	DE
+Wilhelmsburg	AT
+Wolli Creek	AU
+Williams Landing	AU
+Whyalla Stuart	AU
+Whitmore Park	CA
+Wadebridge	GB
+Westgate on Sea	GB
+Wepion	BE	Wépion
+Waltham	GB
+Whetstone	GB
+West Slope	US
+West Fens	US
+Weiler-Simmerberg	DE
+Waslala	NI
+Wilkowice	PL
+Warmenhuizen	NL
+Wimpassing	AT
+Wroughton	GB
+Washingborough	GB
+Willoughby	AU
+Waalre	NL
+Wheelersburg	US
+Witley	GB
+Wathlingen	DE
+Wingerworth	GB
+Whitmore Lake	US
+Waspan	NI	Waspán
+Wixhausen	DE
+Waveland	US
+Wiernsheim	DE
+Wamberal	AU
+Warilla	AU
+Woudhuis	NL
+Wimauma	US
+Wulingshan	CN
+Wonge	CI	Wongé
+Woodfin	US
+Wervershoof	NL
+Walnut Hills	US
+Waterford West	AU
+West Mackay	AU
+Woolloongabba	AU
+Weiskirchen	DE
+Wognum	NL
+West Hallam	GB
+Willis	US
+Waranyene	CI	Waranyéné
+Wieringerwerf	NL
+Wilthen	DE
+Waging am See	DE
+Wilson	AU
+Wendell	US
+Wainwright	CA
+Wittichenau	DE
+Wauchope	AU
+Wilmore	US
+Wassertrudingen	DE	Wassertrüdingen
+Windsbach	DE
+Whitianga	NZ
+Wolczyn	PL	Wołczyn
+Westport	IE
+Wulai	TW
+Waltherson	US
+Ware	US
+Withernsea	GB
+Wembley Downs	AU
+Wardhamna	IN	Wardhāmna
+West Greenwich	US
+Wataradougou	CI
+Weisendorf	DE
+Whittlesea	AU
+Wolfschlugen	DE
+Wetherill Park	AU
+Wangguan	CN
+Weaverham	GB
+Wandre	BE
+Wermsdorf	DE
+Willows	US
+Wielen	PL	Wieleń
+Willard	US
+Witherlea	NZ
+Westminster	AU
+Winmalee	AU
+Wadrupnagar	IN	Wādrupnagar
+Waki	JP
+West Concord	US
+Waupaca	US
+Whitestown	US
+West Yarmouth	US
+Wolfach	DE
+Walkersville	US
+Walhain-Saint-Paul	BE
+West Miami	US
+Wales	GB
+Wiecbork	PL	Więcbork
+Waterloo	NZ
+Wailea	US
+Wesley Hills	US
+Wentworth Falls	AU
+Walpole	US
+Woodcliff Lake	US
+Watchung	US
+Whalan	AU
+West Hattiesburg	US
+Wilsonton	AU
+Waxxari	CN
+Westhausen	DE
+Waitara	AU
+Wescosville	US
+Wem	GB
+Warwick Farm	AU
+Westerburg	DE
+Wurtulla	AU
+Watson	AU
+Wellesbourne	GB
+Waldbrunn	DE
+Wasselonne	FR
+Wigton	GB
+Wernberg-Koblitz	DE	Wernberg-Köblitz
+Woodlands	CA
+Wilhelmitor - Nord	DE
+Wynyard	AU
+Wegscheid	DE
+Wittorf	DE
+West Hobart	AU
+Winthrop	AU
+Whitworth	GB
+Waterbeach	GB
+Windcrest	US
+Washingtonville	US
+Waldems	DE
+Westmeadows	AU
+West Perth	AU
+Waibstadt	DE
+White Rock	US
+Wehrda	DE
+Wilnis	NL
+Woodend	AU
+Walluf	DE
+Willow Springs	US
+West Modesto	US
+Waqqas	JO	Waqqāş
+Willingen	DE
+Wailea-Makena	US
+Wemding	DE
+Westville	US
+Windischeschenbach	DE
+Wijhe	NL
+Westervoort	NL
+Wotton-under-Edge	GB
+Wuwu	CN
+Waseda-tsurumakicho	JP	Waseda-tsurumakichō
+West Lakes	AU
+Worongary	AU
+Whiteville	US
+Woods Creek	US
+West Melbourne	AU
+Wadesboro	US
+West Samoset	US
+Weldon Spring	US
+Wheatley	GB
+Wappingers Falls	US
+Waikowhai	NZ
+Wallers	FR
+Wenshui	CN
+Wutong	CN
+Wilsden	GB
+West Loch Estates	US
+Westende	BE
+West Side Highway	US
+West Bountiful	US
+West End	NZ
+Williamston	US
+Wyndmoor	US
+Wurenlos	CH	Würenlos
+Woolgoolga	AU
+Wellston	US
+West Kingsdown	GB
+Wake Village	US
+Waakirchen	DE
+Waimanalo	US
+Williamson	US
+Wincanton	GB
+Woodend	NZ
+Waldmohr	DE
+West Clandon	GB
+Waldstadt I	DE
+Wanzleben	DE
+Willingshausen	DE
+Waldsee	DE
+Wiesenburg	DE
+Witu	KE
+Worland	US
+Worbis	DE
+Warrandyte	AU
+Waldon	US
+Watsonia	AU
+Woree	AU
+Wind Lake	US
+Watertown Square	US
+Wingham	AU
+Weiser	US
+Woelfnitz	AT	Wölfnitz
+Walheim - Hahn	DE
+Walterboro	US
+Wyrzysk	PL
+West Tamworth	AU
+Williamsville	US
+Westerronfeld	DE	Westerrönfeld
+Wormhout	FR
+West Pymble	AU
+Woenselse Heide	NL
+Wirges	DE
+Wanzu	CN
+Windsor Gardens	AU
+Waurn Ponds	AU
+Williams	US
+Wailua Homesteads	US
+Weitramsdorf	DE
+White Hall	US
+Winterset	US
+Wessling	DE	Weßling
+Waverley Heights	CA
+Woongarrah	AU
+Weitnau	DE
+Whaley Bridge	GB
+White Hill	BB
+Wingate	GB
+Westzaan	NL
+Wadersloh	DE
+Wheatley Heights	US
+Waspik	NL
+Westhofen	DE
+Wilhermsdorf	DE
+Waldbuttelbrunn	DE	Waldbüttelbrunn
+Warradale	AU
+Wannweil	DE
+Wahneta	US
+Wenden	DE
+Woburn Sands	GB
+Watseka	US
+Wapato	US
+Wiggensbach	DE
+Warm Mineral Springs	US
+West Byfleet	GB
+Willow Park	CA
+Wittenburg	DE
+Wirksworth	GB
+Welver	DE
+Waldkappel	DE
+West Salem	US
+West Sayville	US
+Wieprz	PL
+WOES	AT	WÖS
+Walenstadt	CH
+West Island	CC

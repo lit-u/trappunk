@@ -7,3 +7,8 @@
 - Isolated Neon branch: profile-demographics-preview-20261206, based on the training Preview, not production.
 - Vercel environment: scope DATABASE_URL (restricted Preview role, secret) and existing test feature flags TF_TRAINING_ENABLED, TF_PARTICIPANT_REGISTRATION_ENABLED, TF_RESULT_RECEIPTS_ENABLED to feature/profile-demographics-preview-20261206 only. Do not enable public registration on production.
 - Run npm test. Production deployment requires explicit approval and migration/runtime tests first.
+
+## Combined city / country picker
+- One optional search field; after two letters show country-qualified suggestions, as well as country-only choices. No default country, no silent inference from existing city. Clear or use manual city + optional country selector.
+- Local GeoNames index (snapshot 2026-12-06, CC BY 4.0, attribution in editor and assets/profile-cities/README.md): 63,210 distinct compatible city/country pairs, global cities of at least 5,000 population, all Lithuanian source rows and national capitals; not every small settlement. Names use the existing 20-character ASCII-compatible card format; no truncation.
+- Only the first-character static bucket is fetched from the same origin; the query, recovery credential and location are not sent to GeoNames or any other party. No paid API. No new DB migration, no registration or TF COMPETE changes.

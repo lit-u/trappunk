@@ -1,0 +1,4105 @@
+Kinshasa	CD
+Karachi	PK
+Kunming	CN
+Kano	NG
+Kolkata	IN
+Kabul	AF
+Kyiv	UA
+Kanpur	IN
+Kaohsiung	TW
+Kumasi	GH
+Kowloon	HK
+Kunshan	CN
+Khartoum	SD
+Kakamega	KE
+Kaduna	NG
+Kallakurichi	IN
+Kampala	UG
+Kisangani	CD
+Kawasaki	JP
+Kobe	JP
+Khulna	BD
+Kyoto	JP
+Kuala Lumpur	MY
+Kayseri	TR
+Kaifeng	CN
+Karaj	IR
+Kathmandu	NP
+Konya	TR
+Kharkiv	UA
+Kananga	CD
+Kalyan	IN	Kalyān
+Kazan	RU
+Karbala	IQ
+Kigali	RW
+Krasnoyarsk	RU
+Kirkuk	IQ
+Koeln	DE	Köln
+Khartoum North	SD
+Kota	IN
+Kennedy	CO
+Kitakyushu	JP
+Kingston	JM
+Krasnodar	RU
+Kanayannur	IN
+Kampung Baru Subang	MY
+Krakow	PL	Kraków
+Kuecuekcekmece	TR	Küçükçekmece
+Kolwezi	CD
+Kumamoto	JP
+Kikolo	AO
+Katsina	NG
+Kitwe	ZM
+Kochi	IN
+Kermanshah	IR
+Khabarovsk	RU
+Kawaguchi	JP
+Kryvyy Rih	UA
+Kagoshima	JP
+Kerman	IR
+Kota Bharu	MY
+Kemerovo	RU
+Kozhikode	IN
+Korla	CN
+Kolhapur	IN	Kolhāpur
+Kuantan	MY
+Kota Kuala Muda	MY
+Koto	JP	Kotō
+Kalaburagi	IN
+Kimhae	KR
+Kandahar	AF	Kandahār
+Kasur	PK
+Kikwit	CD
+Kirov	RU
+Kashgar	CN
+Karol Bagh	IN	Karol Bāgh
+Kalininskiy	RU
+Kota Kinabalu	MY
+Kampung Larkin Lama	MY
+Kota Damansara	MY
+Karagandy	KZ
+Kurashiki	JP
+Karabaglar	TR	Karabağlar
+Kansas City	US
+Kaliningrad	RU
+Kupang	ID
+Kenitra	MA
+Kanazawa	JP
+Kira	UG
+Kurnool	IN
+Kahama	TZ
+Katsushika	JP
+Kursk	RU
+Korhogo	CI
+Kashiwa	JP
+Kima Kieza	AO
+Kuala Terengganu	MY
+Korba	IN
+Kowloon City	HK
+Koumassi	CI
+Kom Ombo	EG
+Kuching	MY
+Kassala	SD
+Kisumu	KE
+Khamis Mushait	SA
+Kahramanmaras	TR	Kahramanmaraş
+Kakinada	IN	Kākināda
+Krugersdorp	ZA
+Kollam	IN
+Keelung	TW
+Kyzylorda	KZ
+Kawagoe	JP
+Kendari	ID
+Kalemyo	MM
+Koshigaya	JP
+Kosti	SD
+Kadapa	IN
+Kukatpally	IN
+Kaluga	RU
+Kafrul	BD
+Karsiyaka	TR	Karşıyaka
+Kaesong	KP	Kaesŏng
+Krasnogvargeisky	RU
+Kamarhati	IN	Kāmārhāti
+Konak	TR
+Kita	JP
+Kochi	JP
+Kwai Chung	HK
+Khorramshahr	IR
+Khorramabad	IR
+Koriyama	JP	Kōriyama
+Kikuyu	KE
+Kluang	MY
+Kingston upon Hull	GB
+Kurgan	RU
+Kasugai	JP
+Karawang	ID
+Kulti	IN
+Kashan	IR
+Kurume	JP
+Karnal	IN	Karnāl
+Kediri	ID
+Kaolack	SN
+Kamoke	PK
+Kariega	ZA
+Karimnagar	IN	Karīmnagar
+Kaunas	LT
+Kabwe	ZM
+Katowice	PL
+Kyengera	UG
+Karlsruhe	DE
+Kirari Sulemannagar	IN	Kirāri Sulemānnagar
+Kasangati	UG
+Khomeyni Shahr	IR	Khomeynī Shahr
+Kostroma	RU
+Komsomolsk-on-Amur	RU
+Kaili	CN
+Khmelnytskyi	UA
+Kushinagar	IN
+Kakogawacho-honmachi	JP	Kakogawachō-honmachi
+Kapar	MY
+Kibaha	TZ
+Karamay	CN
+Kitchener	CA
+Kenema	SL
+Kiel	DE
+Kelar	IQ
+Kaliakair	BD
+Katihar	IN
+Klang	MY
+Khimki	RU
+Kasulu	TZ
+Krefeld	DE
+Kilamba	AO
+Kunri	PK
+Kajang	MY
+Kismayo	SO
+Kindu	CD
+Karur	IN
+Kigoma	TZ
+Kasukabe	JP
+Klerksdorp	ZA
+Kamyanske	UA
+Kumba	CM
+Kosice	SK	Košice
+Kremenchuk	UA
+Karawalnagar	IN	Karāwalnagar
+Klungkung	ID
+Kanchipuram	IN
+Kankan	GN
+Kropyvnytskyi	UA
+Kharagpur	IN
+Kabinda	CD
+Khuzdar	PK
+Koutiala	ML
+Kulob	TJ	Kŭlob
+Kure	JP
+Khouribga	MA
+Konibodom	TJ
+Kabankalan	PH
+Kostanay	KZ
+Kanggye	KP
+Kon Tum	VN
+Kishiwada	JP
+Karnaphuli	BD
+Koronadal	PH
+Khandwa	IN
+Kamina	CD
+Khuy	IR	Khūy
+Kodaira	JP
+Kaiyuan	CN
+Kassel	DE
+Khammam	IN
+Khirdalan	AZ
+Kamirenjaku	JP
+Kumagaya	JP
+Kumarapalayam	IN
+Kayes	ML
+Kafr ash Shaykh	EG
+Kuala Kubu Baharu	MY
+Karuri	KE
+Kowloon City Centre	HK
+Kielce	PL
+Khujand	TJ
+Knoxville	US
+Kofu	JP
+Kirikkale	TR	Kırıkkale
+Khuraybat as Suq	JO	Khuraybat as Sūq
+Kuetahya	TR	Kütahya
+Kyivskyi	UA
+Karaikkudi	IN	Kāraikkudi
+Kyaukpyu	MM
+Kasama	ZM
+Karaman	TR
+Khanaqin	IQ	Khānaqīn
+Khan Yunis	PS	Khān Yūnis
+Kamakura	JP
+Klaipeda	LT	Klaipėda
+Keng Tung	MM	Kēng Tung
+Kulim	MY
+Kipushi	CD
+Khlong Sam Wa	TH
+Kushiro	JP
+Kumbakonam	IN
+Kamalia	PK
+Khobar	SA
+Kitale	KE
+Kunduz	AF
+KwaDukuza	ZA
+Kindia	GN
+Kalemie	CD
+Koudougou	BF
+Khoroshevo-Mnevniki	RU	Khoroshëvo-Mnevniki
+Katsuta	JP
+Kisi	NG
+Kawanishi	JP
+Kajansi	UG
+Kishangarh	IN
+Kitengela	KE
+Katabi	UG
+Kovrov	RU
+Kariya	JP
+Kreuzberg	DE
+Kohat	PK
+Koforidua	GH
+Kirsehir	TR	Kırşehir
+Kokshetau	KZ
+Kukichuo	JP	Kukichūō
+Ky Anh	VN	Kỳ Anh
+Kiziltepe	TR	Kızıltepe
+Kerch	UA
+Komaki	JP
+Kalaban-Koro	ML
+Kamsar	GN
+Kiambu	KE
+Kolomna	RU
+Kuntsevo	RU
+Kragujevac	RS
+Khasnahzan	IQ	Khasnahzān
+Krishnanagar	IN
+Kaithal	IN
+Kelowna	CA
+Kakamigahara	JP
+Kampong Pasir Ris	SG
+Kusatsu	JP
+Khemisset	MA
+Kovpakivskyi	UA
+Khanpur	PK
+Kasipur	BD	Kāsipur
+Kimberley	ZA
+Kisaran	ID
+Kamalshahr	IR	Kamālshahr
+Kampung Sungai Ara	MY
+Killeen	US
+Kabin Buri	TH
+Kuwana	JP
+Korolev	RU
+Koga	JP
+Kairouan	TN
+Kousseri	CM	Kousséri
+Kolpino	RU
+Kolar	IN	Kolār
+Ksar El Kebir	MA
+Kirdasah	EG	Kirdāsah
+Kanchrapara	IN	Kānchrāpāra
+Kisarazu	JP
+Kushtia	BD
+Kutaisi	GE
+Kalol	IN
+Kentron	AM
+Kislovodsk	RU
+Kyauktan	MM
+Kingston	CA
+Kabal	PK
+Kombolcha	ET
+Kadoma	JP
+Kashmar	IR	Kāshmar
+Kati	ML
+Kembangan	SG
+Kokubunji	JP
+Kamyshin	RU
+Kafr ad Dawwar	EG	Kafr ad Dawwār
+Khardah	IN
+Khenifra	MA
+Khanna	IN
+Koidu	SL
+Kent	US
+Klaten	ID
+Khasavyurt	RU
+Koganei	JP
+Kastamonu	TR
+Kanhangad	IN
+Kuopio	FI
+Karabuek	TR	Karabük
+Kumbo	CM
+Kashihara-shi	JP
+Koreatown	US
+Kurichchi	IN
+Kirishima	JP
+Kaya	BF
+Kotamobagu	ID
+Kashiwara	JP
+Kwekwe	ZW
+Kitami	JP
+Khlong Luang	TH
+Kien An	VN	Kiến An
+Kakegawa	JP
+Karatsu	JP
+Kadoma	ZW
+Kedungwuni	ID
+Kristiansand	NO
+Kroonstad	ZA
+Kyzyl	RU
+Konosu	JP	Kōnosu
+Khargone	IN
+Kissidougou	GN
+Kasese	UG
+Khenchela	DZ
+Khon Kaen	TH
+Korolyov	UA
+Khwisero	KE
+Kazo	JP
+Kisii	KE
+Kazerun	IR	Kāzerūn
+Kuningan	ID
+Kandy	LK
+Kilis	TR
+Kyimyindine	MM
+Kasuga	JP
+Kresek	ID
+Kufa	IQ
+Kamagaya	JP
+Kecskemet	HU	Kecskemét
+Khlong Toei	TH
+Kamyanets-Podilskyi	UA
+Kiryu	JP	Kiryū
+Kalisz	PL
+Katumba	TZ
+Kanpur Cantonment	IN
+Komatsu	JP
+Koszalin	PL
+Koblenz	DE
+Kangnyong	KP	Kangnyŏng
+Kotri	PK
+Khurja	IN
+Kishanganj	IN
+Kuala Krai	MY
+Kamloops	CA
+Kot Addu	PK
+Kara	TG
+Kafue	ZM
+Kalulushi	ZM
+Kiselevsk	RU	Kiselëvsk
+Kolda	SN
+Kalynivskyi	UA
+Kashipur	IN
+Kharian	PK
+Khushab	PK	Khushāb
+Kangson	KP	Kangsŏn
+Kani	JP
+Kot Radha Kishan	PK
+Kawachi-Nagano	JP
+Kindrativskyi	UA
+Kansk	RU
+Kalmiuskyi	UA
+Khanty-Mansiysk	RU
+Kallang	SG
+Kanoya	JP
+Kallithea	GR	Kallithéa
+Kalmunai	LK
+Kangding	CN
+Kambove	CD
+Kenosha	US
+Kasganj	IN	Kāsganj
+Kfar Saba	IL
+Khambhat	IN	Khambhāt
+Kandhkot	PK
+Kohima	IN
+Kapurthala Town	IN
+Kontagora	NG
+Kaiserslautern	DE
+Konan	JP	Kōnan
+Kahta	TR	Kâhta
+Kuje	NG
+Kameoka	JP
+Kars	TR
+Khurarianwala	PK
+Khost	AF	Khōst
+Kuniyamuttur	IN	Kuniyamuttūr
+Kamisu	JP
+Kovilpatti	IN
+Kutloanong	ZA
+Kanuma	JP
+Khamgaon	IN	Khāmgaon
+Khuong GJinh	VN	Khương Đình
+Kharkivskyi Masyv	UA
+Kuala Nerus	MY
+Kribi	CM
+Kalibo	PH
+Kalyani	IN
+Kitakami	JP
+Kalaw	MM
+Kineshma	RU
+Krasnogorsk	RU
+Kaizuka	JP
+Kudus	ID
+Kot Kapura	IN	Kot Kapūra
+Kabirwala	PK
+Kilosa	TZ
+Kalamaria	GR	Kalamariá
+Kunjah	PK
+Kishorganj	BD
+Koerfez	TR	Körfez
+Kuznetsk	RU
+Kadayanallur	IN
+Kirovo-Chepetsk	RU
+Kavali	IN	Kāvali
+Kanata	CA
+Kwail-up	KP	Kwail-ŭp
+Koka	JP	Kōka
+Kadiri	IN
+Katwa	CD
+Kwangyang	KR
+Kuhdasht	IR	Kūhdasht
+Kholodna Hora	UA
+Kartasura	ID
+Khan Na Yao	TH
+Klangenan	ID
+Kozan	TR
+Kadugli	SD
+Kirkland	US
+Kongolo	CD
+Karaikal	IN	Kāraikāl
+Kamthi	IN	Kāmthi
+Kasoa	GH
+Kitanagoya	JP
+Kampung Manjoi	MY
+Kasihan	ID
+Kashiwazaki	JP
+Kepong	MY
+Keffi	NG
+Kosmichnyi	UA
+Krasnaya Glinka	RU
+Khalifah A City	AE
+Konotop	UA
+Komae	JP
+Katunayaka	LK
+Kasserine	TN
+Karakol	KG
+Kisilevsk	RU
+Kafr az Zayyat	EG	Kafr az Zayyāt
+Kapiri Mposhi	ZM
+Kimitsu	JP
+Kamigyo-ku	JP	Kamigyō-ku
+Karauli	IN
+Kraljevo	RS
+Kelo	TD
+Kaspiysk	RU
+Kasongo	CD
+Kadi	IN
+Konstanz	DE
+Konin	PL
+Kabalo	CD
+Klin	RU
+Kotkapura	IN
+Kharghar	IN
+Kotari	JP	Kōtari
+Khemis Miliana	DZ
+Kondoa	TZ
+Kairana	IN	Kairāna
+Kamareddi	IN	Kāmāreddi
+Kedungwaru	ID
+Kendall	US
+Kanyama	CD
+Khewra	PK
+Kottagudem	IN	Kottagūdem
+Kidapawan	PH
+Kropotkin	RU
+Kimpese	CD
+Khrustalnyi	UA
+Kafanchan	NG
+Kahna Nau	PK
+Kashihara	JP
+Kaambooni	SO
+Kennewick	US
+Koch Bihar	IN	Koch Bihār
+Kharakvasla	IN
+Kobanya	HU	Kőbánya
+Katoya	IN	Kātoya
+Kashiba	JP
+Kouvola	FI
+Kuacjok	SS
+Kizugawa	JP
+Keningau	MY
+Kambar	PK
+Khomeyn	IR
+KeurMedoune	SN	Keur Médoune
+Kanasin	MX	Kanasín
+Karwar	IN
+Kunitachi	JP
+Keratsini	GR	Keratsíni
+Kagoro	NG
+Khlong Chan	TH
+Kiserian	KE
+Kundla	IN
+Kannauj	IN
+Khajoori Khas	IN
+Kiyose	JP
+Keshod	IN
+Konnagar	IN
+Kalamazoo	US
+Kebomas	ID
+Karangsembung	ID
+Kamensk-Shakhtinsky	RU
+Kageleke	CN
+Kotido	UG
+Kanjia	CN
+Khadki	IN
+Kita	ML
+Kanaker-Zeytun	AM
+Kai	JP
+Krusevac	RS	Kruševac
+Kampong Chhnang	KH
+Kings Bridge	US
+Kpalime	TG	Kpalimé
+Kumanovo	MK
+Katano	JP
+Katoro	TZ
+Keren	ER
+Kowloon West End	HK
+Katori-shi	JP
+Kharar	IN
+Kilifi	KE
+Khalandrion	GR	Khalándrion
+Kapas Herd	IN	Kāpas Herd
+Kortrijk	BE
+Kyotanabe	JP	Kyōtanabe
+Kasama	JP
+Kabanjahe	ID
+Kasipalaiyam	IN	Kāsipālaiyam
+Khlong San	TH
+Kadiyivka	UA
+Kawit	PH
+Krathum Baen	TH
+Kalima	CD
+Kiryat Gat	IL
+Kyosai	KR
+Koyilandy	IN
+Khanabad	AF
+Krishnagiri	IN
+Khopoli	IN
+Kalamassery	IN
+Kuandian	CN
+Kien Hung	VN	Kiến Hưng
+Kopeysk	RU
+Koppal	IN
+Kurortnyy	RU
+Kadirli	TR
+Khalis	IQ	Khāliş
+Kamiennaja Horka	BY
+Kahror Pakka	PK
+Kladno	CZ
+Kaura Namoda	NG
+Khash	IR	Khāsh
+Karonga	MW
+Kungsholmen	SE
+Kot Malik Barkhurdar	PK
+Kissimmee	US
+Khlong Kum	TH
+Koson	UZ
+Knysna	ZA
+Kayamkulam	IN
+Karanja	IN	Kāranja
+Kamuli	UG
+Kaga	JP
+Kesklinn	EE
+Kovel	UA
+Kiyosu	JP
+Kostyantynivka	UA
+Kstovo	RU
+Koepenick	DE	Köpenick
+Kenner	US
+Kashima-shi	JP
+Korabelna Storona	UA
+Karlskrona	SE
+Kurihara	JP
+Koratla	IN
+Kungur	RU
+Kituku	CD
+Klintsy	RU
+Kasungu	MW
+Kitamoto	JP
+Kherson	UA
+Kedzierzyn-Kozle	PL	Kędzierzyn-Koźle
+Korba	TN
+Kumertau	RU
+Kopargaon	IN
+Kalush	UA
+Kunyang	CN
+Khulm	AF
+Kolonnawa	LK
+Khatauli	IN
+Kotikawatta	LK
+Koboko	UG
+Kaihua	CN
+Kaposvar	HU	Kaposvár
+Kodar	IN	Kodār
+Kerpen	DE
+Koulikoro	ML
+Kotlovka	RU
+Kunnamkulam	IN
+Kangar	MY
+Kulai	MY
+Kanchanaburi	TH
+Kilju	KP
+Korydallos	GR	Korydallós
+Kenge	CD
+Kelaa Kebira	TN
+Kusadasi	TR	Kuşadası
+Kelibia	TN	Kélibia
+Kannur	IN
+Krasnoturinsk	RU
+Kaitong	CN
+Kosong	KR
+Kogon Shahri	UZ
+Kiffa	MR
+Korogwe	TZ
+Kempas	MY
+Kuchaman	IN	Kuchāman
+Koshi	JP	Kōshi
+Kokstad	ZA
+Kampong Cham	KH
+Kolea	DZ
+Kolding	DK
+Korosten	UA
+Karlstad	SE
+Kispest	HU
+Kuroiso	JP
+Kesennuma	JP
+Kampong Sidam	MY
+Kirikhan	TR	Kırıkhan
+Kolomyia	UA
+Kertosono	ID
+Kinokawa	JP
+Keonjhargarh	IN
+Kiratpur	IN	Kīratpur
+Kodungallur	IN	Kodungallūr
+Kuwait City	KW
+Kathua	IN
+Kosai	JP
+Katiola	CI
+Ksar el Boukhari	DZ
+Kotlas	RU
+Kitahiroshima	JP
+Kamphaeng Phet	TH
+Kayes	CG
+Kampong Dungun	MY
+Korce	AL	Korçë
+Kirklareli	TR	Kırklareli
+Kisela Voda	MK
+Kanbe	MM
+Kokomo	US
+Kawthoung	MM
+Kraaifontein	ZA
+Kokubu-matsuki	JP
+Kogalym	RU
+Ksar	MR
+Kagaznagar	IN	Kagaznāgār
+Krymsk	RU
+Kasibugga	IN	Kāsībugga
+Kentau	KZ
+Kidderminster	GB
+Katras	IN	Kātrās
+Kaffrine	SN
+Kota Sambas	ID
+Kolaboui	GN
+Kandukur	IN	Kandukūr
+Kollegal	IN	Kollegāl
+Kamyaran	IR	Kāmyārān
+Kitgum	UG
+Karimganj	IN	Karīmganj
+Kettering	GB
+Kaedi	MR	Kaédi
+Kirishi	RU
+Khartsyzk	UA
+Kendale Lakes	US
+Kobo	ET
+Kutu	CD
+Kimilili	KE
+Kandi	BJ
+Kapenguria	KE
+Kuala Selangor	MY
+Kudamatsu	JP
+Karad	IN	Karād
+Kampung Bukit Baharu	MY
+Kawm Hamadah	EG	Kawm Ḩamādah
+Klaeng	TH
+Kettering	US
+Ksar Hellal	TN
+Kottayam	IN
+Kas	SD
+Klimovsk	RU
+Kalasin	TH
+Kaga-Bandoro	CF
+Kavanur	IN
+Kandi	IN	Kāndi
+Krasnokamensk	RU
+Kerou	BJ	Kérou
+Kupchino	RU
+Kasaragod	IN	Kāsaragod
+Koumra	TD
+Kalamata	GR
+Kwaggafontein	ZA
+Kavala	GR	Kavála
+Kanakapura	IN
+Kalna	IN	Kālna
+Kericho	KE
+Kotharia	IN
+Kurihama	JP
+Kintampo	GH
+Kongoussi	BF
+Klinteby Frihed	DK
+Khanapuram Haveli	IN
+Kelenfoeld	HU	Kelenföld
+Katerini	GR	Kateríni
+Kabale	UG
+Khanzhonkivskyi	UA
+Kingsport	US
+Konch	IN
+Kota Tinggi	MY
+Krasnokamsk	RU
+Kahnuj	IR	Kahnūj
+Kosi	IN
+Kyaiklat	MM
+Kamifukuoka	JP
+Kalamansig	PH
+Kakata	LR
+Kobryn	BY
+Kimry	RU
+Kirumba	CD
+Kepanjen	ID
+Kaliyaganj	IN	Kāliyāganj
+Kasba Tadla	MA
+Khagaul	IN
+Ksar Chellala	DZ
+Kentwood	US
+Kangavar	IR	Kangāvar
+Kabbasin	SY
+Kapchorwa	UG
+Kruje	AL	Krujë
+Khurai	IN
+Kayna	CD
+Khalkhal	IR	Khalkhāl
+Kot Mumin	PK
+Kosonsoy	UZ
+Kyotango	JP	Kyōtango
+Kingisepp	RU
+Kizlyar	RU
+Kawalu	ID
+Khorramdarreh	IR
+Kavakli	TR	Kavaklı
+Kyaukse	MM
+Kirkcaldy	GB
+Khagrachhari	BD
+Keighley	GB
+Kasaoka	JP
+Kotka	FI
+Katanawa	JP
+Kibaigwa	TZ
+Ko Samui	TH
+Kozeyevo	RU
+Kozhukhovo	RU
+Kuchai Lama	MY
+Khagaria	IN
+Kanash	RU
+Kabba	NG
+Kameyama	JP
+Kerkrade	NL
+Keskin	TR
+Kizhake Chalakudi	IN	Kizhake Chālakudi
+Karapinar	TR	Karapınar
+Kikuchi	JP
+Koupela	BF	Koupéla
+Kapadvanj	IN
+Kotputli	IN
+Kleve	DE
+Kanuru	IN	Kānūru
+Kampen	NL
+Khan Shaykhun	SY	Khān Shaykhūn
+Kralovske Vinohrady	CZ	Královské Vinohrady
+Kolokani	ML
+Kyaikto	MM
+Karvina	CZ	Karviná
+Kurayoshi	JP
+Kikugawa	JP
+Kawkareik	MM
+Kainan	JP
+Kokkola	FI
+Kutno	PL
+Kuybyshev	RU
+Kara-Balta	KG
+Kefamenanu	ID
+Kyaikkami	MM
+Kanye	BW
+Kibuye	RW
+Kazanlak	BG
+Krosno	PL
+Kurganinsk	RU
+Kibre Mengist	ET
+Koraput	IN
+Kunnamangalam	IN
+Kifisia	GR	Kifisiá
+Kafr al Battikh	EG	Kafr al Baţţīkh
+Karanganom	ID
+Komalapuram	IN
+Kongtan	CN
+Kulu	TR
+Kendraparha	IN	Kendrāparha
+Kyela	TZ
+Kilmarnock	GB
+Khemis el Khechna	DZ
+Kotli	PK
+Kyustendil	BG
+Kuils River	ZA
+Kawardha	IN
+Kurchatov	RU
+Kipamba	CD
+Kurseong	IN
+Komoro	JP
+Kitakata	JP
+Kibungo	RW
+Khordha	IN
+Kannapolis	US
+Koumbia	GN
+Kamen	DE
+Kebri Dahar	ET
+Keller	US
+Kamra	PK
+Kafranbel	SY
+Kaliganj	BD	Kālīganj
+Komotini	GR	Komotiní
+Kirkby	GB
+Karlovy Vary	CZ
+Kirecocagi	TR	Kireçocağı
+Kodur	IN
+Katete	ZM
+Kasangulu	CD
+Kanevskaya	RU
+Khalilabad	IN	Khalīlābād
+Kiryat Ono	IL
+Kanganpur	PK
+Koysinceq	IQ
+Kampung Perak	MY
+Kafr al Kurdi	EG	Kafr al Kurdī
+Kimje	KR
+Kesan	TR	Keşan
+Kirtipur	NP	Ki̇̄rtipur
+Kafr Saqr	EG	Kafr Şaqr
+Koesan	KR
+Kottangara	IN
+Kandiaro	PK
+Kottakkal	IN	Kōttakkal
+Kolobrzeg	PL	Kołobrzeg
+Kalpi	IN	Kālpi
+Krasnoye Selo	RU
+Ketanggungan	ID
+Karacabey	TR
+Kalaa Srira	TN
+Kobayashi	JP
+Kanyobagonga	CD
+Krasnyy Sulin	RU
+Kabeya-Kamwanga	CD
+Kenol	KE
+Kinoi	KE
+Kardzhali	BG
+Kachkanar	RU
+Kalihi-Palama	US
+Kemise	ET	Kemisē
+Konongo	GH
+Kumi	UG
+Kandhla	IN	Kāndhla
+Katol	IN	Kātol
+Konarak	IR	Konārak
+Kopali	IN
+Kuiya	CN
+Krasnoufimsk	RU
+Kamaishi	JP
+Kencong	ID
+Kitsilano	CA
+Kronstadt	RU
+Kalimpong	IN	Kālimpong
+Kottuvalli	IN
+Kundian	PK
+Khashm al Qirbah	SD
+Kakkodi	IN
+Kakira	UG
+Kyaukpadaung	MM
+Kasai	JP
+Koryazhma	RU
+Kai Tak	HK
+Kaufbeuren	DE
+Kota	JP	Kōta
+Khekra	IN
+Kamyanobridskyi	UA
+Kabkabiyah	SD	Kabkābīyah
+Kumbalangy	IN
+Kotabumi	ID
+Kasanje	UG
+Kyathampalle	IN
+Konakovo	RU
+Kenscoff	HT
+Konayev	KZ
+Kearny	US
+Khairabad	IN	Khairābād
+Kaarst	DE
+Katanda	CD
+Kamikoizumi	JP
+Kannad	IN
+Kapsabet	KE
+Kikinda	RS
+Kekri	IN
+Karlovac	HR
+Kirkkonummi	FI
+Kitaibaraki	JP
+Koeniz	CH	Köniz
+Khambhaliya	IN	Khambhāliya
+Korenovsk	RU
+Kyshtym	RU
+Kudappanakkunnu	IN
+Kurobe-shi	JP
+Komono	JP
+Kodinar	IN	Kodīnar
+Kannamangalam	IN
+Koenigswinter	DE	Königswinter
+Kalliyoor	IN
+Kitob	UZ
+Kannabecho-yahiro	JP	Kannabechō-yahiro
+Kingswood	GB
+Khurmuj	IR	Khūrmūj
+Kansanshi	ZM
+Khawr Fakkan	AE	Khawr Fakkān
+Kato	JP	Katō
+Kayalpattinam	IN
+Kalia	BD	Kālia
+Kallakkurichchi	IN
+Kulathummal	IN
+Kanegusuku	JP
+Kovvur	IN	Kovvūr
+Kirambo	RW
+Kayan	MM
+Kattipparutti	IN	Kāttipparutti
+Kirchheim unter Teck	DE
+Kasumigaura	JP
+Kashira	RU
+Khairpur	PK
+Korkino	RU
+Kopavogur	IS	Kópavogur
+Kidal	ML
+Khanzhonkove	UA
+Kato Lakatameia	CY	Káto Lakatámeia
+Kagano	RW
+Kolomyagi	RU
+Kyaukme	MM
+Kord Kuy	IR	Kord Kūy
+Kish	IR	Kīsh
+Kristianstad	SE
+Knurow	PL	Knurów
+Kadungalur	IN	Kadungalūr
+Ketou	BJ	Kétou
+Kalappatti	IN	Kālappatti
+Kehl	DE
+Kurinjippadi	IN	Kurinjippādi
+Karasu Mahallesi	TR
+Kamp-Lintfort	DE
+Keat Hong Village	SG
+Kuala Kangsar	MY
+Kampli	IN
+Karo	IN	Kāro
+Khalabat	PK
+Kensington	US
+Karakkad	IN	Kārakkād
+Kamar Mushani	PK
+Kaseda-shirakame	JP
+Khao Saming	TH
+Khwaeng Bang Khae	TH
+Kampung Setia	MY
+Kotamangalam	IN
+Katpadi	IN	Kātpādi
+Kavadarci	MK
+Kondapalle	IN
+Klebang Besar	MY
+Kailua	US
+Kuroishi	JP
+Kampung Baharu Nilai	MY
+Krian	ID
+Kerava	FI
+Kandalaksha	RU
+Keru	IN
+Kalmar	SE
+Kollancode	IN
+Kilakarai	IN
+Kumhari	IN	Kumhāri
+Koge	DK	Køge
+Khairtal	IN
+Kondli	IN
+Khetsamsenok	TH
+Kadiolo	ML
+Kabnur	IN
+Khlong Yai	TH
+Kamiiso	JP
+Kaman	IN	Kāman
+Kennedy Town	HK
+Kranj	SI
+Keizer	US
+Karatau	KZ
+Kampung Ayer Keroh	MY
+Kanda	JP
+Ksour Essaf	TN
+Kawanoecho	JP	Kawanoechō
+Kulebaki	RU
+Kwidzyn	PL
+Karoi	ZW
+Kalba	AE	Kalbā
+Kidatu	TZ
+Kahrizak	IR	Kahrīzak
+Kew Gardens Hills	US
+Kanker	IN	Kānker
+Kanigiri U	IN
+Karangnongko	ID
+Katsuragi	JP
+Koeneuergenc	TM	Köneürgenç
+Kaki Bukit Estate	SG
+Kanekomachi	JP
+Kalutara	LK
+Kabare	CD
+Kampene	CD
+Kassambya	TZ
+Kamizawa	JP
+Katsina-Ala	NG
+Kumta	IN
+Kalinkovichi	BY
+Kaarina	FI
+Kantharalak	TH
+Kattivakkam	IN	Kattivākkam
+Kouango	CF
+Kodaikanal	IN	Kodaikānāl
+Kanie	JP
+Kozani	GR	Kozáni
+Kajaani	FI
+Khunti	IN
+Kouroussa	GN
+Kamunting	MY
+Kestel	TR
+Kendall West	US
+Komatsushimacho	JP	Komatsushimachō
+Kukes	AL	Kukës
+Kep	KH
+Kakhovka	UA
+Kidodi	TZ
+Krasnik	PL	Kraśnik
+Krishnarajasagara	IN	Krishnarājāsāgara
+Kyle	US
+Kearns	US
+Karala	IN	Karāla
+Kumo	NG
+Kakrala	IN	Kakrāla
+Kaputa	ZM
+Karlova Ves	SK
+Kualakapuas	ID
+Kaipamangalam	IN
+Kyongsong	KP	Kyŏngsŏng
+Karavayevi Dachi	UA
+Korem	ET
+Kovur	IN	Kovūr
+Kaminoyama	JP
+Kangle	CN
+Kalale	BJ	Kalalé
+Kami	JP
+Kohtla-Jaerve	EE	Kohtla-Järve
+Kasimov	RU
+Karamsad	IN
+Karamadai	IN	Kāramadai
+Korsakov	RU
+Karumattampatti	IN
+Kaizu	JP
+Khangah Dogran	PK
+Kichha	IN
+Kahoku	JP
+Kathu	TH
+Kutum	SD
+Kaneohe	US
+Karjat	IN
+Karabulak	RU
+Kryukiv	UA
+Kuji	JP
+Kondopoga	RU
+Kaoma	ZM
+Kangasala	FI
+Kristiine	EE
+Kunwi	KR
+Kochani	MK
+Kuruvattur	IN	Kuruvattūr
+Katsuren-haebaru	JP
+Khachrod	IN	Khāchrod
+Kunigal	IN
+Kadur	IN	Kadūr
+Kokrajhar	IN
+Kalka	IN	Kālka
+Kagal	IN	Kāgal
+Kempen	DE
+Kushva	RU
+Koezepso-Ferencvaros	HU	Középső-Ferencváros
+Kramatorsk	UA
+Kornwestheim	DE
+Kandoeng	KH
+Knokke-Heist	BE
+Kashmor	PK
+Kalaleh	IR	Kalāleh
+Krasnoznamensk	RU
+Kuala Tungkal	ID
+Kayanza	BI
+Katima Mulilo	NA
+Kennesaw	US
+Kopaganj	IN	Kopāganj
+Kandana	LK
+Kizilyurt	RU
+Korschenbroich	DE
+Kolin	CZ	Kolín
+Kaka	TM
+Kerki	TM
+Kampong Speu	KH
+Kakuda	JP
+Kosamba	IN
+Khvaf	IR	Khvāf
+Koh Kong	KH
+Kirando	TZ
+Kotovsk	RU
+Kamenka	RU
+Kearney	US
+Kapit	MY
+Kahin	CI
+Kiryas Joel	US
+Kapan	AM
+Kurumbapet	IN
+Kaimganj	IN
+Kaele	CM	Kaélé
+Karditsa	GR	Kardítsa
+Kameda-honcho	JP	Kameda-honchō
+Kholmsk	RU
+Kais	DZ	Kaïs
+Kuroda	JP
+Koenigs Wusterhausen	DE	Königs Wusterhausen
+Karengera	RW
+Ken Caryl	US
+Kazincbarcika	HU
+Kudat	MY
+Kalyandurg	IN
+Kangkar	SG
+Komarno	SK	Komárno
+Komagane	JP
+Kumru	TR
+Kangayam	IN
+Kakching	IN
+Kamogawa	JP
+Kurtalan	TR
+Kyzyl-Kyya	KG
+Kimovsk	RU
+Kampung Kerubong	MY
+Katobu	ID
+Karlowice-Rozanka	PL	Karłowice-Różanka
+Kreuztal	DE
+Kabacan	PH
+Kotma	IN
+Kottaikuppam	IN
+Katagami	JP
+Kiskunfelegyhaza	HU	Kiskunfélegyháza
+Kavar	IR	Kavār
+Khaira	IN
+Kyauktaga	MM
+Kudymkar	RU
+Kalpatta	IN
+Koshu	JP	Kōshū
+Kita-Akita	JP
+Kalisizo	UG
+Kutoarjo	ID
+Kolente	GN	Kolenté
+Kaminokawa	JP
+Karangampel	ID
+Krabi	TH
+Karoliniskes	LT	Karoliniškės
+Kuala Belait	BN
+Kawambwa	ZM
+Koungheul	SN
+Kicevo	MK	Kičevo
+Kalliyassheri	IN	Kalliyasshēri
+Kula	TR
+Kannanendal	IN	Kannānendal
+Katirur	IN
+Kucove	AL	Kuçovë
+Kuala Kurau	MY
+Kurali	IN	Kūrāli
+Kanzakimachi-kanzaki	JP
+Khairpur Tamewah	PK
+Kafr Shukr	EG
+Kesabpur	BD
+Kalakkadu	IN	Kalakkādu
+Kondagaon	IN
+Kusong-si	KP	Kusŏng-si
+Kachia	NG
+Kharan	PK
+Kostopil	UA
+Koulamoutou	GA
+Kalomo	ZM
+Karasu	TR
+Kaij	IN
+Kallamchavadi	IN
+Kirzhach	RU
+Karamuersel	TR	Karamürsel
+Khorugh	TJ
+Kaysville	US
+Kundapura	IN
+Kwinana	AU
+Kasba	IN
+Kemalpasa	TR	Kemalpaşa
+Karjan	IN
+Karlovo	BG
+Kaeng Khoi	TH
+Khairpur Nathan Shah	PK
+Kade	GH
+Konefla	CI	Konéfla
+Kessel-Lo	BE
+Kuah	MY
+Korinthos	GR	Kórinthos
+Khair	IN
+Kibiti	TZ
+Kashima	JP
+Kifri	IQ	Kifrī
+Kostomuksha	RU
+Kakkalapalle	IN
+Karpinsk	RU
+Kedougou	SN	Kédougou
+Kerugoya	KE
+Keysborough	AU
+Kavaje	AL	Kavajë
+Kuta	ID
+Kabaty	PL
+Kayunga	UG
+Kisesa	TZ
+Kolomenskoye	RU
+Kudrovo	RU
+Kurye	KR
+Kuskovo	RU
+Kareli	IN
+Kushchyovskaya	RU
+Kfar Yona	IL
+Karumalur	IN	Karumālūr
+Khovd	MN
+Kottarakara	IN	Kottārakara
+Karakocan	TR	Karakoçan
+Karambi	RW
+Karahrud	IR	Karahrūd
+Kimokawa	JP
+Kawasi	ID
+Kaitaichi	JP
+Kidarakulam	IN
+Kuttuparamba	IN
+Kirovsk	RU
+Kapotnya	RU
+Kalur Kot	PK
+Kalavoor	IN
+Kozluk	TR
+Kidsgrove	GB
+Khedbrahma	IN
+Komtikas	ET
+Kyegegwa	UG
+Kiskunhalas	HU
+Koovappady	IN
+Killarney	CA
+Krotoszyn	PL
+Kumbalam	IN
+Kampong Masjid Tanah	MY
+Kamateron	GR	Kamaterón
+Khowrzuq	IR	Khowrzūq
+Kendal	GB
+Kalgoorlie	AU
+Kitui	KE
+Kaeng Khro	TH
+Khandela	IN
+Kilburn	GB
+Krasnoarmeyskaya	RU
+Kasaali	UG
+Kokhma	RU
+Kangdong-up	KP	Kangdong-ŭp
+Kingman	US
+Kasempa	ZM
+Kotagiri	IN
+Kelaniya	LK
+Kondotty	IN
+Koethen	DE	Köthen
+Kuvandyk	RU
+Karera	IN
+Kibondo	TZ
+Kombissiri	BF
+Kaman	TR
+Kopargo	BJ
+Karaippudur	IN	Kāraippudūr
+Kyenjojo	UG
+Karasuk	RU
+Kurunegala	LK
+Kartaly	RU
+Kochubeyevskoye	RU
+Kinwat	IN
+Khust	UA
+Kungyangon	MM
+Kpandu	GH
+Kukshi	IN
+Kansad	IN
+Kalavad	IN	Kālāvad
+Kraksaan	ID
+Karlshorst	DE
+Kandyagash	KZ
+Kelkheim	DE
+Kottaikadu	IN	Kottaikādu
+Kakiri	UG
+Koynanagar	IN
+Kevelaer	DE
+Kalwakurti	IN	Kalwākurti
+Kamyshlov	RU
+Kagadi	UG
+Kitsuki	JP
+Kafr Qasim	IL	Kafr Qāsim
+Kintinian	GN
+Kromeriz	CZ	Kroměříž
+Kulittalai	IN
+Kofele	ET	Kofelē
+Koenigsbrunn	DE	Königsbrunn
+Kolpashevo	RU
+Kuangshi	CN
+Kurihashi	JP
+Kirkwood	US
+Khmilnyk	UA
+Kasamwa	TZ
+Kellyville	AU
+Kariba	ZW
+Kulmbach	DE
+Kirkby in Ashfield	GB
+Kalach-na-Donu	RU
+Karlskoga	SE
+Ketrzyn	PL	Kętrzyn
+Kuanchuan	CN
+Kullattur	IN	Kullattūr
+Khrestivka	UA
+Kalanwali	IN	Kālānwāli
+Krc	CZ	Krč
+Kadodara	IN
+Kayyerkan	RU
+Kattumannarkoil	IN
+Kalamb	IN
+Kouande	BJ	Kouandé
+Kundarkhi	IN
+Kubang Semang	MY
+Kerkera	DZ
+Kupyansk	UA
+Kachidoki	JP
+Katsuyama	JP
+Kayonza	RW
+Kallio	FI
+Kekem	CM
+Kobylisy	CZ
+Kotdwara	IN	Kotdwāra
+Kerouane	GN	Kérouané
+Kotovo	RU
+Kumarapuram	IN	Kumārapuram
+Komlo	HU	Komló
+Kulasekarapuram	IN	Kulasēkarapuram
+Katha	MM
+Kemri	IN	Kemrī
+Krishnapuram	IN	Krishnāpuram
+Kalat	PK
+Kartarpur	IN	Kartārpur
+Kyrenia	CY
+Karhal	IN
+Kpozoun	BJ
+Kudligi	IN	Kūdligi
+Kankakee	US
+Kottur	IN
+Kara Suu	KG
+Kulp	TR
+Kaarela	FI
+Kapellen	BE
+Kallidaikurichi	IN
+Kakunyu	TZ
+Kahone	SN
+Kaisariani	GR	Kaisarianí
+Kuoyiqi	CN
+Kahului	US
+Kheri	IN
+Kebili	TN
+Kotturu	IN	Kottūru
+Kokopo	PG
+Kudlu	IN	Kūdlu
+Kinana	SD	Kināna
+Kunisaki	JP
+Kingsville	US
+Kaouara	CI
+Kodoli	IN
+Khoni	IN
+Kluczbork	PL
+Kamo	JP
+Kokologo	BF
+Krishnarajpet	IN	Krishnarājpet
+Kubinka	RU
+Kuttikkattur	IN	Kuttikkāttūr
+Kailaras	IN	Kailāras
+Kaltan	RU
+Kaladi	IN	Kāladi
+Koregaon	IN
+Kandla	IN	Kāndla
+Krasnoarmeysk	RU
+Karkala	IN	Kārkala
+Key West	US
+Koper	SI
+Kuttippuram	IN
+Kushikino	JP
+Klodzko	PL	Kłodzko
+Kallam	IN
+Kirimbi	RW
+Kelishad va Sudarjan	IR	Kelīshād va Sūdarjān
+Karor	PK
+Kot Diji	PK
+Khan Neshin	AF	Khān Neshīn
+Kheda	IN
+Kamba	NG
+Kamalapuram	IN	Kamalāpuram
+Kakkanad	IN
+Kireyevsk	RU
+Koelwar	IN	Koelwār
+Kuttampuzha	IN
+Karuva	IN
+Koothanallur	IN
+Khategaon	IN	Khātegaon
+Kamimaruko	JP
+Kamaqhekeza	ZA
+Kadakkavoor	IN
+Karungappalli	IN
+Khanh Hoa	VN	Khánh Hòa
+Kithor	IN
+Kallur Vadakummuri	IN	Kallūr Vadakummuri
+Kinzan	KR
+Kamaruddinnagar	IN
+Kantai	IN
+Kharkhauda	IN
+Kanigiri	IN
+Kanbalu	MM
+Kriens	CH
+Knjazevac	RS
+Kolasib	IN
+Kinoshita	JP
+Kutkai	MM
+Kunda	IN
+Keirao Bitra	IN
+Kanth	IN	Kānth
+Kushtagi	IN
+Kandahar	IN	Kandahār
+Kosan	KP
+Kalamnuri	IN	Kalamnūri
+Kabrai	IN	Kabrāi
+Kanowit	MY
+Kut Chap	TH
+Koro	ML
+Kakonko	TZ
+Kajiado	KE
+Kabarnet	KE
+Kodarma	IN
+Keshorai Patan	IN	Keshorai Pātan
+Kingstown	VC
+Kasozi	UG
+Kew	AU
+Kim Lien	VN	Kim Liên
+Korbach	DE
+Kulachi	PK
+Kant	IN	Kānt
+Kertih	MY
+Kamojimacho-jogejima	JP	Kamojimachō-jōgejima
+Kaithoon	IN
+Kabala	ML
+Kralovo Pole	CZ	Královo Pole
+Kuala Penyu	MY
+Korostyshiv	UA
+Krolevets	UA
+Kungaelv	SE	Kungälv
+Koscian	PL	Kościan
+Kalachinsk	RU
+Keystone	US
+Kourou	GF
+Kristiansund	NO
+Kogota-ekimae	JP
+Kyonpyaw	MM
+Khashuri	GE
+Kaikalapettai	IN
+Kamwenge	UG
+Kalianget	ID
+Kahramankazan	TR
+Kelkit	TR
+Kitahama	JP
+Kernersville	US
+Klouekanme	BJ	Klouékanmè
+Khromtau	KZ
+Kurenivka	UA
+Kutiatodu	IN
+Kayar	SN
+Kulgam	IN
+Kyeintali	MM
+Katheru	IN
+Karatina	KE
+Kax	CN
+Kumher	IN	Kūmher
+Kiomboi	TZ
+Kaniv	UA
+Kolo	PL	Koło
+Kuchera	IN
+Kingston	US
+Kilindoni	TZ
+Kabanovo	RU
+Kamalasai	TH
+Koster	ZA
+Koscierzyna	PL	Kościerzyna
+Kalanaur	IN	Kalānaur
+Katrineholm	SE
+Keene	US
+Kroya	ID
+Kozyatyn	UA
+Kato Polemidia	CY	Káto Polemídia
+Kerkandi	IN	Kērkandi
+Karmala	IN	Karmāla
+Kien Hai	VN	Kiên Hải
+Kudachi	IN
+Kerrville	US
+Kurduvadi	IN	Kurduvādi
+Kele	ET
+Keetmanshoop	NA
+Kajiki	JP
+Kouri	ML
+Kakuma	KE
+Kovancilar	TR	Kovancılar
+Krychaw	BY
+Kot Samaba	PK
+Kanhan	IN	Kanhān
+Kamata	JP
+Klatovy	CZ
+Kilkis	GR	Kilkís
+Khadbari	NP	Khā̃dbāri̇̄
+Kachisi	ET	Kachīsī
+Kunnatnad	IN	Kunnatnād
+Karhula	FI
+Karanjia	IN	Karanjiā
+Kingori	TZ
+Kumano	JP
+Kanmaki	JP
+Kyabe	TD	Kyabé
+Kalk	DE
+Kafr Kanna	IL	Kafr Kannā
+Kasrawad	IN	Kasrāwad
+Khirkiya	IN
+Kadiganpalli	IN	Kādiganpalli
+Kapellen	DE
+Kampot	KH
+Katghora	IN
+Kirovgrad	RU
+Kedainiai	LT	Kėdainiai
+Kone Ta La Paung	MM
+Kadima Zoran	IL
+Kant	KG
+Khairagarh	IN	Khairāgarh
+Kurikuppi	IN
+Kahuta	PK
+Kampung Sedenak	MY
+Kamal	ID
+Kaminoma	JP
+Kanniyakumari	IN	Kanniyākumāri
+Kafr Takharim	SY	Kafr Takhārīm
+Kenilworth	GB
+Kailashahar	IN	Kailāshahar
+Kiboga	UG
+Kurandvad	IN	Kurandvād
+Karcag	HU
+Koundara	GN
+Krnov	CZ
+Kasamatsucho	JP	Kasamatsuchō
+Khanpur Mahar	PK
+Kafr Manda	IL	Kafr Mandā
+Koprivnica	HR
+Kilapavoor	IN
+Kihancha	KE
+Kigonsera	TZ
+Kingsville	CA
+Kushima	JP
+Kathhara	IN	Kathhāra
+Kathlal	IN	Kathlāl
+Kozakai-cho	JP	Kozakai-chō
+Kizhuparamba	IN
+Kalispell	US
+Kalbatau	KZ
+Kurono	JP
+Kenmore	US
+Kigumba	UG
+Kuri Dulal	PK
+Kreuzlingen	CH
+Koekelberg	BE
+Khosrowshahr	IR
+Kuppam	IN
+Koksijde	BE
+Kil Bhuvanagiri	IN	Kīl Bhuvanagiri
+Khwaeng Bang Plat	TH
+Karuvanthuruthy	IN
+Kollivayal	IN	Kollivāyal
+Kampung Batu Empat	MY
+Kaiama	NG
+Khanu Woralaksaburi	TH
+Khansar	IR	Khānsār
+Kam Tin	HK
+Kafr Zayta	SY	Kafr Zaytā
+Kheralu	IN	Kherālu
+Kafr Laha	SY	Kafr Lāhā
+Kantabanji	IN	Kantābānji
+Kizel	RU
+Kirkagac	TR	Kırkağaç
+Kutna Hora	CZ	Kutná Hora
+Kuecuekcigli	TR	Küçükçiğli
+Kopawor	IN
+Kebonarun	ID
+Kamienna Gora	PL	Kamienna Góra
+Kalleribhagam	IN	Kalleribhāgam
+Khadyzhensk	RU
+Karak City	JO
+Kagizman	TR	Kağızman
+Kadayal	IN
+Karben	DE
+Kundli	IN
+Karanpur	IN
+Kilkenny	IE
+Kilwa Masoko	TZ
+Kowon-up	KP	Kowŏn-ŭp
+Kampung Teluk Kumbar	MY
+Kotli Loharan	PK
+Kaposztasmegyer	HU	Káposztásmegyer
+Katesh	TZ
+Kovylkino	RU
+Klamath Falls	US
+Kitzingen	DE
+Kuju	IN
+Kiwira	TZ
+Kinston	US
+Kondasamudram	IN
+Kuzhithurai	IN
+Kiziba	UG
+Kodamthuruth	IN
+Koprivnice	CZ	Kopřivnice
+Katutura	NA
+Krzyki-Partynice	PL
+Kuang	MY
+Kottappally	IN
+Kuyera	ET
+Kuseifa	IL
+Klotzsche	DE
+Kremenets	UA
+Kirwan	AU
+Kiraoli	IN
+Klaukkala	FI
+Keswick	CA
+Koungneul Sosse	SN	Koungneul Sossé
+Kataragama	LK
+Kurchaloy	RU
+Khomam	IR	Khomām
+Kot Ghulam Muhammad	PK
+Kihei	US	Kīhei
+Kaimuki	US	Kaimukī
+Kapasan	IN
+Kisai	JP
+Kamiichi	JP
+Kriva Palanka	MK
+Kumakura	JP
+Kaikalur	IN	Kaikalūr
+Konskie	PL	Końskie
+Kapren	IN	Kāpren
+Koduvayur	IN
+Kalihi Valley	US
+koppana Agrahara	IN
+Kishtwar	IN	Kishtwār
+Kuchinarai	TH
+Komatipoort	ZA
+Kaliro	UG
+Kercha	ET
+Kirkland	CA
+Karia Ba Mohamed	MA
+Karacoban	TR	Karaçoban
+Korkuteli	TR
+Kirguli	UZ
+Kalach	RU
+Keevallur	IN
+Korochi	IN
+Kapsan-up	KP	Kapsan-ŭp
+Kaynasli	TR	Kaynaşlı
+Kihihi	UG
+Killannur	IN
+Khombole	SN
+Kondalampatti	IN
+Kontich	BE
+Kanaya	JP
+Karachayevsk	RU
+Kwale	NG
+Kallangur	AU
+Kotivakkam	IN
+Kataiya	IN
+Kojomkul	KG
+Kaimori	IN
+Khulays	SA	Khulayş
+Karlshamn	SE
+Kurten	DE	Kürten
+Kasongo-Lunda	CD
+Khowai	IN
+Karuizawa	JP
+Katwijk aan Zee	NL
+Khalari	IN	Khalāri
+Kampung Hutan Arau	MY
+Kampung Selang	MY
+Kastanayevo	RU
+Kempston Hardwick	GB
+Khosta	RU
+Kingswinford	GB
+Kiratu	TZ
+Krestovskiy ostrov	RU
+Kunkujang	GM
+Kratie	KH	Kratié
+Kollo	NE
+Kampong Thom	KH
+King of Prussia	US
+Kandalloor	IN
+Kanjiramkulam	IN
+Kebemer	SN	Kébémer
+Khalifan	IQ	Khalīfān
+Kempston	GB
+Kulu	IN
+Kalinjur	IN
+Kusa	RU
+Kolavallur	IN	Kolavallúr
+Kolaras	IN	Kolāras
+Kannankurichchi	IN	Kannānkurichchi
+Kattanam	IN
+Kogota	JP
+Karachev	RU
+Kaltenkirchen	DE
+Kivsharivka	UA
+Kerur	IN	Kerūr
+Karnobat	BG
+Kumbhraj	IN	Kumbhrāj
+Khangarh	PK
+Kingsessing	US
+Keszthely	HU
+Kotu	GM
+Kirkintilloch	GB
+Keynsham	GB
+Kuraymah	SD
+Kalmeshwar	IN
+Kiliya	UA
+Krasnystaw	PL
+Kibakwe	TZ
+Kujang-up	KP	Kujang-ŭp
+Kovdor	RU
+Kuala Pilah	MY
+Kyauktaw	MM
+Kurikka	FI
+Kabanga	TZ
+Kaulsdorf	DE
+Kinoni	UG
+Konnur	IN	Konnūr
+Kampung Minyak Beku	MY
+Kakdwip	IN
+Kaimur	IN
+Katav-Ivanovsk	RU
+Kemi	FI
+Karabulak	KZ
+Khanapur	IN	Khānāpur
+Kajiya	JP
+Kety	PL	Kęty
+Kos	GR
+Kesinga	IN
+Kampong Kadok	MY
+Kuala Kedah	MY
+Khonj	IR
+Kabudarahang	IR	Kabūdarāhang
+Kalabahi	ID
+Kuala Ketil	MY
+Kurovskoye	RU
+Koropi	GR	Koropí
+Karlebo	DK
+Kampung Cheng	MY
+Kadikkad	IN	Kadikkād
+Khai Gala	PK
+Kallukuttam	IN
+Kyurdarmir	AZ
+Kihangara	TZ
+Kampar	MY
+Kirandul	IN
+Kui Buri	TH
+Kothakota	IN
+Katangi	IN
+Karthikappally	IN
+Kruisfontein	ZA
+Kesariya	IN	Kesariyā
+Kew Gardens	US
+Kadachira	IN
+Kulpahar	IN	Kulpahār
+Khariar Road	IN
+Kunnimangalam	IN
+Kharsia	IN
+Khilchipur	IN
+Kansapur	IN	Kansāpur
+Koath	IN	Koāth
+Konstantinovsk	RU
+Korsimoro	BF
+Krasyliv	UA
+Kowloon Tong	HK
+Kimbe	PG
+Kampung Kupang	MY
+Karow	DE
+Kari	NG
+Komarom	HU	Komárom
+Kaqun	CN
+Kammivapettai	IN
+Kundgol	IN
+Keng Hau	HK
+Kungsbacka	SE
+Kalininsk	RU
+Kardhan	IN	Kardhān
+Kalayat	IN	Kalāyat
+Kirkdale	GB
+Kurumathur	IN
+Kim	IN
+Kharupatia	IN	Khārupatia
+Khon Buri	TH
+Kokyar	CN
+Kaset Wisai	TH
+Kristinehamn	SE
+Konz	DE
+Kelaat Mgouna	MA
+Khao Yoi	TH
+Kalynivka	UA
+Karasuyama	JP
+Kalabo	ZM
+Kherameh	IR	Kherāmeh
+Kolkhozobod	TJ
+Kannapuram	IN
+Khali Kachigam	IN
+Kyakhta	RU
+Katerero	TZ
+Kamogatacho-kamogata	JP	Kamogatachō-kamogata
+Kitagata	JP
+Kaitang	CN
+Kadipur	IN	Kādīpur
+Koeping	SE	Köping
+Konstantynow Lodzki	PL	Konstantynów Łódzki
+Kakori	IN	Kākori
+Kanaishima	JP
+Kisinga	UG
+Krapkowice	PL
+Kinross	ZA
+Kriel	ZA
+Kronach	DE
+Kalocsa	HU
+Kharabali	RU
+Kurakhove	UA
+Khetri	IN
+Katoke	UG
+Kheri Nangal	IN	Kheri Nāngal
+Kariapatti	IN
+Kisvarda	HU	Kisvárda
+Kierspe	DE
+Krasnovishersk	RU
+Koipadi	IN	Koipādi
+Koungou	YT
+Kreminna	UA
+Kikube	UG
+Kadan	CZ	Kadaň
+Korntal	DE
+Keta	GH
+Koersel	BE
+Kunnummal	IN
+Kattur	IN
+Kanamachi	JP
+Kahandhale	ET
+Klov	UA
+Kirsanov	RU
+Kizilcahamam	TR	Kızılcahamam
+Kishaba	JP
+Konakli	TR	Konaklı
+Kegalle	LK
+Kabala	SL
+Kawage	JP
+Kireka	UG
+Kensington-Chinatown	CA
+Kolbermoor	DE
+Kurtamysh	RU
+Karlsfeld	DE
+Kasli	RU
+Khasab	OM
+Kleinmachnow	DE
+Kanjari	IN
+Kurayyimah	JO
+Kosaya Gora	RU
+Kulattuppalaiyam	IN	Kulattuppālaiyam
+Kraempfervorstadt	DE	Krämpfervorstadt
+Kostrzyn nad Odra	PL	Kostrzyn nad Odrą
+Kortenberg	BE
+Kasterlee	BE
+Kedrovka	RU
+Kannod	IN
+Kampung Jeli	MY
+Kronberg	DE
+Kiyawa	NG
+Kisoro	UG
+Killarney	BS
+Kongsberg	NO
+Kothanallur	IN
+Kobylka	PL	Kobyłka
+Kherli	IN
+Kotsyubynske	UA
+Koratti	IN
+Kenwood	US
+Kanke	IN	Kānke
+Kronberg Tal	DE
+Kobuleti	GE
+Komagome	JP
+Kadogawa	JP
+Kirksville	US
+Kamigoto	JP	Kamigotō
+Kholmskiy	RU
+Kalmthout	BE
+Karukh	AF
+Kallur Tekkumuri	IN	Kallūr Tekkumuri
+Kavisuryanagar	IN
+Kadoorie	HK
+Khongapani	IN
+Kralupy nad Vltavou	CZ
+Kantyshevo	RU
+Kommunar	RU
+Keezhkulam	IN
+Kemer	TR
+Kouka	BF
+Killingly Center	US
+Kings Park	US
+Kattatturai	IN	Kāttatturai
+Khabarabad	IR	Khabarābād
+Kulasegaram	IN
+Kretinga	LT
+Krommenie	NL
+Kangaba	ML
+Kuna	US
+Khowa	ZA
+Kibara	TZ
+Kochkor-Ata	KG
+Korsholm	FI
+Kanifing	GM
+Kepala Batas	MY
+Kamioi	JP	Kamiōi
+Kennedy Park	CA
+Kampung Bertam Ulu	MY
+Kolaccheri	IN
+Kozienice	PL
+Kaoueni	YT	Kaouéni
+Kokotamangalam South	IN	Kokōtamangalam South
+Kiruna	SE
+Kusum Pur	IN
+Karratha	AU
+Kalodzishchy	BY
+Kasanda	UG
+Kudepsta	RU
+Kaset Sombun	TH
+Kushk	AF
+Katerynivka	UA
+Kavalerovo	RU
+Katsuura	JP
+Kamenz	DE
+Kalghatgi	IN
+Krasnoobsk	RU
+Khed	IN
+Kutiyana	IN	Kutiyāna
+Konarka	IN	Konārka
+Kamakhyanagar	IN	Kāmākhyānagar
+Kukmor	RU
+Kwun Tong	HK
+Kadod	IN
+Khapat	IN
+Korgan	TR
+Korrewegwijk	NL
+Kam Ying	HK
+Karingal	IN
+Kampung Teluk Kemang	MY
+Kumla	SE
+Kranzadougou	CI
+Kanungu	UG
+Kashin	RU
+Kiminini	KE
+Kumagunnam	NG
+Knyahynyn	UA
+Konstancin-Jeziorna	PL
+Koppies	ZA
+Kensington	GB
+Kotekara	IN	Kōtekāra
+Kingsland	US
+Kiphire	IN
+Khatra	IN	Khātra
+Kochenevo	RU	Kochenëvo
+Kindi	BF
+Koenigslutter am Elm	DE	Königslutter am Elm
+Kogarah	AU
+Kankauli	IN
+Klosterneuburg	AT
+Kirchhain	DE
+Kishapu	TZ
+Kladow	DE
+Kaleke Mandi	PK
+Kandari	IN	Kandāri
+Khada	IN
+Kargil	IN
+Kirchlengern	DE
+Kupino	RU
+Kot Khaira	PK
+Kotaparh	IN	Kotapārh
+Kyarusozi	UG
+Kadamakudi	IN
+Kloten	CH
+Kabo	CF
+Kyo Kone East	MM
+Kandira	TR	Kandıra
+Kushimoto	JP
+Kitama	TZ
+Kamalganj	IN
+Kalundborg	DK
+Kamyzyak	RU
+Kamabi	GN
+Krasnogvardeyskoye	RU
+Katy	US
+Kosovo Polje	XK
+Kosire	CZ	Košíře
+Kamayakkavundanpatti	IN	Kāmayakkavundanpatti
+Kuthalam	IN
+Kunzell	DE	Künzell
+Kamiya	JP
+Kuda	IN
+Kilwinning	GB
+Kybalchych	UA
+Kukawa	NG
+Kasumi	JP
+Kedia	IN
+Kandamkunnu	IN
+Kudal	IN	Kudāl
+Kafia Kingi	SS
+Kampung Machap Baru	MY
+Karimabad	PK
+Kyazanga	UG
+Kappiyara	IN
+Kalabagh	PK
+Kippax	GB
+Kunda dya Baze	AO
+Karusi	BI
+Kombai	IN
+Konjic	BA
+Koothappar	IN
+Koge	JP	Kōge
+Keflavik	IS	Keflavík
+Kozanow	PL	Kozanów
+Kakumiro	UG
+Kazo	UG
+Karnapara	BD	Karnapāra
+Khaniadhana	IN	Khaniādhāna
+Kannampalaiyam	IN	Kannampālaiyam
+Kaukauna	US
+Kutchan	JP
+Kallar Kahar	PK
+Kyamahungu	UG
+Kamiigusa	JP
+Ke-Macina	ML	Ké-Macina
+Khuldabad	IN	Khuldābād
+Khetia	IN
+Khusropur	IN
+Kelheim	DE
+Koumpentoum	SN
+Kinarut	MY
+Kolia	CI
+Khatima	IN	Khatīma
+Kumarapalaiyam	IN	Kumārapālaiyam
+Kamachumu	TZ
+Kasambya	UG
+Kabilpor	IN
+Kano	JP	Kanō
+Koolauloa	US
+Kodinsk	RU
+Klingenstein	DE
+Karabash	RU
+Kamatgi	IN
+Kataysk	RU
+Khutar	IN	Khūtār
+Kara-Kulja	KG
+Karabanovo	RU
+Kasara	IN	Kasāra
+Kbombole	SN
+Khanh Hai	VN	Khánh Hải
+Kanegasaki	JP
+Kuchinda	IN
+Kompalli	IN
+Kalher	IN
+Kirundo	BI
+Kellabine	TN
+Kampung Ayer Molek	MY
+Kurwai	IN
+Karankasso	BF
+Kosigi	IN
+Kamigori	JP	Kamigōri
+Kuala Lipis	MY
+Kalugumalai	IN
+Kapolei Villages	US
+Kan Nar Middle	MM
+Kachhwa	IN
+Karori	NZ
+Kamenjane	MK
+Kawaminami	JP
+Kanhirode	IN
+Kulunda	RU
+Kanchanpur	IN
+Kampong Loyang	SG
+Kingsford	AU
+Kouibly	CI
+Kushalnagar	IN	Kushālnagar
+Kathor	IN	Kāthor
+Kadinhani	TR	Kadınhanı
+Karlstadt	DE
+Kezmarok	SK	Kežmarok
+Koratagere	IN
+Kong	CI
+Kennedy Street	US
+Kanel	SN
+Kudali	IN
+Kapolei	US
+Kilattingal	IN	Kīlattingal
+Khao Wong	TH
+Kangeyanallur	IN
+Khapa	IN	Khāpa
+Korwai	IN
+Kora	RW
+Khash	AF	Khāsh
+Kenda	IN
+Karamuck	IN
+Kozan	JP	Kōzan
+Kizhariyur	IN	Kizhariyūr
+Krems an der Donau	AT
+Kenora	CA
+Kontiolahti	FI
+Kiskoros	HU	Kiskőrös
+Kharhial	IN	Kharhiāl
+Keilor East	AU
+Kocaali	TR
+Kyzyl-Suu	KG
+Kuenzelsau	DE	Künzelsau
+Kabompo	ZM
+Kauhava	FI
+Kompienga	BF
+Kensington	AU
+Khamaria	IN
+Kinna	SE
+Kaveripatnam	IN	Kāveripatnam
+Kartuzy	PL
+Kebisoni	UG
+Knowledge Village	AE
+Kopoky	MG
+Kerkici	TM	Kerkiçi
+Kenley	GB
+Krasnyy Kut	RU
+Kilgore	US
+Knik-Fairview	US
+Kunnumma	IN
+Kensal Green	GB
+Kambah	AU
+Kilquade	IE
+Klimovichi	BY
+Kalas	IN
+Khanpur	IN	Khānpur
+Kunjanpalaiyam	IN	Kunjānpālaiyam
+Kalagyisu	MM
+Kruibeke	BE
+Kepno	PL	Kępno
+Khargapur	IN	Khargāpur
+Kuusamo	FI
+Kozle	PL	Koźle
+Kondalwadi	IN	Kondalwādi
+Kottaiyur	IN	Kottaiyūr
+Kharkhorin	MN
+Kotlai	PK
+Kostyukovichi	BY
+Kalasu	CN
+Kamuthi	IN
+Knaresborough	GB
+Kazygurt	KZ
+Kupwara	IN	Kupwāra
+Kibiito	UG
+Kuleshovka	RU
+Krasnohorivka	UA
+Keruh	MY
+Kalyazin	RU
+Kandanissheri	IN	Kandānisshēri
+Katakai	JP
+Kodavasal	IN
+Knocklyon	IE
+Karambakkudi	IN
+Karang Poste	SN
+Kankipadu	IN	Kankipādu
+Krylovskaya	RU
+Kihoku	JP
+Kihara	JP
+Kaveripak	IN	Kāveripāk
+Kansipati	PH
+Kakalur	IN	Kākalūr
+Kinigi	RW
+Kalkar	DE
+Killarney	IE
+Kavieng	PG
+Ksibet el Mediouni	TN
+Keratea	GR	Keratéa
+Klimovo	RU
+Kerman	US
+Karlivka	UA
+Korablino	RU
+Kondrovo	RU
+Kalilangan	PH
+Karmeta	IN
+Knokke	BE
+Kampung Chuping	MY
+Kalyvia Thorikou	GR	Kalývia Thorikoú
+Kraichtal	DE
+Karari	IN	Karārī
+Kajuru	NG
+Kikuna	JP
+Knotty Ash	GB
+Kysucke Nove Mesto	SK	Kysucké Nové Mesto
+Krasnoslobodsk	RU
+Kurumpilavu	IN
+Kottavalasa	IN
+Kidbrooke	GB
+Karaki	CN
+Kempele	FI
+Korsor	DK	Korsør
+Kau Wa Keng	HK
+Knightdale	US
+Kovin	RS
+Kouto	CI
+Kajikazawa	JP
+Koryukivka	UA
+Kyelang	IN
+Kantang	TH
+Kerben	KG
+Kakunodatemachi	JP
+Kontula	FI
+Kailahun	SL
+Kuragino	RU
+Khaznah Tabah	IQ
+Kasdol	IN
+Kawaida	KE
+Kirakat	IN	Kirākat
+Keita	NE	Keïta
+Kiashahr	IR	Kīāshahr
+Kesrisinghpur	IN
+Kozhukkallur	IN
+Kumagawa	JP
+Kataba	ZM
+Kiruhura	UG
+Koror	PW
+Klasterec nad Ohri	CZ	Klášterec nad Ohří
+Kerrisdale	CA
+Karuppur	IN
+Kodala	IN
+Kagio	KE
+Kanakir	SY	Kanākir
+Kakti	IN	Kākti
+Kameshkovo	RU
+Khe Sanh	VN
+Kuala Perlis	MY
+Kotwa	IN
+King City	US
+Kralapur	IN	Krālapur
+Kamskiye Polyany	RU
+Kunkuri	IN
+Kelsterbach	DE
+Kampung Kunak	MY
+Kopong	BW
+Kyaka	TZ
+Knottingley	GB
+Kharela	IN
+Kivertsi	UA
+Korneuburg	AT
+Kadaura	IN
+Kurud	IN
+Kaiapoi	NZ
+Krupka	CZ
+Karak	PK
+Kannadiparamba	IN
+Kadena	JP
+Kletnya	RU
+Karikad	IN	Karikād
+Kamnik	SI
+Kumaralingam	IN
+Kunjatturu	IN
+Krasnokumskoye	RU
+Kyzyl-Adyr	KG
+Killai	IN
+Krasnogorskiy	RU
+Kidlington	GB
+Kirk Sandall	GB
+Kidira	SN
+Kenton	ZA
+Karimangalam	IN	Kārimangalam
+Karuvellur	IN	Karuvellūr
+Kranuan	TH
+Khem Karan	IN
+Khvalynsk	RU
+Khadkale	IN
+Kampung Titi Tinggi	MY
+Kalardasht	IR	Kalārdasht
+Konduga	NG
+Kings Park West	US
+Kastoria	GR
+Kawatana	JP
+Kalininskaya	RU
+Konedougou	CI	Konédougou
+Kastel	DE
+Kasin	MM
+Kureekkad	IN
+Kumaragiri	IN
+Koluszki	PL
+Khaga	IN	Khāga
+Khailar	IN	Khailār
+Kelamangalam	IN
+Kirensk	RU
+Khlung	TH
+Kannelmaeki	FI	Kannelmäki
+Kushk	IR	Kūshk
+Kuttyattur	IN
+Kanor	IN	Kānor
+Kelapa Sawit	MY
+Kodumudi	IN
+Karabudakhkent	RU
+Kingsley	AU
+Khavar Shahr	IR	Khāvar Shahr
+Kowloon Bay	HK
+Knutsford	GB
+Kazaure	NG
+Krishnasamudram	IN
+Kaharlyk	UA
+Kulan	KZ
+Kanakono	CI
+Ketsch	DE
+Kirodimalnagar	IN
+Kuessnacht	CH	Küssnacht
+Kornhill	HK
+Kingsgate	US
+Kobakma	ID
+Kumarghat	IN
+Kessenich	DE
+Khallikot	IN
+Kilinochchi	LK
+Khoyniki	BY
+Khreshchatyi Yar	UA
+Krzyki	PL
+Key Biscayne	US
+Kanina Khas	IN	Kanīna Khās
+Kokofata	ML
+Kande	TG	Kandé
+Kujama	NG
+Kirchhundem	DE
+Kian	IR	Kīān
+Kleinblittersdorf	DE
+Kampong Merbok	MY
+Klobuck	PL	Kłobuck
+Kalecik	TR
+Koksan-up	KP	Koksan-ŭp
+Katavallur	IN	Katavallūr
+Karivali	IN
+Kyotamba	JP	Kyōtamba
+Komb-e Moradabad	IR	Komb-e Morādābād
+Khunays	TN
+Krymskyi	UA
+Kota Belud	MY
+Kraainem	BE
+Krumbach	DE
+Kot Isa Khan	IN	Kot Īsa Khān
+Kaukajaervi	FI	Kaukajärvi
+Kanbara	JP
+Kantemirovka	RU
+Khalilabad	IR	Khalīlābād
+Kulattur	IN	Kulattūr
+Kottapeta	IN
+Kurara	IN	Kurāra
+Kota Samarahan	MY
+Kleefeld	DE
+Kadaiya	IN
+Kodikkulam	IN
+Kuressaare	EE
+Kingersheim	FR
+Kaufungen	DE
+Koror Town	PW
+Kota Batu	BN
+Kanata-Lakes	CA
+Kisujszallas	HU	Kisújszállás
+Karlowice	PL	Karłowice
+Kistarcsa	HU
+Kuurne	BE
+Kentville	CA
+Khudaganj	IN	Khudāganj
+Karema	TZ
+Ka-Mhinga	ZA
+Kafin Hausa	NG
+Kabul	IL	Kābūl
+Kalaswala	PK
+Kankaanpaeae	FI	Kankaanpää
+Kemp Mill	US
+Khorol	UA
+Kuala Pahang	MY
+Kewanee	US
+Kamikatagiri	JP
+Korvel	NL
+Kisarawe	TZ
+Kondur	IN	Kondūr
+Kauhajoki	FI
+Karunguli	IN
+Kambarka	RU
+Koffiefontein	ZA
+Kankon	IN	Kānkon
+Kafr Shams	SY
+Kurumbalur	IN	Kurumbalūr
+Kinkala	CG
+Kakanj	BA
+Kegeyli Shahar	UZ
+Kherdi	IN
+Kosuge	JP
+Kingsgrove	AU
+Kanodar	IN	Kānodar
+Konosha	RU
+Kala Chay	IR	Kalā Chāy
+Kormend	HU	Körmend
+Kaliua	TZ
+Kaltungo	NG
+Ko Chang	TH
+Kongsvinger	NO
+Kalymnos	GR	Kálymnos
+Kaspi	GE
+Kasaishi	JP
+Kariho	IN	Karīho
+Krynica-Zdroj	PL	Krynica-Zdrój
+Kuala Sungai Baru	MY
+Kamenolomni	RU
+Karlin	CZ	Karlín
+Kyo Kone West	MM
+Koshksaray	IR	Koshksarāy
+Komusan Il-tong	KP
+Kampong Bakai	MY
+Kalajoki	FI
+Kasumkent	RU
+Kings Point	US
+Kafr Buhum	SY
+Kambainallur	IN
+Kuttur	IN	Kuttūr
+Krosno Odrzanskie	PL	Krosno Odrzańskie
+Kostinbrod	BG
+Khadki Buzurg	IN
+Kirchrode	DE
+Kotelva	UA
+Kaki	IR	Kākī
+Kamyanka-Dniprovska	UA
+Kandry	RU
+Kamppi	FI
+Kazungula	ZM
+Kuhsan	AF	Kuhsān
+Kiiminki	FI
+Karukkalvadi	IN	Karukkalvādi
+Kovilpalaiyampudur	IN	Kovilpālaiyampūdur
+Kranichstein	DE
+Kurskaya	RU
+Kati	IN	Kāti
+Khorixas	NA
+Kozhancheri	IN
+Kutina	HR
+Kaniyur	IN	Kaniyūr
+Kremenki	RU
+Karumbakkam	IN	Karumbākkam
+Kailua-Kona	US
+Kukdeshwar	IN
+Kursunlu	TR	Kurşunlu
+Kiskunmajsa	HU
+Kumburgaz	TR
+Kinrooi	BE
+Kharaghoda	IN
+Kortemark	BE
+Kozy	PL
+Klazienaveen	NL
+Kall	DE
+Karymskoye	RU
+Kelso	US
+Kangal	TR
+Kai Ching Estate	HK
+Kurim	CZ	Kuřim
+Koseda	JP
+Kronshagen	DE
+Kurattissery	IN
+Ko Pha Ngan	TH
+Kongwa	TZ
+Kattakampala	IN	Kāttakampāla
+Kuryk	KZ
+Kep	VN	Kép
+Kraskovo	RU
+Kingsburg	US
+Kingswood Park	AU
+Kayakent	RU
+Kampong Ubi	SG
+Kiklah	LY
+Kalayagaqi	CN
+Kuhalur	IN
+Kamikawa	JP
+Kampong Potong Pasir	SG
+Kiraz	TR
+Knittelfeld	AT
+Kwong Yuen	HK
+Kelwa	IN
+Kangiwa	NG
+Kozlovka	RU
+Kilsyth	AU
+Kampung Tanah Jambu	BN
+Krasnozavodsk	RU
+Kobang	MY
+Kavkazskaya	RU
+Koori	JP
+Kiranur	IN	Kīranūr
+Kondovo	MK
+Kallakkudi	IN
+Kohoutovice	CZ
+Kaduy	RU
+Krasnobrodskiy	RU
+Kopervik	NO
+Kichijoji-honcho	JP	Kichijōji-honchō
+Kudwa	IN	Kudwā
+Kani	CI
+Kugesi	RU
+Kolazhi	IN	Kōlazhi
+Kiunga	PG
+Kafarati	NG
+Kuesnacht	CH	Küsnacht
+Kerr Serign	GM
+Kambia	SL
+Kgwaripe	ZA
+Khor	RU
+Kamyanka	UA
+Koszeg	HU	Kőszeg
+Kemigawa	JP
+Kashaf	IR
+Kew	GB
+Kuringen	BE
+Kyar Inn West	MM
+Kadiyampatti	IN	Kādiyāmpatti
+Kuttali	IN	Kūttāli
+Kirs	RU
+Kadattur	IN	Kadattūr
+Kakching Khunou	IN
+Konaje	IN
+Kingsteignton	GB
+Kozloduy	BG
+Ksiba	TN
+Koog aan de Zaan	NL
+Khanskaya	RU
+Kanjikkovil	IN	Kānjikkovil
+Krim Krim	TD
+Kimberley	GB
+Khiri Mat	TH
+Kuriyama	JP
+Kirchhellen	DE
+Karnawad	IN	Karnāwad
+Kin	JP
+Kampung Kundassang	MY
+Kanota	IN	Kānota
+Kouamefra	CI	Kouaméfra
+Kadambuttur	IN	Kadambuttūr
+Kimamba	TZ
+Kavaratti	IN
+Kavarna	BG
+Kazarman	KG
+Kinna	KE
+Kirchlinde	DE
+Kissing	DE
+Kurman	UA
+Kivistoe	FI	Kivistö
+Keskal	IN	Keskāl
+Kharovsk	RU
+Kagbe	CI	Kagbé
+Kampung Jerlun	MY
+Kohlu	PK
+Keciborlu	TR	Keçiborlu
+Kezilexilike	CN
+Kempsey	AU
+Kletsk	BY
+Kac	RS	Kać
+Kiba	JP
+Kottaram	IN	Kottāram
+Kursavka	RU
+Kamin-Kashyrskyi	UA
+Kattupputtur	IN	Kāttupputtūr
+Khalil Shahr	IR	Khalīl Shahr
+Kleinzschocher	DE
+Kamez	AL	Kamëz
+Khawzawl	IN
+Kampong Ulu Pandan	SG
+Kesgrave	GB
+Kham Sakae Saeng	TH
+Kete Krachi	GH
+Kupavna	RU
+Kawake	CN
+Kiamba	PH
+Kisanga	TZ
+Koronowo	PL
+Kuvshinovo	RU
+Kitangari	TZ
+Kuhsar	IR
+Kesabpur	IN
+Kheri Sampla	IN	Kheri Sāmpla
+Katsumada	JP
+Kargat	RU
+Keroka	KE
+Khan Bebin	IR	Khān Bebīn
+Krasnyy Yar	RU
+Kamalpur	IN
+Kouetinfla	CI	Kouétinfla
+Kowary	PL
+Kargal	IN
+Kilgoris	KE
+Kalappanayakkanpatti	IN	Kālappanāyakkanpatti
+Kursenai	LT	Kuršėnai
+Knowle	GB
+Kounkane	SN	Kounkané
+Kazanskaya	RU
+Kez	RU
+Krishnarayapuram	IN
+Kizhakkumbagam	IN	Kizhakkumbāgam
+Khujner	IN
+Kihoku-cho	JP	Kihoku-chō
+Korokaha	CI
+Kamala	CI
+Kallupatti	IN
+Kuhbanan	IR	Kūhbanān
+Kings Mountain	US
+Kinik	TR	Kınık
+Kurchatov	KZ
+Kalinagar	IN	Kālīnagar
+Kirchberg	LU
+Ketesso	CI	Kétésso
+Kurunjang	AU
+Koton-Karfe	NG
+Klarenthal	DE
+Kishimoto	JP
+Kathanian	IN	Kathāniān
+Kraluv Dvur	CZ	Králův Dvůr
+Klahanie	US
+Kosum Phisai	TH
+Kushalgarh	IN	Kushālgarh
+Kennett	US
+Kapuvar	HU	Kapuvár
+Kolno	PL
+Kawara	JP
+Khanr	IN
+Kushnarenkovo	RU	Kushnarënkovo
+Karrapur	IN	Karrāpur
+Katipunan	PH
+Kenzhe	RU
+Kriftel	DE
+Khilok	RU
+Kandri	IN
+Kralendijk	BQ
+Keokuk	US
+Katagum	NG
+Kola	RU
+Kongens Lyngby	DK
+Kiso	JP
+Kelmscott	AU
+Kuytun	RU
+Kilo	FI
+Kastsyukowka	BY
+Keur Madiabel	SN
+Kyjov	CZ
+Kainuk	KE
+Kampong Java Teban	SG
+Kfar Yasif	IL
+Kothri Kalan	IN	Kothri Kalān
+Krizevci	HR	Križevci
+Kotur	IN	Kotūr
+Kufstein	AT
+Kingston	AU
+Khnach Romeas	KH
+Kondhi	IN
+Kangarali-budrukh	IN	Kangarāli-budrukh
+Kokoumbo	CI
+Kirchlinteln	DE
+Kwaksan	KP
+Kacoukro	CI
+Kolarovo	SK	Kolárovo
+Keerikkad	IN
+Korb	DE
+Kanar	IN	Kānar
+Killara	AU
+Kahriz Sang	IR	Kahrīz Sang
+Kolbuszowa	PL
+Konobeyevo	RU
+Key Largo	US
+Kadannappalli	IN
+Karacaoeren	TR	Karacaören
+Krasnoyilsk	UA
+Kuala Rompin	MY
+Kari	IN	Kāri
+Kantaphor	IN	Kāntāphor
+Kayattar	IN	Kayattār
+Kamyanka-Buzka	UA
+Kellyville Ridge	AU
+Kinnelon	US
+Korolevo	UA
+Kaa-Khem	RU
+Kurmuk	SD
+Kampur Town	IN
+Kannivadi	IN	Kannivādi
+Kummersbruck	DE	Kümmersbruck
+Kusavampatti	IN
+Kemin	KG
+Kami-furano	JP
+Krasnozerskoye	RU	Krasnozërskoye
+Kanjhawala	IN	Kanjhawāla
+Kirkel	DE
+Karczew	PL
+Kandete	TZ
+Kampung Panaga	BN
+Kondichettippatti	IN
+Kelso	AU
+Ketro	CI	Kétro
+Kinoenishi	JP
+Kratovo	MK
+Kyritz	DE
+Kingaroy	AU
+Kouta	CI
+Kangundo	KE
+Kinabatangan	MY
+Kassere	CI	Kasséré
+Kista	SE
+Kamalnagar	IN
+Kampong Ayer	BN
+Kemasik	MY
+Khanh Vinh Yen	VN	Khánh Vĩnh Yên
+Kokoszki	PL
+Koteshwar	IN	Kōteshwar
+Kolkwitz	DE
+Kirchwerder	DE
+Khaira Bari	IN
+Kirippatti	IN	Kīrippatti
+Keda	CN
+Komyshova Bukhta	UA
+Krivyanskaya	RU
+Kastav	HR
+Kanjiza	RS	Kanjiža
+Kauniainen	FI
+Koenigstaedten	DE	Königstädten
+Kampung Kuala Balah	MY
+Kharod	IN
+Khonsa	IN
+Kantagi	KZ
+Kumbalgod	IN
+Kvareli	GE
+Kudowa-Zdroj	PL	Kudowa-Zdrój
+Kormilovka	RU
+Kyomendao	JP	Kyōmendao
+Kungsaengen	SE	Kungsängen
+Kirkwood	ZA
+Kab	IN	Kāb
+Kalombe	IN
+Khamanon Kalan	IN	Khamānon Kalān
+Kearsley	GB
+Kimana	KE
+Kouassi-Kouassikro	CI
+Kuerti	CN	Kürti
+Kleppe	NO
+Kunratice	CZ
+Kaldenkirchen	DE
+Kangaroo Flat	AU
+Keila	EE
+Kwale	KE
+Kalavai	IN
+Kesap	TR	Keşap
+Kolondieba	ML	Kolondiéba
+Kyje	CZ
+Kuchesfahan	IR	Kūcheşfahān
+Kingston upon Thames	GB
+Khar	PK
+King Abdullah City	SA
+Kisasa	TZ
+Klyuchi	RU
+Koltushi	RU
+Kot Sultan	PK
+kankrabari Dovan	NP
+Khadro	PK
+Kargahia Purab	IN	Kargahiā Purab
+Kyan Khin Su	MM
+Kegen	KZ
+Ketengah Jaya	MY
+Kanaungto	MM
+Krzeszowice	PL
+Kerepes	HU
+Kozarska Dubica	BA
+Kami	CI
+Kendallville	US
+Kansbahal	IN
+Kozhukkully	IN
+Kahi Kuchi	IN
+Koubia	GN
+Kestell	ZA
+Konigsbach-Stein	DE	Königsbach-Stein
+Kottapalli	IN
+Keilor Downs	AU
+Kurthaur	IN
+Khrystynivka	UA
+Keansburg	US
+Kaisiadorys	LT	Kaišiadorys
+Kuldiga	LV	Kuldīga
+Kendall Square	US
+Kilsyth	GB
+Kishni	IN
+Khreuh	IN
+Kizner	RU
+Korday	KZ
+Kaufering	DE
+Kokoshkino	RU
+Kiato	GR	Kiáto
+Kacanik	XK	Kačanik
+Khodzha-Maston	TJ
+Khera Khurd	IN
+Koloniya	UA
+Kobelyaky	UA
+Kavani	YT
+Kresttsy	RU
+Kikana	IN	Kīkāna
+Kakosi	IN
+Kirchzarten	DE
+Kiri Buru	IN
+Kirby Muxloe	GB
+Kievskiy	RU
+Koptevo	RU	Koptëvo
+Kur	AZ
+Komga	ZA
+Kasinagar	IN
+Kolayat	IN	Kolāyat
+Kondamallapally	IN
+Kippa-Ring	AU
+Kozuchow	PL	Kożuchów
+Kappeln	DE
+Koesk	TR	Köşk
+Kapatagan	PH
+Kadriye	TR
+Keolari	IN	Keolāri
+Kalaoa	US
+Kutalli	AL
+Killamarsh	GB
+Kankara	NG
+Kolappalur	IN	Kolappalūr
+Kunszentmarton	HU	Kunszentmárton
+Kuanda	RU
+Khasht	IR
+Kaniyambadi	IN	Kaniyambādi
+Khargupur	IN
+Kadaparai	IN
+Karimpur	IN	Karīmpur
+Kuyeda	RU
+Kaindy	KG
+Konanur	IN	Konanūr
+Kawant	IN	Kawānt
+Kanebly	CI	Kanébly
+Kumbi	IN
+Kakamas	ZA
+Kura	NG
+Kaikaram	IN
+Konde	TZ
+Kangra	IN
+Kanakpur Part-II	IN
+Kulhudhuffushi	MV
+Kongen	DE	Köngen
+Kruszwica	PL
+Kawai	IN	Kawāi
+Kitee	FI
+Kan Nar West	MM
+Kirovskiy	RU
+Khokhamoya	ZA
+Kampong Tajar	MY
+Kailasagiri	IN
+Kampung Siong	MY
+Kyun Ka Lay	MM
+Kirchberg	DE
+Kibi	GH
+Kundiawa	PG
+Karak	MY
+Keeramangalam	IN
+Kosterevo	RU
+Kirdimi	TD
+Kirchen	DE
+Kendall Park	US
+Karlsdorf-Neuthard	DE
+Kimbo	GN
+Kaleybar	IR
+Kaevlinge	SE	Kävlinge
+Kamenica	XK
+Kalawa	DE
+Kings Langley	AU
+Konganapuram	IN	Konganāpuram
+Koun Sat	KH
+Kabala	TR
+Kingsway South	CA
+Kalanchak	UA
+Kharora	IN
+Kudelstaart	NL
+Klapmuts	ZA
+Krasnaya Gorbatka	RU
+Karatas	TR	Karataş
+Kathu	ZA
+Katyr-Yurt	RU
+Kampil	IN
+Koesekoey	TR	Köseköy
+Kollankoil	IN
+Katiali	CI
+Kavundanpalaiyam	IN	Kavundanpālaiyam
+Kampong Meragang	BN
+Kantilo	IN
+Kirchseeon	DE
+Komono	CG
+Kaimbujae NDing	GM
+Kecel	HU
+Kapsowar	KE
+Kasane	BW
+Kutus	KE
+Kirrawee	AU
+Klingenthal	DE
+Kohourou	CI
+Kpote	CI	Kpotè
+Kurino	JP
+Kedron	AU
+Kalkandere	TR
+Katra	IN
+Kenzingen	DE
+Kuruman	ZA
+Kelle	CG	Kellé
+Keuruu	FI
+Kwatarkwashi	NG
+Karayilan	TR	Karayılan
+Kabatas	TR	Kabataş
+Kumarmunda	IN	Kumārmunda
+Kavak	TR
+Khandpara	IN
+Karrinyup	AU
+Kamien Pomorski	PL	Kamień Pomorski
+Kenduadih	IN	Kenduadīh
+Kodivalasa	IN
+Krivodanovka	RU
+Kampung Umbai	MY
+Kozova	UA
+Kitimat	CA
+Kiskunlachaza	HU	Kiskunlacháza
+Kubrat	BG
+Kobenni	MR
+Kunszentmiklos	HU	Kunszentmiklós
+Krushnanandapur	IN
+Kosmi	IN	Kosmī
+Kostrzyn	PL
+Khodoriv	UA
+Khotyn	UA
+Knyaze-Volkonskoye	RU
+Karaton	KZ
+Kim Song Truong	VN	Kim Song Trường
+Kelkheim-Mitte	DE
+Kilkunda	IN
+Kaade	CI	Kaadé
+Kannavam	IN
+Koziayo II	CI
+Kapelle-op-den-Bos	BE
+Koora	IN
+Karis	FI
+Kolaksar	IR	Kolāksar
+Karzin	IR	Kārzīn
+Kochendorf	DE
+Koolimuttam	IN
+Kullar	TR
+Kalewa	MM
+Karliova	TR	Karlıova
+Kurchum	KZ
+Kelhauri	IN
+Kothi	IN
+Kvissleby	SE
+Kampung Sok	MY
+Kunnattur	IN	Kunnattūr
+Kotobi	CI
+Kamalamule	ZA
+Kenmore	AU
+Kirn	DE
+Kryzhopil	UA
+Kanoroba	CI
+Kaiti	NZ
+Kololi	GM
+Koese	TR	Köse
+Kiveton Park	GB
+Kennedy Township	US
+Kako	CI
+Kadipikonda	IN
+Kurgunta	IN
+Katpur	IN
+Kalety	PL
+Kapelle	NL
+Koeytendag	TM	Köýtendag
+Kinattukkadavu	IN
+Kpandae	GH
+Koulaeoue	CI	Koulaéoué
+Kampung Tawar Besar	MY
+Khandallah	NZ
+Knaphill	GB
+Kildare	IE
+Kindamba	CG
+Krompachy	SK
+Kaiping	CN
+Kuzovatovo	RU
+Karaundi	PK
+Kisslegg	DE	Kißlegg
+Kocarli	TR	Koçarlı
+Keriam	BN
+Kolvi	IN
+Kizilcasar	TR	Kızılcaşar
+Krichim	BG
+Kwakta	IN
+Kargasok	RU
+Kpada	CI
+Kirby	US
+Korukollu	IN
+Kattimancode	IN
+Kardinya	AU
+Kwamhlanga	ZA
+Kotra	IN
+Kosiv	UA
+Kodyma	UA
+Kumeu	NZ
+Kainantu	PG
+Kampung Bagan	MY
+Kurmur	IN	Kurmūr
+Kearneys Spring	AU
+Kibiya	NG
+Kalawit	PH
+Karkaj	IR
+Kuluncak	TR
+Kavundaneri	IN
+Kangping	CN
+Kodaya	CI
+Katangawan	PH
+Kaure Shah Zerin	PK
+Kiseljak	BA
+Kyotera	UG
+Khledia	TN
+Karakecili	TR	Karakeçili
+Kotohira	JP
+Kunhegyes	HU
+Koksovyy	RU
+Kakarati	IN	Kākarāti
+Karnplay	LR
+Karumai	JP
+Klippan	SE
+Kleinostheim	DE
+Kamiitoda	JP
+Kalbajar	AZ
+Kamitakeda	JP
+Kangaroo Point	AU
+Kivenlahti	FI
+King City	CA
+Kepi	ID
+Karkkila	FI
+Kandel	DE
+Kerikeri	NZ
+Kihurio	TZ
+Kolyshley	RU
+Keppapularu	LK
+Kokdala	CN
+Kampung Teh	MY
+Koekelare	BE
+Karaagac Mahallesi	TR	Karaağaç Mahallesi
+Kalinovskaya	RU
+Kideksha	RU
+Kapuskasing	CA
+Kitzbuehel	AT	Kitzbühel
+Kadeko	CI	Kadéko
+Kups	DE	Küps
+Kusterdingen	DE
+Kings Grant	US
+Krupki	BY
+Kilvelur	IN
+Katoomba	AU
+Kupiskis	LT
+Knin	HR
+Konra	IN	Konrā
+Kampong Trabaek	KH
+Khera Kalan	IN	Khera Kalān
+Kobatake	JP
+Kulundu	KG
+Keji yuan	CN
+Karpackie	PL
+Kelme	LT	Kelmė
+Khuiratta	PK
+Kenilworth	US
+Kupyansk-Vuzlovyi	UA
+Kenton	US
+Kangarali-khurd	IN	Kangarāli-khurd
+Kafr Asad	JO
+Kadetskyi Hay	UA
+Kwolla	NG
+Ketchikan	US
+Kulpsville	US
+Khark	IR	Khārk
+Karabar	AU
+Kruishoutem	BE
+Kelvin Grove	NZ
+Kandra	IN	Kāndra
+Kalaat es Senam	TN
+Kibwezi	KE
+Kalampaka	GR	Kalampáka
+Kregbe	CI	Kregbé
+Karsun	RU
+Kirchberg	CH
+Kings Park	AU
+Kankossa	MR
+Krasnokholmskiy	RU
+Kvasyliv	UA
+Kamenets	BY
+Kocevje	SI	Kočevje
+Koni-Djodjo	KM
+Kisolon	PH
+Kalundri	IN	Kālundri
+Kaepylae	FI	Käpylä
+Kamakwie	SL
+Koshki	RU
+Korkut	TR
+Kandern	DE
+Kinango	KE
+Kumylzhenskaya	RU
+Kumar Kaibarta Gaon	IN
+Kolki	IN
+Klina	XK
+Kortessem	BE
+Kia Kola	IR	Kīā Kolā
+Kuraby	AU
+Kontcha	CM
+Katang Ailieke	CN
+Kasbate El Djena	DZ
+Krasnokutsk	UA
+Kirchheimbolanden	DE
+Khorinsk	RU
+Knivsta	SE
+Kozhevnikovo	RU
+Kahnawake	CA
+Kouassi-Datekro	CI	Kouassi-Datékro
+Karbala Tea Garden	IN
+Kodioussou	CI
+Krasnoye-na-Volge	RU
+Kleinmond	ZA
+Khankala	RU
+Krasnaya Yaruga	RU
+Kellinghusen	DE
+Kamhlushwa	ZA
+Kilembe	UG
+Kibungan	PH
+Krasavino	RU
+Kozu	JP	Kōzu
+Krapivinskiy	RU
+Kintinku	TZ
+Kanwat	IN	Kānwat
+Karatuzskoye	RU
+Kottaikavundanpatti	IN
+Kalleh Bast	IR
+Knesselare	BE
+Kushuhum	UA
+Kirkham	GB
+Kingscliff	AU
+Kirtland	US
+Klos	AL
+Kilmore	AU
+Karmaskaly	RU
+Kornharpen	DE
+Kalifornsky	US
+Koufalia	GR	Koufália
+Krasnopillya	UA
+Kardonikskaya	RU
+Krasnaya Polyana	RU
+Kahf Nssar	MA
+Konuklu	TR
+Khondab	IR	Khondāb
+Kirovsk	BY
+Kuala Nerang	MY
+Kas	TR	Kaş
+Korchuvate	UA
+Kerend-e Gharb	IR
+Kindirip	TR
+Karpathos	GR
+Kurpania	IN
+Koulouan	CI
+Krinjabo	CI
+Kirkland Lake	CA
+Kambileyevskoye	RU
+Kuhnani	IR	Kūhnānī
+Kokuy	RU
+Kelvin Grove	AU
+Kalloni	GR	Kalloní
+Krutinka	RU
+Kannanur	IN	Kannanūr
+Kashiwabara	JP
+Kawnpur	IN
+Kennedale	US
+Kodok	SS
+Kandanur	IN	Kandanūr
+Kirov	TJ
+Kotkavuori	FI
+Konkwesso	NG
+Kabaw	LY	Kābāw
+Kazalinsk	KZ
+Kampung Pondok Upih	MY
+Kulappuram	IN
+Kukuna	SL
+Kirgiz-Miyaki	RU
+Kawerau	NZ
+Kenai	US
+Korgun	TR
+Kodannur	IN
+Keibly	CI	Kéibly
+Khoni	GE
+Khum Angkor Ban	KH	Khŭm Ângkôr Ban
+Kananya	PH
+Kozelets	UA
+Knoxfield	AU
+Khum Ansaong	KH	Khŭm Ânsaông
+Kronenwetter	US
+Kil	SE
+Keminmaa	FI
+Kessel	BE
+Kamennomostskiy	RU
+Klakah	ID
+Kryve Ozero	UA
+Katlenburg-Lindau	DE
+Kherwara	IN	Kherwāra
+Kattrivedu	IN
+Kalengwa	ZM
+Kremmen	DE
+Kumaranellur	IN	Kumaranellūr
+Kochpara	IN
+Kuppenheim	DE
+Kaplice	CZ
+Koonimedu	IN
+Krailling	DE
+Kuta	NG
+Kilbirnie	GB
+Kotar	IN	Kotār
+Krupina	SK
+Kwakoa	TZ
+Konokovo	RU
+Karosta	LV
+Kalix	SE
+Krasnopavlivka	UA
+Kakhun	RU
+Kripenskyi	UA
+Kegaon	IN
+Kerker	TN
+Koujiang	CN
+Kangpokpi	IN	Kāngpokpi
+Kotzting	DE	Kötzting
+Klawer	ZA
+Kirillov	RU
+Kolvanaq	IR	Kolvānaq
+Koina	GM
+Knittlingen	DE
+Kusmi	IN
+Kistelek	HU
+Kurkhera	IN
+Kimberley	CA
+Kahla	DE
+Konigsbronn	DE	Königsbronn
+Kleczkow	PL	Kleczków
+Kazeriberi	CI	Kazéribéri
+Kuhmo	FI
+Kain	BE
+Karie	CI	Karié
+Kot Fatah	IN
+Kuma	JP
+Kandanvilai	IN
+Kuramae	JP
+Kabardinka	RU
+Kende	NG
+Kralovsky Chlmec	SK	Kráľovský Chlmec
+Kottingbrunn	AT
+Kingsway-Beresford	CA
+Kotla Mahigiran	IN
+Kortenaken	BE
+Korso	FI
+Kukkudakhandi	IN	Kukkudākhandi
+Kreiensen	DE
+Kanisail Pt I	IN
+Komijan	IR	Komījān
+Kovacica	RS	Kovačica
+Kanzra	CI
+Kainoor	IN
+Karayazi	TR	Karayazı
+Khur	IR	Khūr
+Kiuruvesi	FI
+Khoroshiv	UA
+Krishnapur	IN
+Kembe	CF	Kembé
+Krasnye Baki	RU
+Kalayaan	PH
+Krasnozatonskiy	RU
+Krugloye	BY
+Kharp	RU
+Kampong Lambak A	BN
+Karadipatti	IN
+KwaThandeka	ZA
+Kismatpur	IN
+Karungdong	PH
+Kalefeld	DE
+Kurlovo	RU
+Kelejar	TM
+Kale	TR
+Krya Vrysi	GR	Krýa Vrýsi
+Klicau	BY	Kličaŭ
+Khoshk Bijar	IR	Khoshk Bījār
+Kljuc	BA	Ključ
+Kadma	IN	Kadmā
+Khapar	IN
+Kurl-Husen	DE
+Kings Langley	GB
+Komin	CZ	Komín
+Kampung Pering	MY
+Kulari	GM
+Khurin	IR	Khūrīn
+Kruununhaka	FI
+Kbely	CZ
+Kharsawan	IN	Kharsāwān
+Kitcharao	PH
+Kelmentsi	UA
+Kornik	PL	Kórnik
+Kudus	IN
+Kuriyazawa	JP
+Kypuche	UA
+Kahl am Main	DE
+Kumejima	JP
+Karstaedt	DE	Karstädt
+Kosciusko	US
+Khubash	SA	Khubāsh
+Kaiparamba	IN
+Kalamunda	AU
+Kampung Mata-Mata	BN
+Kaufman	US
+Kumarpur	IN	Kumārpur
+Kafr Sawm	JO
+Kotake	JP
+Kantunilkin	MX	Kantunilkín
+Kirkwall	GB
+Katran	KG
+Kulase	PH
+Keyport	US
+Koyekro	CI	Koyékro
+Konstantinovskaya	RU
+Katzrin	IL
+Kisiwani	TZ
+Koun-Fao	CI
+Kounahiri	CI
+Karachiya	IN
+Killarney Vale	AU
+Kyabram	AU
+Kromy	RU
+Kallettumkara	IN
+Kaleen	AU
+Komarichi	RU
+Kolpna	RU
+Kapsokwony	KE
+Koni	IN
+Kurgahalli	IN
+Kodiyal	IN
+King	US
+Karkevand	IR
+Kill Devil Hills	US
+Kabri	IN
+Kirkleatham	GB
+Kapoeta	SS
+Kuvettu	IN
+Kremsmuenster	AT	Kremsmünster
+Konta	IN
+Kincora	CA
+Kujjanur	IN	Kujjanūr
+Kherliganj	IN	Kherlīganj
+Kadingilan	PH
+Kuyucak	TR
+Kaloleni	KE
+Kagnenako	CI	Kagnénako
+Kazim Karabekir	TR	Kazım Karabekir
+Kuala Cenaku	ID
+Khamharia	IN
+Korotchaevo	RU
+Khan Pur Dhani	IN
+Kovernino	RU
+Koenigsee	DE	Königsee
+Kurttepe	TR
+Kamienica	PL
+Kambut	LY	Kambūt
+Kazanka	UA
+Kipekyuezi	CN	Kipekyüzi
+Kooringal	AU
+Kachug	RU
+King	CA
+Ketovo	RU
+Kastel Stari	HR	Kaštel Stari
+Kusheriki	NG
+Khore	IN
+Koudougou	CI
+Knyaginino	RU
+Kemijaervi	FI	Kemijärvi
+Korets	UA
+Kiefersfelden	DE
+Kilpuduppakkam	IN	Kīlpuduppākkam
+Kaitaa	FI
+Kyneton	AU
+Karibib	NA
+Komyshany	UA
+Kondamanayakkanpatti	IN	Kondamanāyakkanpatti
+Kemsing	GB
+Knezha	BG
+Karpenisi	GR	Karpenísi
+Kosso	CI
+Kharas	PS	Khārās
+Kuliyapitiya	LK
+Kodiebouman	CI	Kodiébouman
+Kawazu-ikadaba	JP
+Kelso	GB
+Kumalarang	PH
+Knezevo	BA	Kneževo
+Khaliapali	IN	Khaliapāli
+Kandiari	PK
+Kadhan	PK
+Kallahti	FI
+Krsko	SI	Krško
+Kauswagan	PH
+Kiama	AU
+Khuda Alisher	IN
+Kimbimbi	KE
+Kumakwane	BW
+Krasnyy Chikoy	RU
+Khemis Sahel	MA
+Kochubey	RU
+Kyaung Kone	MM
+Koutouba	CN
+Kotba	IN
+Kratovo	RU
+Kraslava	LV	Krāslava
+Khandyga	RU
+Khamari	IN	Khamārī
+Kevadiya	IN
+Kravare	CZ	Kravaře
+Kallered	SE	Kållered
+Kladanj	BA
+Krutaya Gorka	RU
+Kang	BW
+Kaladhungi	IN	Kālādhūngi
+Koira	IN	Koīra
+Kawasugaya	JP
+Kusma	NP
+Kasakh	AM
+Kewdale	AU
+Kareli	GE
+Kimberly	US
+Kuttasat	KH
+Kampung Batu Lima	MY
+Kinross	AU
+Keperra	AU
+Keyworth	GB
+Kamitosa	JP
+Kottapuram	IN
+Kampong Damrei	KH
+Kincardine	CA
+Kak	KH
+Kossonoukro	CI
+Kantabamsuguda	IN
+Klodawa	PL	Kłodawa
+Kiadgira	IN	Kiādgira
+Kpouebo	CI	Kpouébo
+Kymi	GR	Kými
+Kranshoek	ZA
+Karubaga	ID
+Khorostkiv	UA
+Krasnogorskoye	RU
+Karaisali	TR	Karaisalı
+Khaur	IN
+Ketzin	DE
+Krustpils	LV
+Kozmin Wielkopolski	PL	Koźmin Wielkopolski
+Kandasar	IN
+Kokemaeki	FI	Kokemäki
+Kittilae	FI	Kittilä
+Konakli Mahallesi	TR	Konaklı Mahallesi
+Knetzgau	DE
+Kambe	IN
+Khvoynaya	RU
+Kiniski Gardens	CA
+Ka Wai Chuen	HK
+Karnaukhivka	UA
+Kichmengskiy Gorodok	RU
+Khadan Khak	PK
+Kew East	AU
+Kamihonbetsu	JP
+Kanyosha	BI
+Kialla	AU
+Klein Schwuelper	DE	Klein Schwülper
+Kumbhkot	IN
+Kurchanskaya	RU
+Kyurdakhany	AZ
+Kewas Nizamat	IN
+KfarHabad	IL	Kfar H̱abad
+Kelty	GB
+Kadiganahalli	IN	Kādiganahalli
+Kaminakazato	JP
+Karagay	RU
+Kramfors	SE
+Kerkdriel	NL
+Kalnibolotskaya	RU
+Kortenhoef	NL
+Krasno nad Kysucou	SK	Krásno nad Kysucou
+Kaakkuri	FI
+Kuloy	RU
+Khoramdasht	IR
+Kokernag	IN
+Kodjina	CI
+Kastel Sucurac	HR	Kaštel Sućurac
+Kubey	UA
+Kibangay	PH
+Kajaran	AM
+Khan Laq	IR	Khān Laq
+Khandbara	IN	Khāndbāra
+Kilchberg	CH
+Kariong	AU
+Kami-yuge	JP
+Kastel Novi	HR	Kaštel Novi
+Kshenskiy	RU
+Kopychyntsi	UA
+Kuwarbav	IN
+Kampung Beribi	BN
+Kentfield	US
+Kocakoey	TR	Kocaköy
+Kikusuicho	JP	Kikusuichō
+Kolossi	CY
+Kapustin Yar	RU
+Kalsdorf bei Graz	AT
+Krasnaya Gora	RU
+Kumsi	IN
+Kuusalu	EE
+Kondor	IR
+Kizhinga	RU
+Kahriz	IR	Kahrīz
+Kumeleh	IR	Kūmeleh
+Kula	US
+Koradacheri	IN
+Kilkeel	GB
+Klemskerke	BE
+Kaigan	JP
+Kurumoch	RU
+Khairi	IN	Khairī
+Konala	FI
+Kadakola	IN
+Koreguhe	CI	Koréguhé
+Kermit	US
+Kawahara	JP
+Kangema	KE
+Kilampadi	IN
+Kotel	BG
+Kangagui	CI
+Kovaci	BA	Kovači
+Kouan Houle	CI	Kouan Houlé
+Korkmaskala	RU
+Kojetin	CZ	Kojetín
+Kenyam	ID
+Kaba	HU
+Karmatanr	IN
+Kitasugama	JP
+Ksieze	PL	Księże
+Kyzyl-Jol	KG
+Kocakaymaz	TR
+Kraslice	CZ
+Kariyannur	IN	Kariyannūr
+Kora	JP	Kōra
+Khatiguda	IN
+Khu Vuc Chin	VN	Khu Vực Chín
+Karugampattur	IN
+Kafr Abil	JO	Kafr Abīl
+Kathleen	US
+Koradi	IN	Korādi
+Kropp	DE
+Klyavlino	RU
+Koniecpol	PL
+Kronoby	FI
+Kamennomostskoye	RU
+Kamensk	RU
+Kinchil	MX
+Kietrz	PL
+Kilometro 30	MX	Kilómetro 30
+Krzyz Wielkopolski	PL	Krzyż Wielkopolski
+Kulykove	UA
+Klingenberg am Main	DE
+Kashary	RU
+Klishkivtsi	UA
+Krasnyye Barrikady	RU
+Khalmion	KG
+Knottsville	US
+Ksawerow	PL	Ksawerów
+Kelarabad	IR	Kelārābād
+Kawlet	IN
+Krasnohirka	UA
+Kabansk	RU
+Kodiak	US
+Krasne	UA
+Kawahigashi	JP
+Korenevo	RU
+Kila Ambur	IN
+Kitsman	UA
+Kwali	NG
+Khumeh Zar	IR	Khūmeh Zār
+Kanakpur I	IN
+Koro	CI
+Kamennogorsk	RU
+Karacasu	TR
+Kokoda	PG
+Kavaklidere	TR	Kavaklıdere
+King Edward	CA
+Kostelec nad Orlici	CZ	Kostelec nad Orlicí
+Kaynarca	TR
+Koenigsbau	DE	Königsbau
+Killingworth	US
+Kennett Square	US
+Klipphausen	DE
+Kirriemuir	GB
+Kwun Lung Lau	HK
+Kitzscher	DE
+Khlevnoye	RU
+Keolu Hills	US
+Kokolopozo	CI
+Kirnapur	IN	Kirnāpur
+Kal Zarkesh	IR	Kāl Zarkesh
+Kirchbichl	AT
+Kristinestad	FI
+Kampung Pulai	MY
+Kasson	US
+Krasnyy Kholm	RU
+Kauklahti	FI
+Kingsbridge	GB
+Kaprijke	BE
+Kongaso	CI
+Kishanpur	IN
+Korczyna	PL
+Krasnapollye	BY
+Kashitashi	CN
+Khet Rop Mueang	TH
+Komadi	HU	Komádi
+Ko Lanta	TH
+Khadzhalmakhi	RU
+Kolonia	FM
+Kirchenviertel	AT
+Komaba	JP
+Kendu Bay	KE
+Karasburg	NA
+Kosmach	UA
+Kurri Kurri	AU
+Klausdorf	DE
+Krasnokholm	RU
+Kangkong	MY
+Kello	FI
+Kadom	RU
+Kanangonon	CI
+Kvinesdal	NO
+Kampung Olak Lempit	MY
+Klemzig	AU
+Kartal	HU
+Kinmparana	ML
+Konradshoehe	DE	Konradshöhe
+Krivosheino	RU
+Khori Kalan	IN	Khori Kalān
+Kujuvar	IR
+Katikati	NZ
+Konsoy	TJ
+Koolbaai	SX
+Kovalam	IN
+Kadioha	CI
+Karakise	TR
+Kemeragzi	TR	Kemerağzı
+Kargicak	TR	Kargıcak
+Kerekegyhaza	HU	Kerekegyháza
+Kampong Mulaut	BN
+Katherine	AU
+Kouniohou	TG
+Kemayan	MY
+Kilimatinde	TZ
+Kareedouw	ZA
+Kekaha-Waimea	US
+Kaivoksela	FI
+Kanapaka	IN
+Kunashak	RU
+Kurkino	RU
+Klofta	NO	Kløfta
+Katwijk aan den Rijn	NL
+Klucze	PL
+Kirovskaya	RU
+Kleinschwabhausen	DE
+Kilbride	CA
+Krivogashtani	MK
+Khabary	RU
+Korocha	RU
+Kungsoer	SE	Kungsör
+Kozaki	JP	Kōzaki
+Kariat Arkmane	MA
+Kfar Kila	LB
+Knarvik	NO
+Karagach	RU
+Karma Tanr	IN
+Kolodeznyy	RU
+Kulsheim	DE	Külsheim
+Kazanskoye	RU
+Kisber	HU	Kisbér
+Kurumkan	RU
+Krasnoturansk	RU
+Kerimaeki	FI	Kerimäki
+Keban	TR
+Kyzburun Pervyy	RU
+Karlino	PL
+Kunmadaras	HU
+Koelleda	DE	Kölleda
+Kampung Wakaf Stan	MY
+Kleinwallstadt	DE
+Konstantinovskoye	RU
+Kinsealy-Drinan	IE
+Khojaly	AZ
+Khabez	RU
+Kampong Gunong	MY
+Kuzhener	RU
+Kampung Lugu	BN
+Kondoros	HU
+Kibworth Harcourt	GB
+Kuchen	DE
+Kuybyshevo	RU
+Kairangala	IN
+Kappelrodeck	DE
+Kalken	BE
+Koumoudji	CI
+Kozawa	JP
+Kauit	PH
+Kauranwali	IN	Kaurānwāli
+Katoro	CI
+Kampong Thkov	KH
+Kolosovka	RU
+Karma	IN
+Kato Achaia	GR	Káto Achaḯa
+Kelston	NZ
+Kerteminde	DK
+Karvad	IN
+Klarup	DK
+Khush Rudpey	IR	Khūsh Rūdpey
+Kayo	CI
+Kocahasanli	TR	Kocahasanlı
+Kupferzell	DE
+Kango	GA
+Kosh-Agach	RU
+Kyakhulay	RU
+Keilor	AU
+Kodigenahalli	IN
+Kampung Ayer Puteh	MY
+Kyshtovka	RU
+Kampong Sijangkang	MY
+Kadisehri	TR	Kadışehri
+Konstantinovskiy	RU
+Kyaik Tha Le	MM
+Khusf	IR	Khūsf
+Koivukylae	FI	Koivukylä
+Konstantinovka	RU
+Kilkenny	CA
+Kingsford Terrace	HK
+Kazimierza Wielka	PL
+Kewarra Beach	AU
+Karuni	IR	Karūnī
+Kuruni	IR	Kūrūnī
+Kampokpok	PH
+Kolahi	IR	Kolāhī
+Kario Ghanwar	PK
+Kingston Estates	US
+Khor	IN
+Kolonia Town	FM
+Kamyanets	UA
+Kalasatama	FI
+Karakallio	FI
+Kazlu Ruda	LT	Kazlų Rūda
+Kharkhari	IN
+Kerkelanden	NL
+Kreuzokoue	CI	Kreuzokoué
+Korfovskiy	RU
+Kenwick	AU
+Kerema	PG
+Kotouagnoa	CI
+Kullada	IN	Kullāda
+Kastal	TR
+Kuzumaki	JP
+Kdol	KH
+Kybartai	LT
+Kehychivka	UA
+Kalyny	UA
+Karaivalimadappur	IN	Karaivalimādappūr
+Kozare	AL	Kozarë
+Kornhill Garden	HK
+Korand	IR
+Kosikha	RU
+Kanouan	CI
+Komborodougou	CI
+Krasnomayskiy	RU
+Kolitzheim	DE
+Kayabaglar	TR	Kayabağlar
+Keyes	US
+Kondratovo	RU
+Kirchardt	DE
+Kolambe	IN
+Kronau	DE
+Khardi	IN
+Kwaadmechelen	BE
+Kuzniki	PL	Kuźniki
+Kan Beit	MM
+Kut-e Navaser	IR	Kūt-e Navāşer
+Koreagui	CI	Koréagui
+Kenosha Streetcar	US
+Kakaya	IN
+Kharijapikon	IN
+Kampung Naga Lilit	MY
+Kazreti	GE
+Korelichi	BY
+Kennington	AU
+Kensington	CA
+Kepsut	TR
+Khurba	RU
+Kfar Vradim	IL
+Kilcock	IE
+Kollum	NL
+Khandud	AF	Khandūd
+Kolkhoz Imeni Kirova	KG
+Kuhpayeh	IR	Kūhpāyeh
+Katerynopil	UA
+Kindberg	AT
+Karabekaul	TM
+Kandragadia	IN	Kandragādia
+Kislyakovskaya	RU
+Khaya Mnandi	ZA
+Kharja	JO	Kharjā
+Koyulhisar	TR
+Kerewan	GM
+Khrenovoye	RU
+Kayogoro	BI
+Kuznia Raciborska	PL	Kuźnia Raciborska
+Khatunabad	IR	Khātūnābād
+Kouk Trab	KH
+Krasnoshchekovo	RU
+Kampong Tanjong Chat	MY
+Koreyiz	UA
+Kunovice	CZ
+Kekava	LV	Ķekava
+Kpangban	CI
+Kajatian	PH
+Kharach	IN
+Kalevala	RU
+Kadaiyam	IN
+Kinablangan	PH
+Kossandji	CI
+Kelegbala	CI	Kélégbala
+Kigorobya	UG
+Katy Wroclawskie	PL	Kąty Wrocławskie
+Kanahooka	AU
+Kalkaman	KZ
+Krokroum	CI
+Kirchentellinsfurt	DE
+Kot	IN
+Klundert	NL
+Kadmat	IN
+Krasnoarmeyskoye	RU
+Kanita	JP
+Kachrauli	IN
+Kloetze	DE	Klötze
+Krotovka	RU
+Kutulik	RU
+Kilburn	AU
+Khpob Ateav	KH
+Kullursandai	IN
+Krasnorichenske	UA
+Kargalinskaya	RU
+Ketasso	CI	Kétasso
+Kashkhatau	RU
+Kulbakyne	UA
+Kirchdorf am Inn	DE
+Kinshi	JP
+Kletskaya	RU
+Kotor	ME
+Konacik	TR	Konacık
+Kanhchor	KH
+Koennern	DE	Könnern
+Kenjaru	IN	Kenjāru
+Kiyamgei	IN
+Kyren	RU
+Kelvedon	GB
+Kemnath	DE
+Kilvayattanankuppam	IN	Kīlvayattanānkuppam
+Kantueu Pir	KH
+Kryoneri	GR	Kryonéri
+Koepruebasi	TR	Köprübaşı
+Keitenably	CI	Kéiténably
+Kadnikov	RU
+Kreuzau	DE
+Krasnolesnyy	RU
+Kitim	JO
+Kastellaun	DE
+Kampung Rimba	BN
+Kargan	IR	Kargān
+Kinsale	IE
+Kovilj	RS
+Kirchberg in Tirol	AT
+Karamokola	CI
+Kanadukattan	IN
+Kizhuppillikkara	IN
+Krumovgrad	BG
+Kalabulegen	CN
+Karaaul	KZ
+Kannus	FI
+Kropachevo	RU	Kropachëvo
+Kharbav	IN
+Keyser	US
+Khoshkrud	IR	Khoshkrūd
+Kiknur	RU
+Kolinkivtsy	UA
+Kenderes	HU
+Kumana	ZA
+Kuttigen	CH	Küttigen
+Kolo	LS
+Kayapinar	TR	Kayapınar
+Koukoguhe	CI	Koukoguhé
+Kastel Luksic	HR	Kaštel Lukšić
+Khutir-Mykhaylivskyi	UA
+Kerns	CH
+Kasauli	IN
+Kennebunk	US
+Kartung	GM
+Kouenoufla Don	CI	Kouénoufla Don
+Komyshuvakha	UA
+Krusevo	MK
+Kampung Oran	MY
+Knyazhichi	UA
+Kaneyama	JP
+Kamyshevatskaya	RU
+Kibale	UG
+Krasnoyarskaya	RU
+Kirchheim am Neckar	DE
+Kayenta	US
+Krasnosilka	UA
+Kylemore	ZA
+Katsikas	GR	Katsikás
+Karsli	TR	Karslı
+Kokpekty	KZ
+Kaminokuni	JP
+Kassiri	SL
+Kragero	NO	Kragerø
+Komorniki	PL
+Kedrovyy	RU
+Kharbatha al Misbah	PS	Kharbathā al Mişbāḩ
+Kiti	CY	Kíti
+Komorow	PL	Komorów
+Kusel	DE
+Kasipet	IN
+Kaser	US
+Khajeh Nafas	IR	Khājeh Nafas
+Karsava	LV	Kārsava
+Koppa	IN
+Kauran	PH
+Koktokay	CN
+Kuttankuli	IN	Kūttankuli
+Kaleva	FI
+Kalaigaon	IN	Kālāigaon
+Kananwolo	CI
+Krakeel	NL
+Karanlukh	AM
+Ka Lok	MM
+Komeshcheh	IR
+Killester	IE
+Katito	KE
+Karystos	GR	Kárystos
+Kranenburg	DE
+Kumeny	RU	Kumëny
+Khojasan	AZ
+Kibawe	PH
+Kiramisse	CI	Kiramissé
+Kenneth City	US
+Korop	UA
+Kipalbig	PH
+Kingsford	US
+Kotor Varos	BA	Kotor Varoš
+Kiemou	CI	Kiémou
+Kiudang	BN
+Kolt	DK
+Kangasniemi	FI
+Kashimpur	BD
+Krokek	SE
+Karakulino	RU
+Kastel Kambelovac	HR	Kaštel Kambelovac
+Korpilahti	FI
+Kgapamadi	ZA
+Kalparapatti	IN
+Khotran	IN
+Kirchsteigfeld	DE
+Konoha	JP
+Kacuni	BA	Kačuni
+Kallaroo	AU
+Kippenheim	DE
+Kianabad	IR	Kīānābād
+Kurukkuppatti	IN
+Kalaxilike	CN
+Kivikko	FI
+Kyparissia	GR	Kyparissía
+Kalashnikovo	RU
+Kemecse	HU
+Koshimizu	JP
+Kaliapani	IN	Kāliapāni
+Kibaya	TZ
+Kutztown	US
+Kovilpalaiyam	IN	Kovilpālaiyam
+Kanwala	IN	Kānwāla
+Krauchenwies	DE
+Klaksvik	FO	Klaksvík
+Karlshuld	DE
+Korosladany	HU	Körösladány
+Kingscourt	CA
+Kumcati	TR	Kumçatı
+Kyzyl-Mazhalyk	RU
+Koblach	AT
+Kampung Kilim	MY
+Karian	IR	Karīān
+Khanbaniara	BD
+Kiskanizsa	HU
+Kokoago	GH
+Kotla	IN
+Krzemieniewo	PL
+Kytayiv	UA
+Kalvarija	LT
+Kudirkos Naumiestis	LT
+Kulautuva	LT
+Karmelava	LT	Karmėlava
+Kacergine	LT	Kačerginė
+Kingston	NF
+Kavarskas	LT

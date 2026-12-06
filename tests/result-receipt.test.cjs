@@ -140,7 +140,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
       if(!k.startsWith("trapfan-profile-skin-v1:")&&!k.startsWith("trapfan-profile-avatar-v1:"))throw Error("unexpected storage write");
       preferences.set(k,v);
     }},
-    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileCountries:require("../assets/profile-countries.js"),TrapTraining:require("../assets/training-import.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
+    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileCountries:require("../assets/profile-countries.js"),ProfileLocations:require("../assets/profile-locations.js"),TrapTraining:require("../assets/training-import.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
   const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
   return {get,ready,writes,root:ctx.document.documentElement,preferences,qrPayloads};
 }
@@ -466,4 +466,50 @@ test("profile editor persists and clears optional fields, private flag visible t
   get("card-gender").value="";get("card-country").value="";get("card-country").onchange();get("card-age").value="";
   await get("profile-settings").onsubmit({preventDefault(){}});
   assert.equal(p.card.gender,null);assert.equal(p.card.age,null);assert.equal(p.card.country,null);assert.equal(get("profile-flag").hidden,true);
+});
+
+test("local city catalog offers country-qualified options, diacritics and country-only choices",()=>{
+  const locations=require("../assets/profile-locations.js"),fs=require("node:fs"),path=require("node:path");
+  const cities=q=>locations.cityResults(fs.readFileSync(path.join(__dirname,"../assets/profile-cities",locations.bucket(q)+".txt"),"utf8"),q,20);
+  assert.ok(locations.cityResults(fs.readFileSync(path.join(__dirname,"../assets/profile-cities/p.txt"),"utf8"),"Pal",10,"LT").some(x=>x.city==="Palanga"&&x.code==="LT"));
+  assert.ok(cities("Palanga").some(x=>x.city==="Palanga"&&x.code==="LT"));
+  assert.ok(cities("Palermo").some(x=>x.city==="Palermo"&&x.code==="IT"));
+  assert.ok(cities("Šventoji").some(x=>x.city==="Sventoji"&&x.label==="Šventoji"&&x.code==="LT"));
+  assert.ok(cities("Springfield").some(x=>x.code==="US"));
+  assert.ok(locations.countryResults("Lietuva","lt").some(x=>x.code==="LT"&&x.city===""));
+  assert.ok(locations.countryResults("Lithuania","en").some(x=>x.code==="LT"));
+  assert.equal(locations.bucket("P"),null);
+  assert.equal(locations.cityValid("Šventoji"),true);
+  assert.equal(locations.cityValid("x".repeat(21)),false);
+});
+test("combined location selection, country-only and manual edit preserve explicit privacy",async()=>{
+  let p={name:"TEST",id:"TF-100000",handleChangesRemaining:3,card:{city:"VILNIUS",age:35,gunSerial:null,gender:null,country:null,countryPublic:false},history:[],best:[],settings:{handle:"test",skin:"play",avatar:"silhouette",isPublic:true}};
+  const calls=[];
+  const {get,ready}=runPage("","",async(url,o)=>{
+    calls.push(url);
+    if(url.startsWith("/assets/profile-cities/"))return {ok:true,text:async()=>"Palanga\tLT\nPalermo\tIT\nPalma\tES\n"};
+    const req=JSON.parse(o.body);
+    if(req.action==="updateProfile")p={...p,card:req.card};
+    return {ok:true,json:async()=>({profile:p})};
+  },a,new Map(),"/me");
+  await ready;
+  assert.equal(get("card-location").value,"VILNIUS");assert.equal(get("card-country").value,"");
+  get("tab-profile").onclick();
+  get("card-location").value="Pal";await get("card-location").oninput();
+  assert.ok(get("location-options").children.length>=3);
+  assert.ok(calls.includes("/assets/profile-cities/p.txt"));
+  assert.ok(!calls.some(x=>x.includes("Pal")));
+  const first=get("location-options").children.find(x=>x.textContent.includes("Palanga"));first.onclick();
+  assert.equal(get("card-location").value,"Palanga, Lietuva");assert.equal(get("card-country").value,"LT");assert.equal(get("country-public").checked,false);
+  await get("profile-settings").onsubmit({preventDefault(){}});
+  assert.equal(p.card.city,"Palanga");assert.equal(p.card.country,"LT");assert.equal(p.card.countryPublic,false);
+  get("card-location").value="Lietuva";await get("card-location").oninput();
+  get("location-options").children.find(x=>x.textContent.includes("Tik šalis")).onclick();
+  assert.equal(get("card-city").value,"");assert.equal(get("card-country").value,"LT");
+  get("card-location").value="Nedidelis kaimas";await get("card-location").oninput();
+  get("location-manual").onclick();get("card-country").value="LT";get("card-country").onchange();
+  await get("profile-settings").onsubmit({preventDefault(){}});
+  assert.equal(p.card.city,"Nedidelis kaimas");assert.equal(p.card.country,"LT");
+  get("location-clear").onclick();await get("profile-settings").onsubmit({preventDefault(){}});
+  assert.equal(p.card.city,"");assert.equal(p.card.country,null);
 });

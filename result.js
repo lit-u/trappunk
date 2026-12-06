@@ -227,6 +227,77 @@ for(const name of tabs){
 }
 Object.assign(lt,{pilot_invite:"Privatus bandymas. Pirmiausia atverk savo asmeninę kvietimo nuorodą ir sukurk kortelę.",pilot_private:"Šiame bandyme vieši profiliai ir vaikų registracija išjungti.",pilotPublic:"Viešas profilis kol kas išjungtas (privatus bandymas)."});
 Object.assign(en,{pilot_invite:"Private pilot. Open your invitation and create your player card first.",pilot_private:"Public profiles and child registration are disabled during this pilot.",pilotPublic:"Public profile is disabled during the private pilot."});
+Object.assign(lt,{locationLabel:"Miestas / šalis (neprivaloma)",locationPlaceholder:"Pvz. Palanga arba Lietuva",locationManual:"Įrašyti rankiniu būdu",locationClear:"Išvalyti",locationSource:"Vietovių katalogas:",locationSearching:"Ieškoma…",locationMissing:"Nėra pasiūlymų. Įrašyk miestą rankiniu būdu arba pasirink šalį.",locationUnavailable:"Miestų katalogas nepasiekiamas. Galima įrašyti rankiniu būdu.",locationChoose:"Pasirink vietą iš sąrašo arba įrašyk rankiniu būdu.",locationInvalid:"Miesto pavadinimas: iki 20 lotyniškų raidžių, skaičių, tarpų arba brūkšnelių.",locationManualHint:"Įrašyk miestą (iki 20 simbolių) ir, jei nori, pasirink šalį.",locationCountryOnly:"Tik šalis"});
+Object.assign(en,{locationLabel:"City / country (optional)",locationPlaceholder:"E.g. Palanga or Lithuania",locationManual:"Enter manually",locationClear:"Clear",locationSource:"Place directory:",locationSearching:"Searching…",locationMissing:"No suggestions. Enter a city manually or choose a country.",locationUnavailable:"City directory unavailable. You can enter the place manually.",locationChoose:"Choose a place from the list or enter it manually.",locationInvalid:"City: up to 20 Latin letters, digits, spaces or hyphens.",locationManualHint:"Enter a city (up to 20 characters) and optionally select a country.",locationCountryOnly:"Country only"});
+let locationMode="saved",locationRequest=0,locationStatus="",locationLabel="";
+const cityCache=new Map();
+function locationText(city,code){return [city,ProfileCountries.name(code,lang)].filter(Boolean).join(", ");}
+function closeLocationOptions(){
+  locationRequest++;
+  $("location-options").replaceChildren();
+  $("location-options").hidden=true;
+}
+function locationMessage(key=""){locationStatus=key;$("location-status").textContent=key?t(key):"";}
+function setLocation(city,code,label=city){
+  closeLocationOptions();locationMode="saved";locationLabel=label||city;
+  $("card-city").value=city||"";$("card-country").value=code||"";
+  $("card-location").value=locationText(locationLabel,code);
+  $("location-manual-country").hidden=true;
+  $("card-location").maxLength=120;
+  $("country-public").checked=false;
+  syncCountryConsent();locationMessage();
+}
+function locationOptions(items){
+  const box=$("location-options");box.replaceChildren();
+  for(const item of items){
+    const button=document.createElement("button");button.type="button";button.className="location-option";
+    const name=document.createElement("span");name.textContent=ProfileCountries.flag(item.code)+" "+item.label;
+    const detail=document.createElement("small");detail.textContent=item.city?ProfileCountries.name(item.code,lang):t("locationCountryOnly");
+    button.append(name,detail);button.onclick=()=>setLocation(item.city,item.code,item.city?item.label:"");box.append(button);
+  }
+  box.hidden=!items.length;
+}
+async function searchLocation(){
+  const q=$("card-location").value.trim();
+  if(locationMode==="manual"){$("card-city").value=q;locationMessage(ProfileLocations.cityValid(q)?"locationManualHint":"locationInvalid");return;}
+  if(!q){setLocation("","");return;}
+  closeLocationOptions();locationMode="search";
+  $("card-city").value="";$("card-country").value="";$("country-public").checked=false;syncCountryConsent();
+  if(q.length<2){locationMessage();return;}
+  const token=locationRequest,places=ProfileLocations.countryResults(q,lang),bucket=ProfileLocations.bucket(q);
+  locationOptions(places);locationMessage(bucket?"locationSearching":places.length?"":"locationMissing");
+  if(!bucket)return;
+  try{
+    if(!cityCache.has(bucket)){
+      const response=await fetch("/assets/profile-cities/"+bucket+".txt");
+      if(!response.ok)throw Error("catalogue");
+      cityCache.set(bucket,await response.text());
+    }
+    if(token!==locationRequest||locationMode!=="search")return;
+    const cities=ProfileLocations.cityResults(cityCache.get(bucket),q,10,lang==="lt"?"LT":null);
+    locationOptions([...cities,...places]);locationMessage(cities.length||places.length?"":"locationMissing");
+  }catch{if(token===locationRequest&&locationMode==="search")locationMessage("locationUnavailable");}
+}
+$("card-location").oninput=searchLocation;
+$("card-location").onkeydown=e=>{
+  if(e.key==="Escape"){closeLocationOptions();return;}
+  if(e.key==="ArrowDown"&&!$("location-options").hidden){e.preventDefault();$("location-options").children[0]?.focus();}
+  if(e.key==="Enter"&&locationMode==="search"){e.preventDefault();locationMessage("locationChoose");}
+};
+$("location-clear").onclick=()=>setLocation("","");
+$("location-manual").onclick=()=>{
+  const text=locationMode==="search"?$("card-location").value:$("card-city").value;
+  closeLocationOptions();locationMode="manual";locationLabel="";
+  $("card-location").value=text;$("card-location").maxLength=20;$("card-city").value=text;
+  $("location-manual-country").hidden=false;
+  locationMessage(ProfileLocations.cityValid(text)?"locationManualHint":"locationInvalid");
+  $("card-location").focus();
+};
+function locationReady(){
+  if(locationMode==="search"){locationMessage("locationChoose");return false;}
+  if(!ProfileLocations.cityValid($("card-city").value)){locationMessage("locationInvalid");return false;}
+  return true;
+}
 function countryOptions(){
   for(const id of ["card-country","country-filter"]){
     const select=$(id),previous=select.value;
@@ -235,6 +306,9 @@ function countryOptions(){
     for(const [code,name] of options)select.add(new Option(name,code));
     select.value=previous;
   }
+  $("card-location").placeholder=t("locationPlaceholder");
+  if(locationMode==="saved")$("card-location").value=locationText(locationLabel,$("card-country").value);
+  if(locationStatus)locationMessage(locationStatus);
 }
 function syncCountryConsent(){
   const allowed=$("public-toggle").checked&&!!$("card-country").value&&!profile?.restrictedPilot;
@@ -249,7 +323,7 @@ function syncSettings(){
     settingsProfile=profile;
     applySkin(s.skin);applyAvatar(s.avatar);
     if(!publicView){$("public-toggle").checked=s.isPublic===true;
-      if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";$("card-gender").value=profile.card.gender||"";$("card-country").value=profile.card.country||"";$("country-public").checked=profile.card.countryPublic===true;}
+      if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";$("card-gender").value=profile.card.gender||"";setLocation(profile.card.city||"",profile.card.country||"");$("country-public").checked=profile.card.countryPublic===true;}
     }
   }
   if(profile?.restrictedPilot){$("card-age").min=18;$("public-toggle").checked=false;$("public-toggle").disabled=true;$("public-toggle-label").textContent=t("pilotPublic");}
@@ -465,6 +539,7 @@ $("country-filter").onchange=()=>{$("country-list").replaceChildren();$("country
 $("profile-settings").onsubmit=async e=>{
   e.preventDefault();
   if(publicView||demo||!profile?.settings||!credential)return;
+  if(profile.card&&!locationReady())return;
   $("save-settings").disabled=true;settingsStatus=null;$("settings-status").textContent="";
   try{
     const body={action:"updateProfile",recoveryToken:credential,

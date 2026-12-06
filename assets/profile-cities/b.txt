@@ -1,0 +1,5408 @@
+Beijing	CN
+Bengaluru	IN
+Bogota	CO	Bogotá
+Baghdad	IQ
+Bangkok	TH
+Bamako	ML
+Berlin	DE
+Busan	KR
+Bursa	TR
+Buenos Aires	AR
+Brisbane	AU
+Baotou	CN
+Baoding	CN
+Brooklyn	US
+Belo Horizonte	BR
+Bazhong	CN
+Bekasi	ID
+Bandung	ID
+Baku	AZ
+Baoshan	CN
+Brasilia	BR	Brasília
+Brazzaville	CG
+Beirut	LB
+Bucharest	RO
+Bhopal	IN
+Benin City	NG
+Bayan Nur	CN
+Budapest	HU
+Barcelona	ES
+Belem	BR	Belém
+Baoji	CN
+Bozhou	CN
+Bannu	PK
+Basrah	IQ
+Batam	ID
+Budta	PH
+Belgrade	RS
+Bien Hoa	VN	Biên Hòa
+Barquisimeto	VE
+Barranquilla	CO
+Birmingham	GB
+Bijie	CN
+Bandar Lampung	ID
+Bogor	ID
+Brussels	BE
+Bengbu	CN
+Bobo-Dioulasso	BF
+Bahawalpur	PK
+Blantyre	MW
+Bishkek	KG
+Bhubaneswar	IN
+Bhiwandi	IN
+Benxi	CN
+Bucheon-si	KR
+Bouake	CI	Bouaké
+Bukavu	CD
+Barcelona	VE
+Bangui	CF
+Bhayandar	IN
+Bujumbura	BI
+Benghazi	LY
+Bareilly	IN
+Buraydah	SA
+Bagcilar	TR	Bağcılar
+Battagram	PK
+Balikpapan	ID
+Bauchi	NG
+Beira	MZ
+Baise	CN
+Binzhou	CN
+Bulawayo	ZW
+Banjarmasin	ID
+Brampton	CA
+Boston	US
+Bikaner	IN
+Barnaul	RU
+Bhilai	IN
+Borivli	IN
+Bukit Rahman Putra	MY
+Bhavnagar	IN
+Benoni	ZA
+Borama	SO
+Baltimore	US
+Bucaramanga	CO
+Bahcelievler	TR	Bahçelievler
+Bokaro	IN	Bokāro
+Bloemfontein	ZA
+Benguela	AO
+Balbala	DJ
+Binh Thanh	VN	Bình Thạnh
+Banqiao	TW
+Bremen	DE
+Beihai	CN
+Belford Roxo	BR
+Bilimora	IN
+Buda	HU
+Banan	CN
+Belagavi	IN
+Bhatpara	IN	Bhātpāra
+Bristol	GB
+Bacolod City	PH
+Bornova	TR
+Batman	TR
+Bac Giang	VN	Bắc Giang
+Boksburg	ZA
+Basuo	CN
+Bissau	GW
+Buon Ma Thuot	VN	Buôn Ma Thuột
+Buenaventura	CO
+Bryansk	RU
+Bratislava	SK
+Bogura	BD
+Barra da Tijuca	BR
+Bamenda	CM
+Boa Vista	BR
+Beylikduezue	TR	Beylikdüzü
+Bunamwaya	UG
+Ballari	IN
+Brno	CZ
+Bhagalpur	IN	Bhāgalpur
+Bida	NG
+Bunia	CD
+Bengkulu	ID
+Barinas	VE
+Bologna	IT
+Bauru	BR
+Bello	CO
+Bochum	DE
+Benito Juarez	MX	Benito Juárez
+Betim	BR
+Bawshar	OM
+Bhawana	PK
+Bakersfield	US
+Bafoussam	CM
+Bharatpur	NP
+Bradford	GB
+Bilaspur	IN	Bilāspur
+Ben Cat	VN	Bến Cát
+Burewala	PK
+Blumenau	BR
+Bhilwara	IN
+Bacoor	PH
+Brahmapur	IN
+Bandar Abbas	IR
+Bahir Dar	ET
+Bimbo	CF
+Belfast	GB
+Bilbao	ES
+Brest	BY
+Belgorod	RU
+Bac Tu Liem	VN	Bắc Từ Liêm
+Bielefeld	DE
+Blida	DZ
+Bonn	DE
+Bydgoszcz	PL
+Brent	GB
+Birkenhead	GB
+Bhatara	BD
+Baicheng	CN
+Bari	IT
+Barueri	BR
+Botshabelo	ZA
+Butuan	PH
+Brakpan	ZA
+Barddhaman	IN	Barddhamān
+Batikent	TR
+Binan	PH	Biñan
+Bahia Blanca	AR	Bahía Blanca
+Barasat	IN	Bārāsat
+Bihar Sharif	IN	Bihār Sharīf
+Boma	CD
+Bali	IN	Bāli
+Bialystok	PL	Białystok
+Baiyin	CN
+Bergen	NO
+Banjarbaru	ID
+Batna	DZ
+Bac Ninh	VN	Bắc Ninh
+Butembo	CD
+Bathinda	IN
+Brighton	GB
+Ba Vi	VN	Ba Vì
+Bukhara	UZ
+Brahmanbaria	BD	Brāhmanbāria
+Binjai	ID
+Bedok New Town	SG
+Bab Ezzouar	DZ
+Bani Suwayf	EG	Banī Suwayf
+Baguio	PH
+Birganj	NP	Birgañj
+Banda Aceh	ID
+Bagerhat	BD
+Bordeaux	FR
+Begoua	CF	Bégoua
+Bagong Silang	PH
+Bariadi	TZ
+Baranagar	IN
+Buffalo	US
+Bratsk	RU
+Batu Caves	MY
+Brasov	RO	Braşov
+Bharatpur	IN
+Begusarai	IN
+Borujerd	IR	Borūjerd
+Burnaby	CA
+Beibei	CN
+Beykoz	TR
+Biratnagar	NP
+Braunschweig	DE
+Bago	MM
+Baruta	VE
+Brasilandia	BR
+Berbera	SO
+Bahawalnagar	PK
+Bunkyo	JP
+Balikesir	TR	Balıkesir
+Batangas	PH
+Boise	US
+Batumi	GE
+Bole	CN
+Bo	SL
+Bnei Brak	IL
+Bexley	GB
+Baton Rouge	US
+Batu	ID
+Bitung	ID
+Blagoveshchensk	RU
+Ba Dinh	VN
+Banja Luka	BA
+Bandar Seri Alam	MY
+Binangonan	PH
+Barking	GB
+Badalona	ES
+Buenavista	MX
+Bidar	IN
+Biysk	RU
+Bukit Mertajam	MY
+Burhanpur	IN	Burhānpur
+Burgas	BG
+Beni Mellal	MA
+Banjar	ID
+Bade	TW
+Bachuan	CN
+Bishoftu	ET
+Bila Tserkva	UA
+Bobruysk	BY
+Bishan	CN
+Biskra	DZ
+Bayamon	PR	Bayamón
+Bandundu Province	CD
+Babol	IR	Bābol
+Barishal	BD
+Brescia	IT
+Bandar Sunway	MY
+Bandar Utama	MY
+Bukit Jalil	MY
+Beiliu	CN
+Balakovo	RU
+Bulandshahr	IN
+Bhind	IN
+Bhalswa Jahangirpur	IN	Bhālswa Jahangirpur
+Birjand	IR	Bīrjand
+Birmingham	US
+Bhiwani	IN	Bhiwāni
+Butwal	NP	Butwāl
+Bontang	ID
+Basaksehir	TR	Başakşehir
+Bukan	IR	Būkān
+Braga	PT
+Bang Khae	TH
+Bago City	PH
+Bayamo	CU
+Bojnurd	IR	Bojnūrd
+Benfica	AO
+Barrancabermeja	CO
+Business Bay	AE
+Beipiao	CN
+Bytom	PL
+Boyeros	CU
+Bhusawal	IN
+Burlington	CA
+Brownsville	US
+Beersheba	IL
+Bilbeis	EG
+Bolu	TR
+Breda	NL
+Baishan	CN
+Bunda	TZ
+Banha	EG	Banhā
+Bahraigh	IN
+Barra Mansa	BR
+Baharampur	IN
+Berazategui	AR
+Borshchahivka	UA
+Basel	CH
+Braganca Paulista	BR	Bragança Paulista
+Bet Shemesh	IL
+Bielsko-Biala	PL
+Burgos	ES
+Bejaia	DZ	Béjaïa
+Bella Vista	DO
+Bhetia	IN
+Badlapur	IN
+Bayji	IQ	Bayjī
+Bata	GQ
+Barreiras	BR
+Bao Loc	VN	Bảo Lộc
+Bahadurgarh	IN
+Baranovichi	BY
+Bharuch	IN	Bharūch
+Berezniki	RU
+Bang Khun Thian	TH
+Bushehr	IR
+Bechar	DZ	Béchar
+Bima	ID
+Banjaran	ID
+Bocoio	AO
+Bhadravati	IN	Bhadrāvati
+Bournemouth	GB
+Bueyuekcekmece	TR	Büyükçekmece
+Bandar-e Mahshahr	IR	Bandar-e Māhshahr
+Budaun	IN
+Baubau	ID
+Blitar	ID
+Ban Khlong Prawet	TH
+Bibirevo	RU
+Bordj Bou Arreridj	DZ
+Batala	IN	Batāla
+Bukit Batok New Town	SG
+Batu Pahat	MY
+Bac Lieu	VN	Bạc Liêu
+Brusque	BR
+Birendranagar	NP
+Braila	RO	Brăila
+Bumba	CD
+Boshan	CN
+Balurghat	IN	Bālurghāt
+Baqubah	IQ
+Banda	IN	Bānda
+Balvanera	AR
+Beining	CN
+Bintulu	MY
+Bukit Merah Estate	SG
+Beawar	IN	Beāwar
+Badajoz	ES
+Balashikha	RU
+Bandar Tasik Puteri	MY
+Bercham	MY
+Burnley	GB
+Borough Park	US
+Berrechid	MA
+Bhuj	IN
+Barakpur	IN	Bārākpur
+Barrie	CA
+Bang Kapi	TH
+Bridgeport	US
+Balcon de la Lisa	CU	Balcón de la Lisa
+Bohuniya	UA
+Bhimavaram	IN
+Beed	IN
+Bandar Bukit Raja	MY
+Blackburn	GB
+Burari	IN	Burāri
+Bueng Kum	TH
+Botucatu	BR
+Blackpool	GB
+Bukoba	TZ
+Brest	FR
+Basildon	GB
+Balasore	IN
+Biryulevo	RU	Biryulëvo
+Basirhat City	IN
+Bondoukou	CI
+Bolton	GB
+Beni	CD
+Buea	CM
+Bellevue	US
+Batang	ID
+Balneario Camboriu	BR	Balneário Camboriú
+Barcarena	BR
+Belgrano	AR
+Bizerte	TN
+Bertoua	CM
+Bhisho	ZA
+Bilqas	EG	Bilqās
+Bush	EG	Būsh
+Bacau	RO	Bacău
+Baliuag	PH
+Buguma	NG
+Baturaja	ID
+Bankura	IN	Bānkura
+Barysaw	BY
+Braganca	BR	Bragança
+Bettiah	IN
+Bielany	PL
+Bulaon	PH
+Bhakkar	PK
+Baharkah	IQ	Baḥarkah
+Bayan Lepas	MY
+Botad	IN
+Baidoa	SO
+Bayambang	PH
+Bat Yam	IL
+Bialoleka	PL	Białołeka
+Bingoel	TR	Bingöl
+Bosque Saude	BR	Bosque Saúde
+Besancon	FR	Besançon
+Bento Goncalves	BR	Bento Gonçalves
+Buon Ho	VN	Buôn Hồ
+Barretos	BR
+Bayawan	PH
+Bang Sue	TH
+Barbacena	BR
+Ban Samae Dam	TH
+Balti	MD	Bălţi
+Ben Tre	VN	Bến Tre
+Bemowo	PL
+Butanta	BR
+Birigui	BR
+Bordj el Kiffan	DZ
+Beppu	JP
+Behbahan	IR	Behbahān
+Brits	ZA
+Burton upon Trent	GB
+Bhadreswar	IN
+Bern	CH
+Bhadrak	IN
+Bage	BR	Bagé
+Bergamo	IT
+Bukittinggi	ID
+Berkeley	US
+Bukit Bintang	MY
+Bo GJe	VN	Bồ Đề
+Bonon	CI
+Bottrop	DE
+Ban I Chang	TH
+Bergedorf	DE
+Berkane	MA
+Battambang	KH
+Barshi	IN
+Bac Quang	VN	Bắc Quang
+Bremerhaven	DE
+Bandar-e Anzali	IR	Bandar-e Anzalī
+Brugge	BE
+Bama	NG
+Baran	IN	Bārān
+Bangkok Noi	TH
+Bairro da Penha	BR
+Banyuwangi	ID
+Badin	PK
+Banfora	BF
+Billings	US
+Baripada	IN	Baripāda
+Barnala	IN	Barnāla
+Breves	BR
+Baisha	CN
+Bani Mazar	EG	Banī Mazār
+Bishah	SA	Bīshah
+Baidyabati	IN	Baidyabāti
+Beaumont	US
+Basti	IN	Bastī
+Balkh	AF
+Binh Thuy	VN	Bình Thủy
+Bagram	AF	Bagrām
+Bagaha	IN
+Bushwick	US
+Bouskoura	MA
+Ballarat	AU
+Bagalkot	IN
+Bou Saada	DZ	Bou Saâda
+Bangaon	IN
+Bokhtar	TJ
+Borazjan	IR	Borāzjān
+Bayugan	PH
+Baneh	IR	Bāneh
+Bender	MD
+Bataysk	RU
+Brovary	UA
+Balombo	AO
+Boulogne-Billancourt	FR
+Baia Mare	RO
+Bansbaria	IN	Bānsbāria
+Baghlan	AF	Baghlān
+Birnin Kebbi	NG
+Baia Farta	AO	Baía Farta
+Bacabal	BR
+Basingstoke	GB
+Bandirma	TR	Bandırma
+Butterworth	MY
+Bolzano	IT
+Bedford	GB
+Bagong Silangan	PH
+Boulder	US
+Broken Arrow	US
+Baharestan	IR	Bahārestān
+Ba GJon	VN	Ba Đồn
+Buhe	CN
+Berdyansk	UA
+Bergisch Gladbach	DE
+Balsas	BR
+Bukama	CD
+Bhairab Bazar	BD	Bhairab Bāzār
+Baraki	DZ
+Burbank	US
+Bang Bon	TH
+Bhiwadi	IN
+Bundi	IN	Būndi
+Brantford	CA
+Bouafle	CI	Bouaflé
+Bashan	CN
+Berberati	CF	Berbérati
+Brandon	US
+Buzau	RO	Buzău
+Betul	IN	Betūl
+Bendigo	AU
+Bogorodskoye	RU
+Buxar	IN
+Belawan	ID
+Brateyevo	RU
+Bath	GB
+Burayu	ET
+Banswara	IN	Bānswāra
+Barra do Pirai	BR	Barra do Piraí
+Bakwa	CD
+Barakaldo	ES
+Becontree	GB
+Bislig	PH
+Bang Rak	TH
+Burao	SO
+Bam	IR
+Bhola	BD
+Burzaco	AR
+Bocaue	PH
+Bridgetown	BB
+Balangir	IN	Balāngīr
+Barika	DZ
+Balashov	RU
+Bhilai Charoda	IN
+Brikama	GM
+Bayeux	BR
+Bekobod	UZ
+Beshariq	UZ
+Binga	CD
+Ben Guerir	MA
+Beaverton	US
+Birgaon	IN
+Barmer	IN	Bārmer
+Bang Na	TH
+Burdur	TR
+Brockton	US
+Boli	CN
+Biu	NG
+Binh Minh	VN	Bình Minh
+Behshahr	IR
+Biba	EG	Bibā
+Bayan Hot	CN
+Boryeong	KR
+Bandar Kinrara	MY
+Bohicon	BJ
+Baraut	IN
+Barletta	IT
+Boca Raton	US
+Bafra	TR
+Boyle Heights	US
+Banco Filipino Homes	PH
+Beni Mered	DZ
+Bang Phlat	TH
+Ballarpur	IN
+Bugulma	RU
+Bhandara	IN	Bhandāra
+Banga	PH
+Bach Mai	VN	Bạch Mai
+Bethlehem	ZA
+Bohodukhivskyi	UA
+Berdsk	RU
+Bougouni	ML
+Bela Bela	ZA
+Botosani	RO	Botoşani
+Butajira	ET	Butajīra
+Biyala	EG	Biyalā
+Bibir Hat	BD
+Biryulevo Zapadnoye	RU	Biryulëvo Zapadnoye
+Barra do Corda	BR
+Berisso	AR
+Bhimdatta	NP
+Ben Arous	TN
+Baixi	CN
+Bais	PH
+Balkanabat	TM
+Buzuluk	RU
+Ben Gardane	TN
+Bantayan	PH
+Bishan New Town	SG
+Brindisi	IT
+Bend	US
+Brigittenau	AT
+Ban Mai	TH
+Batticaloa	LK
+Brno stred	CZ	Brno střed
+Bojonegoro	ID
+Bloomington	US
+Bangkalan	ID
+Babushkin	RU
+Bukit Timah	SG
+Bangil	ID
+Birni N Konni	NE
+Bonab	IR	Bonāb
+Bellingham	US
+Baruni	IN	Bāruni
+Bijnor	IN
+Balaghat	IN	Bālāghāt
+Belo Jardim	BR
+Binonga	PH
+Baghestan	IR	Bāghestān
+Buena Park	US
+Bulacan	PH
+Bambari	CF
+Bingerville	CI
+Botafogo	BR
+Busto Arsizio	IT
+Bagamoyo	TZ
+Bryan	US
+Bolgatanga	GH
+Brena	PE	Breña
+Babamba	CD
+Bartin	TR	Bartın
+Beauport	CA
+Bulungu	CD
+Balqash	KZ
+Baudhuinville	CD
+Buta	CD
+Berestovskyi	UA
+Bargarh	IN
+Bustos	PH
+Bakhmut	UA
+Bani Yas City	AE
+Brajarajnagar	IN
+Baoying	CN
+Bella Vista	AR
+Bolenge	CD
+Bende	NG
+Bang Sue subdistrict	TH
+Belmont Cragin	US
+Bwizibwera	UG
+Brooklyn Park	US
+Bumahen	IR	Būmahen
+Bistrita	RO	Bistriţa
+Bhadohi	IN
+Bellflower	US
+Bagbera	IN
+Bang Kruai	TH
+Basoda	IN
+Bamban	PH
+Blue Mountains	AU
+Bauang	PH
+Bodhan	IN
+Bogenhausen	DE
+Bagong Barrio	PH
+Barracas	AR
+Balrampur	IN	Balrāmpur
+Baramula	IN	Bāramūla
+Baldwin Park	US
+Budge Budge	IN
+Brookes Point	PH
+Biruaca	VE
+Badagara	IN
+Bawku	GH
+Bunbury	AU
+Bebedouro	BR
+Basoko	CD
+Baytown	US
+Babahoyo	EC
+Bracknell	GB
+Brick	US
+Buchanan	LR
+Belovo	RU
+Bodinayakkanur	IN	Bodināyakkanūr
+Battersea	GB
+Bihac	BA	Bihać
+Battaramulla South	LK
+Bariq	SA
+Benipur	IN
+Bismarck	US
+Basyun	EG	Basyūn
+Barra do Dande	AO
+Bethlehem	US
+Beidao	CN
+Bhalwal	PK
+Banska Bystrica	SK	Banská Bystrica
+Balotra	IN
+Bismil	TR
+Bilecik	TR
+Bolingbrook	US
+Bosaso	SO
+Beziers	FR	Béziers
+Bafia	CM
+Bela	IN
+Boynton Beach	US
+Bocholt	DE
+Bundaberg	AU
+Bawana	IN	Bawāna
+Birobidzhan	RU
+Bat Khela	PK
+Bonao	DO
+Belek	TR
+Berdychiv	UA
+Beled Hawo	SO
+Balanga	PH
+Bayreuth	DE
+Bethal	ZA
+Beichengqu	CN
+Bangkok Yai	TH
+Bandar Saujana Utama	MY
+Bromma	SE
+Bothaville	ZA
+Busia	KE
+Birkhadem	DZ
+Boras	SE	Borås
+Bouar	CF
+Barauni	IN
+Barnsley	GB
+Borongan	PH
+Ban Ko Sire	TH
+Billstedt	DE
+Bolpur	IN
+Bapatla	IN	Bāpatla
+Beypore	IN
+Bir el Ater	DZ
+Buenavista	PH
+Badvel	IN
+Berekum	GH
+Bailundo	AO
+Baiquan	CN
+Beloretsk	RU
+Benidorm	ES
+Bayramaly	TM
+Brumado	BR
+Bamberg	DE
+Baikonur	KZ
+Bondowoso	ID
+Basavakalyan	IN
+Brossard	CA
+Biguacu	BR	Biguaçu
+Bongabon	PH
+Bitola	MK
+Bargny	SN
+Bhawanipatna	IN	Bhawānipatna
+Bocono	VE	Boconó
+Bogale	MM
+Basmat	IN
+Borisoglebsk	RU
+Bouira	DZ	Bouïra
+Baranoa	CO
+Bisalpur	IN	Bīsalpur
+Bossier City	US
+Bir el Djir	DZ
+Bungoma	KE
+Balanbale	SO
+Bourges	FR
+Budyonnovsk	RU
+Bihat	IN	Bihāt
+Barberton	ZA
+Belogorsk	RU
+Barlad	RO	Bârlad
+Blagoevgrad	BG
+Baladruz	IQ	Baladrūz
+Banepa	NP	Banepā
+Babati	TZ
+Buldana	IN	Buldāna
+Breu Branco	BR
+Bongaigaon	IN
+Bajos de Haina	DO
+Bani	DO	Baní
+Bakixanov	AZ	Bakıxanov
+Bellampalli	IN
+Barbil	IN
+Bayside	US
+Bununka Kunda	GM
+Bayonne	US
+Brixton	GB
+Besbes	DZ
+Beimeng	CN
+Bergen op Zoom	NL
+Beruniy	UZ
+Bayiji	CN
+Babu	CN
+Barreirinhas	BR
+Bom Jesus da Lapa	BR
+Basirpur	PK
+Buram	SD	Burām
+Baqershahr	IR	Bāqershahr
+Bianzhuang	CN
+Ban Khoan	LA
+Bairro Militar	GW
+Belize City	BZ
+Broomfield	US
+Bezerros	BR
+Bazar-e Yakawlang	AF	Bāzār-e Yakāwlang
+Bazarak	AF	Bāzārak
+Boditi	ET	Bodītī
+Busia	UG
+Bertioga	BR
+Bina	IN	Bīna
+Bandar Seri Begawan	BN
+Bantul	ID
+Bangarda Chhota	IN	Bāngarda Chhota
+Boryspil	UA
+Bishnupur	IN
+Baheri	IN
+Bognor Regis	GB
+Boke	GN	Boké
+Bongor	TD
+Baihecun	CN
+Bowling Green	US
+Buckley	GB
+Benevides	BR
+Bergheim	DE
+Buin	CL
+Borsad	IN
+Buduburam	GH
+Botou	CN
+Baoqing	CN
+Belchatow	PL	Bełchatów
+Butare	RW
+Bari	IN	Bāri
+Buynaksk	RU
+Belebey	RU
+Benslimane	MA
+Berat	AL
+Boituva	BR
+Blaine	US
+Bin Xian	CN
+Bamyan	AF	Bāmyān
+Bassar	TG
+Beni Enzar	MA
+Beja	TN	Béja
+Burnsville	US
+Barh	IN	Bārh
+Barbalha	BR
+Barra do Garcas	BR	Barra do Garças
+Banfield	AR
+Biga	TR
+Bury	GB
+Ban Tha Kham	TH
+Bangor	GB
+Buluan	PH
+Bethesda	US
+Bardoli	IN	Bārdoli
+Beckenham	GB
+Ban Lam Luk Ka	TH
+Brentwood	US
+Bor	RU
+Bristol	US
+Bensalem	US
+Bandar-e Kangan	IR	Bandar-e Kangān
+Bambang	PH
+Bela Vista	BR
+Bensonhurst	US
+Bukit Indah	MY
+Boyolali	ID
+Balagtas	PH
+Buyeo	KR
+Bang Khae Nuea	TH
+Bekescsaba	HU	Békéscsaba
+Baimajing	CN
+Berlin Koepenick	DE	Berlin Köpenick
+Baki	ID
+Benalmadena	ES	Benalmádena
+Brookline	US
+Beliatta	LK
+Bartlett	US
+Beitbridge	ZW
+Benevento	IT
+Batatais	BR
+Barkam	CN
+Bedzin	PL	Będzin
+Bowie	US
+Baekrajan	ID
+Belen	PE
+Bootle	GB
+Bebington	GB
+Ban Pong	TH
+Biala Podlaska	PL	Biała Podlaska
+Bhatapara	IN	Bhātāpāra
+Bergama	TR
+Boufarik	DZ
+Bageqi	CN
+Bando	JP	Bandō
+Borujen	IR	Borūjen
+Baishishan	CN
+Byasanagar	IN
+Bayt Lahya	PS	Bayt Lāhyā
+Baden-Baden	DE
+Bada Barabil	IN	Bada Barabīl
+Bobbili	IN
+Barri de Sant Andreu	ES
+Batac City	PH
+Battir	PS
+Borovichi	RU
+Balai Pungut	ID
+Boudouaou	DZ
+Berwyn	US
+Bankra	IN
+Baidi	CN
+Bonga	ET
+Barabai	ID
+Bolvadin	TR
+Berrouaghia	DZ
+Bonan	CN
+Brazlandia	BR	Brazlândia
+Buthidaung Town	MM
+Barwani	IN	Barwāni
+Buriticupu	BR
+Barrow in Furness	GB
+Besuki	ID
+Beledweyne	SO
+Bisceglie	IT
+Bozueyuek	TR	Bozüyük
+Bossangoa	CF
+Bayan	CN
+Bhimunipatnam	IN	Bhīmunipatnam
+Berezovskiy	RU	Berëzovskiy
+Bad Salzuflen	DE
+Bandar Labuan	MY
+Bhamo	MM
+Barry	GB
+Boghni	DZ
+Burauen	PH
+Boa Viagem	BR
+Belfort	FR
+Belorechensk	RU
+Bafang	CM
+Bandarban	BD	Bāndarban
+Bradenton	US
+Bukit Tengah	MY
+Baramati	IN	Bārāmati
+Bom Despacho	BR
+Blue Springs	US
+Bangassou	CF
+Bandar-e Torkaman	IR
+Beberibe	BR
+Barbosa	CO
+Barra	BR
+Briarwood	US
+Bim Son	VN	Bỉm Sơn
+Begampur	IN
+Blois	FR
+Buguruslan	RU
+Buique	BR	Buíque
+Braintree	GB
+Buzhuang	CN
+Brive-la-Gaillarde	FR
+Beauvais	FR
+Bhongir	IN	Bhongīr
+Bagheria	IT
+Baruipur	IN
+Banes	CU
+Butterworth	ZA
+Ben Jerrar	MA
+Bartolome Maso	CU	Bartolomé Masó
+Bitlis	TR
+Buseresere	TZ
+Bordj el Bahri	DZ
+Beisu	CN
+Bandar-e Genaveh	IR	Bandar-e Genāveh
+Baprola	IN	Bāprola
+Bau	MY
+Boadilla del Monte	ES
+Brentwood	GB
+Biswan	IN	Biswān
+Burlington	US
+Bergkamen	DE
+Ban Talat Yai	TH
+Ban Lak Song	TH
+Brookhaven	US
+Blora	ID
+Boundiali	CI
+Baljurashi	SA
+Bonita Springs	US
+Bitonto	IT
+Battle Creek	US
+Barinitas	VE
+Bol	TD
+Baltim	EG	Balţīm
+Barreiro	PT
+Bejaad	MA	Bejaâd
+Bargny Guedj	SN	Bargny Guèdj
+Bargny Ngoude	SN
+Bunawan	PH
+Babila	SY	Babīlā
+Buckeye	US
+Baijiantan	CN
+Barranqueras	AR
+Boende	CD
+Belleville	CA
+Burien	US
+Bindura	ZW
+Barriera di Milano	IT
+Berwick	AU
+Bletchley	GB
+Bhabhua	IN
+Balayan	PH
+Bhadrachalam	IN	Bhadrāchalam
+Bijar	IR	Bījār
+Barriera di Lanzo	IT
+Bosse	UA
+Buni	PK
+Brejo Santo	BR
+Bhaisa	IN
+Bridgend	GB
+Baduria	IN	Badūria
+Bad Oeynhausen	DE
+Bonoua	CI
+Batouri	CM
+Bedford	US
+Bentong Town	MY
+Bail-Hongal	IN
+Buenavista	ES
+Bloomfield	US
+Biaora	IN
+Brandon	CA
+Barpeta	IN
+Banbury	GB
+Bandar Sri Damansara	MY
+Bornheim	DE
+Bikramganj	IN
+Baiao	BR	Baião
+Banyumas	ID
+Baracoa	CU
+Businga	CD
+Bangued	PH
+Bondy	FR
+Berastagi	ID
+Banting	MY
+Boedo	AR
+Bangkok Riverside	TH
+Bajil	YE	Bājil
+Bayombong	PH
+Buduran	ID
+Babolsar	IR	Bābolsar
+Bayburt	TR
+Bocaiuva	BR	Bocaiúva
+Barras	BR
+Banyo	CM
+Bhinmal	IN	Bhīnmāl
+Bakhtiarpur	IN
+Baizi	CN
+Barnstable	US
+Bruchsal	DE
+Bel Air South	US
+Bireun	ID
+Balung	ID
+Badulla	LK
+Bedong	MY
+Ballia	IN
+Bihta	IN	Bihtā
+Belaya Kalitva	RU
+Bria	CF
+Battipaglia	IT
+Barberena	GT
+Bolobo	CD
+Boulogne-sur-Mer	FR
+Beryozovsky	RU
+Blacktown	AU
+Burla	IN
+Bassila	BJ
+Blainville	CA
+Barri de les Corts	ES
+Buende	DE	Bünde
+Boca Chica	DO
+Barranca	PE
+Boeblingen	DE	Böblingen
+Banstead	GB
+Beavercreek	US
+Biantang	CN
+Bom Conselho	BR
+Batu Gajah	MY
+Baitao	CN
+Borgerhout	BE
+Barbigha	IN
+Binghamton	US
+Balfour	ZA
+Berezniaky	UA
+Bure	ET	Burē
+Banka	IN	Bānka
+Brighton	US
+Bugo	PH
+Bauta	CU
+Bani Walid	LY
+Burhanuddin	BD	Burhānuddin
+Biloxi	US
+Bafq	IR	Bāfq
+Barra Velha	BR
+Bourg-en-Bresse	FR
+Boston	GB
+Beveren	BE
+Bangi	MY
+Bac Kan	VN	Bắc Kạn
+Bobigny	FR
+Bangarapet	IN
+Bryanka	UA
+Beaufort West	ZA
+Bambanglipuro	ID
+Bandikui	IN	Bāndīkūi
+Balapur	IN	Bālāpur
+Bordj Menaiel	DZ	Bordj Menaïel
+Bentonville	US
+Bridgewater	US
+Beysehir	TR	Beyşehir
+Bandar Baharu	MY
+Balcarce	AR
+Bayonne	FR
+Bluefields	NI
+Birecik	TR
+Bande Nere	IT
+Blacksburg	US
+Brighton Park	US
+Bou Arfa	DZ	Boû Arfa
+Bruehl	DE	Brühl
+Beiwangli	CN
+Binmaley	PH
+Benjamin Constant	BR
+Bountiful	US
+Bavet	KH
+Bexhill-on-Sea	GB
+Bangangte	CM	Bangangté
+Bodupal	IN	Bodupāl
+Bulancak	TR
+Burleson	US
+Bietigheim-Bissingen	DE
+Berchem	BE
+Barajas de Madrid	ES
+Bozeman	US
+Barwala	IN	Barwāla
+Bellinzona	CH
+Bad Kreuznach	DE
+Bhanga	BD
+Bowangshan	CN
+Byumba	RW
+Bell Gardens	US
+Bakau	GM
+Barhiya	IN
+Biella	IT
+Bothell	US
+Bishrampur	IN	Bishrāmpur
+Baichihe	CN
+Bairagnia	IN	Bairāgnia
+Balykchy	KG
+Britz	DE
+Basauri	ES
+Bhatpara Abhaynagar	BD	Bhātpāra Abhaynagar
+Boujdour	EH
+Bienczyce	PL	Bieńczyce
+Baola	IN	Bāola
+Baturaden	ID
+Bhupalpally	IN
+Bourem	ML
+Bhawani Mandi	IN	Bhawāni Mandi
+Bucha	UA
+Baardheere	SO
+Balulang	PH
+Bilajari	AZ
+Balad	IQ
+Barreiros	BR
+Belleville	US
+Bautzen	DE
+Borlaenge	SE	Borlänge
+Brea	US
+Ban Phaeo	TH
+Besni	TR
+Barauli	IN
+Bitkine	TD
+Blolequin	CI	Bloléquin
+Baghpat	IN	Bāghpat
+Bar Bigha	IN
+Borba	BR
+Biak	ID
+Bilara	IN	Bilāra
+Barda	AZ
+Baihua	CN
+Bang Bua Thong	TH
+Barra dos Coqueiros	BR
+Buffalo Grove	US
+Bugojno	BA
+Bury St Edmunds	GB
+Bridgwater	GB
+Bronkhorstspruit	ZA
+Beverly	US
+Basankusu	CD
+Bensheim	DE
+Baisheng	CN
+Bharthana	IN
+Burke	US
+Birsk	RU
+Bazar-Korgon	KG
+Bastia	FR
+Bou Ismail	DZ	Bou Ismaïl
+Buco Zau	AO
+Balaka	MW
+Baihe	CN
+Beringen	BE
+Bishops Stortford	GB
+Borken	DE
+Boleslawiec	PL	Bolesławiec
+Bouznika	MA
+Bhadra	IN	Bhādra
+Butha-Buthe	LS
+Bosconia	CO
+Boyampalaiyam	IN	Boyampālaiyam
+Bedele	ET	Bedelē
+Buzi	TW
+Bentung	MY
+Beverly Cove	US
+Buritis	BR
+Bougadoum	MR
+Bhalki	IN	Bhālki
+Bebedja	TD	Bébédja
+Bang Phai	TH
+Barmbek-Nord	DE
+Bilychi	UA
+Ban Na	TH
+Bantval	IN	Bantvāl
+Buckow	DE
+Balzar	EC
+Boumhel El Bassatine	TN
+Blanes	ES
+Bakhri	IN
+Ballerup	DK
+Bangsar	MY
+Bloxwich	GB
+Bukit Gambir	MY
+Bansi	IN	Bānsi
+Billerica	US
+Boa Esperanca	BR	Boa Esperança
+Beni Saf	DZ
+Bhavani	IN	Bhavāni
+Baojia	CN
+Bang Lamung	TH
+Bera	BD
+Benoa	ID
+Bhachau	IN	Bhachāu
+Boldumsaz	TM
+Bremerton	US
+Bullhead City	US
+Bor	RS
+Bowmanville	CA
+Bodrum	TR
+Bom Jardim	BR
+Baishikante	CN
+Bonito	BR
+Bizen	JP
+Baniyas	SY	Bāniyās
+Boucherville	CA
+Batley	GB
+Bandar Country Homes	MY
+Betamcherla	IN
+Belpahar	IN
+Brcko	BA	Brčko
+Brumadinho	BR
+Bagneux	FR
+Balu	CN
+Backnang	DE
+Bragado	AR
+Buaran	ID
+Beypazari	TR	Beypazarı
+Biebrich	DE
+Bras	BR	Brás
+Barendrecht	NL
+Binalbagan	PH
+Bailin	CN
+Bayana	IN	Bayāna
+Bodh Gaya	IN
+Burjassot	ES
+Bayanan	PH
+Bougara	DZ
+Brzeg	PL
+Ban Sang	TH
+Barrancas	CO
+Bassano del Grappa	IT
+Buxtehude	DE
+Bheramara	BD	Bherāmāra
+Bradford	CA
+Burhaniye	TR
+Brookfield	US
+Bron	FR
+Beckum	DE
+Baniachang	BD
+Bilasipara	IN	Bilāsipāra
+Baja	HU
+Bedesa	ET	Bedēsa
+Baldivis	AU
+Bijeljina	BA
+Bopal	IN
+Bati	ET	Batī
+Baeherden	TM	Bäherden
+Beverwijk	NL
+Banikoara	BJ
+Boma la Ngombe	TZ
+Barranco	PE
+Baksan	RU
+Bangarmau	IN	Bāngarmau
+Bayt Hanun	PS	Bayt Ḩānūn
+Bambey	SN
+Blyth	GB
+Braintree	US
+Banjul	GM
+Bhadgaon	IN
+Boseong	KR
+Bantay	PH
+Bandipura	IN
+Babarpur	IN	Bābarpur
+Bahia de Caraquez	EC	Bahía de Caráquez
+Brasschaat	BE
+Bentota	LK
+Bahadurganj	IN	Bahādurganj
+Besikduezue	TR	Beşikdüzü
+Benfica	PT
+Belalcazar	CO	Belalcázar
+Biyang	CN
+Buston	TJ
+Beloit	US
+Baulkham Hills	AU
+Babile	ET	Babīlē
+Buyale	UG
+Bake	CN
+Bogorodsk	RU
+Brejo	BR
+Botataung	MM
+Barra	IT
+Bartlesville	US
+Bitterfeld-Wolfen	DE
+Bichena	ET
+Bibiani	GH
+Barnagar	IN
+Bocaranga	CF
+Bongouanou	CI
+Betafo	MG
+Billericay	GB
+Borehamwood	GB
+Betong	MY
+Bel-Air	FR
+Bathurst	AU
+Bell	US
+Butel	MK
+Boisar	IN
+Ben Ahmed	MA
+Bodoco	BR	Bodocó
+Bindki	IN
+Ban Ang Sila	TH
+Bramhapuri	IN
+Bel Air	PH
+Bugiri	UG
+Blagodarnyy	RU
+Bad Vilbel	DE
+Barmbek-Sued	DE	Barmbek-Süd
+Bang Khlo	TH
+Billingham	GB
+Bidasar	IN	Bīdāsar
+Beslan	RU
+Ban Phai	TH
+Barpeta Road	IN
+Babina	IN	Babīna
+Bettendorf	US
+Budhana	IN	Budhāna
+Bermejo	BO
+Baradero	AR
+Boardman	US
+Braganca	PT	Bragança
+Badessa	ET
+Bollate	IT
+Baturite	BR	Baturité
+Briton Ferry	GB
+Bridlington	GB
+Bell Ville	AR
+Barneveld	NL
+Bonn Hardtberg	DE
+Bukit Kerinchi	MY
+Baiyang	CN
+Bankstown	AU
+Beverly Hills	US
+Bernau bei Berlin	DE
+Bentley	GB
+Beja	PT
+Bromsgrove	GB
+Brunswick	US
+Bolarum	IN	Bolārum
+Bareli	IN
+Boca do Acre	BR
+Bejuma	VE
+Bajitpur	BD	Bājitpur
+Burriana	ES
+Baltiysk	RU
+Bakhtiyarpur	IN	Bakhtiyārpur
+Bagasra	IN
+Baft	IR	Bāft
+Bela Vista de Goias	BR	Bela Vista de Goiás
+Brant	CA
+Balingen	DE
+Boyarka	UA
+Barra Bonita	BR
+Bimbila	GH
+Beruwala	LK
+Bayt al Faqih	YE	Bayt al Faqīh
+Butte	US
+Benton	US
+Bordj Ghdir	DZ
+Bako	ET
+Bodo	NO	Bodø
+Biharamulo	TZ
+Begamganj	IN
+Bay City	US
+Baclaran	PH
+Beni Tamou	DZ
+Bicester	GB
+Bla	ML
+Braco do Norte	BR	Braço do Norte
+Bahjoi	IN
+Baboua	CF
+Barreirinha	BR
+Basudebpur	IN	Bāsudebpur
+Beni Douala	DZ
+Bitam	GA
+Bauan	PH
+Bagh	PK	Bāgh
+Bay	PH
+Biltine	TD
+Ban Ratsada	TH
+Bom Retiro	BR
+Bray	IE
+Bagnolet	FR
+Bafata	GW	Bafatá
+Birmitrapur	IN
+Barra Funda	BR
+Bloemhof	ZA
+Bengkayang	ID
+Borgo San Paolo	IT
+Beigang	TW
+Beidou	TW
+Basavana Bagevadi	IN	Basavana Bāgevādi
+Biarritz	FR
+Balakouya	CI
+Baocheng	CN
+Bayandai	CN
+Bugembe	UG
+Beoumi	CI	Béoumi
+Bath Beach	US
+Brugherio	IT
+Bhadasar	IN	Bhādāsar
+Burglesum	DE
+Badr	EG
+Buer	DE
+Busesa	UG
+Bhokar	IN
+Bairro Novo	PT
+Brighouse	GB
+Buyo	CI
+Bamaur	IN	Bāmaur
+Bogo	CM
+Bihariganj	IN	Bihārīganj
+Bealanana	MG
+Babanusah	SD	Babanūsah
+Bela Cruz	BR
+Bijuri	IN
+Bustleton	US
+Badarganj	BD
+Badepalli	IN	Bādepalli
+Baharak	AF	Bahārak
+Bugarama	TZ
+Boryslav	UA
+Bor	TR
+Bangor	US
+Biberach an der Riss	DE	Biberach an der Riß
+Boyolangu	ID
+Bogdanovich	RU
+Bisauli	IN
+Bijaynagar	IN
+Bethel Park	US
+Bernburg	DE
+Barrinha	BR
+Bekwai	GH
+Binche	BE
+Brasilia de Minas	BR	Brasília de Minas
+Bhatkal	IN
+Banigbe	BJ	Banigbé
+Barbacha	DZ
+Bougaa	DZ
+Bekasmegyer	HU	Békásmegyer
+Borj Cedria	TN
+Baliwan	CN
+Bandar Nabawan	MY
+Bhera	PK
+Bale Hawassa	ET
+Bandjoun	CM
+Bang Khun Si	TH
+Barros Blancos	UY
+Barnstaple	GB
+Bariri	BR
+Bethune	FR	Béthune
+Barabinsk	RU
+Bouarfa	MA
+Blauwgrond	SR
+Brighton Beach	US
+Bandar	ID
+Bulanik	TR	Bulanık
+Bale Robe	ET
+Bektemir	UZ
+Bussum	NL
+Bagre	BR
+Brentwood Estates	US
+Baqa el Gharbiya	IL	Bāqa el Gharbīya
+Bahau	MY
+Bandeirantes	BR
+Bani Suhayla	PS	Banī Suhaylā
+Bagru	IN
+Bama	BF
+Bittou	BF
+Barra do Choca	BR	Barra do Choça
+Bembereke	BJ	Bembèrèkè
+Barbera del Valles	ES	Barberà del Vallès
+Bedworth	GB
+Bugarama	RW
+Burgdorf	DE
+Bubanza	BI
+Berasia	IN
+Banning	US
+Badami	IN	Bādāmi
+Bayanhongor	MN
+Baalbek	LB
+Baie-Mahault	GP
+Buriti	BR
+Barao de Cocais	BR	Barão de Cocais
+Brooklyn Center	US
+Bad Hersfeld	DE
+Baixo Guandu	BR
+Bayan	KW	Bayān
+Burgess Hill	GB
+Banamba	ML
+Beverley	GB
+Ballwin	US
+Bel Air North	US
+Bula Atumba	AO
+Ban Aranyik	TH
+Burlingame	US
+Bandar-e Lengeh	IR
+Borzya	RU
+Bonoufla	CI
+Buwenge	UG
+Binnish	SY
+Beykonak	TR
+Banmankhi Bazar	IN
+Bakau New Town	GM
+Bad Nauheim	DE
+Bakri	MY
+Bretten	DE
+Bouinan	DZ
+Bardejov	SK
+Bhandaria	BD	Bhāndāria
+Bogoroditsk	RU
+Blauwput	BE
+Balabanovo	RU
+Berriane	DZ
+Bankass	ML
+Bentleigh East	AU
+Buhi	PH
+Bidur	MY
+Byadgi	IN	Byādgi
+Barnet	GB
+Birpara	IN
+Burj Islam	SY	Burj Islām
+Bendale	CA
+Baddi	IN
+Bhongaon	IN
+Bostanli	TR	Bostanlı
+Blenheim	NZ
+Bergen	NL
+Buyende	UG
+Biritiba Mirim	BR
+Bushekeri	RW
+Bilari	IN	Bilāri
+Bilzen	BE
+Betong	TH
+Barra do Bugres	BR
+Bang Phae	TH
+Burirchar	BD
+Behror	IN
+Begoro	GH
+Boxtel	NL
+Boon Lay	SG
+Backa Palanka	RS	Bačka Palanka
+Branford	US
+Bujaru	BR
+Bagong Pagasa	PH
+Bela	PK
+Bellas Vistas	ES
+Brunssum	NL
+Burntwood	GB
+Bucak	TR
+Bachhraon	IN
+Bielawa	PL
+Ban Phan Don	TH
+Basni	IN
+Bochnia	PL
+Blankenfelde-Mahlow	DE
+Ban Chang Lo	TH
+Budaka	UG
+Best	NL
+Boaco	NI
+Bibai	JP
+Bethlehem	PS
+Boumerdas	DZ
+Biesdorf	DE
+Ballymena	GB
+Bregenz	AT
+Big Spring	US
+Bissikrima	GN
+Busumbala	GM
+Burton	US
+Buderim	AU
+Beluru	MY
+Bideford	GB
+Boukadir	DZ
+Bahar	IR	Bahār
+Bah-Bah	PH
+Bignona	SN
+Buehl	DE	Bühl
+Bom Jesus das Selvas	BR
+Buturlinovka	RU
+Bemetara	IN	Bemetāra
+Bulan	PH
+Bamba	ML
+Balapulang	ID
+Bearsden	GB
+Bozyazi	TR	Bozyazı
+Baikunthpur	IN
+Bushey	GB
+Ben Mehidi	DZ
+Banswada	IN	Bānswāda
+Bang Bo District	TH
+Bergerac	FR
+Buri Ram	TH
+Busogo	RW
+Bardaskan	IR
+Bramsche	DE
+Ban Chang	TH
+Burgos	PH
+Benicia	US
+Batubulan	ID
+Berriozabal	MX	Berriozábal
+Bezhetsk	RU
+Bundoora	AU
+Batifa	IQ
+Brierley Hill	GB
+Bella Vista	US
+Bultfontein	ZA
+Byaroza	BY
+Baunatal	DE
+Bogd	MN
+Ban Bang Kadi	TH
+Bungu	TZ
+Bamor Kalan	IN	Bāmor Kalān
+Baesweiler	DE
+Buurhakaba	SO
+Batken	KG
+Bow	GB
+Ballitoville	ZA
+Boyabat	TR
+Banbury-Don Mills	CA
+Brufut	GM
+Barcelos	BR
+Bhimber	PK
+Bergenfield	US
+Bouknadel	MA
+Bezons	FR
+Baspalli	IN	Bāspalli
+Bad Zwischenahn	DE
+Boboniessoko	CI
+Bouansa	CG
+Beldanga	IN	Beldānga
+Burngreave	GB
+Bali	CM
+Bakhchysaray	UA
+Bulakamba	ID
+Balussheri	IN
+Brodnica	PL
+Boane	MZ
+Bady Bassitt	BR
+Badr Hunayn	SA	Badr Ḩunayn
+Busselton	AU
+Belmont	US
+Bourzanga	BF
+Blangwa	CM
+Bilgram	IN	Bilgrām
+Boutilimitt	MR
+Bhelai	IN
+Bidhuna	IN	Bidhūna
+Buzhake	CN
+Balneario Picarras	BR	Balneário Piçarras
+Betioky	MG
+Baynjiwayn	IQ
+Babat	ID
+Brilon	DE
+Bagepalli	IN	Bāgepalli
+Bayt Hanina	PS	Bayt Ḩanīnā
+Bhawanipur	IN
+Bilgoraj	PL	Biłgoraj
+Back Mountain	US
+Bukuya	UG
+Borsa	RO	Borşa
+Boysun	UZ
+Barauna	BR	Baraúna
+Buzen	JP
+Boscoreale	IT
+Bulqize	AL	Bulqizë
+Bafoulabe	ML	Bafoulabé
+Baro	NG
+Banmankhi	IN
+Bolton	CA
+Bor	SS
+Budafok	HU
+Bessemer	US
+Babaeski	TR
+Brasileia	BR	Brasiléia
+Birine	DZ
+Benicarlo	ES	Benicarló
+Baloda Bazar	IN	Baloda Bāzār
+Birnin Kudu	NG
+Barogo	BF
+Bongao	PH
+Batavia	US
+Bielsk Podlaski	PL
+Buy	RU
+Boisbriand	CA
+Bandiagara	ML
+Barwah	IN	Barwāh
+Bablai	IN	Bablāi
+Badagry	NG
+Bombo	UG
+Bir Jdid	MA
+Bagh-e Malek	IR	Bāgh-e Malek
+Baigong Jiedao	CN	Báigōng Jiēdào
+Bingen am Rhein	DE
+Bay Shore	US
+Balakliya	UA
+Bilsi	IN
+Bambesi	ET
+Batalha	BR
+Basi	IN
+Barberton	US
+Berber	SD
+Budhlada	IN	Budhlāda
+Bou Tlelis	DZ
+Bank Colony	BD
+Bandar Sri Sendayan	MY
+Ban Talat Bueng	TH
+Baden	AT
+Bokoro	TD
+Buenaventura Lakes	US
+Bishop Auckland	GB
+Brawley	US
+Beltline	CA
+Bay Street Corridor	CA
+Breclav	CZ	Břeclav
+Becej	RS	Bečej
+Bandar-e Deylam	IR
+Bresso	IT
+Berruguete	ES
+Babelsberg	DE
+Baima	CN
+Balakrishnapuram	IN
+Bang Pakong	TH
+Bacoli	IT
+Bafut	CM
+Batabo	SY
+Beuningen	NL
+Bungku	ID
+Bannur	IN	Bannūr
+Bom Jesus	BR
+Bad Honnef	DE
+Banganapalle	IN
+Babra	IN	Bābra
+Balch Springs	US
+Bagha Purana	IN
+Bhander	IN	Bhānder
+Brodowski	BR
+Butzbach	DE
+Bardsir	IR	Bardsīr
+Bologoye	RU
+Ban Xeno	LA	Ban Xénô
+Belvidere	US
+Blackheath	GB
+Budaors	HU	Budaörs
+Belluno	IT
+Bridgeton	US
+Batu Berendam	MY
+Bousse	BF	Boussé
+Bandar Puncak Alam	MY
+Bojia	CN
+Brooklin	CA
+Brownsburg	US
+Borawar	IN	Borāwar
+Baggabag B	PH
+Burg bei Magdeburg	DE
+Bedburg	DE
+Boeng Kak Pir	KH
+Brackel	DE
+Brunswick	AU
+Blasewitz	DE
+Bangbontai	TH
+Buzovna	AZ
+Bang Yi Khan	TH
+Bintuni	ID
+Bamusso	CM
+Brasil Novo	BR
+Bacchus Marsh	AU
+Bixby	US
+Bystrc	CZ
+Boquim	BR
+Bholav	IN
+Biny Selo	AZ
+Bijbehara	IN
+Baarn	NL
+Beohari	IN	Beohāri
+Bereket	TM
+Bruay-la-Buissiere	FR	Bruay-la-Buissière
+Barri Gotic	ES	Barri Gòtic
+Belize	AO
+Bhokardan	IN
+Bridlewood	CA
+Bjelovar	HR
+Bialogard	PL	Białogard
+Belabo	CM	Bélabo
+Birkirkara	MT
+Barrancas	VE
+Bad Oldesloe	DE
+Bretigny-sur-Orge	FR	Brétigny-sur-Orge
+Bouna	CI
+Bois-Colombes	FR
+Blagnac	FR
+Boca Del Mar	US
+Bang O	TH
+Barstow Heights	US
+Boulsa	BF
+Beaune	FR
+Barki Saria	IN
+Batangafo	CF
+Brunoy	FR
+Blangpidie	ID
+Bandar-e Deyr	IR
+Bra	IT
+Boo	SE
+Baldwin	US
+Ban Khlong Bang Bon	TH
+Badou	TG
+Butaleja	UG
+Bom Jesus de Goias	BR	Bom Jesus de Goiás
+Belo Oriente	BR
+Buritizeiro	BR
+Boriziny	MG
+Bazpur	IN	Bāzpur
+Belo sur Tsiribihina	MG
+Brotas	BR
+Brockville	CA
+Borne	NL
+Batang	CN
+Bainbridge Island	US
+Bezenchuk	RU
+Boshkengash	TJ
+Barstow	US
+Buon Trap	VN	Buôn Trấp
+Bishopbriggs	GB
+Brookings	US
+Blue Island	US
+Balod	IN
+Baileys Crossroads	US
+Banko	GN
+Bogotol	RU
+Boronia	AU
+Bathgate	GB
+Belleville	CI
+Bogo	PH
+Balik Pulau	MY
+Bambui	BR	Bambuí
+Ban Bueng	TH
+Begles	FR	Bègles
+Birur	IN	Birūr
+Bartoszyce	PL
+Bayonet Point	US
+Bontoc	PH
+Baishi Zhen	CN	Báishí Zhèn
+Bulle	CH
+Bangolo Tahouake	CI
+Belper	GB
+Ban Talat Nua	TH
+Baza	ES
+Bellview	US
+Bagnoli	IT
+Berehove	UA
+Burnham-on-Sea	GB
+Baglun	NP	Bāgluṅ
+Broadstairs	GB
+Bewar	IN
+Brighton	AU
+Bilthoven	NL
+Bandar Tun Razak	MY
+Bedford Park-Nortown	CA
+Biankouma	CI
+Beersel	BE
+Bissau	IN	Bissāu
+Biancavilla	IT
+Belton	US
+Brody	UA
+Bad Soden am Taunus	DE
+Bjoerlanda	SE	Björlanda
+Bungo-Takada-shi	JP
+Broadmoor	CA
+Belovodskoye	KG
+Bataguassu	BR
+Boumahra Ahmed	DZ
+Beloha	MG
+Botolan	PH
+Bavly	RU
+Bomfim	PT
+Bad Harzburg	DE
+Bukit Tambun	MY
+Balarampur	IN	Balarāmpur
+Baravat	IR	Baravāt
+Barro	BR
+Banqiao	CN
+Bondo	KE
+Bloomingdale	US
+Bang Kho Laem	TH
+Bartley Green	GB
+Benbrook	US
+Bushenge	RW
+Bang Bon Nuea	TH
+Batu Arang	MY
+Barreira	BR
+Barbate	ES
+Bafilo	TG
+Bankapur	IN	Bankāpur
+Baswa	IN
+Belaga	MY
+Bikram	IN
+Belur	IN	Belūr
+Bad Mergentheim	DE
+Buriti Bravo	BR
+Bediala	CI	Bédiala
+Buedingen	DE	Büdingen
+Bignay Uno	PH
+Boukoumbe	BJ	Boukoumbé
+Barceloneta	PR
+Bhawanigarh	IN	Bhawānīgarh
+Bryukhovetskaya	RU
+Batu Kurau	MY
+Baraki Barak	AF
+Bundibugyo	UG
+Ban Kamala	TH
+Borssele	NL
+Balamban	PH
+Bohu	CN
+Buan	KR
+Bueren	DE	Büren
+Badamibagh	IN	Badāmibāgh
+Bhuban	IN
+Bhanvad	IN	Bhānvad
+Bhinga	IN
+Berkhamsted	GB
+Batu Anam	MY
+Ban Na San	TH
+Beguedo	BF	Béguédo
+Bhabhar	IN	Bhābhar
+Bangolo	CI
+Brent	US
+Brushy Creek	US
+Bakal	RU
+Beroun	CZ
+Baleyara	NE	Baléyara
+Black Creek	CA
+Bostanabad	IR	Bostānābād
+Balbriggan	IE
+Ban Nong Wua So	TH
+Bhaun	PK
+Bougado	PT
+Balachor	IN	Bālāchor
+Bad Pyrmont	DE
+Beni Khiar	TN
+Boraure	VE
+Banat	IN
+Bieby	CI	Biéby
+Barara	IN	Barāra
+Baie-Comeau	CA
+Bay Point	US
+Boca da Mata	BR
+Bastos	BR
+Bozova	TR
+Boquira	BR
+Bedford	CA
+Bansdih	IN	Bānsdīh
+Belen de Umbria	CO	Belén de Umbría
+Bogande	BF	Bogandé
+Bacheli	IN
+Berestyn	UA
+Basking Ridge	US
+Baoluan	CN
+Bayi	CN
+Bayview Village	CA
+Bansalan	PH
+Bilohorodka	UA
+Brummen	NL
+Bad Kissingen	DE
+Bedi	IN
+Butarque	ES
+Ban Laongam	LA
+Balwyn North	AU
+Bequimao	BR	Bequimão
+Bensekrane	DZ
+Biddeford	US
+Buritirama	BR
+Bananeiras	BR
+Birkerod	DK	Birkerød
+Barnes	GB
+Bobonong	BW
+Bekes	HU	Békés
+Bidbid	OM
+Bisalgarh	IN	Bisālgarh
+Bayaguana	DO
+Bundu	IN	Būndu
+Belas	PT
+Bhanpura	IN	Bhānpura
+Bangkit	SG
+Bagula	IN	Bagulā
+Burunday	KZ
+Bordon	GB
+Butia	BR	Butiá
+Basotu	TZ
+Badnawar	IN	Badnāwar
+Baena	ES
+Bekily	MG
+Berezovka	RU	Berëzovka
+Botevgrad	BG
+Banga	IN
+Bangawan	IN
+Barpali	IN	Barpāli
+Bandariba	CW
+Begun	IN	Begūn
+Byblos	LB
+Bothfeld	DE
+Bad Berleburg	DE
+Bressuire	FR
+Bandar-e Gaz	IR
+Betera	ES	Bétera
+Bhadauni	IN
+Buftea	RO
+Bozoum	CF
+Bhanjanagar	IN
+Bethany	US
+Bals	RO	Balş
+Bockum	DE
+Bobrov	RU
+Bad Rappenau	DE
+Bergneustadt	DE
+Belsand	IN
+Boudjima	DZ
+Baar	CH
+Bhikkiwind Uttar	IN	Bhikkiwind Uttār
+Baiao	PT	Baião
+Bijawar	IN	Bijāwar
+Bayville	US
+Bruchkoebel	DE	Bruchköbel
+Bekalta	TN
+Binondo	PH
+Baijiawan	CN
+Bang Pa-in	TH
+Becerril	CO
+Bagan Serai	MY
+Buelach	CH	Bülach
+Borgomanero	IT
+Baud	IN
+Burnie	AU
+Beitun	CN
+Barra da Estiva	BR
+Bagua Grande	PE
+Bada	IN	Bāda
+Blaj	RO
+Bombinhas	BR
+Byndoor	IN
+Bohumin	CZ	Bohumín
+Bakoti	GM
+Boca Suno	EC
+Bogue	MR	Bogué
+Bawani Khera	IN	Bawāni Khera
+Becedi-Brignan	CI	Bécédi-Brignan
+Buinsk	RU
+Brooklyn Heights	US
+Baras	PH
+Buri	BR
+Burqin	CN
+Blieskastel	DE
+Boromo	BF
+Berkel en Rodenrijs	NL
+Braine-le-Comte	BE
+Belmonte	BR
+Bailadores	VE
+Belen	TR
+Beruri	BR
+Beloyarskiy	RU
+Barroso	BR
+Boussu	BE
+Buxton	GB
+Baranain	ES	Barañáin
+Belfast	ZA
+Bukit Beruntung	MY
+Batang Berjuntai	MY
+Baki	SO
+Batu Feringgi	MY
+Bedugul	ID
+Bowthorpe	GB
+Brondbyvester	DK	Brøndbyvester
+Bsharri	LB
+Bornem	BE
+Belonia	IN
+Bryant	US
+Balen	BE
+Bni Bouayach	MA
+Buesaco	CO
+Bhusawar	IN
+Birpur	IN	Bīrpur
+Brough	GB
+Bonney Lake	US
+Blansko	CZ
+Bokajan	IN	Bokajān
+Baicoi	RO	Băicoi
+Brezno	SK
+Boriavi	IN
+Bad Friedrichshall	DE
+Beyla	GN
+Beolgyo	KR
+Bad Waldsee	DE
+Bahia Honda	CU	Bahía Honda
+Brickworks Estate	SG
+Beni Mester	DZ
+Bandar Putra Kulai	MY
+Bordj Zemoura	DZ
+Bourg-les-Valence	FR	Bourg-lès-Valence
+Borgaon	IN
+Bad Schwartau	DE
+Bellshill	GB
+Bareja	IN
+Blenimeouin	CI	Bléniméouin
+Bexley	AU
+Bierun	PL	Bieruń
+Bikin	RU
+Buriti dos Lopes	BR
+Banderilla	MX
+Bagnols-sur-Ceze	FR	Bagnols-sur-Cèze
+Beni Yakhlef	MA
+Banyoles	ES
+Baao	PH
+Badi	IN
+Borodino	RU
+Bailesti	RO	Băileşti
+Bad Driburg	DE
+Bagbahra	IN	Bāgbahra
+Birnin Gaoure	NE	Birnin Gaouré
+Bhadrapur	NP
+Buhimba	UG
+Bemerode	DE
+Badger	US
+Ban Dung	TH
+Baolong	CN
+Blackwall	GB
+Bhayavadar	IN	Bhāyāvadar
+Battle Ground	US
+Bodegraven	NL
+Bonen	DE	Bönen
+Bear	US
+Bayou Cane	US
+Baddomalhi	PK
+Baden	CH
+Bilhaur	IN
+Bhit Shah	PK
+Bouca	CF
+Bellwood	US
+Berrahal	DZ
+Burhar	IN
+Bremervoerde	DE	Bremervörde
+Budai	TW
+Balykshi	KZ
+Broadview Heights	US
+Bueckeburg	DE	Bückeburg
+Baytokay	CN
+Burscheid	DE
+Bandar-e Kong	IR
+Blythe	US
+Budadiri	UG
+Beaconsfield	CA
+Burgersdorp	ZA
+Biswanath Chariali	IN
+Baijia	CN
+Benavente	ES
+Bhitarwar	IN	Bhitarwār
+Bashanet	TZ
+Barcelos	PT
+Brezina	DZ
+Balatcik	TR	Balatçık
+Bronte	IT
+Brownwood	US
+Barao de Grajau	BR	Barão de Grajaú
+Bhor	IN
+Bartow	US
+Baoxing	CN
+Benthuizen	NL
+Burlata	ES
+Beloeil	CA
+Balboa	CO
+Beshkent	UZ
+Baumschulenweg	DE
+Boiro	ES
+Byford	AU
+Bang Krathum	TH
+Berea	US
+Bourg-la-Reine	FR
+Bhati	IN
+Brook Park	US
+Borna	DE
+Butemba	UG
+Bailen	ES	Bailén
+Banur	IN	Banūr
+Brigham City	US
+Bonneuil-sur-Marne	FR
+Bad Duerkheim	DE	Bad Dürkheim
+Bur Dubai	AE
+Bacuri	BR
+Balaklava	UA
+Bronnitsy	RU
+Beroroha	MG
+Ballincollig	IE
+Bredasdorp	ZA
+Befandriana	MG
+Bar-le-Duc	FR
+Bormujos	ES
+Bourbonnais	US
+Bhadaur	IN
+Bhoom	IN
+Barysh	RU
+Bank	IN	Bānk
+Bellaire	US
+Ban Bang Bamru	TH
+Balta	UA
+Buikwe	UG
+Brera	IT
+Badiyah	OM	Badīyah
+Barka Kana	IN	Barkā Kānā
+Bedlington	GB
+Ballajura	AU
+Babor	DZ
+Bensenville	US
+Baroda	IN
+Beni Amrane	DZ
+Buhusi	RO	Buhuşi
+Ban Tak	TH
+Baependi	BR
+Braniewo	PL
+Borikhan	LA
+Betroka	MG
+Barus	ID
+Bada Malhera	IN
+Bonnyrigg	GB
+Beloozyorskiy	RU
+Ballenger Creek	US
+Buerarema	BR
+Burghausen	DE
+Belle Glade	US
+Buchen in Odenwald	DE
+Burwood	AU
+Behat	IN
+Baixa Grande	BR
+Baruun-Urt	MN
+Bergeyk	NL	Bergeijk
+Barreiro do Jaiba	BR	Barreiro do Jaíba
+Boone	US
+Baiguan	CN
+Bejucal	CU
+Bakarwala	IN	Bakarwāla
+Bibo	CN
+Baohe	CN
+Brymbo	GB
+Boali	CF
+Baoro	CF
+Boconoito	VE
+Ban Chalong	TH
+Blundell	CA
+Bidestan	IR	Bīdestān
+Benicassim	ES	Benicàssim
+Bingley	GB
+Bad Wildungen	DE
+Balmazujvaros	HU	Balmazújváros
+Bhogpur	IN
+Bhattiprolu	IN
+Blankenberge	BE
+Budva	ME
+Barjala	IN
+Batie	BF	Batié
+Belaya Glina	RU
+Breaza	RO
+Bentleigh	AU
+Bang Len	TH
+Bad Saulgau	DE
+Barrhead	GB
+Bayad	IN
+Bhindar	IN	Bhindār
+Bondo	CD
+Belterra	BR
+Bastia umbra	IT
+Bhikhi	IN	Bhīkhi
+Bambous	MU
+Bohodukhiv	UA
+Brakel	DE
+Bexbach	DE
+Bilgi	IN
+Branik	CZ	Braník
+Brookhaven-Amesbury	CA
+Baoutifla	CI
+Bolotnoye	RU
+Berezhany	UA
+Babenhausen	DE
+Bante	BJ	Banté
+Bad Aibling	DE
+Biddulph	GB
+Baybay	PH
+Bishopstoke	GB
+Bairnsdale	AU
+Bhuwana	IN	Bhuwāna
+Balugan	IN	Bālugān
+Bellaria-Igea Marina	IT
+Brightwood	US
+Babana	NG
+Butunduzi	UG
+Boqueirao	BR	Boqueirão
+Bethnal Green	GB
+Bargi	IN
+Back Bay	US
+Bianouan	CI
+Baffa	PK
+Banki	IN	Bānki
+Batemans Bay	AU
+Baglar Mahallesi	TR	Bağlar Mahallesi
+Boujniba	MA
+Bayswater	GB
+Banapur	IN	Bānapur
+Brasnorte	BR
+Bendorf	DE
+Baymak	RU
+Bodri	IN	Bodrī
+Beli	NG
+Broken Hill	AU
+Bad Toelz	DE	Bad Tölz
+Bischheim	FR
+Bareta	IN
+Ban Phe	TH
+Ban Selaphum	TH
+Bhundsi	IN
+Borda da Mata	BR
+Bermo	IN
+Bukit Rambai	MY
+Bukit Gemuroh	MY
+Bagdogra	IN
+Boksitogorsk	RU
+Bulgan	MN
+Bhopalwala	PK
+Benoy	TD
+Bhanpuri	IN	Bhānpurī
+Belem	GW
+Bhikshandarkovil	IN	Bhikshāndārkovil
+Balugaon	IN	Bālugaon
+Bilthra	IN
+Bahe-Blaon	CI	Bahé-Blaon
+Buritama	BR
+Bossembele	CF	Bossembélé
+Banabuiu	BR	Banabuiú
+Bramhall	GB
+Breyten	ZA
+Beekhuizen	SR
+Blomberg	DE
+Barrett Town	JM
+Berga	ES
+Brockley	GB
+Bom Sucesso	BR
+Balatah	PS	Balāţah
+Basukinath	IN
+Belo Campo	BR
+Busko-Zdroj	PL	Busko-Zdrój
+Boumia	MA
+Blantyre	GB
+Banaz	TR
+Beckley	US
+Broad Ripple	US
+Bredbury	GB
+Benesov	CZ	Benešov
+Banlung	KH
+Bechem	GH
+Ben Thuy	VN	Bến Thủy
+Bicholim	IN
+Barah	SD	Bārah
+Bacabeira	BR
+Bijaipur	IN
+Bhan	PK
+Bato	PH
+Bermeo	ES
+Buulobarde	SO
+Barbastro	ES
+Bad Reichenhall	DE
+Bodmin	GB
+Boa Vista do Tupim	BR
+Bonny	NG
+Brzesko	PL
+Bakhmach	UA
+Bad Arolsen	DE
+Bayindir	TR	Bayındır
+Braunstone	GB
+Balaguer	ES
+Bang Rakam	TH
+Bua Yai	TH
+Boden	SE
+Bouguenais	FR
+Bara Uchana	IN	Bara Uchāna
+Budhni	IN
+Busolwe	UG
+Baitu	CN
+Bo Phloi	TH
+Batuco	CL
+Bawal	IN	Bāwal
+Beltsville	US
+Belyy Yar	RU
+Brighton East	AU
+Baia Sprie	RO
+Babai	IN	Bābai
+Bousso	TD
+Bluffton	US
+Beri Khas	IN	Beri Khās
+Boguszow-Gorce	PL	Boguszów-Gorce
+Bytow	PL	Bytów
+Bad Langensalza	DE
+Brocklehurst	CA
+Ban Na Hy	VN	Bản Na Hỷ
+Bracken Ridge	AU
+Brixham	GB
+Buckingham	CA
+Bobingen	DE
+Babrala	IN	Babrāla
+Barrington	US
+Baihar	IN
+Blanquefort	FR
+Bode Saadu	NG
+Balezino	RU
+Barona	IT
+Baliguda	IN
+Bothell West	US
+Bang Ban	TH
+Bergschenhoek	NL
+Brenham	US
+Beaver Dam	US
+Biggleswade	GB
+Bad Sackingen	DE	Bad Säckingen
+Bareggio	IT
+Belem	PT	Belém
+Bovisio-Masciago	IT
+Blanchardstown	IE
+Banovce nad Bebravou	SK	Bánovce nad Bebravou
+Bobangui	CF
+Bogatynia	PL
+Bohnice	CZ
+Bethpage	US
+Bilohirsk	UA
+Boshruyeh	IR	Boshrūyeh
+Burgdorf	CH
+Bharwari	IN	Bharwāri
+Bad Salzungen	DE
+Burutu	NG
+Bridgeview	US
+Bhainsdehi	IN
+Bituruna	BR
+Bukomero	UG
+Bou Hadjar	DZ
+Butiama	TZ
+Buzi	MZ	Búzi
+Bargur	IN	Bargūr
+Bon Air	US
+Bocsa	RO	Bocşa
+Bayshore Gardens	US
+Belpasso	IT
+Bayota	CI
+Bykhov	BY
+Buckhall	US
+Baychester	US
+Brvenica	MK
+Bahula	IN
+Baeza	ES
+Baiersbronn	DE
+Bikou	CN
+Bry-sur-Marne	FR
+Betou	CG	Bétou
+Bellmore	US
+Bhikangaon	IN
+Boppard	DE
+Beerse	BE
+Berezan	UA
+Brak	LY
+Bassum	DE
+Bayt Jala	PS	Bayt Jālā
+Banbridge	GB
+Braemar Hill	HK
+Bucerias	MX	Bucerías
+Backa Topola	RS	Bačka Topola
+Bijapur	IN	Bījāpur
+Bumpe	SL
+Bruggen	DE	Brüggen
+Bagale	ZA
+Buraca	PT
+Belidzhi	RU
+Bembla et Mnara	TN
+Bhiloda	IN
+Bad Segeberg	DE
+Bulolo	PG
+Baibli	CI
+Bracebridge	CA
+Basford	GB
+Baukau	TL
+Buhesi	UG
+Betma	IN
+Brad	RO
+Beckingen	DE
+Belen Gualcho	HN	Belén Gualcho
+Balaungi	IN
+Balneario Rincao	BR	Balneário Rincão
+Biliri	NG
+Broxburn	GB
+Bayeux	FR
+Blankenburg	DE
+Ban Mo	TH
+Barrio de Peral	ES
+Bodaybo	RU
+Boothapandi	IN
+Baskil	TR
+Bharanikavu Tekku	IN	Bharanikāvu Tekku
+Bunjwah	IN
+Brie-Comte-Robert	FR
+Barentu	ER
+Busembatia	UG
+Boissy-Saint-Leger	FR	Boissy-Saint-Léger
+Bathurst Manor	CA
+Banora Point	AU
+Bar	ME
+Bressanone	IT
+Beaufort	MY
+Bruckmuhl	DE	Bruckmühl
+Baguim do Monte	PT
+Bediondo	TD	Bédiondo
+Blerick	NL
+Boom	BE
+Bohuslav	UA
+Benito Juarez	AR	Benito Juárez
+Binika	IN
+Bahacheve	UA
+Bangarda	IN	Bāngarda
+Bhudgaon	IN
+Bad Essen	DE
+Bugaragara	RW
+Bari Sadri	IN	Bari Sādri
+Baildon	GB
+Berck-Plage	FR
+Bagar	IN
+Balneario Gaivota	BR	Balneário Gaivota
+Ban Kengkok	LA	Ban Kèngkok
+Bryn Mawr-Skyway	US
+Badhoevedorp	NL
+Bradley	US
+Bang Mun Nak	TH
+Belle Vale	GB
+Baben	IN
+Berck	FR
+Baberu	IN
+Bilopillia	UA
+Beylagan	AZ
+Badshahpur	IN	Bādshāhpur
+Ben Taieb	MA
+Baituo	CN
+Balma	FR
+Boulder City	US
+Bukuru	NG
+Bilsanda	IN
+Bou Izakarn	MA
+Bin Jawwad	LY	Bin Jawwād
+Bad Bentheim	DE
+Ban Houakhoua	LA
+Bortnychi	UA
+Barra de Santa Rosa	BR
+Boroon	PH
+Butterfly	HK
+Bilicenii Vechi	MD
+Blackwood	GB
+Brahmanan di Bari	IN	Brāhmanān di Bāri
+Beni Khalled	TN
+Bere	TD	Béré
+Bilderstoeckchen	DE	Bilderstöckchen
+Bo	VN
+Borovskiy	RU
+Bay Village	US
+Bijelo Polje	ME
+Ban Phra	TH
+Bostonia	US
+Bah	IN	Bāh
+Ban Huai Thalaeng	TH
+Buerstadt	DE	Bürstadt
+Bochum-Werne	DE
+Badgam	IN	Badgām
+Bar	UA
+Bandar-e Khamir	IR	Bandar-e Khamīr
+Bang Racham	TH
+Benetusser	ES	Benetússer
+Bhauri	IN
+Bevere	BE
+Baie du Tombeau	MU
+Bagayevskaya	RU
+Baonli	IN	Bāonlī
+Belev	RU	Belëv
+Borotou-Koro	CI
+Bantva	IN	Bāntva
+Bognonzra	CI
+Bandar Tenggara	MY
+Ba Na	VN	Bà Nà
+Baragua	CU	Baraguá
+Berkley	US
+Beverungen	DE
+Bigadic	TR	Bigadiç
+Brusciano	IT
+Bellavista	PE
+Boskoop	NL
+Barrocas	BR
+Bosanska Krupa	BA
+Bad Laasphe	DE
+Buguda	IN
+Bad Lippspringe	DE
+Belen	AR	Belén
+Bussolengo	IT
+Bogovinje	MK
+Bennekom	NL
+Blaydon-on-Tyne	GB
+Belvedere Park	US
+Biritinga	BR
+Bang Saphan	TH
+Betulia	CO
+Brackenheim	DE
+Bange	JP
+Babo-Pangulo	PH
+Boguchar	RU
+Bolhrad	UA
+Baeiapur	IN
+Berja	ES
+Berkovitsa	BG
+Brignoles	FR
+Brasilandia de Minas	BR	Brasilândia de Minas
+Bejar	ES	Béjar
+Baraki	AF	Barakī
+Bartalah	IQ	Barţalah
+Begova	IQ
+Berea	ZA
+Binh Long	VN	Bình Long
+Bobrovo	RU
+Bull Run	US
+Banissa	KE
+Bhucho Mandi	IN
+Balneario Pinhal	BR	Balneário Pinhal
+Burbach	DE
+Brynmawr	GB
+Biloli	IN
+Bayt Sahur	PS	Bayt Sāḩūr
+Billere	FR	Billère
+Birzai	LT
+Bouly	MR
+Burquitlam	CA
+Bamnet Narong	TH
+Bailleul	FR
+Baralota	IN	Bārālotā
+Billdal	SE
+Bailu	CN
+Bredene	BE
+Bromborough	GB
+Bodden Town	KY
+Bebra	DE
+Botelhos	BR
+Borgo Vittoria	IT
+Buldan	TR
+Belokany	AZ
+Bruntal	CZ	Bruntál
+Bachi-Yurt	RU
+Bankner	IN	Bānkner
+Breo	IT
+Bolderaja	LV
+Bazre	CI	Bazré
+Beaucaire	FR
+Balham	GB
+Brunswick West	AU
+Burshtyn	UA
+Belokurikha	RU
+Bad Rud	IR	Bād Rūd
+Bergara	ES
+Bollene	FR	Bollène
+Blytheville	US
+Buzo	JP	Buzō
+Bhalpara	IN
+Brokopondo	SR
+Broome	AU
+Bogbam	CI
+Bilozerske	UA
+Bachatskiy	RU
+Berettyoujfalu	HU	Berettyóújfalu
+Buayan	PH
+Ba	FJ
+Bariarpur	IN	Bariārpur
+Bemidji	US
+Bloomsburg	US
+Bou Salem	TN
+Barroquinha	BR
+Bad	IN	Bād
+Bhag	PK
+Bosobolo	CD
+Beech Grove	US
+Bom Jesus do Galho	BR
+Bruz	FR
+Baskale	TR	Başkale
+Beernem	BE
+Bigaa	PH
+Blockhouse Bay	NZ
+Breukelen	NL
+Blackburn	AU
+Bossley Park	AU
+Bhagta	IN
+Brooks	CA
+Boninal	BR
+Belison	PH
+Ban Thai Tan	TH
+Baqiabad	IN
+Bercy	FR
+Bilkha	IN
+Bridgetown	US
+Bissendorf	DE
+Bilina	CZ	Bílina
+Bastogne	BE
+Bhimnagar	IN	Bhīmnagar
+Brahmakulam	IN
+Bukit Ho Swee Estate	SG
+Barlinek	PL
+Basse Santa Su	GM
+Bhiria	PK
+Breisach am Rhein	DE
+Bree	BE
+Box Hill	AU
+Brookside	US
+Bad Salzdetfurth	DE
+Bilpura	IN
+Beacon	US
+Birsinghpur	IN
+Belle-Baie	CA
+Bisokhar	IN
+Budakeszi	HU
+Bemban	MY
+Bad Wurzach	DE
+Bhanumukkala	IN	Bhānumukkala
+Bansgaon	IN	Bānsgāon
+Bhairapura	IN	Bhairāpura
+Ban Su-ngai Pa Di	TH
+Bokombayevskoye	KG
+Bruhl	DE	Brühl
+Bennane Bodheur	TN
+Briar Hill-Belgravia	CA
+Belle de Mai	FR
+Brazopolis	BR	Brazópolis
+Beyneu	KZ
+Bayswater	AU
+Bishops Cleeve	GB
+Borborema	BR
+Bakewar	IN
+Batonyterenye	HU	Bátonyterenye
+Bradley Gardens	US
+Brejo do Cruz	BR
+Barsinghausen	DE
+Bad Camberg	DE
+Bayou Boeuf	US
+Bhalil	MA
+Blossom Park	CA
+Bonyhad	HU	Bonyhád
+Birkdale	AU
+Balasamudram	IN	Bālasamudram
+Berkeley Heights	US
+Butucu	AW
+Bhulwal	IN	Bhulwāl
+Barro Alto	BR
+Borisovka	RU
+Bijolia	IN
+Briceni	MD
+Bou Fekrane	MA
+Binningen	CH
+Banak	IR
+Ban Lak Xao	LA
+Burleigh Waters	AU
+Bacacay	PH
+Bute	KE
+Barillas	GT
+Bougzoul	DZ
+Barracks Row	US
+Bovolone	IT
+Bouza	NE
+Bad Worishofen	DE	Bad Wörishofen
+Ban Thateng	LA	Ban Thatèng
+Bang Yai	TH
+Binagadi	AZ
+Baofeng	CN
+Brecht	BE
+Bileh Savar	IR	Bīleh Savār
+Bludenz	AT
+Bulihan	PH
+Bicas	BR
+Beach Park	US
+Bovenden	DE
+Bourne	GB
+Bovisa	IT
+Brunsbuettel	DE	Brunsbüttel
+Beaumaris	AU
+Barhi	IN
+Babelsberg Sued	DE	Babelsberg Süd
+Balassagyarmat	HU
+Bonfim	BR
+Bickley	GB
+Belm	DE
+Beccles	GB
+Buzurg	IN
+Binkolo	SL
+Balga	AU
+Basse Lasne	BE
+Boeng Kak Muoy	KH
+Babayurt	RU
+Berlare	BE
+Basugaon	IN	Bāsugaon
+Bocanda	CI
+Biral	BD
+Berovo	MK
+Barod	IN
+Barra do Mendes	BR
+Batabano	CU	Batabanó
+Borodianka	UA
+Beaconsfield	GB
+Baiqiao	CN
+Biedenkopf	DE
+Burpengary	AU
+Belmont	AU
+Bansud	PH
+Bandarbeyla	SO
+Buford	US
+Brisas del Suchiate	MX
+Bollnaes	SE	Bollnäs
+Bloemhof	NL
+Bois-Guillaume	FR
+Burnage	GB
+Buda	US
+Bagan Datuk	MY
+Baker	US
+Bula	PH
+Boa Nova	BR
+Ban I Let	TH
+Betanzos	ES
+Boerne	US
+Bohunice	CZ
+Bouandougou	CI
+Bexley	US
+Bura Tana	KE
+Bargteheide	DE
+Blankenese	DE
+Baloda	IN
+Bo Rai	TH
+Baianopolis	BR	Baianópolis
+Bergen	DE
+Bergen Beach	US
+Badarwas	IN	Badarwās
+Beasain	ES
+Bagan Tiang	MY
+Bang Khla	TH
+Buggenhout	BE
+Balwyn	AU
+Blacon	GB
+Bunhe	UA
+Bad Fallingbostel	DE
+Butler	AU
+Boumalne Dades	MA
+Bergen auf Ruegen	DE	Bergen auf Rügen
+Bagohouo	CI
+Barentin	FR
+Brownhills	GB
+Babadayhan	TM	Babadaýhan
+Babadaykhan	TM
+Brecksville	US
+Ban Sam Chuk	TH
+Bhadarwah	IN	Bhadarwāh
+Bermejo	AR
+Bargoed	GB
+Beloeil	BE
+Baley	RU
+Barrafranca	IT
+Balsa Nova	BR
+Belmopan	BZ
+Beausoleil	FR
+Botro	CI
+Bonnevoie-Sud	LU
+Brainerd	US
+Busto Garolfo	IT
+Bambamarca	PE
+Bras-Panon	RE
+Butubre I	CI	Butubré I
+Buttelborn	DE	Büttelborn
+Brookswood	CA
+Bakel	SN
+Beaufort	US
+Badarpur	IN
+Broxbourne	GB
+Borkheri	IN	Borkherī
+Butler	US
+Berezne	UA
+Brunswick East	AU
+Beeville	US
+Bijni	IN
+Bileca	BA	Bileća
+Bilariaganj	IN	Bilariāganj
+Bolton upon Dearne	GB
+Bhadkodara	IN
+Brus Laguna	HN
+Benissa	ES
+Baibokoum	TD	Baïbokoum
+Buco	AO
+Buco	PH
+Bamo	CI
+Bandh Dih	IN
+Beizheng	CN
+Bouc-Bel-Air	FR
+Bad Bramstedt	DE
+Bikapur	IN	Bīkāpur
+Bhamian Kalan	IN	Bhamiān Kalān
+Brandermill	US
+Bou Arada	TN
+Bohmte	DE
+Bom Principio	BR	Bom Princípio
+Balatonfuered	HU	Balatonfüred
+Balsta	SE	Bålsta
+Bolbec	FR
+Baghamara	IN	Bāghamāra
+Burladingen	DE
+Bocaiuva do Sul	BR	Bocaiúva do Sul
+Bandabou	CW
+Ba Chuc	VN	Ba Chúc
+Bahce	TR	Bahçe
+Bellefontaine	US
+Black Forest	US
+Beterou	BJ	Bétérou
+Bardstown	US
+Buloh Kasap	MY
+Bad Freienwalde	DE
+Bacon	CI
+Bazou	CM
+Birbhaddar	IN
+Bulanash	RU
+Bunkeflostrand	SE
+Bacup	GB
+Balancan	MX	Balancán
+Brackley	GB
+Balchik	BG
+Broadfield	GB
+Belair	LU
+Brejetuba	BR
+Bisee	LC
+Boa Esperanca do Sul	BR	Boa Esperança do Sul
+Ben	IR
+Bachra	IN	Bachrā
+Borger	US
+Bali Chak	IN	Bāli Chak
+Brejoes	BR	Brejões
+Bandar Laguna Merbok	MY
+Blaricum	NL
+Basseterre	KN
+Bujari	BR
+Birzebbuga	MT	Birżebbuġa
+Bitburg	DE
+Beinamar	TD	Beïnamar
+Bilaua	IN
+Buckingham	GB
+Bog Walk	JM
+Bagaroua	NE
+Buchheim	DE
+Banasthali	IN
+Bad Urach	DE
+Bad Durrheim	DE	Bad Dürrheim
+Baytunya	PS	Baytūnyā
+Buenyan	TR	Bünyan
+Bandora	IN
+Boju	NG
+Bachhrawan	IN	Bachhrāwān
+Bare	IN	Bāre
+Baixa	PT
+Blegny	BE	Blégny
+Beato Antonio	PT	Beato António
+Bandlaguda	IN
+Bakhtawarpur	IN	Bakhtāwarpur
+Bulnes	CL
+Ban Dong Phra Ram	TH
+Bolla-Tau	ZA
+Basmenj	IR	Bāsmenj
+Bissora	GW	Bissorã
+Belle Chasse	US
+Buch	DE
+Bridgnorth	GB
+Bruges	FR
+Bom Repouso	BR
+Barela	IN
+Barharwa	IN	Barharwā
+Barra de Guabiraba	BR
+Bierstadt	DE
+Barkingside	GB
+Bopfingen	DE
+Bakori	NG
+Baoziba	CN
+Befla	CI	Bèfla
+Batchworth	GB
+Belmore	AU
+Bressoux	BE
+Becharaji	IN
+Bronderslev	DK	Brønderslev
+Bad Abbach	DE
+Bokkos	NG
+Bonita	US
+Broadmeadows	AU
+Brzeg Dolny	PL
+Betio Village	KI
+Bainbridge	US
+Ban Houayxay	LA
+Burnham	GB
+Bullas	ES
+Bolanos de Calatrava	ES	Bolaños de Calatrava
+Ban Siphom	LA	Ban Siphôm
+Bedigoazon	CI	Bédigoazon
+Bilyayivka	UA
+Burgstaedt	DE	Burgstädt
+Barssel	DE	Barßel
+Beelitz	DE
+Bryne	NO
+Brenes	ES
+Bracciano	IT
+Brixton Hill	GB
+Boskovice	CZ
+Bomminayakkanpatti	IN	Bommināyakkanpatti
+Bosilovo	MK
+Barra	PH
+Bad Wuennenberg	DE	Bad Wünnenberg
+Brignais	FR
+Boudenib	MA
+Bugalagrande	CO
+Beryslav	UA
+Bom Lugar	BR
+Boxmeer	NL
+Bochil	MX
+Bernay	FR
+Beatrice	US
+Baronissi	IT
+Balitha	IN
+Banbalah	TN
+Barsbuettel	DE	Barsbüttel
+Bhagur	IN
+Bocholt	BE
+Box Hill North	AU
+Ban Nam Yuen	TH
+Bueu	ES
+Blagoveshchenka	RU
+Brwinow	PL	Brwinów
+Broadlands	US
+Bou Arkoub	TN
+Bischwiller	FR
+Big Bear City	US
+Babayevo	RU
+Balabag	PH
+Beaumont	FR
+Bridport	GB
+Barjora	IN
+Bom Retiro do Sul	BR
+Bhagdawada	IN
+Brzeziny	PL
+Brunico	IT
+Balve	DE
+Bairo	IN
+Buluangan	PH
+Bayt Ummar	PS	Bayt Ūmmar
+Basseknou	MR
+Barra do Ribeiro	BR
+Bampur	IR	Bampūr
+Birstall	GB
+Balao	EC
+Bershad	UA
+Benifaio	ES	Benifaió
+Brejinho	BR
+Bella Union	UY	Bella Unión
+Blonie	PL	Błonie
+Bodeli	IN
+Bou Chemma	TN
+Bashtanka	UA
+Buchach	UA
+Bhonrasa	IN	Bhonrāsa
+Belomorsk	RU
+Bretzfeld	DE
+Babylon	US
+Badenstedt	DE
+Blue Ash	US
+Baraboo	US
+Boechout	BE
+Ban Bachiang	LA
+Barcs	HU
+Brown Deer	US
+Barghat	IN	Barghāt
+Burke Mountain	CA
+Burglengenfeld	DE
+Baiona	ES
+Berghofen	DE
+Bischofsheim	DE
+Bori	IN	Borī
+Berwick-Upon-Tweed	GB
+Biao	PH
+Bugallon	PH
+Bulalacao	PH
+Bad Windsheim	DE
+Bonito de Santa Fe	BR	Bonito de Santa Fé
+Bemmel	NL
+Bihpuria	IN
+Balimila	IN
+Beit Jann	IL
+Bandar 16 Sierra	MY
+Banza Damba	AO
+Besalampy	MG
+Bhagowal	PK
+Bochum	ZA
+Borgata Paradiso	IT
+Brickfields	MY
+Bad Belzig	DE
+Boldaji	IR	Boldājī
+Buchloe	DE
+Bully-les-Mines	FR
+Bombe	ET
+Barcarena	PT
+Barkly East	ZA
+Betania	BR	Betânia
+Banzae	BR	Banzaê
+Bankimnagar	IN
+Bolanikhodan	IN	Bolānīkhodān
+Balirampur	IN	Balīrāmpur
+Bni Drar	MA
+Bogalusa	US
+Blankenfelde	DE
+Bennsville	US
+Benaulim	IN
+Beauharnois	CA
+Bucyrus	US
+Brondby Strand	DK	Brøndby Strand
+Bateau Bay	AU
+Bolkhov	RU
+Bathurst	CA
+Bacanda	CI
+Besigheim	DE
+Borek	PL
+Barnham	GB
+Bagnolo Mella	IT
+Betare Oya	CM	Bétaré Oya
+Brunn am Gebirge	AT
+Bohnsdorf	DE
+Boyalik	TR	Boyalık
+Beriwala	IN	Berīwāla
+Byureghavan	AM
+Balpyk Bi	KZ
+Byarozawka	BY
+Blaubeuren	DE
+Bihpuriagaon	IN	Bihpuriāgaon
+Bomet	KE
+Bestwig	DE
+Beachwood	US
+Beitanzhuang	CN
+Buckhurst Hill	GB
+Bolsover	GB
+Baculongan	PH
+Blackfoot	US
+Bondi Beach	AU
+Bonneville	FR
+Balagunda	IN	Bālāgunda
+Baishi	CN
+Bolintin Vale	RO
+Billerbeck	DE
+Blandford Forum	GB
+Bori	NG
+Burumburum	NG
+Boda	CF
+Buenos Aires	CR
+Bara	NG
+Bad Sassendorf	DE
+Belaya Kholunitsa	RU
+Bishnah	IN	Bishnāh
+Barotac Nuevo	PH
+Barkly West	ZA
+Beyne-Heusay	BE
+Bernardino de Campos	BR
+Belsize Park	GB
+Bandar Baru Enstek	MY
+Bernissart	BE
+Borovsk	RU
+Briancon	FR	Briançon
+Bishopsworth	GB
+Boortmeerbeek	BE
+Bhim	IN
+Burgthann	DE
+Bad Doberan	DE
+Belgrave	GB
+Bad Iburg	DE
+Bazhovo	RU
+Baille	FR
+Bad Duerrenberg	DE	Bad Dürrenberg
+Bacalar	MX
+Braunfels	DE
+Byram	US
+Bin Yauri	NG
+Broadview North	CA
+Bytca	SK	Bytča
+Bartica	GY
+Bweyogerere	UG
+Basse-Terre	GP
+Bandarulanka	IN
+Bellmawr	US
+Boldesti-Scaeni	RO	Boldeşti-Scăeni
+Branson	US
+Bokovo-Khrustalne	UA
+Bowen	AU
+Beni Abbes	DZ	Béni Abbès
+Batu Kawan	MY
+Badamdar	AZ
+Bitetto	IT
+Buhodle	SO
+Bagra	IN
+Baragaon	IN	Barāgaon
+Brentwood Village	US
+Baykan	TR
+Bilog-Bilog	PH
+Belcesti	RO	Belceşti
+Bobosso-Tienigbe	CI	Bobosso-Tiénigbé
+Bon-Secours	FR
+Berlin	SV	Berlín
+Broussard	US
+Belaguntha	IN
+Beddington Heights	CA
+Biskupin	PL
+Borgaro Torinese	IT
+Bondues	FR
+Baharan Shahr	IR	Bahārān Shahr
+Brand-Erbisdorf	DE
+Bagodine	MR
+Bereeda	SO
+Bocaina	BR
+Borjomi	GE
+Breakers	KY
+Brinkmann	AR
+Beniajan	ES	Beniaján
+Browns Mills	US
+Bulleen	AU
+Barkhera Kalan	IN	Barkhera Kalān
+Boguchany	RU
+Butere	KE
+Bhatgaon	IN
+Baba Heydar	IR	Bābā Ḩeydar
+Baranzate	IT
+Babelsberg Nord	DE
+Bockenem	DE
+Brugg	CH
+Banxi	CN
+Baranivka	UA
+Baruari	IN	Baruāri
+Bahsuma	IN	Bahsūma
+Banskhoh	IN	Bānskhoh
+Bossemtele I	CF
+Becancour	CA	Bécancour
+Borgo San Dalmazzo	IT
+Bierazino	BY
+Bonaouin	CI
+Bad Schwalbach	DE
+Ban Muang-Nan	LA
+Bulog	PH
+Bisenda Buzurg	IN
+Bad Gandersheim	DE
+Berane	ME
+Bicske	HU
+Bangar	PH
+Barton upon Humber	GB
+Bhattian	IN	Bhattiān
+Belozersk	RU	Belozërsk
+Bilha	IN
+Bitez	TR
+Boizenburg	DE
+Burkburnett	US
+Budipuram	IN	Būdipuram
+Brumunddal	NO
+Blackfalds	CA
+Benaguasil	ES
+Bandar Springhill	MY
+Beach Haven	NZ
+Belvedere	GB
+Benkanhalli	IN
+Bebeji	NG
+Byelaazyorsk	BY
+Budha Theh	IN	Budha Thēh
+Burleigh Heads	AU
+Baranchinskiy	RU
+Bhabhra	IN	Bhābhra
+Borgosesia	IT
+Bettie	CI	Béttié
+Bozkir	TR	Bozkır
+Buanoy	PH
+Bhagwanpur Desua	IN	Bhagwānpur Desua
+Blackburn South	AU
+Brzezno Gdanskie	PL	Brzeźno Gdańskie
+Bhimpur	IN
+Brzeszcze	PL
+Beniel	ES
+Bluffdale	US
+Benggang	CN
+Bhuja Bhuja Nellore	IN
+Beighton	GB
+Brou akpaousso	CI
+Bueno Brandao	BR	Bueno Brandão
+Beclean	RO
+Boca de Uchire	VE
+Breaza de Sus	RO
+Buriya	IN	Būriya
+Biassono	IT
+Bonnievale	ZA
+Bad Liebenwerda	DE
+Bernardo de Irigoyen	AR
+Bukowno	PL
+Balakhani	AZ
+Batroun	LB	Batroûn
+Bannewitz	DE
+Bassendean	AU
+Burr Ridge	US
+Biggin Hill	GB
+Balcatta	AU
+Bellizzi	IT
+Basarabeasca	MD
+Belem de Maria	BR	Belém de Maria
+Bohl-Iggelheim	DE	Böhl-Iggelheim
+Ban Na Saton	TH
+Barbosa Ferraz	BR
+Bagrana	IN	Bagrāna
+Broomall	US
+Brookfield	AU
+Bitritto	IT
+Bowness	CA
+Bolama	GW
+Bhankarpur	IN
+Bagli	IN	Bāgli
+Basht	IR	Bāsht
+Bowral	AU
+Bernalda	IT
+Browns Bay	NZ
+Bobrynets	UA
+Brentford	GB
+Brassall	AU
+Beloyarsk	RU
+Botany	AU
+Beius	RO	Beiuş
+Bramhabarada	IN
+Birkenhead	NZ
+Biscarrosse	FR
+Budateteny	HU	Budatétény
+Bolivar	US
+Bastrop	US
+Bataypora	BR	Batayporã
+Bykovo	RU
+Baspiti	IN
+Baetovo	KG
+Bela Crkva	RS
+Burwood East	AU
+Bhulath Gharbi	IN
+Batesville	US
+Bologoye-4	RU
+Buriti do Tocantins	BR
+Bela Vista	AO
+Borshchiv	UA
+Brow of the Hill	CA
+Betul Bazar	IN	Betūl Bazār
+Bedford Heights	US
+Bad Staffelstein	DE
+Baldock	GB
+Birkenfeld	DE
+Bugene	TZ
+Bithur	IN	Bithūr
+Bjuv	SE
+Bellevue Hill	AU
+Basavilbaso	AR
+Bayt Fajjar	PS	Bayt Fajjār
+Bischofswerda	DE
+Baloc	PH
+Betzdorf	DE
+Ballina	IE
+Bleiswijk	NL
+Bobrovytsia	UA
+Bansho	JP	Banshō
+Baldev	IN
+Benedito Novo	BR
+Bedford	ZA
+Bibala	AO
+Blumberg	DE
+Brentwood Park	CA
+Bound Brook	US
+Buriti Alegre	BR
+Belsele	BE
+Buyisonto	ZA
+Bofete	BR
+Bredy	RU
+Bumbesti-Jiu	RO	Bumbeşti-Jiu
+Burley	US
+Barnoldswick	GB
+Banposh	IN	Bānposh
+Bagicha	IN
+Bichhia	IN	Bichhiā
+Belyye Berega	RU
+Beniganj	IN	Benīganj
+Buchs	CH
+Bethamangala	IN
+Bures-sur-Yvette	FR
+Broudoukou-Kpenda	CI
+Baghin	IR	Bāghīn
+Beccacivetta	IT
+Big Rapids	US
+Balmoral	NZ
+Buenavista Tomatlan	MX	Buenavista Tomatlán
+Bazarnyy Karabulak	RU
+Bornstedt	DE
+Brobo	CI
+Brieselang	DE
+Bystrzyca Klodzka	PL	Bystrzyca Kłodzka
+Biei	JP
+Borculo	NL
+Berlaar	BE
+Big Lake	US
+Bethanie	NA
+Bharweli	IN	Bharwelī
+Basna	IN
+Brahmani	IN	Brāhmani
+Biskupiec	PL
+Barbican	JM
+Borsbeek	BE
+Boscotrecase	IT
+Bluefield	US
+Birkenau	DE
+Balmain	AU
+Bernolakovo	SK	Bernolákovo
+Baryshivka	UA
+Broadstone	GB
+Byala Slatina	BG
+Bagh-e Bahadoran	IR	Bāgh-e Bahādorān
+Bucov	RO
+Brierfield	GB
+Benning Road	US
+Bamhni	IN	Bamhnī
+Bogen	DE
+Bolekhiv	UA
+Bad Nenndorf	DE
+Bom Jesus do Norte	BR
+Biyuk-Onlar	UA
+Bahua	IN
+Beecher	US
+Birsfelden	CH
+Behren-les-Forbach	FR	Behren-lès-Forbach
+Boundji	CG
+Berwick	US
+Buxwaha	IN
+Bula	GW
+Belmonte Mezzagno	IT
+Bonthe	SL
+Bonito de Minas	BR
+Blackley	GB
+Boshof	ZA
+Bel Air	US
+Burgum	NL
+Bad Orb	DE
+Bohemia	US
+Begowal	IN	Begowāl
+Becouefin	CI	Bécouéfin
+Bela Vista de Minas	BR
+Bellmead	US
+Buedelsdorf	DE	Büdelsdorf
+Bokakhat	IN	Bokākhāt
+Ban Ko Kaeo	TH
+Bolshevo	RU
+Brotas de Macaubas	BR	Brotas de Macaúbas
+Botupora	BR	Botuporã
+Bilga	IN
+Bovenkarspel	NL
+Boughton	GB
+Bayt Furik	PS	Bayt Fūrīk
+Baganga	PH
+Bobenheim-Roxheim	DE
+Babadag	RO
+Bray Park	AU
+Baliapur	IN
+Beverly Hills	AU
+Bourg-de-Peage	FR	Bourg-de-Péage
+Bolokhovo	RU
+Bonham	US
+Bembibre	ES
+Bontrug	ZA
+Bastar	IN
+Belmont	GB
+Bussy-Saint-Georges	FR
+Boca de Aroa	VE
+Badaling	CN
+Boffa	GN
+Blahou	CI
+Borgata Lesna	IT
+Bandar Penawar	MY
+Barnsbury	GB
+Bradwell	GB
+Baraki	JP
+Brinkleys	KY
+Ban Khlong Chak Phra	TH
+Bazargan	IR	Bāzargān
+Bandar-e Shirinu	IR	Bandar-e Shīrīnū
+Benton Harbor	US
+Berani	PK
+Bhakli	IN	Bhākli
+Bananal	BR
+Bolsward	NL
+Bastak	IR
+Borgloon	BE
+Belousovka	KZ
+Boca del Rio	MX
+Borcka	TR	Borçka
+Bou Ficha	TN
+Beneditinos	BR
+Bonfinopolis	BR	Bonfinópolis
+Bidadi	IN
+Buga	NG
+Busteni	RO	Buşteni
+Bloemendaal	NL
+Barkuhi	IN
+Barobo	PH
+Blachownia	PL
+Bondi	AU
+Bora	IN
+Bulayevo	KZ
+Balabac	PH
+Bessonovka	RU
+Bin-Houye	CI	Bin-Houyé
+Buenos Aires	MX
+Babanki	CM
+Bishopdale	NZ
+Banket	ZW
+Bergstedt	DE
+Brambleton	US
+Bjaerred	SE	Bjärred
+Botticino	IT
+Birchington-on-Sea	GB
+Berilo	BR
+Benisheikh	NG
+Barsana	IN	Barsāna
+Bakani	IN	Bakāni
+Burnside	NZ
+Bagtyyarlyk	TM	Bagtyýarlyk
+Bleckede	DE
+Branquinha	BR
+Bladel	NL
+Borigumma	IN
+Basma	IL
+Ballston Lake	US
+Bavanat	IR
+Brisas de Zicatela	MX
+Bryndwr	NZ
+Barracao	BR	Barracão
+Bernex	CH
+Berhait	IN
+Baker City	US
+Buzdyak	RU
+Bugana	NG
+Brownfield	US
+Bad Ems	DE
+Bandbahal	IN	Bandbahāl
+Blitta	TG
+Bom Jesus da Serra	BR
+Brandis	DE
+Bahay Pare	PH
+Balingasag	PH
+Borgo San Lorenzo	IT
+Bad Frankenhausen	DE
+Batobato	PH
+Borgentreich	DE
+Bueng Kan	TH
+Birkdale	NZ
+Bauska	LV
+Bajpe	IN
+Boaz	US
+Bad Koenig	DE	Bad König
+Babaarap	TM
+Borovskoy	KZ
+Bairro Alto	PT
+Bashmakovo	RU
+Bishunpur Hakimabad	IN	Bishunpur Hakīmābād
+Baishizhou	CN
+Belle River	CA
+Bondi Junction	AU
+Belso-Ferencvaros	HU	Belső-Ferencváros
+Basco	PH
+Berezivka	UA
+Bladensburg	US
+Bacarra	PH
+Bhalukdubi	IN
+Brechten	DE
+Braine-le-Chateau	BE	Braine-le-Château
+Ballymoney	GB
+Bondoufle	FR
+Bad Liebenzell	DE
+Bajwa	IN
+Ballyboden	IE
+Bazhai	CN
+Bee Ridge	US
+Bodo	TD
+Budesti	RO	Budeşti
+Balsamo	BR	Bálsamo
+Bogandinskiy	RU
+Biryusinsk	RU
+Burgau	DE
+Bolivar	CO	Bolívar
+Brandon	GB
+Bad Wildbad	DE
+Bilozerka	UA
+Bichura	RU
+Belynichi	BY
+Bizana	ZA
+Brock Hall	US
+Bang Khun Non	TH
+Bethel	US
+Becedi	CI	Bécédi
+Borcea	RO
+Bhilakhedi	IN
+Bakaly	RU
+Beauchamp	FR
+Brouafla-nattis	CI
+Bansang	GM
+Blaguiehi	CI	Blaguiéhi
+Braunton	GB
+Barmstedt	DE
+Bulford	GB
+Bunol	ES	Buñol
+Besiri	TR	Beşiri
+Banos	EC	Baños
+Buliisa	UG
+Beilen	NL
+Blodi	CI
+Baua Kalan	IN
+Berca	RO
+Braselton	US
+Ballyclare	GB
+Bucklands Beach	NZ
+Brumath	FR
+Borzna	UA
+Bilenke	UA
+Beder	DK
+Baraolt	RO
+Banska Stiavnica	SK	Banská Štiavnica
+Bagni di Tivoli	IT
+Buxerolles	FR
+Bahia Solano	CO	Bahía Solano
+Brejao	BR	Brejão
+Bruderholz	CH
+Bakayo	CI
+Boli	CI
+Berlin	US
+Baonfla	CI
+Blackhawk	US
+Babeni	RO	Băbeni
+Bethalto	US
+Betton	FR
+Braslav	BY
+Braybrook	AU
+Bacioi	MD	Băcioi
+Birniwa	NG
+Beboto	TD	Béboto
+Bisingen	DE
+Bedizzole	IT
+Benalla	AU
+Bakanou A	CI
+Badagabettu	IN
+Belp	CH
+Beacon Hill	US
+Ban Noen Hom	TH
+Bala Cynwyd	US
+Barth	DE
+Ben Aoun	TN
+Barros Cassal	BR
+Bezliudivka	UA
+Brewerytown	US
+Beecroft	AU
+Blair Road	CA
+Box Elder	US
+Bojo	JP	Bōjo
+Bag	IN	Bāg
+Bradford on Avon	GB
+Bells Corners	CA
+Bably	CI
+Bethlehem	NZ
+Bni Tajjit	MA
+Beruas	MY
+Bay Saint Louis	US
+Begowala	PK
+Badalabad	IR	Badalābād
+Blairmore	CA
+Brod	BA
+Boyapalli	IN	Boyāpalli
+Bubaque	GW
+Brookdale	US
+Ban I Loet	TH
+Bilene	MZ
+Bahabad	IR	Bahābād
+Bansko	BG
+Brewer	US
+Bardon	AU
+Bass Hill	AU
+Barcanesti	RO	Bărcăneşti
+Baia da Traicao	BR	Baía da Traição
+Brejo de Areia	BR
+Breckerfeld	DE
+Bertem	BE
+Balucuc	PH
+Brigantine	US
+Bhanur	IN	Bhānūr
+Baracoa	HN
+Bramcote	GB
+Bargaon	IN
+Bonawon	PH
+Barhi Majra	IN	Bārhi Mājra
+Bani Bangou	NE
+Beckett Ridge	US
+Boondall	AU
+Banksia Grove	AU
+Bonhill	GB
+Begijnendijk	BE
+Bozdar Wada	PK
+Batibo	CM
+Blackstone	US
+Bayt Ula	PS	Bayt Ūlā
+Bad Laer	DE
+Buenopolis	BR	Buenópolis
+Bermejillo	MX
+Bokaa	BW
+Belley	FR
+Bingham	GB
+Borskoye	RU
+Bay Minette	US
+Borgata Monginevro	IT
+Bhojudih	IN
+Brejolandia	BR	Brejolândia
+Belsunce	FR
+Branesti	RO	Brăneşti
+Bewbush	GB
+Baldeogarh	IN
+Bennington	US
+Balaga	IN
+Brizeboua	CI	Brizéboua
+Bernareggio	IT
+Bargeres	NL
+Beuvry	FR
+Balally	IE
+Boa Saude	BR	Boa Saúde
+Bagan Datoh	MY
+Breitenfeld	DE
+Bogadi	IN	Bogādi
+Bangkirohan	PH
+Bamna	IN
+Bad Lausick	DE
+Bhairamgarh	IN
+Bhilad	IN
+Bordighera	IT
+Benowa	AU
+Beaumont-sur-Oise	FR
+Baabda	LB
+Bandar Parklands	MY
+Bad Dueben	DE	Bad Düben
+Brihi	CI
+Bierbeek	BE
+Bellinzago Novarese	IT
+Bilajer	AZ
+Benning	US
+Berala	AU
+Budd Lake	US
+Bagneres-de-Bigorre	FR	Bagnères-de-Bigorre
+Borlesti	RO	Borleşti
+Burayevo	RU
+Backo Petrovo Selo	RS	Bačko Petrovo Selo
+Bad Breisig	DE
+Broukro	CI
+Biblis	DE
+Buba	GW
+Baba Bakala	IN	Bāba Bakāla
+Beaumont Hills	AU
+Budrio	IT
+Broughton Astley	GB
+Balakirevo	RU
+Benavente	PT
+Beechwood	CA
+Bockhorn	DE
+Bayanga	CF
+Barigarh	IN	Bārīgarh
+Bruck an der Mur	AT
+Borolong	BW
+Bad Sooden-Allendorf	DE
+Baissa	NG
+Ballina	AU
+Bristow	US
+Bor-OEndoer	MN	Bor-Öndör
+Bayport	US
+Beechboro	AU
+Bougival	FR
+Binefar	ES	Binéfar
+Bounta	CI
+Biggera Waters	AU
+Bidkhun	IR	Bīdkhūn
+Besozzo	IT
+Bracquegnies	BE
+Barrigada Village	GU
+Bhuwaneshwar	IN
+Bababe	MR	Bababé
+Bernalillo	US
+Bellerive-sur-Allier	FR
+Birvadi	IN	Birvādi
+Baia Formosa	BR	Baía Formosa
+Blackrock	IE
+Booneville	US
+Berndorf	AT
+Beni Hassane	TN
+Belinskiy	RU
+Burscough	GB
+Balingian	MY
+Binbrook	CA
+Baba	EC
+Bridgewater	CA
+Boraj	IN	Borāj
+Bicholi Hapsi	IN
+Blankenheim	DE
+Barkhan	PK
+Bascov	RO
+Borgholzhausen	DE
+Bhigvan	IN
+Barre	US
+Broadbeach	AU
+Bad Endbach	DE
+Bradbury	AU
+Bandau	MY
+Bayenthal	DE
+Belrose	AU
+Bageshwar	IN	Bāgeshwar
+Belo	CM
+Bad Bevensen	DE
+Barauda	IN
+Bonnyrigg	AU
+Berching	DE
+Blacklick Estates	US
+Beverlo	BE
+Bandar Botanic	MY
+Baruwali	IN	Baruwāli
+Balete	PH
+Beaver Falls	US
+Bayswater North	AU
+Bahcecik	TR	Bahçecik
+Bang Nam Priao	TH
+Baitugang	CN
+Bolgar	RU
+Bialong	PH
+Bogdanci	MK
+Balakrishnanpatti	IN	Bālakrishnanpatti
+Bouderbala	MA
+Biatorbagy	HU	Biatorbágy
+Barajamda	IN
+Belo Vale	BR
+Bhorgarh	IN
+Bokani	NG
+Beausoleil	CA
+Bacliff	US
+Bargawan	IN	Bargāwān
+Barotac Viejo	PH
+Bastam	IR	Basţām
+Beaumont	IE
+Bandhi	PK
+Belvata	IN
+Bennettsville	US
+Bhokra	IN
+Bosque de Saloya	MX
+Budenheim	DE
+Bihorel	FR
+Bubuieci	MD
+Bueyuekdere	TR	Büyükdere
+Bicocca	IT
+Bandiay	CI
+Benninghofen	DE
+Bewdley	GB
+Bodoquena	BR
+Ballyfermot	IE
+Belford Estates	KY
+Buug	PH
+Benedita	PT
+Bagnacavallo	IT
+Ballinteer	IE
+Bandol	FR
+Belbeji	NE	Bélbéji
+Bacobampo	MX
+Bayta al Fawqa	PS	Baytā al Fawqā
+Buda-Kashalyova	BY
+Bajina Basta	RS	Bajina Bašta
+Billy-Montigny	FR
+Bussero	IT
+Belsor	IN
+Beihuaidian	CN
+Brighton-Le-Sands	AU
+Bradford	US
+Bankeryd	SE
+Bilozirya	UA
+Bagnara Calabra	IT
+Bagnan	IN	Bāgnān
+Bellheim	DE
+Bamora	IN
+Besana in Brianza	IT
+Borsdorf	DE
+Boh	IN
+Bostan	IR	Bostān
+Boumagueur	DZ
+Beeskow	DE
+Bolnisi	GE
+Belagua	BR	Belágua
+Birao	CF
+Borgosatollo	IT
+Bushtyno	UA
+Broadwater	GB
+Boonton	US
+Bad Griesbach	DE
+Buckie	GB
+Belousovo	RU
+Broni	IT
+Bovalino Superiore	IT
+Basmakci	TR	Başmakçı
+Beek	NL
+Birch Bay	US
+Brazii de Sus	RO
+Boonville	US
+Bedminster	US
+Bomadi	NG
+Bogota	US
+Bissamcuttack	IN
+Bobadela	PT
+Breaux Bridge	US
+Bois-des-Filion	CA
+Bow Bog	US
+Bozdogan	TR	Bozdoğan
+Ban Nong Pradu	TH
+Brandizzo	IT
+Bijeraghogarh	IN
+Bomdila	IN
+Balatonalmadi	HU	Balatonalmádi
+Bena	NG
+Buryn	UA
+Brockport	US
+Busk	UA
+Beytuessebap	TR	Beytüşşebap
+Beachlands	NZ
+Bicaz	RO
+Burela de Cabo	ES
+Belvaux	LU
+Bentley	AU
+Burtonsville	US
+Bibinagar	IN	Bībīnagar
+Bad Schussenried	DE
+Borpukhuri	IN
+Bouhdida	MR
+Bolo	PH
+Burry Port	GB
+Banff	CA
+Bath	US
+Banaybanay	PH
+Bourg-Saint-Andeol	FR	Bourg-Saint-Andéol
+Box Hill South	AU
+Badeggi	NG
+Behlana	IN
+Blanchard	US
+Bulim	SG
+Burnaby Heights	CA
+Barda	RU
+Black Mountain	US
+Bridgeman Downs	AU
+Bad Voeslau	AT	Bad Vöslau
+Blain	FR
+Bolluca	TR
+Bragadiru	RO
+Bithlo	US
+Bro	SE
+Bohari	IN
+Bell Block	NZ
+Brookland	US
+Borim	IN
+Brecon	GB
+Bad Sachsa	DE
+Beauraing	BE
+Bedwas	GB
+Baleni Sarbi	RO	Băleni Sârbi
+Bijilo	GM
+Boischatel	CA
+Bed	IN
+Bohorodchany	UA
+Boiling Springs	US
+Baishipai	CN
+Beduido	PT
+Bernards Heath	GB
+Berriozar	ES
+Berkeley Vale	AU
+Beerwah	IN
+Ban Sam Moun	VN	Bản Sam Moun
+Blackburn Hamlet	CA
+Beenleigh	AU
+Bargara	AU
+Barop	DE
+Basse-Goulaine	FR
+Bassenge	BE
+Blama	SL
+Buetzow	DE	Bützow
+Binalonan	PH
+Buhlertal	DE	Bühlertal
+Barmhan Kalan	IN	Barmhān Kalān
+Binissalem	ES
+Buxton	US
+Beddau	GB
+Bolanon	PH
+Bhanupratappur	IN	Bhānupratāppur
+Biaokou	CN
+Barra de Sao Miguel	BR	Barra de São Miguel
+Badagrama	IN	Badāgrāma
+Bourg-Saint-Maurice	FR
+Brazil	US
+Boulder Hill	US
+Beebe	US
+Baldwin Harbor	US
+Buruenesti	RO	Burueneşti
+Bonaberi	CM	Bonabéri
+Brightlingsea	GB
+Bruino	IT
+Bidya	PS	Bidyā
+Ballenstedt	DE
+Bilky	UA
+Bertrix	BE
+Barra de Santana	BR
+Bella Vista	AU
+Baciu	RO
+Ban I Toeng	TH
+Bouoissue	CI	Bouoissué
+Baldoyle	IE
+Bailey	US
+Belgrade	US
+Bhimarayanagudi	IN
+Briarcliff Manor	US
+Bessancourt	FR
+Brevik	SE
+Bothell East	US
+Bobures	VE
+Ban Sai Khao	TH
+Bagarji	PK
+Ban Ao Nang	TH
+Bemaitso	MG
+Bierun Nowy	PL	Bieruń Nowy
+Boudai	LB	Boudaï
+Beloslav	BG
+Bara Bazar	IN
+Bulacnin	PH
+Bovril	AR
+Blair	US
+Benatky nad Jizerou	CZ	Benátky nad Jizerou
+Bamboo Flat	IN
+Beregovoy	RU
+Balcani	RO
+Bersenbrueck	DE	Bersenbrück
+Bejubang Dua	ID
+Beicang	CN
+Bir Lahmar	TN
+Boron	CI
+Bircotes	GB
+Bashettihalli	IN	Bāshettihalli
+Bridge City	US
+Bohinou	CI
+Baxter	US
+Buenos Aires	PE
+Ban Mae Thalop	TH
+Burrel	AL
+Broadview	US
+Beynes	FR
+Binatang	MY
+Barika Chuburi	IN
+Batalha	PT
+Bahnemir	IR	Bahnemīr
+Bokhtariyon	TJ
+Brooke	KE
+Budel	NL
+Burkardroth	DE
+Bentley Park	AU
+Biberist	CH
+Barwadih	IN	Barwādih
+Bandraboua	YT
+Biekou	CN
+Balsas	EC
+Bosa	IT
+Boeung Trakoun	KH
+Bocana de Paiwas	NI
+Buarcos	PT
+Bischofshofen	AT
+Bandhgora	IN
+Bagouri	CI
+Ban Thung Klang	TH
+Bromoella	SE	Bromölla
+Brooksville	US
+Bujalance	ES
+Basey	PH
+Brejo Grande	BR
+Barvinkove	UA
+Brzozow	PL	Brzozów
+Beuvrages	FR
+Broadbeach Waters	AU
+Banavar	IN	Bānāvar
+Bom Jardim de Goias	BR	Bom Jardim de Goiás
+Bosfontein	ZA
+Bernardsville	US
+Britwell	GB
+Bruchmuhlbach-Miesau	DE	Bruchmühlbach-Miesau
+Brunete	ES
+Bayt Liqya	PS	Bayt Liqyā
+Bayt Yafa	JO	Bayt Yāfā
+Bethulie	ZA
+Boronia Heights	AU
+Babaculandia	BR	Babaçulândia
+Bailuquan	CN
+Baldwinsville	US
+Balgowlah	AU
+Bedum	NL
+Bilytske	UA
+Bruck an der Leitha	AT
+Boulemane	MA
+Breuillet	FR
+Bugasan	PH
+Benjamin Aceval	PY	Benjamín Aceval
+Butner	US
+Bornos	ES
+Beltangadi	IN
+Bad Berka	DE
+Biot	FR
+Borrazopolis	BR	Borrazópolis
+Brevard	US
+Barlin	FR
+Bargas	ES
+Blake-Jones	CA
+Bokurdak	TM
+Barkot	IN
+Buharkent	TR
+Balakhta	RU
+Bilokurakyne	UA
+Bhavanisagar	IN
+Bordesholm	DE
+Boutersem	BE
+Bilyche Pole	UA
+Berchtesgaden	DE
+Brisee Verdiere	MU	Brisée Verdière
+Brahasestii de Sus	RO	Brăhăşeştii de Sus
+Balmaseda	ES
+Barcin	PL
+Banar Haola	BD	Bānār Hāola
+Bajna	IN	Bājna
+Bhugor	IN	Bhūgor
+Bagnolo in Piano	IT
+Boudepe	CI	Boudépé
+Beaugency	FR
+Barpathar	IN	Barpathār
+Bayganin	KZ
+Baringo	KE
+Bentiu	SS
+Bli Bli	AU
+Bolnes	NL
+Blejoi	RO
+Bad Bergzabern	DE
+Belthangady	IN
+Barbacoas	CO
+Bathurst	ZA
+Burgersfort	ZA
+Bamun Sualkuchi	IN
+Blackburn North	AU
+Brembate di Sopra	IT
+Belluru	IN	Bellūru
+Bad Blankenburg	DE
+Buzias	RO	Buziaş
+Bull Creek	AU
+Bambadinca	GW
+Bompas	FR
+Bacsalmas	HU	Bácsalmás
+Byakabanda	UG
+Belle Vue Harel	MU
+Belle Vue Maurel	MU
+Bonner Springs	US
+Bous	DE
+Band	RO
+Brisighella	IT
+Big Flats Airport	US
+Brno-jih	CZ
+Brunehault	BE
+Barili	PH
+Bunde	DE
+Berehomet	UA
+Brentwood Bay	CA
+Boa Vista do Gurupi	BR
+Bahman	IR
+Burnham-on-Crouch	GB
+Bansoa	CM
+Berkeley	AU
+Belorechenskiy	RU
+Bereznehuvate	UA
+Bhakhara	IN	Bhakhāra
+Bischofswiesen	DE
+Boucau	FR
+Barma	SL
+Bad Herrenalb	DE
+Bassens	FR
+Biganos	FR
+Bousteila	MR
+Bondeno	IT
+Buctzotz	MX
+Bovalino	IT
+Bosel	DE	Bösel
+Bonjoia	PT
+Bacuyangan	PH
+Burnside	CA
+Buon Tur	VN	Buôn Tur
+Balite Segundo	PH
+Burcht	BE
+Ban I Pat	TH
+Baldim	BR
+Belene	BG
+Boennigheim	DE	Bönnigheim
+Bemis	US
+Berg	DE
+Bovezzo	IT
+Bad Endorf	DE
+Brioude	FR
+Billund	DK
+Bretowo	PL	Brętowo
+Batsari	NG
+Bukene	TZ
+Bahramtepe	AZ
+Banchory	GB
+Bettembourg	LU
+Buriti dos Montes	BR
+Brozan	CI
+Battery Park City	US
+Broekhoven	NL
+Barrio de Mexico	MX	Barrio de México
+Brattleboro	US
+Basciftlik	TR	Başçiftlik
+Brentwood	CA
+Bussigny	CH
+Bjerringbro	DK
+Badja Kunda	GM
+Beizhoushan	CN
+Ballan-Mire	FR	Ballan-Miré
+Basiglio	IT
+Beckenham	AU
+Boajibu	SL
+Bixad	RO
+Beaumont	CA
+Bunumbu	SL
+Booda	CI
+Bay Wood	US
+Bilovec	CZ	Bílovec
+Bruce	AU
+Baienfurt	DE
+Balesti	RO	Băleşti
+Bekondo	CM
+Bialobrzegi	PL	Białobrzegi
+Bilac	BR
+Barczewo	PL
+Blanzy	FR
+Beacon Hill	AU
+Bagrationovsk	RU
+Babayi	UA
+Bad Bruckenau	DE	Bad Brückenau
+Bawhan	MM
+Borgo a Buggiano	IT
+Bergshamra	SE
+Beyram	IR
+Bonnyrigg Heights	AU
+Bad Rothenfelde	DE
+Bobi	CI
+Baracatan	PH
+Beeliar	AU
+Blijnii Hutor	MD
+Brande	DK
+Blaxland	AU
+Bilisht	AL
+Bomlitz	DE
+Buechel	US
+Bermuda Dunes	US
+Balan	RO	Bălan
+Batal	PH
+Bovisasca	IT
+Babura	NG
+Beaconsfield	AU
+Bhadson	IN	Bhādson
+Bangoua	CI
+Booue	GA	Booué
+Beyza	IR	Beyẕā
+Bryans Road	US
+Borova	UA
+Brechin	GB
+Backi Petrovac	RS	Bački Petrovac
+Bindlach	DE
+Buzim	BA	Bužim
+Bogatic	RS	Bogatić
+Beacon Square	US
+Basverimli	TR	Başverimli
+Banovici	BA	Banovići
+Bogatyye Saby	RU
+Boxberg	DE
+Barao de Melgaco	BR	Barão de Melgaço
+Bad Feilnbach	DE
+Beaconsfield	US
+Bakchar	RU
+Bi Kah	IR	Bī Kāh
+Bestobe	KZ
+Bekobar	IN	Bekobār
+Bethoncourt	FR
+Buchforst	DE
+Bezopasnoye	RU
+Bigues i Riells	ES
+Bolona	CI
+Blagesti	RO	Blăgeşti
+Bellavista	MX
+Biasso	CI
+Blessegue	CI	Blésségue
+Babugarh	IN
+Busayra	JO	Buşayrā
+Belen	US
+Blandon	US
+Baie-Saint-Paul	CA
+Barao de Cotegipe	BR	Barão de Cotegipe
+Booterstown	IE
+Banbasa	IN
+Bonne Terre	US
+Broadview Park	US
+Birkenwerder	DE
+Bardestan	IR	Bardestān
+Bramming	DK
+Banjul NDing	GM
+Bhakarsahi	IN
+Bir el Maksur	IL	Bīr el Maksūr
+Balimbing	PH
+Binasco	IT
+Bali	CN
+Borsigwalde	DE
+Bet Dagan	IL
+Borgfelde	DE
+Ban Karon	TH
+Brena Alta	ES	Breña Alta
+Boves	IT
+Bonaigarh	IN
+Baiersdorf	DE
+Burkhardtsdorf	DE
+Bolszewo	PL
+Badagal Ulipadi	IN	Badagal Ulipādi
+Bab Anar	IR	Bāb Anār
+Bonate Sopra	IT
+Bourbourg	FR
+Baksanenok	RU
+Bellbrook	US
+Bangjun	CN
+Baoma	SL
+Bluewater	CA
+Blakeview	AU
+Briddhanagar	IN
+Bannockburn	GB
+Barnard Castle	GB
+Balsall Common	GB
+Bibiclat	PH
+Berezovo	RU	Berëzovo
+Bollington	GB
+Brombach	DE
+Biruch	RU
+Blapleu	CI
+Ben Qarrich	MA
+Baltimore Highlands	US
+Beau Vallon	MU
+Bungad	PH
+Birkelane	SN
+Bude	GB
+Bassersdorf	CH
+Bongaree	AU
+Baltasi	RU
+Batarashi	IN
+Behompy	MG
+Beteza	MG
+Broumov	CZ
+Bolton le Sands	GB
+Bandar-e Siraf	IR	Bandar-e Sīraf
+Burgkunstadt	DE
+Beechwood West	CA
+Barhagarh	IN
+Boehlen	DE	Böhlen
+Booischot	BE
+Beloomut	RU
+Bad Wimpfen	DE
+Boa Vista do Burica	BR	Boa Vista do Buricá
+Bakanas	KZ
+Borio	IN
+Bull Savannah	JM
+Belzyce	PL	Bełżyce
+Bandon	IE
+Bergkirchen	DE
+Bouanze	MR	Bouanzé
+Borlai Panchaitan	IN
+Bathurst city centre	AU
+Black Jack	US
+Boyle Street	CA
+Beerfelden	DE
+Badia Polesine	IT
+Badh Malak	IN
+Bat Xat	VN	Bát Xát
+Beaupreau	FR	Beaupréau
+Bururi	BI
+Benhuafla	CI
+Beneden-Leeuwen	NL
+Bagudo	NG
+Bijepur	IN
+Blankenhain	DE
+Belle Plaine	US
+Billingshurst	GB
+Bedarieux	FR	Bédarieux
+Bodenheim	DE
+Bank Town	BD
+Boa Hora	BR
+Berd	AM
+Balipatapur	IN
+Bursledon	GB
+Bricolo	CI
+Blackmans Bay	AU
+Burton Latimer	GB
+Bambolim	IN
+Bernkastel-Kues	DE
+Briviesca	ES
+Belvedere	IT
+Barra do Turvo	BR
+Blackwell	US
+Bonndorf	DE
+Burnside-Gorge	CA
+Breidenbach	DE
+Berserker	AU
+Bucovice	CZ	Bučovice
+Bormes-les-Mimosas	FR
+Bonbeach	AU
+Bargersville	US
+Baarle-Nassau	NL
+Brezice	SI	Brežice
+Benzra	CI
+Belel	CM	Bélel
+Barlassina	IT
+Baddowal	IN	Baddowāl
+Bhat	IN
+Bahbari Gaon	IN
+Bataszek	HU	Bátaszék
+Beshenkovichi	BY
+Bellusco	IT
+Buena Vista	US
+Bilmak	UA
+Battle	GB
+Bekovo	RU
+Balkany	HU	Balkány
+Bargaal	SO
+Bucsani	RO	Bucşani
+Balotesti	RO	Baloteşti
+Brigg	GB
+Badhni Kalan	IN	Badhni Kalān
+Boussy-Saint-Antoine	FR
+Buncrana	IE
+Bom Jardim de Minas	BR
+Balozi	LV	Baloži
+Bankul	IN
+Bolondron	CU	Bolondrón
+Barbuletu	RO	Bărbuleţu
+Bienenbuttel	DE	Bienenbüttel
+Bile	UA
+Bleanianda	CI	Bléanianda
+Breezy Castle	KY
+Baia	RO
+Belle Harbor	US
+Baklan	TR
+Bowleys Quarters	US
+Benalup-Casas Viejas	ES
+Bagontapay	PH
+Balnearia	AR
+Brook Highland	US
+Budy	UA
+Botanic Ridge	AU
+Bunguiao	PH
+Brandywine	US
+Beaubassin East	CA
+Binji	NG
+Binubusan	PH
+Burghaun	DE
+Borovikha	RU
+Beerwah	AU
+Boguedia	CI	Boguédia
+Bayan-bayanan	PH
+Balogo	PH
+Bad Fussing	DE	Bad Füssing
+Big Park	US
+Belle Isle	US
+Brynna	GB
+Belfast	US
+Blatna	CZ	Blatná
+Bonner	AU
+Bau	PH
+Brezoi	RO
+Brownsburg-Chatham	CA
+Beablo	CI	Béablo
+Ballinasloe	IE
+Bheraghat	IN	Bherāghāt
+Boyes Hot Springs	US
+Brier	US
+Barugo	PH
+Badampudi	IN	Bādampūdi
+Badak	PH
+Bulusan	PH
+Beaumont	BE
+Bernau am Chiemsee	DE
+Bamendjou	CM
+Barro Duro	BR
+Bellbird Park	AU
+Barsur	IN
+Baltatesti	RO	Bălţăteşti
+Bui Xa	VN	Bùi Xá
+Bagnes	CH
+Biebesheim	DE
+Barnesville	US
+Bhim Tal	IN	Bhīm Tāl
+Belconnen	AU
+Bac Lung	VN	Bắc Lũng
+Bhuindhara	IN
+Bulimba	AU
+Bontapalli	IN
+Baglo	CI
+Battonya	HU
+Braunsbedra	DE
+Butjadingen	DE
+Bhagwantnagar	IN
+Botrivier	ZA
+Borgo Valsugana	IT
+Birstein	DE
+Bledi Dieya	CI	Blédi Diéya
+Bnei Ayish	IL
+Brosteni	RO	Broşteni
+Brebu Manastirei	RO	Brebu Mânăstirei
+Bone South	PH
+Bridesburg	US
+Baillargues	FR
+Berezanskaya	RU
+Boac	PH
+Bonga	PH
+Borca	RO
+Bon Accueil	MU
+Bronte	AU
+Brook Farm	US
+Boqueirao do Piaui	BR	Boqueirão do Piauí
+Bremgarten	CH
+Bela Megh	IN
+Bouchemaine	FR
+Bebou	CI	Bébou
+Borj el Amri	TN
+Belle Haven	US
+Boyette	US
+Blecherette	CH	Blécherette
+Banyan Garden	HK
+Brakel	BE
+Becal	MX	Bécal
+Benwell	GB
+Berghem	NL
+Bich Chu	VN	Bích Chu
+Burabay	KZ	Būrabay
+Bomaderry	AU
+Brembate	IT
+Bir el Hafey	TN
+Balele	PH
+Bura	KE
+Bammental	DE
+Botoroaga	RO
+Bad Sobernheim	DE
+Barrio de San Miguel	MX
+Belpre	US
+Bagong Bayan II-A	PH
+Borj Mejen Bel Abbes	TN	Borj Mejen Bel Abbès
+Beinasco	IT
+Begbessou	CI	Bégbessou
+Barao	BR	Barão
+Bald Hills	AU
+Bleicherode	DE
+Briare	FR
+Belma	IN
+Bosso	NE
+Bab Taza	MA
+Borodinskiy	RU
+Bagolieoua	CI	Bagoliéoua
+Bergondo	ES
+Berrotaran	AR	Berrotarán
+Baleko	CI	Baléko
+Bryukhovychi	UA
+Bhapur	IN
+Bronxville	US
+Big Bend	SZ
+Borgo Maggiore	SM
+Bicton	AU
+Bounkiling	SN
+Barahan	PH
+Busnago	IT
+Burgebrach	DE
+Bothwell	GB
+Bighapur Khurd	IN	Bīghāpur Khurd
+Bir Zayt	PS	Bīr Zayt
+Burpengary East	AU
+Bibbiena	IT
+Badikaha	CI
+Bogatoye	RU
+Buturlino	RU
+Balaruc-les-Bains	FR
+Bizhbulyak	RU
+Bartonville	US
+Blue Grass	US
+Beska	RS	Beška
+Burntisland	GB
+Buizingen	BE
+Bundamba	AU
+Beaudesert	AU
+Bhore	IN
+Bali Koria	IN
+Bremen	US
+Beauceville	CA
+Baasrode	BE
+Basiawan	PH
+Bandrele	YT
+Buna Hir	IN
+Baral	IN
+Beelen	DE
+Barr	FR
+Beauvechain	BE
+Blakely	US
+Byron Bay	AU
+Beli Manastir	HR
+Buia	IT
+Bassadzin	CI
+Bligh Park	AU
+Banatski Karlovac	RS
+Bonanza	NI
+Bunnik	NL
+Blue Haven	AU
+Burwell	GB
+Blaby	GB
+Belleville	FR
+Bohain-en-Vermandois	FR
+Belfield	AU
+Bee Cave	US
+Beskidzkie	PL
+Badamba	IN
+Bispingen	DE
+Buzoesti	RO	Buzoeşti
+Babaita	RO	Băbăiţa
+Bishops Waltham	GB
+Back of the Hill	US
+Borgetto	IT
+Bosanci	RO
+Barsana	RO	Bârsana
+Bestensee	DE
+Ballymun	IE
+Banguie I	CI	Banguié I
+Bella Vista	BZ
+Bwambarangwe	BI
+Bandar-e Rig	IR	Bandar-e Rīg
+Bhagal Jagana	IN	Bhāgal Jagāna
+Bellefonte	US
+Boqueirao do Leao	BR	Boqueirão do Leão
+Ban Xamtai	LA
+Burton	AU
+Burnet	US
+Braddon	AU
+Babatngon	PH
+Bonate Sotto	IT
+Ben Lomond	US
+Bamingui	CF
+Biled	RO
+Betania do Piaui	BR	Betânia do Piauí
+Bereznik	RU	Berëznik
+Bowdon	GB
+Baqer Tangeh	IR	Bāqer Tangeh
+Belgioioso	IT
+Baiculesti	RO	Băiculeşti
+Bruchhausen-Vilsen	DE
+Baraibhog	BD	Bāraibhog
+Buguias	PH
+Bodenwerder	DE
+Bidiouan	CI
+Bobov Dol	BG
+Belvedere Marittimo	IT
+Biddu	PS	Biddū
+Bayang	PH
+Braidwood	US
+Beith	GB
+Bikenibeu Village	KI
+Batarasa	PH
+Barlig	PH
+Belmont North	AU
+Bajos del Ejido	MX
+Broek op Langedijk	NL
+Bala Deh	IR	Bālā Deh
+Beaurivage	CA
+Biantouo	CI
+Bugry	RU
+Balkashino	KZ
+Blakehurst	AU
+Braunlingen	DE	Bräunlingen
+Bolintin Deal	RO
+Baudour	BE
+Bou Hadjar	TN
+Bazzano	IT
+Budhapanka	IN
+Boquete	PA
+Bununu	NG
+Bonbon	PH
+Buc	FR
+Bobonaro	TL
+Biloela	AU
+Bilgaard	NL
+Beilstein	DE
+Bakhshayesh	IR	Bakhshāyesh
+Buk	PL
+Bain-de-Bretagne	FR
+Bertram	AU
+Barakani	KM
+Blackwater	AU
+Bolligen	CH
+Beerzel	BE
+Bon-Encontre	FR
+Blue Bell	US
+Berango	ES
+Bondo-Dioula	CI
+Bangor Trident Base	US
+Blanca	ES
+Barguzin	RU
+Boston Spa	GB
+Blahovishchenske	UA
+Bahia de Kino	MX	Bahía de Kino
+Barnstorf	DE
+Bozkurt	TR
+Baykalovo	RU
+Beauzelle	FR
+Beit El	PS
+Bazarnyy Syzgan	RU
+Bay Harbor Islands	US
+Boi	NG
+Berthoud	US
+Bardowick	DE
+Bietigheim	DE
+Bulli	AU
+Baile Herculane	RO	Băile Herculane
+Belusa	SK	Beluša
+Barra	GM
+Butig	PH
+Beliator	IN	Beliātor
+Bojano	IT
+Bay Roberts	CA
+Bowen	AR
+Betheny	FR	Bétheny
+Battlefield	US
+Babak	AZ
+Balerno	GB
+Bar	IN	Bār
+Beaver Bank	CA
+Bennetts End	GB
+Bugang	PH
+Burg auf Fehmarn	DE
+Borinskoye	RU
+Burley in Wharfedale	GB
+Burnside Heights	AU
+Bushland Beach	AU
+Biale Blota	PL	Białe Błota
+Barcea	RO
+Berceni	RO
+Bonnyville	CA
+Buga	PH
+Broughton	GB
+Balatonboglar	HU	Balatonboglár
+Bessedi Anon	CI
+Bex	CH
+Breitenfurt bei Wien	AT
+Black Rock	AU
+Balayo	CI
+Berdigestyakh	RU
+Bandeira do Sul	BR
+Borovoy	RU
+Ballingry	GB
+Bay	IN
+Barranco de Loba	CO
+Baal	BE
+Borodulikha	KZ
+Baoubli	CI
+Bodelshausen	DE
+Brundall	GB
+Balestrate	IT
+Bernal	PE
+Banksia Beach	AU
+Bonfim do Piaui	BR	Bonfim do Piauí
+Bottmingen	CH
+Buitenpost	NL
+Boradigah	AZ
+Bois-le-Roi	FR
+Barqin	LY
+Betxi	ES	Betxí
+Bridgeport	CA
+Blakes	KY
+Brookville	US
+Bad Hall	AT
+Beniganim	ES	Benigànim
+Billigheim	DE
+Belo Monte	BR
+Beswan	IN	Beswān
+Billinge	GB
+Barleben	DE
+Bhagwanpur Kamla	IN	Bhagwānpur Kamla
+Belen	MX	Belén
+Bossoroca	BR
+Barao do Triunfo	BR	Barão do Triunfo
+Biasca	CH
+Bellinge	DK
+Badovinci	RS
+Bilimbay	RU
+Bela Vista do Toldo	BR
+Bernsdorf	DE
+Balingcanaway	PH
+Bikkatti	IN
+Balsthal	CH
+Brenna	PL
+Bondantila	IN
+Broitzem	DE
+Bombarral	PT
+Balabyne	UA
+Bereza	RU	Berëza
+Beoua	CI	Béoua
+Bernardo do Mearim	BR
+Bad Marienberg	DE
+Besskorbnaya	RU
+Buckner	US
+Barrack Heights	AU
+Barro Preto	BR
+Borisoglebskiy	RU
+Banneu	CI
+Boguchwala	PL	Boguchwała
+Bellmere	AU
+Bent	IR
+Berhida	HU
+Byron Center	US
+Biala Krakowska	PL	Biała Krakowska
+Botany Downs	NZ
+Bensley	US
+Bischberg	DE
+Branford Center	US
+Brunstatt	FR
+Bathmen	NL
+Bornu Yassu	NG
+Baliton	PH
+Bendigo city centre	AU
+Bylbasivka	UA
+Bilao	PH
+Bagan	RU
+Benson	GB
+Burnside	AU
+Berentin	IR	Berenţīn
+Borgo Po	IT
+Barla	RO	Bârla
+Ban Non Hom	TH
+Belvedere	US
+Ban Dan Lan Hoi	TH
+Bangramanjeshvara	IN	Bangramanjēshvara
+Botumirim	BR
+Boiling Spring Lakes	US
+Baligang	PH
+Borivali Tarf Rahur	IN
+Borgonovo Valtidone	IT
+Barra do Rocha	BR
+Bohmenkirch	DE	Böhmenkirch
+Bad Hoenningen	DE	Bad Hönningen
+Bigastro	ES
+Belding	US
+Bedla	IN
+Backo Gradiste	RS	Bačko Gradište
+Boevinghausen	DE	Bövinghausen
+Bangomunda	IN
+Baume-les-Dames	FR
+Bitin	PH
+Buluang	PH
+Bilibino	RU
+Binuangan	PH
+Boticas	PT
+Bouafla	CI
+Buttenwiesen	DE
+Banisilan	PH
+Bay Harbor	US
+Bagassehoa	CI	Bagasséhoa
+Bola	CN
+Borrowash	GB
+Bibra Lake	AU
+Bhuma	IN
+Bijrauni	IN
+Brejo dos Santos	BR
+Birr	IE
+Bayt Lid	PS	Bayt Līd
+Beardstown	US
+Bir Hadaj	IL
+Bhurivel	IN
+Birqin	PS	Birqīn
+Bondorf	DE
+Bagarasi	TR	Bağarası
+Bana	CM
+Bankim	CM
+Behjoga	IN
+Bitou	CN
+Blotile	CI	Blotilé
+Balky	UA
+Banyo	AU
+Belaya Berezka	RU	Belaya Berëzka
+Bekkevoort	BE
+Bouillargues	FR
+Ban Phru Nai	TH
+Basyayla	TR	Başyayla
+Balahio	CI
+Belmar	US
+Boka	CI
+Barsovo	RU
+Bielou-carrefour	CI
+Boboua	CI
+Baillif	GP
+Baixio	BR
+Battenberg	DE
+Ballynahinch	GB
+Bayanaul	KZ
+Braeside	CA
+Bairro do Loreto	PT
+Benacazon	ES	Benacazón
+Belle Fourche	US
+Britania	BR	Britânia
+Burpham	GB
+Bright	US
+Brynamman	GB
+Bessarabske	UA
+Borivske	UA
+Battice	BE
+Blauvelt	US
+Borla	IN
+Belogradchik	BG
+Bazel	BE
+Bhowali	IN
+Balcesti	RO	Bălceşti
+Barnhart	US
+Barberino di Mugello	IT
+Bharthana Kosad	IN
+Bakum	DE
+Beaufort-en-Vallee	FR	Beaufort-en-Vallée
+Blatnica	BA
+Bouaye	FR
+Braives	BE
+Badamsha	KZ
+Bitche	FR
+Barra Longa	BR
+Briar	US
+Bayt Kahil	PS	Bayt Kāḩil
+Balsic	PH
+Beresti-Tazlau	RO	Bereşti-Tazlău
+Burwood	NZ
+Booth	CA
+Buckhannon	US
+Bracebridge Heath	GB
+Bella Vista	PY
+Balvi	LV
+Bouffemont	FR	Bouffémont
+Batyrevo	RU
+Blaenavon	GB
+Brannenburg	DE
+Bububu	TZ
+Broseley	GB
+Bosansko Grahovo	BA
+Benoy-Yurt	RU
+Barbosa	BR
+Braunshardt	DE
+Banesti	RO	Băneşti
+Berezovyy	RU	Berëzovyy
+Branca	PT
+Berdyaush	RU
+Bom Jesus do Amparo	BR
+Blaichach	DE
+Bertrange	LU
+Big Stone Gap	US
+Bayat	TR
+Berbesti	RO	Berbeşti
+Bhuran	IN
+Biograd na Moru	HR
+Banca	RO
+Baramkela	IN
+Barteniyivka	UA
+Bernhardswald	DE
+Bostanbuekue	TR	Bostanbükü
+Bongawan	MY
+Balangiga	PH
+Ballesteros	PH
+Berezeni	RO
+Breckenridge	US
+Busca	IT
+Brugnera	IT
+Baltmannsweiler	DE
+Beratzhausen	DE
+Baneasa	RO	Băneasa
+Bodo	CI
+Boncelles	BE
+Belfeld	NL
+Barrosas	PT
+Bibbiano	IT
+Boltiere	IT
+Bearspaw	CA
+Ballycastle	GB
+Beaucourt	FR
+Belyye Stolby	RU
+Bertolinia	BR	Bertolínia
+Brusturi	RO
+Biguglia	FR
+Bereblo	CI	Béréblo
+Brady	US
+Bessemer City	US
+Bilaigarh	IN
+Bad Schlema	DE
+Ballarat Central	AU
+Burdell	AU
+Begues	ES
+Borgo	FR
+Bad Birnbach	DE
+Bourail	NC
+Ban Hat Lek	TH
+Brouagui	CI
+Barsukovskaya	RU
+Buochs	CH
+Bad Lobenstein	DE
+Bad Koesen	DE	Bad Kösen
+Blessington	IE
+Ban Mae Waen	TH
+Belagachhia	IN
+Butgenbach	BE
+Biesenthal	DE
+Bhattarai Danda	NP
+Bacag	PH
+Busay	PH
+Bokeda	CI	Bokéda
+Bidokht	IR	Bīdokht
+Bairro Silva Braga	PT
+Bunde	NL
+Beaufays	BE
+Bourbon-Lancy	FR
+Bratislava - Vajnory	SK
+Beverst	BE
+Broshniv-Osada	UA
+Benningen am Neckar	DE
+Boekel	NL
+Brinsmead	AU
+Bunyola	ES
+Bangor	AU
+Broubrou	CI
+Ballarat East	AU
+Breganze	IT
+Benedito Leite	BR
+Bagong Sikat	PH
+Borgo Val di Taro	IT
+Bebek	TR
+Bomi	SL
+Bratca	RO
+Brush	US
+Bansatarkheda	IN	Bānsātārkheda
+Baiyun	CN
+Barton on Sea	GB
+Bundaberg North	AU
+Barua Bari Gaon	IN
+Bodenkirchen	DE
+Buchen	DE	Büchen
+Bani Zayd	PS	Banī Zayd
+Bardol	IN
+Batesburg-Leesville	US
+Bueyuek Agri	TR	Büyük Ağrı
+Bolgare	IT
+Barique	TL
+Brensbach	DE
+Brouta	CI
+Bilma	NE
+Butternut Valley	CA
+Boureit	MA	Boureït
+Brewton	US
+Bashohli	IN
+Bahrampur	IN	Bahrāmpur
+Badmal	IN
+Bagshot	GB
+Balgownie	AU
+Besisahar	NP
+Bauvin	FR
+Bajos de Chila	MX
+Bedevlya	UA
+Bishkul	KZ
+Bacuag	PH
+Batu Tiga	MY
+Belen	NI	Belén
+Baghaula	IN
+Buedu	SL
+Bugyi	HU
+Belen	CO	Belén
+Barra de Carrasco	UY
+Basse-Nendaz	CH
+Bennebroek	NL
+Bobruwada	IN
+Bantilan	PH
+Bayanpur	IN	Bayānpur
+Booragoon	AU
+Basehor	US
+Brownsfield	US
+Bavtugay	RU
+Bussoleno	IT
+Brotton	GB
+Balaclava	AU
+Bagan Samak	MY
+Bar-sur-Aube	FR
+Bokhan	RU
+Bureya	RU
+Barf Anbar	IR	Barf Anbār
+Bocas del Toro	PA
+Bantogon	PH
+Barrowford	GB
+Ballston Spa	US
+Bracigliano	IT
+Brumov-Bylnice	CZ
+Berryville	US
+Barnt Green	GB
+Bellbowrie	AU
+Bodokro	CI
+Botuvera	BR	Botuverá
+Bavel	NL
+Brauna	BR	Braúna
+Bakov nad Jizerou	CZ
+Belisce	HR	Belišće
+Bounafla	CI
+Breguiagui	CI	Bréguiagui
+Blaufelden	DE
+Bocaina de Minas	BR
+Bankilare	NE	Bankilaré
+Bouillon	BE
+Bamunpara	IN
+Buchrain	CH
+Bellegarde	FR
+Bullange	BE
+Baguio Villa	HK
+Bankoli	IN	Bānkoli
+Bazarnyye Mataki	RU
+Beya	RU
+Bickenbach	DE
+Boueni	YT	Bouéni
+Bedford	AU
+Beveren-Leie	BE
+Blendecques	FR
+Byron	US
+Bokpyin	MM
+Bhagirathpur	IN	Bhāgīrathpur
+Beltran	AR	Beltrán
+Bourne End	GB
+Bridge of Allan	GB
+Bhardua	IN
+Bissegem	BE
+Biratori	JP
+Bien Unido	PH
+Bolkow	PL	Bolków
+Bat Hefer	IL	Bat H̱efer
+Baluntaicun	CN
+Briarwood	CA
+Bychawa	PL
+Boll	DE
+Benejuzar	ES	Benejúzar
+Bovingdon	GB
+Bridgwater Forest	CA
+Bacolod	PH
+Bebouo-sibouo	CI	Bébouo-sibouo
+Boulevard Park	US
+Berzunti	RO	Berzunţi
+Bordusani	RO	Borduşani
+Bliss Corner	US
+Bonnybridge	GB
+Borogontsy	RU
+Big Flats	US
+Blaye	FR
+Barro	PT
+Besnate	IT
+Barntrup	DE
+Bawakaha	CI
+Baturyn	CA
+Batwar Salarzai	PK
+Banoufla	CI
+Bystrice	CZ	Bystřice
+Blablata	CI
+Bonares	ES
+Boua	CI
+Bungal	IN
+Buchenbach	DE	Büchenbach
+Bacurituba	BR
+Beas de Segura	ES
+Bennett Springs	AU
+Bilohirya	UA
+Blonay	CH
+Botzingen	DE	Bötzingen
+Boz-Beshik	KG
+Bongabar	IN	Bongabār
+Bounantinfla	CI
+Basud	PH
+Bucu	RO
+Buenavista del Norte	ES
+Blagodatnoye	RU
+Buldern	DE
+Balha	IN
+Brixworth	GB
+Busalla	IT
+Baarlo	NL
+Big Bear Lake	US
+Bennewitz	DE
+Billahio	CI
+Bisbee	US
+Boa Ventura	BR
+Balila	JO	Balīlā
+Baud	FR
+Bannockburn	AU
+Briey	FR
+Benfeld	FR
+Bela Vista	PT
+Belmont	CA
+Beynost	FR
+Bobrovskiy	RU
+Barrow upon Soar	GB
+Bazman	IR	Bazmān
+Bolong	PH
+Bellaa	MA
+Borkum	DE
+Bara	IN	Bāra
+Budleigh Salterton	GB
+Beaverbrook	CA
+Brusaporto	IT
+Bled	SI
+Barra do Chapeu	BR	Barra do Chapéu
+Brintnell	CA
+Bran	RO
+Bear Valley Springs	US
+Berezna	UA
+Bhim Kanari	IN
+Beylerbeyi	TR
+Berla	IN
+Bratske	UA
+Berowra Heights	AU
+Bonzi	CI
+Bukit Damansara	MY
+Birdsboro	US
+Braunlage	DE
+Breitenbrunn	DE
+Bret Harte	US
+Bulata	PH
+Bada	RU
+Bamut	RU
+Belgern	DE
+Bonneveine	FR
+Bastad	SE	Båstad
+Bredstedt	DE
+Baquero Norte	PH
+Bhainsa	IN
+Batar	RO	Batăr
+Boahia	CI
+Bucecea	RO
+Bet Arye	PS
+Badakodanda	IN
+Bayevo	RU
+Bazas	FR
+Beylikova	TR
+Bad Muenstereifel	DE	Bad Münstereifel
+Bungay	GB
+Bankview	CA
+Bereni-Dialla	CI	Béréni-Dialla
+Bodesti	RO	Bodeşti
+Bagno a Ripoli	IT
+Bientina	IT
+Bottanuco	IT
+Barzano	IT	Barzanò
+Brookshire	US
+Bokaytelep	HU	Bókaytelep
+Bregnano	IT
+Barla	IN
+Belyayevka	RU
+Briar Chapel	US
+Boretto	IT
+Bakro	CI
+Bullsbrook	AU
+Bela Vista	CV
+Bajiao	CN
+Bum	AZ
+Boalo	ES
+Bonchamp-les-Laval	FR	Bonchamp-lès-Laval
+Bridgeville	US
+Bacong	PH
+Bradu	RO
+Baochuang Estate	CN
+Buermoos	AT	Bürmoos
+Bayanga	PH
+Blackrod	GB
+Brikama Ba	GM
+Bavaniste	RS	Bavanište
+Bridgeview	CA
+Buellton	US
+Bayston Hill	GB
+Bhandardaha	IN	Bhandārdaha
+Bible Hill	CA
+Bandoli	CI
+Benjamin Hill	MX	Benjamín Hill
+Brech	FR
+Bruckberg	DE
+Budhpura	IN
+Bannalec	FR
+Boambee East	AU
+Bezdead	RO
+Bierutow	PL	Bierutów
+Bachajon	MX	Bachajón
+Bad Ragaz	CH
+Baie Sainte Anne	SC
+Borup	DK
+Barreal	AR
+Buenavista	CO
+Baltati	RO	Bălţaţi
+Belecke	DE
+Barberaz	FR
+Balibago	PH
+Bisignano	IT
+Bizanos	FR
+Breslau	CA
+Brito	PT
+Bidford-on-Avon	GB
+Barun	BD	Bārun
+Bronnoysund	NO	Brønnøysund
+Beinleu	CI	Béinleu
+Bazang	CN
+Bolton Hill	US
+Baric	RS	Barič
+Bokovskaya	RU
+Burang	CN
+Batobalane	PH
+Baryshevo	RU
+Bojnice	SK
+Bidart	FR
+Bad Lauchstaedt	DE	Bad Lauchstädt
+Belvedere	CA
+Baluseni	RO	Băluşeni
+Bohdanivka	UA
+Bedarrides	FR	Bédarrides
+Bukit Pinang	MY
+Babien	CI
+Bacon	PH
+Biddinghuizen	NL
+Boipelo	ZA
+Bryn Mawr	US
+Babirwa	ZA
+Biland	IR	Bīland
+Bowluvada	IN
+Ban Kata	TH
+Ban Mai Khao	TH
+Banki	NG
+Barani	BF
+Barybino	RU
+Bhamdoun el Mhatta	LB	Bhamdoûn el Mhatta
+Bilston	GB
+Bogazkent	TR	Boğazkent
+Borovlyany	BY
+Breakeyville	CA
+Breitscheid	DE
+Brig	CH
+Birstonas	LT	Birštonas
+Bugai	LT	Būgai
+Baisogala	LT
+Baltoji Voke	LT	Baltoji Vokė
+Butrimonys	LT
