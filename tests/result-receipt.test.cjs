@@ -163,6 +163,15 @@ test("demo displays fictional profile; save updates record once; language toggle
   await get("claim").onsubmit({preventDefault(){}});assert.equal(get("history").children.filter(r=>r.className==="series-row").length,4);
   get("lang").onclick();assert.match(get("saved").textContent,/DEMO/);
 });
+test("compact badges appear after verified records and history, within achievements",()=>{
+  const html=require("node:fs").readFileSync(require("node:path").join(__dirname,"../result.html"),"utf8");
+  const section=html.slice(html.indexOf('id="panel-achievements"'),html.indexOf('id="panel-training"'));
+  assert.ok(section.indexOf('id="records"')>=0);
+  assert.ok(section.indexOf('id="records"')<section.indexOf('id="history"'));
+  assert.ok(section.indexOf('id="history"')<section.indexOf('id="collection"'));
+  assert.match(section,/id="badges" class="badges"/);
+  assert.doesNotMatch(section,/collectionHint/);
+});
 test("pilot page displays test warning with no save or fabricated profile",async()=>{
   const token=make({keyId:PILOT});let requests=0;
   const {get,ready,writes}=runPage("","#p="+token,async(url,o)=>{
