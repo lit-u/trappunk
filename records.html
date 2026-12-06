@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#34216c"><title>TRAPFAN RECORDS · Preview</title>
+<link rel="stylesheet" href="/assets/records.css">
+<script defer src="/assets/profile-countries.js"></script><script defer src="/assets/profile-age-groups.js"></script><script defer src="/assets/records-model.js"></script><script defer src="/assets/records-page.js"></script>
+</head>
+<body><main>
+<header><a href="/index.html" aria-label="TRAPFAN"><img src="/assets/trapfan-header-logo.webp" alt="TRAPFAN" width="360" height="92"></a><div class="top-actions"><a id="profile-link" href="/me?demo=1&amp;profile=1" data-t="profile">MANO PROFILIS · DEMO</a><button type="button" id="lang" aria-label="English / Lithuanian">EN</button></div></header>
+<section class="hero"><div><p class="eyebrow">TRAPFAN · VERIFIED RECORDS CONCEPT</p><h1 id="page-title">WORLD RECORDS</h1><p id="subtitle">Patvirtintų TFGUN QR rekordų lentelės ir statistika.</p></div><div class="hero-mark" aria-hidden="true">25<span>/25</span></div></section>
+<p class="demo-note" data-t="demo">DEMO · Visi dalyviai, rezultatai ir renginiai išgalvoti. Nėra ryšio su tikra duomenų baze.</p>
+<nav id="scopes" aria-label="Rezultatų kontekstai"></nav>
+<section id="event-picker" class="panel" hidden><div class="section-title"><h2 data-t="events">Renginiai</h2><span class="pill" data-t="managed">Tik administratoriaus kuriami</span></div><div id="event-list"></div></section>
+<section id="filters" class="panel">
+  <div class="section-title"><h2 data-t="filters">Filtrai</h2><button id="reset" type="button" class="text-btn" data-t="reset">Išvalyti filtrus</button></div>
+  <div id="mode-buttons" class="modes" role="group" aria-label="Kategorija"></div>
+  <div class="filter-grid">
+    <label><span>H/C</span><select id="hc"></select></label>
+    <label><span data-t="program">ISSF programa</span><select id="program"></select></label>
+    <label><span data-t="country">Šalis</span><select id="country"></select></label>
+    <label><span data-t="city">Miestas</span><select id="city"></select></label>
+    <label><span data-t="gender">Lytis</span><select id="gender"></select></label>
+    <label><span data-t="ageGroup">Amžiaus grupė</span><select id="ageGroup"></select></label>
+    <label><span data-t="year">Rezultato metai</span><select id="year"></select></label>
+    <label><span data-t="rankBy">Rikiuoti pagal</span><select id="metric"></select></label>
+  </div>
+  <p class="privacy" data-t="privacy">Šalis, miestas, lytis ir amžiaus grupė į filtrus patenka tik su atskiru sutikimu. Amžiaus grupių įskaitos demonstruojamos išgalvotais duomenimis.</p>
+</section>
+<section id="summary" class="summary" aria-label="Statistika"></section>
+<section id="results-panel" class="panel results"><div class="section-title"><h2 data-t="results">Rezultatai</h2><div class="view-switch" id="view-switch" role="group" aria-label="View"></div></div><p class="hint" id="result-caption"></p><div id="results" aria-live="polite"></div><div id="player-detail" hidden></div></section>
+<footer><span>TRAPFAN RECORDS · PREVIEW</span><a id="docs-link" href="/docs/index.html" data-t="docs">ŽINYNAS</a></footer>
+</main></body></html>

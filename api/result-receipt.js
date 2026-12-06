@@ -42,6 +42,7 @@ module.exports=async function handler(req,res){
       if(["publicProfile","publicResults"].includes(body.action))return res.status(404).json({error:"public_not_found"});
       if(!pilotAuthorized(process.env,body.recoveryToken))return res.status(403).json({error:"pilot_invite"});
       if(body.action==="updateProfile"&&(body.isPublic!==false ||
+          (body.card?.ageGroup!=null && !require("../assets/profile-age-groups.js").adult(body.card.ageGroup)) ||
           (body.card?.age!=null && body.card.age!=="" && Number(body.card.age)<18)))
         return res.status(403).json({error:"pilot_private"});
       // Registration is an explicit step; a QR can never create a pilot participant.

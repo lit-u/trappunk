@@ -140,7 +140,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
       if(!k.startsWith("trapfan-profile-skin-v1:")&&!k.startsWith("trapfan-profile-avatar-v1:"))throw Error("unexpected storage write");
       preferences.set(k,v);
     }},
-    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileCountries:require("../assets/profile-countries.js"),ProfileLocations:require("../assets/profile-locations.js"),TrapTraining:require("../assets/training-import.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
+    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileAgeGroups:require("../assets/profile-age-groups.js"),ProfileCountries:require("../assets/profile-countries.js"),ProfileLocations:require("../assets/profile-locations.js"),TrapTraining:require("../assets/training-import.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
   const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
   return {get,ready,writes,root:ctx.document.documentElement,preferences,qrPayloads};
 }
@@ -292,18 +292,18 @@ test("server settings override local preferences; owner submits exact change",as
   const p={name:"TEST",id:"TF-100000",handleChangesRemaining:3,card:{city:"VILNIUS",age:31,gunSerial:"003"},history:[],best:[],settings:{handle:"test-old",skin:"pro",avatar:"goth",isPublic:false}};
   const {get,ready,root,preferences,qrPayloads}=runPage("","",async(url,o)=>{
     const req=JSON.parse(o.body);requests.push(req);
-    return {ok:true,json:async()=>({profile:req.action==="profile"?p:{...p,handleChangesRemaining:2,name:req.card.name.toUpperCase(),card:{city:req.card.city,age:req.card.age,gunSerial:req.card.gunSerial},settings:{handle:req.card.name.toLowerCase(),skin:req.skin,avatar:req.avatar,isPublic:req.isPublic}}})};
+    return {ok:true,json:async()=>({profile:req.action==="profile"?p:{...p,handleChangesRemaining:2,name:req.card.name.toUpperCase(),card:{city:req.card.city,ageGroup:req.card.ageGroup,gunSerial:req.card.gunSerial},settings:{handle:req.card.name.toLowerCase(),skin:req.skin,avatar:req.avatar,isPublic:req.isPublic}}})};
   },a,new Map([["trapfan-profile-skin-v1:TF-100000","master"]]),"/me");
   await ready;assert.equal(root["data-skin"],"pro");assert.equal(get("avatar-art")["data-avatar"],"goth");
   assert.equal(get("profile-tabs").hidden,false);assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
   get("tab-profile").onclick();assert.equal(get("panel-profile").hidden,false);assert.equal(get("panel-achievements").hidden,true);
   assert.equal(get("handle-quota").textContent,"Liko Nick pakeitimų: 3 / 12 mėn.");assert.equal(get("handle-quota").hidden,false);
-  assert.equal(get("card-name").value,"TEST");assert.equal(get("card-city").value,"VILNIUS");assert.equal(get("card-age").value,"31");assert.equal(get("card-serial").value,"003");
-  get("card-name").value="Benino";get("card-name").oninput();get("card-age").value="";get("public-toggle").checked=true;
+  assert.equal(get("card-name").value,"TEST");assert.equal(get("card-city").value,"VILNIUS");assert.equal(get("card-age-group").value,"");assert.equal(get("card-serial").value,"003");
+  get("card-name").value="Benino";get("card-name").oninput();get("card-age-group").value="22+";get("public-toggle").checked=true;
   get("skin").value="funny";get("skin").onchange();get("avatar-select").value="punk";get("avatar-select").onchange();
   get("lang").onclick();assert.equal(get("handle").textContent,"trapfan.com/@benino");
   await get("profile-settings").onsubmit({preventDefault(){}});
-  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,isPublic:true,skin:"funny",avatar:"punk",card:{name:"Benino",city:"VILNIUS",age:null,gunSerial:"003",gender:null,country:null,countryPublic:false}});
+  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,isPublic:true,skin:"funny",avatar:"punk",card:{name:"Benino",city:"VILNIUS",ageGroup:"22+",gunSerial:"003",gender:null,country:null,countryPublic:false}});
   assert.equal(get("public-link").href,"/@benino");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"Nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-nick").textContent,"BENINO");assert.equal(get("panel-profile").hidden,false);get("tab-achievements").onclick();assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
   assert.equal(preferences.get("trapfan-profile-skin-v1:TF-100000"),"master");
 });
@@ -475,12 +475,12 @@ test("profile editor persists and clears optional fields, private flag visible t
     return {ok:true,json:async()=>({profile:p})};
   },a,new Map(),"/me");
   await ready;assert.equal(get("card-country").children.length,250);assert.equal(get("profile-flag").hidden,true);
-  get("tab-profile").onclick();get("card-country").value="LT";get("card-country").onchange();get("card-gender").value="female";get("card-age").value="33";
+  get("tab-profile").onclick();get("card-country").value="LT";get("card-country").onchange();get("card-gender").value="female";get("card-age-group").value="22+";
   await get("profile-settings").onsubmit({preventDefault(){}});
-  assert.equal(p.card.gender,"female");assert.equal(p.card.age,33);assert.equal(p.card.country,"LT");assert.equal(p.card.countryPublic,false);assert.equal(get("profile-flag").textContent,"🇱🇹");
-  get("card-gender").value="";get("card-country").value="";get("card-country").onchange();get("card-age").value="";
+  assert.equal(p.card.gender,"female");assert.equal(p.card.ageGroup,"22+");assert.equal(p.card.country,"LT");assert.equal(p.card.countryPublic,false);assert.equal(get("profile-flag").textContent,"🇱🇹");
+  get("card-gender").value="";get("card-country").value="";get("card-country").onchange();get("card-age-group").value="";
   await get("profile-settings").onsubmit({preventDefault(){}});
-  assert.equal(p.card.gender,null);assert.equal(p.card.age,null);assert.equal(p.card.country,null);assert.equal(get("profile-flag").hidden,true);
+  assert.equal(p.card.gender,null);assert.equal(p.card.ageGroup,null);assert.equal(p.card.country,null);assert.equal(get("profile-flag").hidden,true);
 });
 
 test("local city catalog offers country-qualified options, diacritics and country-only choices",()=>{
@@ -527,4 +527,17 @@ test("combined location selection, country-only and manual edit preserve explici
   assert.equal(p.card.city,"Nedidelis kaimas");assert.equal(p.card.country,"LT");
   get("location-clear").onclick();await get("profile-settings").onsubmit({preventDefault(){}});
   assert.equal(p.card.city,"");assert.equal(p.card.country,null);
+});
+
+test("age group save/clear never infers or rewrites legacy age, rejects unsupported groups",async()=>{
+  let m={id:100001,name:"TEST",city:"",age:31,age_group:null,gun_serial:null};
+  const db={member:async()=>({...m}),savedHandle:async()=>"test",nickBaseline:async()=>{throw Error("unexpected quota change");},updateSettings:async()=>{},
+    updateCard:async(member,p)=>{assert.equal(member.id,100001);assert.equal(p.age,31);m={...m,age_group:p.ageGroup};return m;},
+    profile:async member=>({id:member.id,card:{ageGroup:member.age_group},history:[17]})};
+  const body={recoveryToken:a,skin:"pro",avatar:"punk",isPublic:false,card:{name:"TEST",city:"",gunSerial:null}};
+  for(const group of ["22+","60+",null]){
+    assert.deepEqual(await updateProfile(db,{...body,card:{...body.card,ageGroup:group}}),{profile:{id:100001,card:{ageGroup:group},history:[17]}});
+    assert.equal(m.age,31);
+  }
+  await assert.rejects(updateProfile(db,{...body,card:{...body.card,ageGroup:"33"}}),{code:"invalid_card"});
 });
