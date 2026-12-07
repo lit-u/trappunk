@@ -51,3 +51,7 @@ English is the default. One shared header switch stores the visitor's explicit l
 - [llms.txt](llms.txt) (compact topic index) and [llms-full.txt](llms-full.txt) (complete plain-text bundle).
 - Canonical topic sources: `docs/*.md`; matching `docs/*.html` pages are static mirrors for browser reading and search discovery.
 - When a user-visible firmware or website behavior is confirmed, update the relevant Markdown, its HTML mirror, the complete bundle and status/date as applicable in the same documentation change. Do not present an untested pilot as released. No firmware code, private implementation, credentials, personal data or raw result proofs belong in public docs.
+
+### Connect another browser (Preview only)
+
+Profile → Connect another device → one-use QR / copy link or code. A second browser opens `/connect.html` and explicitly confirms sign-in; no email, no new participant. Pair code: 256-bit random, expires in 5 minutes, server stores only its SHA-256 digest; one pending code per participant. Linked browser credential is independent, expires after 90 days, max 10 concurrent linked browsers; primary recovery credential is never copied. Primary can revoke all linked sessions and pending codes. Linked devices can disconnect themselves. Existing browser credential is not intentionally overwritten. Participant QR, signed TFGUN result QR and profile login QR are distinct. See [Preview migration and security notes](docs/profile-connect.md).

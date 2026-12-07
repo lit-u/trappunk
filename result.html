@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="theme-color" content="#37216d">
 <title>Olympic Trap – Mano pasiekimai</title>
-<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/assets/training-import.js"></script><script defer src="/assets/profile-countries.js"></script><script defer src="/assets/profile-locations.js"></script><script defer src="/result.js"></script>
+<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/assets/training-import.js"></script><script defer src="/assets/profile-countries.js"></script><script defer src="/assets/profile-locations.js"></script><script defer src="/result.js"></script><script defer src="/assets/profile-connect.js"></script>
 </head>
 <body>
 <main>
@@ -39,6 +39,7 @@
   <form id="claim" hidden>
     <div id="new-profile" hidden><label for="nickname" data-msg="nickname">Tavo slapyvardis</label><input id="nickname" name="nickname" type="text" maxlength="20" autocomplete="off" placeholder="NICK"><label class="agreement"><input type="checkbox" id="consent"><span data-msg="consent">Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.</span></label></div>
     <button class="primary" type="submit" id="save" data-msg="save">Išsaugoti rezultatą</button>
+    <a class="secondary connect-login" id="connect-claim-login" href="/connect.html" data-pair="login" hidden>Prisijungti iš kito įrenginio</a>
   </form>
   <p id="saved" class="saved" hidden data-msg="saved">✓ Rezultatas išsaugotas.</p>
 </section>
@@ -98,6 +99,22 @@
     <p class="small" id="settings-status" role="status" aria-live="polite"></p>
     <a class="profile-link-text" id="public-link" hidden></a>
   </form>
+  <section class="connect-box" id="profile-connect" hidden aria-labelledby="connect-title">
+    <h3 id="connect-title" data-pair="title">Prijungti kitą įrenginį</h3>
+    <p class="small" data-pair="hint">Tas pats profilis ir rezultatai telefone bei kompiuteryje.</p>
+    <button class="secondary" id="connect-issue" type="button" data-pair="issue">Generuoti prisijungimo QR</button>
+    <div id="connect-active" hidden>
+      <p class="small" data-pair="scan">Nuskenuok kitu įrenginiu arba nukopijuok nuorodą. Nesidalink su kitais.</p>
+      <canvas id="connect-qr" width="360" height="360" aria-label="One-time login QR"></canvas>
+      <p id="connect-countdown" class="connect-countdown" role="status"></p>
+      <button class="secondary" id="connect-copy" type="button" data-pair="copy">Kopijuoti prisijungimo nuorodą</button>
+      <label class="small" for="connect-code" data-pair="manual">Arba nukopijuok vienkartinį kodą</label><input id="connect-code" type="text" autocomplete="off" spellcheck="false" readonly>
+      <button class="text-action" id="connect-cancel" type="button" data-pair="cancel">Atšaukti kodą</button>
+    </div>
+    <button class="text-action" id="connect-revoke" type="button" data-pair="revoke">Atjungti visus susietus įrenginius</button>
+    <button class="text-action" id="connect-disconnect" type="button" data-pair="disconnect" hidden>Atjungti šį įrenginį</button>
+    <p class="small" id="connect-status" role="status" aria-live="polite"></p>
+  </section>
   <details class="player-card" id="member-card" hidden><summary data-msg="register">Dalyvio QR kortelė</summary>
     <div class="qr-card"><canvas id="member-qr" width="348" height="348" aria-label="Player QR code"></canvas><strong id="member-qr-id"></strong><p id="member-qr-name"></p></div>
     <details class="card-extras"><summary data-msg="extraActions">Papildomi veiksmai</summary><button class="text-action" type="button" id="download-qr" data-msg="downloadQr">Atsisiųsti QR (PNG)</button><button class="text-action" type="button" id="backup-recovery" data-msg="backupRecovery">Išsisaugoti privačią atkūrimo nuorodą</button><p class="small" data-msg="backupHint">Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.</p><p id="backup-status" class="small" role="status"></p></details>
@@ -134,7 +151,7 @@
     <div class="series-legend"><span><i class="outcome-1">✓</i> HIT1</span><span><i class="outcome-2">2</i> HIT2</span><span><i class="outcome-3">×</i> MISS</span></div><div id="training-history" class="history"></div>
   </div>
 </section>
-<section class="panel" id="no-profile" hidden><h2 data-msg="getprofile">Tavo profilis</h2><p data-msg="profilehint">Vienas dalyvio kodas – treniruotėms ir varžyboms.</p><a class="secondary" id="register" href="/register.html" data-msg="register">Dalyvio kortelė</a></section>
+<section class="panel" id="no-profile" hidden><h2 data-msg="getprofile">Tavo profilis</h2><p data-msg="profilehint">Vienas dalyvio kodas – treniruotėms ir varžyboms.</p><a class="secondary" id="register" href="/register.html" data-msg="register">Dalyvio kortelė</a><a class="secondary connect-login" id="connect-login" href="/connect.html" data-pair="login" hidden>Prisijungti iš kito įrenginio</a><button type="button" class="text-action" id="connect-forget" data-pair="forget" hidden>Pašalinti nebegaliojantį prisijungimą</button></section>
 <section class="panel" id="country-results" hidden><h2 data-msg="countryResults">Vieši patvirtinti rekordai pagal šalį</h2><p class="small" data-msg="countryResultsHint">Ne oficialus varžybų reitingas. Rodoma iki 100 įrašų.</p><form id="country-filter-form"><label for="country-filter" data-msg="cardCountry">Šalis</label><select id="country-filter" required></select><button class="secondary" type="submit" data-msg="countrySearch">Rodyti</button></form><p class="small" id="country-status" role="status"></p><div id="country-list"></div></section>
 <p class="small footer" id="privacy-footer" data-msg="privacy">QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.</p>
 <p class="small footer" id="own-profile-link" hidden><a class="secondary" href="/me" data-msg="goToProfile">Mano pasiekimai</a></p>

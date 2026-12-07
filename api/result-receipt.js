@@ -1,5 +1,6 @@
 "use strict";
 const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,loadPublicResults,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
+const {connectEnabled}=require("../lib/profile-connect.cjs");
 const {withTransaction}=require("../lib/result-receipt-db.cjs");
 const {restrictedPilot,pilotEnabled,pilotAuthorized}=require("../lib/participant-registration.cjs");
 function enabled(){return pilotEnabled(process.env,"TF_RESULT_RECEIPTS_ENABLED");}
@@ -57,7 +58,7 @@ module.exports=async function handler(req,res){
       if(body.action==="publicProfile")return loadPublicProfile(tx,body.handle);
       if(body.action==="publicResults")return loadPublicResults(tx,body.country);
       return claim(tx,body);
-    },{restricted,previewScoped:process.env.VERCEL_ENV==="preview"&&process.env.TF_TRAINING_ENABLED==="1"});
+    },{restricted,connect:connectEnabled(process.env),previewScoped:process.env.VERCEL_ENV==="preview"&&process.env.TF_TRAINING_ENABLED==="1"});
     if(restricted&&body.action==="inspect"&&!response.profile)return res.status(404).json({error:"profile_required"});
     if(restricted&&response.profile)response.profile.restrictedPilot=true;
     return res.status(200).json(response);
