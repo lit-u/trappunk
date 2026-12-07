@@ -1278,5 +1278,6 @@ var cache={};
 function require(id){if(cache[id])return cache[id].exports;var m={exports:{}};cache[id]=m;modules[id](m,m.exports,require);return m.exports;}
 var QR=require('./index'), M=require('./QRErrorCorrectLevel').M;
 function matrix(id){if(!/^TF-[0-9]{6}$/.test(id))throw Error('Invalid ID');var qr=new QR(1,M);qr.addData(id);qr.make();return Array.from({length:qr.getModuleCount()},function(_,r){return Array.from({length:qr.getModuleCount()},function(_,c){return qr.isDark(r,c);});});}
-if(typeof module==='object'&&module.exports)module.exports=matrix;else root.trapfanQR=matrix;
+function connectMatrix(url){if(typeof url!=='string'||url.length>300||!/^https:\/\/[a-zA-Z0-9.-]+(?::[0-9]+)?\/connect\.html\?(?:lang=(?:lt|en)&)?(?:demo=1&)?v=1#c=[0-9a-f]{64}$/.test(url))throw Error('Invalid connect URL');var qr=new QR(0,M);qr.addData(url);qr.make();return Array.from({length:qr.getModuleCount()},function(_,r){return Array.from({length:qr.getModuleCount()},function(_,c){return qr.isDark(r,c);});});}
+if(typeof module==='object'&&module.exports){module.exports=matrix;module.exports.connectMatrix=connectMatrix;}else{root.trapfanQR=matrix;root.trapfanConnectQR=connectMatrix;}
 })(globalThis);

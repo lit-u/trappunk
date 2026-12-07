@@ -361,7 +361,7 @@ function drawMemberQR(){
   qrId=profile.id;
 }
 $("download-qr").onclick=()=>{if(publicView||demo||!profile?.card||qrId!==profile.id)return;const a=document.createElement("a");a.download=profile.id+".png";a.href=$("member-qr").toDataURL("image/png");a.click();};
-$("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential)return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
+$("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential||credential.startsWith("s1_"))return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
 function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
 // Display original completion time in the viewer's local timezone; never use import time.
 function seriesDate(r){
@@ -472,6 +472,7 @@ function render(){
   $("footer-tree").href="/challenge.html?lang="+lang;
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
   drawMemberQR();
+  $("backup-recovery").hidden=!!credential?.startsWith("s1_");
   $("status").textContent=t(statusKey);
   $("skin-picker").hidden=publicView;
   $("own-profile-link").hidden=!publicView;
@@ -507,11 +508,13 @@ function render(){
     $("saved").hidden=!saved; if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
   }
   renderProfile();
+  globalThis.TrapProfileConnect?.sync({profile,credential,publicView,demo:profileDemo,lang});
+  globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
 }
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
 const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
 const demoProfile={name:"TEST ALPHA",id:"TF-000001 · DEMO",best:[{h:2,c:2,program:3,score:19,series:2},{h:1,c:2,program:1,score:14,series:1}],history:[{h:2,c:2,program:3,score:19,end:1796100000},{h:2,c:2,program:3,score:16,end:1796000000},{h:1,c:2,program:1,score:14,end:1795900000}]};
-function readCredential(){try{const v=localStorage.getItem(KEY);return /^[a-f0-9]{64}$/.test(v||"")?v:null;}catch{return null;}}
+function readCredential(){try{const v=localStorage.getItem(KEY);return /^(?:s1_)?[a-f0-9]{64}$/.test(v||"")?v:null;}catch{return null;}}
 function createCredential(){
   const v=Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,"0")).join("");
   // Keep the SAME recovery credential as register.html, including retries.

@@ -1,0 +1,147 @@
+/* Private profile extension. All real decisions are server-side. No credential
+ * is sent in a URL, persisted by this module, logged or used on a public profile. */
+(()=>{"use strict";
+const $=id=>document.getElementById(id);
+const words={
+ lt:{messages:"ŽINUTĖS",teams:"KOMANDOS",myTeams:"Mano komandos",noTeams:"Dar nepriklausai komandai.",noMessages:"Žinučių nėra.",demo:"DEMO · išgalvoti dalyviai, duomenys neišsaugomi",role:"Demonstracijos dalyvis",admin:"TRAPFAN ADMIN",self:"Tu",inbox:"Gautos ir siųstos žinutės",support:"Susisiekti su administratoriumi",broadcast:"Pranešimas visiems",event:"Kvietimas į renginį (15+)",team:"Komandos pokalbis",pm:"Asmeninė žinutė",recipient:"Dalyvio ID (TF-100002)",text:"Žinutė",send:"Siųsti",refresh:"Atnaujinti",markRead:"Perskaityta",readAll:"Pažymėti rodomas perskaitytomis",new:"Nauja",create:"Sukurti komandą · ADMIN",name:"Komandos pavadinimas",size:"Komandos dydis",invite:"Kviesti narį",accept:"Priimti",decline:"Atmesti",leave:"Palikti komandą",archive:"Užbaigti komandą",leaveConfirm:"Pasikeitus sudėčiai, ši komandos versija uždaroma. Individualūs rezultatai liks. Tęsti?",requestTeam:"Prašyti sukurti komandą",teamRequest:"Norėčiau sukurti komandą: ",draft:"Renkama sudėtis",active:"Aktyvi",archived:"Archyvas",invited:"Kvietimas",accepted:"Narys",former:"Buvęs narys",declined:"Atmesta",pending:"Laukiama sutikimo",teamChatRule:"Komandos pokalbis nuo 10+. Moderuojamas; nesiųsk asmeninių kontaktų.",teamChatLocked:"Komandos pokalbis neprieinamas pagal privataus profilio nustatymus.",eventRule:"Kvietimai į renginius nuo 15+.",pmRule:"PM nuo 18+, tik abiem sutikus. Amžiaus grupė deklaruojama, ne patvirtinta.",pmEnable:"Leisti asmenines žinutes",pmDisable:"Išjungti asmenines žinutes",pmUnavailable:"PM neprieinamos. Su administratoriumi gali susisiekti visada.",contacts:"Kontaktai",contactRequest:"Siųsti bendravimo kvietimą",block:"Blokuoti",unblock:"Atblokuoti",blocked:"Blokuojami dalyviai",report:"Pranešti",reportReason:"Pranešimo priežastis",abuse:"Netinkamas elgesys",spam:"Šlamštas",unsafe:"Nesaugus turinys",other:"Kita",reports:"Pranešimai apie pažeidimus",review:"Peržiūrėta",suspend:"Sustabdyti pokalbius",unsuspend:"Atkurti pokalbius",suspendHint:"Sustabdo TEAM ir PM, bet palieka pagalbos kanalą.",confirmSendAll:"Siųsti šį pranešimą visiems esamiems dalyviams?",ok:"Atlikta.",forbidden:"Šis veiksmas neleidžiamas.",not_available:"Nepasiekiama.",invalid_request:"Patikrink įvestus duomenis.",already_member:"Dalyvis jau yra tokio dydžio komandoje.",team_full:"Komandoje nėra laisvų vietų.",already_invited:"Kvietimas jau pateiktas.",team_exists:"Tokia komanda jau yra.",contact_details:"Komandos ir PM pokalbiuose nesidalyk privačiais kontaktais ar nuorodomis.",rate_limit:"Per daug veiksmų. Bandyk vėliau.",unavailable:"Nepavyko pasiekti žinučių. Bandyk vėliau.",profile_required:"Prisijunk prie savo profilio.",community_closed:"Žinutės dar neįjungtos.",confirmBlock:"Blokuoti šį dalyvį?",unknown:"Nežinoma",newInvites:"Nauji kvietimai",all:"Visos",safety:"Žinutės privačios; komandos pokalbius prižiūri administratorius. Pažeidimus galima pranešti. Nenaudok asmeninių kontaktų.",moderate:"Administravimas"},
+ en:{messages:"MESSAGES",teams:"TEAMS",myTeams:"My teams",noTeams:"You are not in a team yet.",noMessages:"No messages.",demo:"DEMO · fictional players; nothing is saved",role:"Demo participant",admin:"TRAPFAN ADMIN",self:"You",inbox:"Inbox and sent messages",support:"Contact administrator",broadcast:"Message everyone",event:"Event invitation (15+)",team:"Team chat",pm:"Private message",recipient:"Participant ID (TF-100002)",text:"Message",send:"Send",refresh:"Refresh",markRead:"Mark read",readAll:"Mark displayed messages read",new:"New",create:"Create team · ADMIN",name:"Team name",size:"Team size",invite:"Invite member",accept:"Accept",decline:"Decline",leave:"Leave team",archive:"Archive team",leaveConfirm:"Changing the roster archives this team version. Individual results are preserved. Continue?",requestTeam:"Request a team",teamRequest:"I'd like to create a team: ",draft:"Forming roster",active:"Active",archived:"Archived",invited:"Invitation",accepted:"Member",former:"Former member",declined:"Declined",pending:"Awaiting consent",teamChatRule:"Team chat from 10+. Moderated; don't share private contacts.",teamChatLocked:"Team chat unavailable under your private profile settings.",eventRule:"Event invitations from 15+.",pmRule:"PM from 18+, with mutual consent. Age groups are self-declared, not verified.",pmEnable:"Allow private messages",pmDisable:"Disable private messages",pmUnavailable:"PM unavailable. You can always contact admin.",contacts:"Contacts",contactRequest:"Send contact invitation",block:"Block",unblock:"Unblock",blocked:"Blocked participants",report:"Report",reportReason:"Reason",abuse:"Abusive behaviour",spam:"Spam",unsafe:"Unsafe content",other:"Other",reports:"Safety reports",review:"Reviewed",suspend:"Suspend chat",unsuspend:"Restore chat",suspendHint:"Stops TEAM and PM, but keeps support available.",confirmSendAll:"Send this message to all current participants?",ok:"Done.",forbidden:"This action is not permitted.",not_available:"Unavailable.",invalid_request:"Check your input.",already_member:"Already in a team of this size.",team_full:"No slots available.",already_invited:"Invitation already exists.",team_exists:"This team already exists.",contact_details:"Do not share private contact details or links in member chat.",rate_limit:"Too many actions. Try again later.",unavailable:"Could not load messages. Try again later.",profile_required:"Sign in to your profile.",community_closed:"Messaging is not enabled yet.",confirmBlock:"Block this participant?",unknown:"Unknown",newInvites:"New invitations",all:"All",safety:"Messages are private; team chat is moderated by admin. Report abuse. Don't share personal contact information.",moderate:"Administration"}};
+let ctx={},feature=false,checked=false,checking=false,loaded=null,mode="messages",busy=false,open=false,status="",epoch=0,who=100002,selectedFilter="all",supportPrefill="";
+let lastLoad=0;
+const fixture=TrapCommunityDemo.create(),tr=k=>(words[ctx.lang]||words.lt)[k]||k;
+const own=()=>!!ctx.profile&&!ctx.publicView&&(ctx.demo||!!ctx.credential);
+const allowed=()=>own()&&(ctx.demo||feature);
+const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=String(text);if(cls)e.className=cls;return e;};
+const button=(text,action,cls="secondary")=>{const e=node("button",text,cls);e.type="button";e.disabled=busy;e.onclick=action;return e;};
+const hint=text=>node("p",text,"small");
+const heading=text=>node("h4",text);
+const item=()=>node("div",null,"community-item");
+const actions=()=>node("div",null,"community-actions");
+const idLabel=id=>"TF-"+String(id).padStart(6,"0");
+const selfId=()=>Number(loaded?.id?.slice(3));
+function input(label,field,kind="text",opts={}){
+ const row=node("label",label),i=document.createElement(kind==="textarea"?"textarea":kind==="select"?"select":"input");
+ i.name=field;i.autocomplete="off";i.required=opts.required!==false;
+ if(kind==="select"){for(const [v,t] of opts.options||[]){const o=node("option",t);o.value=v;i.append(o);}}
+ else{if(kind!=="textarea")i.type=kind;i.maxLength=opts.max||1000;i.placeholder=opts.placeholder||"";if(opts.value)i.value=opts.value;}
+ if(opts.value&&kind==="select")i.value=opts.value;
+ row.append(i);return row;
+}
+function form(fields,label,submit){
+ const f=node("form");f.append(...fields);const b=node("button",label,"primary");b.type="submit";b.disabled=busy;f.append(b);
+ f.onsubmit=e=>{e.preventDefault();if(busy)return;const d=Object.fromEntries(new FormData(f));submit(d);};return f;
+}
+function details(label,content){const d=node("details");d.append(node("summary",label),content);return d;}
+async function req(b){if(ctx.demo)return fixture.run(who,b);const r=await fetch("/api/community",{method:"POST",cache:"no-store",headers:{"Content-Type":"application/json"},body:JSON.stringify({...b,recoveryToken:ctx.credential})});const result=await r.json();if(!r.ok)throw Error(result.error||"unavailable");return result;}
+async function run(b,{quiet=false}={}){
+ if(!allowed()||busy)return;busy=true;const e=epoch; if(!quiet)status=""; // do not destroy typed text while waiting
+ for(const x of $("community-content").querySelectorAll("button"))x.disabled=true;
+ try{const x=await req(b);if(e!==epoch)return;loaded=x;lastLoad=Date.now();if(!quiet)status="ok";}
+ catch(e2){if(e!==epoch)return;status=Object.hasOwn(words.lt,e2.message)?e2.message:"unavailable";if(b.action==="load")loaded=null;}
+ finally{if(e===epoch){busy=false;render();}}
+}
+async function check(){if(!own()||ctx.demo||checked||checking)return;checking=true;const e=epoch;try{const r=await fetch("/api/community",{cache:"no-store"});if(e!==epoch)return;feature=r.ok&&(await r.json()).enabled===true;}catch{}finally{if(e===epoch){checking=false;checked=true;render();if(feature)run({action:"load"},{quiet:true});}}}
+function show(m){mode=m;open=true;status="";render();if(!loaded)run({action:"load"},{quiet:true});}
+function compose(kind,{participantId,teamId,placeholder,value,adminTarget=false}={}){
+ const fields=[];if(adminTarget)fields.push(input(tr("recipient"),"participantId","text",{max:9,placeholder:"TF-100002"}));
+ fields.push(input(tr("text"),"text","textarea",{max:1000,placeholder,value}));
+ return form(fields,tr("send"),d=>{
+  if(kind==="broadcast"&&!confirm(tr("confirmSendAll")))return;
+  run({action:"send",kind,participantId:d.participantId||participantId,teamId,text:d.text});
+ });
+}
+function safety(row,message){if(message.sender===selfId())return;
+ const controls=actions(), reportForm=form([input(tr("reportReason"),"reason","select",{options:["abuse","spam","unsafe","other"].map(x=>[x,tr(x)])})],tr("report"),d=>run({action:"report",messageId:message.id,reason:d.reason}));
+ controls.append(details(tr("report"),reportForm));
+ if(["pm","team"].includes(message.kind))controls.append(button(tr("block"),()=>{if(confirm(tr("confirmBlock")))run({action:"block",participantId:message.sender});},"text-action"));
+ row.append(controls);
+}
+function displayMessages(parent){
+ const filter=node("label",tr("inbox")),sel=node("select");for(const v of ["all","broadcast","support","event","team","pm"]){const o=node("option",tr(v));o.value=v;sel.append(o);}sel.value=selectedFilter;sel.onchange=()=>{selectedFilter=sel.value;render();};filter.append(sel);parent.append(filter);
+ const shown=loaded.messages.filter(m=>selectedFilter==="all"||m.kind===selectedFilter);
+ const unread=shown.filter(m=>!m.read);if(unread.length)parent.append(button(tr("readAll"),()=>run({action:"read",messageIds:unread.map(m=>m.id)}),"text-action"));
+ if(!shown.length)parent.append(hint(tr("noMessages")));
+ for(const m of shown){const row=item();if(!m.read)row.classList.add("community-new");
+  const name=m.senderName==="admin"?tr("admin"):m.senderName==="self"?tr("self"):m.senderName;
+  const type=m.kind==="team"?loaded.teams.find(t=>t.id===m.teamId)?.name||tr("team"):tr(m.kind);
+  row.append(node("strong",type+" · "+name));
+  const when=new Date(m.createdAt);row.append(hint((Number.isFinite(when.getTime())?when.toLocaleString(ctx.lang==="lt"?"lt-LT":"en-GB"):"")+(m.read?"":" · "+tr("new"))));
+  if(loaded.admin&&(m.kind==="support"||m.kind==="event"))row.append(hint(idLabel(m.recipient)));
+  row.append(node("p",m.text,"community-message"));
+  if(!m.read)row.append(button(tr("markRead"),()=>run({action:"read",messageIds:[m.id]}),"text-action"));
+  if(loaded.admin&&m.kind==="support"&&m.recipient!==selfId())row.append(details(tr("support")+" · "+idLabel(m.recipient),compose("support",{participantId:m.recipient})));
+  safety(row,m);parent.append(row);
+ }
+}
+function pmSection(parent){
+ parent.append(heading("PM"),hint(tr("pmRule")));
+ if(!loaded.rights.pm){parent.append(hint(tr("pmUnavailable")));return;}
+ parent.append(button(tr(loaded.pmOptIn?"pmDisable":"pmEnable"),()=>run({action:"pmOptIn",enabled:!loaded.pmOptIn})));
+ if(!loaded.pmOptIn)return;
+ parent.append(form([input(tr("recipient"),"participantId","text",{max:9,placeholder:"TF-100003"})],tr("contactRequest"),d=>run({action:"requestContact",participantId:d.participantId})));
+ for(const c of loaded.contacts){const row=item();row.append(node("strong",c.name+" · "+idLabel(c.id)),hint(tr(c.state)));
+  const buttons=actions();if(c.state==="pending"&&c.requestedBy!==selfId()){buttons.append(button(tr("accept"),()=>run({action:"respondContact",participantId:c.id,accept:true})),button(tr("decline"),()=>run({action:"respondContact",participantId:c.id,accept:false})));}else if(c.state==="accepted")row.append(compose("pm",{participantId:c.id}));
+  buttons.append(button(tr("block"),()=>{if(confirm(tr("confirmBlock")))run({action:"block",participantId:c.id});},"text-action"));row.append(buttons);parent.append(row);
+ }
+}
+function messageView(parent){
+ if(loaded.admin){parent.append(heading(tr("moderate")),details(tr("broadcast"),compose("broadcast")),details(tr("support"),compose("support",{adminTarget:true})),details(tr("event"),compose("event",{adminTarget:true})));
+  const moderation=node("div");moderation.append(hint(tr("suspendHint")),form([input(tr("recipient"),"participantId","text",{max:9})],tr("suspend"),d=>run({action:"suspend",participantId:d.participantId})),form([input(tr("recipient"),"participantId","text",{max:9})],tr("unsuspend"),d=>run({action:"unsuspend",participantId:d.participantId})));
+  parent.append(details(tr("moderate"),moderation));
+  for(const r of loaded.reports){const row=item();row.append(node("strong",tr("reports")+" · "+tr(r.reason)),hint(idLabel(r.sender)+" · "+tr(r.kind)),node("p",r.text,"community-message"),button(tr("review"),()=>run({action:"reviewReport",reportId:r.id})));parent.append(row);}
+ }else {const support=compose("support",{value:supportPrefill});const d=details(tr("support"),support);if(supportPrefill){d.open=true;supportPrefill="";}parent.append(d,hint(tr("eventRule")));}
+ displayMessages(parent);pmSection(parent);
+ if(loaded.blocks.length){parent.append(heading(tr("blocked")));for(const b of loaded.blocks){const row=node("div",null,"community-row");row.append(node("span",idLabel(b.id)),button(tr("unblock"),()=>run({action:"unblock",participantId:b.id})));parent.append(row);}}
+}
+function teamView(parent){
+ parent.append(hint(tr("teamChatRule")));
+ if(loaded.admin)parent.append(details(tr("create"),form([input(tr("name"),"name","text",{max:40}),input(tr("size"),"size","select",{options:[["2","DUO · 2"],["3","TRIO · 3"],["5","TEAM 5 · 5"]]})],tr("create"),d=>run({action:"createTeam",name:d.name,size:Number(d.size)}))));
+ else parent.append(button(tr("requestTeam"),()=>{mode="messages";supportPrefill=tr("teamRequest");render();}));
+ if(!loaded.teams.length)parent.append(hint(tr("noTeams")));
+ for(const t of loaded.teams){const row=item();row.append(node("strong",t.name+" · "+({2:"DUO",3:"TRIO",5:"TEAM 5"}[t.size])),hint(tr(t.state)+" · "+(t.state==="archived"?"—":t.accepted+"/"+t.size)+(t.myState?" · "+tr(t.myState):"")));
+  if(t.members.length){row.append(hint(t.members.map(m=>m.name+" ("+tr(m.state)+")"+(loaded.admin?" "+idLabel(m.id):"")).join(" · ")));}
+  if(t.myState==="invited"&&t.state==="draft"){const a=actions();a.append(button(tr("accept"),()=>run({action:"respondTeam",teamId:t.id,accept:true})),button(tr("decline"),()=>run({action:"respondTeam",teamId:t.id,accept:false})));row.append(a);}
+  if(loaded.admin&&t.state==="draft"&&t.accepted+t.invited<t.size)row.append(form([input(tr("recipient"),"participantId","text",{max:9,placeholder:"TF-100002"})],tr("invite"),d=>run({action:"inviteTeam",teamId:t.id,participantId:d.participantId})));
+  if(t.state==="active"&&(loaded.admin||t.myState==="accepted"&&loaded.rights.teamChat)){
+   const chat=node("div");const messages=loaded.messages.filter(m=>m.kind==="team"&&m.teamId===t.id).slice(0,20);
+   for(const m of messages){const message=node("div",null,"community-item");message.append(node("strong",m.senderName==="self"?tr("self"):m.senderName==="admin"?tr("admin"):m.senderName),node("p",m.text,"community-message"));if(!m.read)message.append(button(tr("markRead"),()=>run({action:"read",messageIds:[m.id]}),"text-action"));safety(message,m);chat.append(message);}
+   chat.append(compose("team",{teamId:t.id}));row.append(details(tr("team"),chat));
+  }else if(t.state==="active"&&t.myState==="accepted")row.append(hint(tr("teamChatLocked")));
+  if(t.state!=="archived"&&(loaded.admin||t.myState==="accepted"))row.append(button(tr(loaded.admin?"archive":"leave"),()=>{if(confirm(tr("leaveConfirm")))run({action:loaded.admin?"archiveTeam":"leaveTeam",teamId:t.id});},"text-action"));
+  parent.append(row);
+ }
+}
+function render(){
+ const showEntry=allowed();$("community-entry").hidden=!showEntry;$("community-panel").hidden=!showEntry||!open;
+ const count=$("community-count");$("community-messages").textContent="✉ "+tr("messages");
+ // The count node is moved rather than reconstructed; textContent above detached it.
+ $("community-messages").append(count);
+ $("community-teams").textContent=tr("teams");
+ $("community-messages").setAttribute("aria-expanded",String(open&&mode==="messages"));
+ $("community-teams").setAttribute("aria-expanded",String(open&&mode==="teams"));
+ const invitations=(loaded?.teams||[]).filter(t=>t.myState==="invited"&&t.state==="draft").length+(loaded?.contacts||[]).filter(c=>c.state==="pending"&&c.requestedBy!==selfId()).length;
+ const n=(loaded?.unread||0)+invitations;count.hidden=!n;count.textContent=n>99?"99+":String(n);
+ $("community-team-summary").hidden=!showEntry;$("community-team-summary-title").textContent=tr("myTeams");
+ $("community-team-summary-list").textContent=(loaded?.teams||[]).filter(t=>t.myState==="accepted"&&t.state!=="archived").map(t=>t.name).join(" · ")||tr("noTeams");
+ $("community-team-summary-button").textContent=tr("teams");
+ if(!showEntry||!open)return;
+ $("community-title").textContent=tr(mode);$("community-close").setAttribute("aria-label",ctx.lang==="lt"?"Uždaryti":"Close");
+ const demoRole=$("community-demo-role");demoRole.hidden=!ctx.demo;demoRole.replaceChildren();
+ if(ctx.demo){const label=input(tr("role"),"demo-id","select",{options:fixture.actors.map(p=>[String(p.id),p.name+" · "+p.group+" · "+idLabel(p.id)]),value:String(who)});label.querySelector("select").onchange=e=>{who=Number(e.target.value);loaded=null;selectedFilter="all";epoch++;busy=false;run({action:"load"},{quiet:true});};demoRole.className="community-demo-role";demoRole.append(hint(tr("demo")),label);}
+ const parent=$("community-content");parent.replaceChildren();
+ parent.append(button(tr("refresh"),()=>run({action:"load"},{quiet:true}),"text-action"),hint(tr("safety")));
+ if(loaded){if(mode==="teams")teamView(parent);else messageView(parent);}
+ $("community-status").textContent=status?tr(status):"";
+}
+function sync(next){
+ const changed=ctx.profile?.id!==next.profile?.id||ctx.credential!==next.credential||ctx.demo!==next.demo||ctx.publicView!==next.publicView;
+ const languageChanged=ctx.lang!==next.lang;ctx=next;
+ if(changed){epoch++;loaded=null;feature=false;checking=false;checked=false;busy=false;open=false;status="";lastLoad=0;}
+ if(!own()){render();return;}
+ if(changed||languageChanged)render();
+ if(ctx.demo){if(!loaded&&!busy)run({action:"load"},{quiet:true});}else check();
+}
+$("community-messages").onclick=()=>show("messages");$("community-teams").onclick=()=>show("teams");$("community-team-summary-button").onclick=()=>show("teams");$("community-close").onclick=()=>{open=false;render();};
+window.addEventListener("focus",()=>{if(allowed()&&!ctx.demo&&Date.now()-lastLoad>20000)run({action:"load"},{quiet:true});});
+setInterval(()=>{if(allowed()&&!ctx.demo&&!open&&!document.hidden)run({action:"load"},{quiet:true});},60000);
+globalThis.TrapCommunityProfile={sync};sync({profile,credential,publicView,demo:profileDemo,lang});
+})();

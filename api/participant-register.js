@@ -1,4 +1,5 @@
 "use strict";
+const {isSession,accessHash,accessWhere,connectEnabled}=require("../lib/profile-connect.cjs");
 const { Client } = require("pg");
 const { authorized } = require("../lib/compete-sync.cjs");
 const { normalizeProfile, hashToken, publicProfile, parseIds, restrictedPilot, pilotEnabled, pilotAuthorized } = require("../lib/participant-registration.cjs");
@@ -32,7 +33,10 @@ module.exports = async function handler(req, res) {
         return res.status(401).json({error:"Unauthorized"});
       ids = parseIds(body.ids);
     } else {
-      hash = hashToken(body.token);
+      if(isSession(body.token)){
+        if(body.action!=="recover"||!connectEnabled(process.env))return res.status(403).json({error:"Profile required"});
+        hash=accessHash(body.token);
+      }else hash = hashToken(body.token);
       if (body.action === "update") {
         if (typeof req.headers.host !== "string" || req.headers.origin !== "https://"+req.headers.host)
           return res.status(403).json({error:"Invalid origin"});
@@ -70,7 +74,7 @@ module.exports = async function handler(req, res) {
         [hash,profile.name,profile.city,profile.age,profile.ownsTfgun,profile.gunSerial]);
       if (r.rowCount) return res.status(201).json({participant:publicProfile(r.rows[0])});
     }
-    const r = await db.query("SELECT "+fields+" FROM public.tf_participants WHERE recovery_hash=$1", [hash]);
+    const r = await db.query("SELECT "+fields+" FROM public.tf_participants WHERE "+accessWhere(hash,connectEnabled(process.env)), [hash]);
     if (!r.rowCount) return res.status(404).json({error:"Card not found"});
     return res.status(200).json({participant:publicProfile(r.rows[0])});
   } catch (e) {
