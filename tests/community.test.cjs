@@ -97,3 +97,13 @@ test("private UI uses textContent, explicit API POST, no public profile fetch or
  assert.match(s,/ctx\.demo\)return fixture\.run/);assert.match(s,/!ctx\.publicView/);assert.match(s,/textContent/);assert(!/\.innerHTML\s*=/.test(s));assert(!/localStorage\./.test(s));
  const html=fs.readFileSync(path.join(__dirname,"../result.html"),"utf8");assert.match(html,/id="community-entry"[^>]+hidden/);assert.match(html,/id="community-count" hidden/);
 });
+test("community actions below all three tab panels; only unread envelope near Nick",()=>{
+ const html=fs.readFileSync(path.join(__dirname,"../result.html"),"utf8");
+ const s=fs.readFileSync(path.join(__dirname,"../assets/community-profile.js"),"utf8");
+ const entry=html.indexOf('id="community-entry"'),panel=html.indexOf('id="community-panel"'),alert=html.indexOf('id="community-alert"');
+ assert(alert>html.indexOf('id="profile-nick"')&&alert<html.indexOf('id="profile-tabs"'));
+ for(const tab of ["profile","achievements","training"])assert(entry>html.indexOf('id="panel-'+tab+'"'));
+ assert(panel>entry);assert(!html.includes('id="community-team-summary"'));assert.match(s,/alert\.hidden=!showEntry\|\|!n/);
+ assert.match(s,/scrollIntoView\(\{block:"start",behavior:"auto"\}\)/);
+ for(const id of ["community-alert","community-count","community-messages","community-teams","community-panel"])assert.equal(html.split('id="'+id+'"').length,2);
+});
