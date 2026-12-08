@@ -241,3 +241,5 @@ h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.65rem,5.5vw,5rem);line-height:1.06;
   .photo-hero>.render-note{position:static;order:1;align-self:flex-end;margin:6px 12px 0;padding:0;background:none;text-align:right}
   .photo-hero__content{order:2;max-width:100%;padding:clamp(20px,5vw,36px)}
 }
+
+.footer-community{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.footer-fb-icon{display:inline-grid;place-items:center;flex:none;width:20px;height:20px;border-radius:4px;background:#1877f2;color:#fff;font:bold 17px/1 Arial,sans-serif}
