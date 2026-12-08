@@ -12,6 +12,8 @@ MASTER H1C1, PRO H1C2, FAN H2C1/C2, FUNNY H3C1/C2. H1 griežčiausias, H3 atlaid
 
 TRAP režime virtualių lėkštelių trajektorijos paremtos dešimčia ISSF schemų. Pasirinktoje schemoje skrydžio trajektorijos visais sunkumo lygiais – nuo MASTER iki FUNNY – vienodos. Keičiasi lėkštelės dydis ir pataikymo zona, o ne skrydžio trajektorija. Paspauskite taikiklio (AIM) ženkliuką su kryželiu ir pradėkite nuo lengviausio lygio FUNNY (Hit3 Clay2). Kai priprasite, rinkitės sudėtingesnius nustatymus.
 
+Norint žaisti su TFGUN, dominuojančios akies nustatyti nebūtina. Virtualus taikiklis ir lėkštelė matomi tame pačiame ekrane, o giroskopas fiksuoja įrenginio judesius, ne tai, kuria akimi žiūrite. Laikykite TFGUN patogiame aukštyje, žiūrėkite abiem atmerktomis akimis, jei taip patogu, arba viena akimi, jei taip matote patogiau. Atskirų nustatymų pagal dominuojančią akį nereikia. Individualus regėjimas vis tiek gali turėti įtakos rezultatams.
+
 ## Kaip išsaugoti ir analizuoti?
 
 Palaikomuose build įdėkite veikiančią FAT32 microSD kortelę (tik išjungę maitinimą). Išbandyta 32 GB, 32 KB allocation unit. Baigę seriją atverkite COACH ir RESULTS eksportą / EXPORT ALL arba EXPORT HTML, palaukite išsaugojimo patvirtinimo. RESULTS_ALL_*.JSON — rezultatų kopija; COACH_*.HTML — savarankiškas analizės puslapis su tuo metu užfiksuotais duomenimis. Foto — ekrano vaizdas, REC*.WAV — garso įrašas.
