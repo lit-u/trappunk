@@ -226,3 +226,7 @@ h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.65rem,5.5vw,5rem);line-height:1.06;
 #quick-tips .faq-item summary:hover{background:#2b5066}
 #quick-tips .faq-number,#quick-tips .faq-item summary::after{color:#ffc096}
 #quick-tips .faq-answer{color:#dce9f0}
+
+/* HOME: keep both replacement images in their original proportions. */
+.hero-compact__product--panorama img{aspect-ratio:2048/682}
+.screen-shot--product{aspect-ratio:16/9}
