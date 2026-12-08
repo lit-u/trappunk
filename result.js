@@ -376,15 +376,23 @@ function seriesDate(r){
 function seriesRow(r,verified){
  const el=node("div",null,"series-row"),meta=node("div",null,"series-meta");
  const cat=categoryNode(r);meta.append(cat,node("small",preset(r)));
- // Existing single-series threshold; never award stars for unsigned imports.
- if(verified&&r.score>=16){const star=node("span","★","series-star");star.setAttribute("aria-label","1");meta.append(star);}
+ // Personal training achievements only; unsigned imports and public views
+ // cannot receive these from the verified receipt history.
+ const stars=verified&&!publicView?([0,1,2].includes(r.personalStars)?r.personalStars:r.score>=16?1:0):0;
+ if(stars){const star=node("span","★".repeat(stars),"series-star");
+  const description=lang==="lt"?stars+" asm. treniruočių žvaigžd. (ne varžybų)":stars+" personal training star(s), not competition";
+  star.setAttribute("aria-label",description);star.title=description;meta.append(star);}
  const strip=node("div",null,"series-strip");
  if(Array.isArray(r.outcomes)&&r.outcomes.length===25){
   for(const [i,v] of r.outcomes.entries()){const cell=node("span",v===1?"✓":v===2?"2":"×","series-target outcome-"+v);cell.setAttribute("aria-label",(i+1)+" "+["","HIT1","HIT2","MISS"][v]);strip.append(cell);}
  }else{strip.append(node("span","—","missing-outcomes"));}
  const right=node("div",null,"series-right");right.append(node("strong",r.score+"/25","series-score"));
  const when=seriesDate(r);if(!publicView)right.append(node("small",when.time||"—","series-time"));
- el.append(meta,strip,right);return el;
+ el.append(meta,strip,right);
+ if(verified&&!publicView&&typeof r.seriesNumber==="string"){
+  el.append(node("small",(lang==="lt"?"Serija #":"Series #")+r.seriesNumber,"series-reference"));
+ }
+ return el;
 }
 function renderSeries(container,rows,verified){
  container.replaceChildren();let last=undefined;
@@ -488,6 +496,8 @@ function render(){
     const x=data.result;$("score").textContent=x.score;$("preset").textContent="H"+x.h+"C"+x.c;
     $("category").textContent=category(x);$("category").dataset.category=category(x);
     $("program").textContent="ISSF "+x.program;$("duration").textContent=timeText(x.duration);
+    $("series-reference").hidden=!data.verified||publicView||typeof x.seriesNumber!=="string";
+    $("series-reference").textContent=typeof x.seriesNumber==="string"?(lang==="lt"?"Serija #":"Series #")+x.seriesNumber:"";
     $("first").textContent=x.first;$("second").textContent=x.second;$("miss").textContent=x.miss;
     $("badge").textContent=t(demo?"demoBadge":data.verified?"verifiedBadge":"testBadge");
     $("badge").classList.toggle("verified",data.verified===true&&!demo);

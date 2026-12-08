@@ -541,3 +541,35 @@ test("age group save/clear never infers or rewrites legacy age, rejects unsuppor
   }
   await assert.rejects(updateProfile(db,{...body,card:{...body.card,ageGroup:"33"}}),{code:"invalid_card"});
 });
+
+test("verified receipt exposes the signed attempt without revealing hardware",async()=>{
+ const db=memory(),token=make({attempt:127});
+ const res=await inspect(db,token,a);
+ assert.equal(res.verified,true);
+ assert.equal(res.result.device,undefined);
+ assert.equal(res.result.attempt,127);
+ assert.equal(res.result.seriesNumber,"000127");
+ const saved=await claim(db,body(token));
+ assert.equal(saved.result.seriesNumber,res.result.seriesNumber);
+ const max=await inspect(db,make({attempt:4294967295}),a);
+ assert.equal(max.result.seriesNumber,"4294967295");
+ assert.equal((await claim(db,body(token))).created,false);
+ const {seriesIdentity}=require("../lib/result-receipt.cjs");
+ assert.deepEqual(seriesIdentity("invalid",1),{});
+ assert.deepEqual(seriesIdentity("010203040506",0),{});
+ assert.equal(seriesIdentity("010203040506","127").seriesNumber,res.result.seriesNumber);
+});
+test("private QR history matches adjacent attempts only on the same hardware and H/C",()=>{
+ const {consecutiveHistory}=require("../lib/result-receipt-db.cjs");
+ const row=(attempt,device="010203040506",h=2,c=2)=>({device,attempt,h,c,program:3,score:21,started_utc:100*attempt,ended_utc:100*attempt+50});
+ const x=consecutiveHistory([row(129),row(128),row(127,"010203040507"),row(126),row(125,"010203040506",1)]);
+ assert.equal(x[0].consecutivePrevious,true);
+ assert.equal(x[0].personalStars,2);
+ assert.equal(x[1].personalStars,1);
+ assert.equal(consecutiveHistory([{...row(130),score:20},row(129)])[0].personalStars,1);
+ assert.equal(x[1].consecutivePrevious,false);
+ assert.equal(x[2].consecutivePrevious,false);
+ assert.equal(x[3].consecutivePrevious,false);
+ assert.equal(x[0].seriesNumber,"000129");
+ assert.ok(!JSON.stringify(x).includes("010203040506"));
+});

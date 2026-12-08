@@ -94,3 +94,6 @@ without changing ownership. Production remains disabled. No school or real
 participant records should be entered in this pilot. Existing device pilot
 keys remain test-only, and compatibility with COACH/competition history is
 not introduced by this migration.
+
+## Private training attempt reference
+Accepted QR receipts already sign the immutable hardware ID and attempt. The private API now returns `attempt` and `seriesNumber`; raw hardware stays server-side. The owner's verified history checks matching device, adjacent attempts, same H/C and nonoverlapping signed times. Personal training stars are 16/25 or 42/50 for two qualifying adjacent attempts, never official COMPETE awards. No migration or signature format change is needed. A provisioned TFG number requires a trusted registry binding, not the editable profile number.
