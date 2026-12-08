@@ -17,7 +17,7 @@ const countryName=c=>ProfileCountries.name(c,lang)||c;
 const flag=c=>ProfileCountries.flag(c);
 const fmt=n=>new Intl.NumberFormat(lang==="lt"?"lt-LT":"en-GB").format(n);
 const fmtAvg=n=>n.toFixed(1);
-const sizeLabel=n=>n===2?"DUO":n===3?"TRIO":"TEAM 5";
+const sizeLabel=n=>`Team x${n}`;
 const clayLabel=c=>t(c==="C1"?"smallClay":"largeClay");
 const divisionLabel=g=>g.mode+(M.hasClayChoice(g.mode)?" · "+clayLabel(M.clayFor(g.hc)):"");
 const scopeLabel=s=>t(s==="events"?"eventNav":s);

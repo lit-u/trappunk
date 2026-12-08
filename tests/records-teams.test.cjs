@@ -26,7 +26,7 @@ test("locked rosters: exact size, no duplicated IDs or members in same context/s
   assert.throws(()=>T.validateRegistry([fixture("A",["a","b"],{scope:"competitions",event:"compete-demo"})]),/context/);
   assert.ok(T.validateRegistry([fixture("A",["a","b"]),fixture("B",["a","b","c"]),fixture("C",["a","b"],{scope:"events",event:"palanga-pool-demo"})]));
 });
-test("DUO/TRIO/TEAM 5 sum exactly the member world records and show each member; no partial rank",()=>{
+test("Team x2/Team x3/Team x5 sum exactly the member world records and show each member; no partial rank",()=>{
   const individual=R.aggregate(world);
   for(const size of T.SIZES){const groups=T.aggregate(world,cfg,filter(size));assert.equal(groups.length,6);assert.ok(groups[0].results.some(t=>t.rank!==null));
     for(const g of groups){assert.equal(g.targetCount,size*200);assert.equal(g.memberTargetCount,200);const reference=individual.find(p=>p.hc===g.hc);

@@ -94,10 +94,10 @@ function messageView(parent){
 }
 function teamView(parent){
  parent.append(hint(tr("teamChatRule")));
- if(loaded.admin)parent.append(details(tr("create"),form([input(tr("name"),"name","text",{max:40}),input(tr("size"),"size","select",{options:[["2","DUO · 2"],["3","TRIO · 3"],["5","TEAM 5 · 5"]]})],tr("create"),d=>run({action:"createTeam",name:d.name,size:Number(d.size)}))));
+ if(loaded.admin)parent.append(details(tr("create"),form([input(tr("name"),"name","text",{max:40}),input(tr("size"),"size","select",{options:[["2","Team x2"],["3","Team x3"],["5","Team x5"]]})],tr("create"),d=>run({action:"createTeam",name:d.name,size:Number(d.size)}))));
  else parent.append(button(tr("requestTeam"),()=>{mode="messages";supportPrefill=tr("teamRequest");render();}));
  if(!loaded.teams.length)parent.append(hint(tr("noTeams")));
- for(const t of loaded.teams){const row=item();row.append(node("strong",t.name+" · "+({2:"DUO",3:"TRIO",5:"TEAM 5"}[t.size])),hint(tr(t.state)+" · "+(t.state==="archived"?"—":t.accepted+"/"+t.size)+(t.myState?" · "+tr(t.myState):"")));
+ for(const t of loaded.teams){const row=item();row.append(node("strong",t.name+" · "+(`Team x${t.size}`)),hint(tr(t.state)+" · "+(t.state==="archived"?"—":t.accepted+"/"+t.size)+(t.myState?" · "+tr(t.myState):"")));
   if(t.members.length){row.append(hint(t.members.map(m=>m.name+" ("+tr(m.state)+")"+(loaded.admin?" "+idLabel(m.id):"")).join(" · ")));}
   if(t.myState==="invited"&&t.state==="draft"){const a=actions();a.append(button(tr("accept"),()=>run({action:"respondTeam",teamId:t.id,accept:true})),button(tr("decline"),()=>run({action:"respondTeam",teamId:t.id,accept:false})));row.append(a);}
   if(loaded.admin&&t.state==="draft"&&t.accepted+t.invited<t.size)row.append(form([input(tr("recipient"),"participantId","text",{max:9,placeholder:"TF-100002"})],tr("invite"),d=>run({action:"inviteTeam",teamId:t.id,participantId:d.participantId})));
