@@ -73,10 +73,11 @@
          });
          // Install rejection handling immediately, including when a write hangs.
          const write=writer.write(encoder.encode("\r\n"+command+"\r\n")).catch(()=>{fail();throw Error("USB write failed");});
-         const [,result]=await Promise.race([
-           Promise.all([write,reply]),
-           reply.then(()=>new Promise(()=>{}))
-         ]);
+         let deadline;
+         let result;
+         try{[,result]=await Promise.race([Promise.all([write,reply]),new Promise((_,reject)=>{
+           deadline=setTimeout(()=>{fail();reject(Error("USB command timed out; inspect before retry."));},timeout+1000);
+         })]);}finally{clearTimeout(deadline);}
          guard();need(!ended&&port.connected!==false,"USB connection lost.");
          return result;
        },

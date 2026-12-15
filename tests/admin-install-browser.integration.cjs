@@ -13,7 +13,7 @@ const {hashToken}=require("../lib/participant-registration.cjs");
 const P=require("../lib/install-proof.cjs");
 const routes={
  "/admin/install":"admin.html","/assets/admin.js":"assets/admin.js",
- "/assets/admin-install-flow.js":"assets/admin-install-flow.js","/assets/admin.css":"assets/admin.css"
+ "/assets/admin-install-flow.js":"assets/admin-install-flow.js","/assets/admin-install-usb.js":"assets/admin-install-usb.js","/assets/admin.css":"assets/admin.css"
 };
 const handlers={
  "/api/admin-session":require("../api/admin-session.js"),
@@ -60,6 +60,57 @@ test("ADMIN browser enrollment with real PostgreSQL and synthetic device",async(
   const waitText=(id,text)=>page.waitForFunction(([id,text])=>document.getElementById(id).textContent.includes(text),[id,text]);
   const fillFile=(id,value)=>$(id).setInputFiles({name:"fixture.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(value))});
   const action=async id=>{await $("enroll-stepup").fill(step);await $(id).click();};
+  // Synthetic USB endpoint; only the transport and physical hardware are
+  // simulated. Browser WebCrypto, actual page, HTTP handlers and DB are real.
+  const usbHardware="020102030407",usbNumber=103;
+  const usbKey=generateKeyPairSync("ec",{namedCurve:"prime256v1"});
+  const usbDer=usbKey.publicKey.export({format:"der",type:"spki"}),usbSha=createHash("sha256").update(usbDer).digest("hex"),usbKid=usbSha.slice(0,8).toUpperCase();
+  let usbLabel="TFG777",usbClock=false,usbBusy=true;
+  const commands=[];
+  await page.exposeFunction("tfCiSerialCommand",async raw=>{
+    const cmd=raw.trim();commands.push(cmd);
+    if(cmd==="TFG?")return ["TFG,ID,"+usbHardware+","+usbLabel];
+    if(cmd==="PAIR?")return ["PAIR,UNBOUND,0"];
+    if(cmd==="TFGSET "+usbNumber){
+      const reserved=await db.query("SELECT state FROM public.tf_install_numbers WHERE number=$1 AND device=$2",[usbNumber,usbHardware.toLowerCase()]);
+      assert.equal(reserved.rows[0]?.state,"RESERVED","USB identity assignment must follow durable reservation");
+      assert.equal(usbLabel,"UNREGISTERED");usbLabel="TFG103";
+      return ["TFG,SET,OK,"+usbHardware+","+usbLabel];
+    }
+    if(cmd==="TIME?")return [usbClock?"TIME,OK,"+new Date().toISOString().slice(0,19).replace("T"," ")+" UTC":"TIME,NOT_SET",
+      usbClock?"TIME,RTC,READY,ok":"TIME,RTC,NOT_READY,missing"];
+    if(/^TIMESET \d+ \d+$/.test(cmd)){usbClock=true;return ["TIME,OK,RTC_SAVED"];}
+    if(cmd==="QRKEY"){
+      if(usbBusy){usbBusy=false;return ["TFINSTALL,QRKEY,ERROR,BUSY"];}
+      return ["TFINSTALL,QRKEY,OK,"+usbHardware+","+usbKid+","+usbDer.toString("hex")];
+    }
+    if(/^QRPROOF [0-9A-F]{64}$/.test(cmd)){
+      const nonce=cmd.slice(8);
+      const signature=sign("sha256",P.payload(usbHardware,usbNumber,usbKid,nonce),{key:usbKey.privateKey,dsaEncoding:"ieee-p1363"}).toString("hex");
+      return ["TFINSTALL,QRPROOF,OK,"+usbHardware+","+usbNumber+","+usbKid+","+nonce+","+signature];
+    }
+    throw Error("Unexpected synthetic USB command: "+cmd);
+  });
+  await page.addInitScript(()=>{
+    const fake={async requestPort(options){
+      if(JSON.stringify(options.filters)!==JSON.stringify([{usbVendorId:0x303a,usbProductId:6}]))throw Error("Invalid filter");
+      let controller;
+      return {connected:true,getInfo:()=>({usbVendorId:0x303a,usbProductId:6}),
+        async open(){
+          const encoder=new TextEncoder(),decoder=new TextDecoder();
+          this.readable=new ReadableStream({start(c){controller=c;}});
+          this.writable=new WritableStream({async write(chunk){
+            const lines=await window.tfCiSerialCommand(decoder.decode(chunk));
+            const data=encoder.encode("DIAG,ignored\r\n"+lines.join("\r\n")+"\r\n");
+            // Split protocol lines across USB reads, as a real CDC stream can.
+            controller.enqueue(data.slice(0,7));controller.enqueue(data.slice(7,19));controller.enqueue(data.slice(19));
+          }});
+        },async setSignals(s){if(!s.dataTerminalReady||s.requestToSend)throw Error("Incorrect modem signals");},
+        async close(){this.connected=false;}
+      };
+    }};
+    Object.defineProperty(navigator,"serial",{value:fake,configurable:true});
+  });
   await page.goto(origin+"/admin/install");
   await waitText("status","Owner authorization required");
   assert.equal(await $("hub").isHidden(),true);
@@ -92,6 +143,24 @@ test("ADMIN browser enrollment with real PostgreSQL and synthetic device",async(
   const row=await db.query("SELECT n.state,d.enabled,k.enabled AS key_enabled,k.public_der FROM public.tf_install_numbers n JOIN public.tf_result_devices d USING(device) JOIN public.tf_result_keys k USING(device) WHERE n.number=$1",[number]);
   assert.equal(row.rowCount,1);assert.equal(row.rows[0].state,"REGISTERED");assert.ok(row.rows[0].enabled&&row.rows[0].key_enabled);assert.deepEqual(row.rows[0].public_der,der);
   await fillFile("install-report",report);await $("install-check").click();await waitText("install-status","Registered public key matches");
+  // Existing device must not be changed, even with a valid owner session.
+  await $("usb-number").fill(String(usbNumber));await $("usb-stepup").fill(step);await $("usb-run").click();
+  await waitText("usb-status","Only an unregistered device is allowed");
+  assert.deepEqual(commands,["TFG?"]);
+  await page.waitForFunction(()=>!document.getElementById("usb-run").disabled);
+  assert.equal((await db.query("SELECT 1 FROM public.tf_install_numbers WHERE number=$1",[usbNumber])).rowCount,0);
+  usbLabel="UNREGISTERED";
+  await $("usb-stepup").fill(step);await $("usb-run").click();
+  await waitText("usb-status","TFG103 REGISTERED");
+  await page.waitForFunction(()=>!document.getElementById("usb-run").disabled);
+  assert.equal(await $("usb-stepup").inputValue(),"");
+  assert.equal(commands.filter(x=>x.startsWith("TFGSET ")).length,1);
+  assert.equal(commands.filter(x=>x.startsWith("TIMESET ")).length,1);
+  assert.equal(commands.filter(x=>x==="QRKEY").length,3);
+  assert.equal(commands.filter(x=>x.startsWith("QRPROOF ")).length,1);
+  const registered=await db.query("SELECT n.state,k.public_der FROM public.tf_install_numbers n JOIN public.tf_result_keys k USING(device) WHERE n.number=$1",[usbNumber]);
+  assert.equal(registered.rowCount,1);assert.equal(registered.rows[0].state,"REGISTERED");assert.deepEqual(registered.rows[0].public_der,usbDer);
+  console.log("WEB SERIAL ADMIN PASS: existing refusal, reservation before TFGSET, RTC, BUSY, duplicate key, real WebCrypto proof and PostgreSQL");
   await $("logout").click();await waitText("status","Signed out");
   assert.equal((await db.query("SELECT 1 FROM public.tf_admin_sessions")).rowCount,0);
   assert.equal((await context.cookies()).some(c=>c.name==="__Host-tf-admin"),false);
