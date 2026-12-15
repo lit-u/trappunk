@@ -13,7 +13,7 @@
  async function request(action,recoveryToken){
   const body={action};if(action==="login")body.recoveryToken=recoveryToken;
   const r=await fetch("/api/admin-session",{method:"POST",credentials:"same-origin",cache:"no-store",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
-  if(r.status===403)return false;
+  if(r.status===403&&action!=="logout")return false;
   if(!r.ok)throw Error("unavailable");
   return (await r.json()).authorized===true;
  }
