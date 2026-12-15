@@ -35,6 +35,34 @@
   catch{locked("Sign-out could not be confirmed. Retry or close this browser.");enter.disabled=true;}
   finally{logout.disabled=false;busy=false;}
  });
+ const report=$("install-report"),check=$("install-check"),checkStatus=$("install-status");
+ report.addEventListener("change",()=>{
+  check.disabled=report.files.length!==1;
+  checkStatus.textContent="";
+ });
+ check.addEventListener("click",async()=>{
+  if(check.disabled||hub.hidden)return;
+  check.disabled=true;report.disabled=true;
+  checkStatus.textContent="Checking registry...";
+  try{
+   const file=report.files[0];
+   if(!file||file.size>16384)throw Error("invalid");
+   const r=JSON.parse(await file.text());
+   if(r.schema!==1||r.public_key_readback!==true||!r.qr||
+      !["EXISTING_KEY_CHECK","FRESH_CANDIDATE"].includes(r.mode))throw Error("invalid");
+   const body={hardware:r.hardware,keyId:r.qr.key_id,publicDer:r.qr.public_der,sha256:r.qr.sha256};
+   const response=await fetch("/api/admin-install-check",{method:"POST",credentials:"same-origin",cache:"no-store",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+   if(response.status===403){locked("Owner authorization required.");throw Error("denied");}
+   if(!response.ok)throw Error("unavailable");
+   const result=await response.json();
+   const messages={EXACT_ACTIVE_KEY:"Registered public key matches. No changes made.",
+     UNREGISTERED:"No registry entry found. Registration is not enabled.",
+     CONFLICT:"Registry conflict. Stop and inspect; no changes made."};
+   if(!Object.hasOwn(messages,result.status)||result.writesPerformed!==false)throw Error("invalid");
+   checkStatus.textContent=messages[result.status];
+  }catch{checkStatus.textContent="Check failed or unavailable. No registration attempted.";}
+  finally{report.disabled=false;check.disabled=report.files.length!==1;}
+ });
  window.addEventListener("focus",refresh);
  setInterval(refresh,30000);
  refresh();
