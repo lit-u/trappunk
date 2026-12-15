@@ -56,7 +56,7 @@
    if(!response.ok)throw Error("unavailable");
    const result=await response.json();
    const messages={EXACT_ACTIVE_KEY:"Registered public key matches. No changes made.",
-     UNREGISTERED:"No registry entry found. Registration is not enabled.",
+     UNREGISTERED:"No registry entry found. Only the separately authorized new-device enrollment may register it.",
      CONFLICT:"Registry conflict. Stop and inspect; no changes made."};
    if(!Object.hasOwn(messages,result.status)||result.writesPerformed!==false)throw Error("invalid");
    checkStatus.textContent=messages[result.status];
