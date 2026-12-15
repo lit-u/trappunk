@@ -1,0 +1,46 @@
+name: INSTALL isolated PostgreSQL
+on:
+  push:
+    branches:
+      - feature/admin-install-auth-20261215
+    paths:
+      - '.github/workflows/install-postgres.yml'
+      - 'api/admin-install-*.js'
+      - 'lib/install-*.cjs'
+      - 'lib/admin-auth.cjs'
+      - 'db/*.sql'
+      - 'tests/install-postgres.integration.cjs'
+      - 'tests/install-*.test.cjs'
+      - 'package*.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  postgres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: tfci
+          POSTGRES_PASSWORD: tfci
+          POSTGRES_DB: tf_install_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U tfci -d tf_install_ci"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      TF_DISPOSABLE_INSTALL_TEST: '1'
+      DATABASE_URL: postgresql://tfci:tfci@127.0.0.1:5432/tf_install_ci
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node --version
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - run: node --test tests/install-postgres.integration.cjs
