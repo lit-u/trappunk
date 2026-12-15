@@ -1,0 +1,85 @@
+name: INSTALL isolated PostgreSQL
+on:
+  push:
+    branches:
+      - feature/admin-install-auth-20261215
+    paths:
+      - '.github/workflows/install-postgres.yml'
+      - 'api/admin-install-*.js'
+      - 'lib/install-*.cjs'
+      - 'lib/admin-auth.cjs'
+      - 'db/*.sql'
+      - 'tests/install-postgres.integration.cjs'
+      - 'tests/admin-install-browser.integration.cjs'
+      - 'api/admin-session.js'
+      - 'tests/install-*.test.cjs'
+      - 'tests/admin-install-*.test.cjs'
+      - 'assets/admin*.js'
+      - 'admin.html'
+      - 'package*.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  postgres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: tfci
+          POSTGRES_PASSWORD: tfci
+          POSTGRES_DB: tf_install_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U tfci -d tf_install_ci"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      TF_DISPOSABLE_INSTALL_TEST: '1'
+      DATABASE_URL: postgresql://tfci:tfci@127.0.0.1:5432/tf_install_ci
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node --version
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node --test tests/admin-install-check.test.cjs tests/install-proof.test.cjs tests/install-enrollment.test.cjs tests/admin-install-flow.test.cjs
+      - run: node --test tests/install-postgres.integration.cjs
+        if: always()
+      - run: npm test
+        if: always()
+
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: tfci
+          POSTGRES_PASSWORD: tfci
+          POSTGRES_DB: tf_install_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U tfci -d tf_install_ci"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      TF_DISPOSABLE_INSTALL_TEST: '1'
+      DATABASE_URL: postgresql://tfci:tfci@127.0.0.1:5432/tf_install_ci
+      TF_CI_TLS_KEY: /tmp/tf-admin-ci.key
+      TF_CI_TLS_CERT: /tmp/tf-admin-ci.crt
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts --no-audit --no-fund --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj /CN=localhost -keyout "$TF_CI_TLS_KEY" -out "$TF_CI_TLS_CERT"
+      - run: node --test tests/admin-install-browser.integration.cjs
