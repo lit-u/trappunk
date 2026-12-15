@@ -11,6 +11,9 @@ on:
       - 'db/*.sql'
       - 'tests/install-postgres.integration.cjs'
       - 'tests/install-*.test.cjs'
+      - 'tests/admin-install-*.test.cjs'
+      - 'assets/admin*.js'
+      - 'admin.html'
       - 'package*.json'
   workflow_dispatch:
 permissions:
@@ -42,6 +45,8 @@ jobs:
           persist-credentials: false
       - run: node --version
       - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node --test tests/admin-install-check.test.cjs tests/install-proof.test.cjs tests/install-enrollment.test.cjs tests/admin-install-flow.test.cjs
       - run: node --test tests/install-postgres.integration.cjs
+        if: always()
       - run: npm test
         if: always()
