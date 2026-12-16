@@ -16,3 +16,5 @@
 .community-panel details{margin:.5rem 0}.community-panel label{font-size:.82rem}
 .community-demo-role{background:#fff4cf;color:#433300;padding:.4rem;border-radius:8px}
 .community-panel [hidden],.community-entry[hidden],.community-alert[hidden],.community-panel[hidden],#community-count[hidden]{display:none!important}
+
+.etc-hero{padding:1.15rem;border-radius:12px;background:linear-gradient(125deg,#142e42,#315b72);color:#fff;overflow-wrap:anywhere;box-shadow:inset 0 0 0 1px #ffffff30}.etc-hero h3{margin:.4rem 0;font-size:clamp(1.35rem,4vw,2rem);line-height:1.15;color:inherit}.etc-hero p{margin:.35rem 0;color:inherit}.etc-kicker{font-size:.72rem;letter-spacing:.13em;font-weight:700;color:#e5c080}.etc-motto{font-style:italic}.etc-forest{background:linear-gradient(125deg,#15382b,#35624a)}.etc-amber{background:linear-gradient(125deg,#382c20,#75532c)}.etc-violet{background:linear-gradient(125deg,#2c2449,#5b4b81)}
