@@ -35,7 +35,7 @@ async function req(b){if(ctx.demo)return fixture.run(who,b);const r=await fetch(
 async function run(b,{quiet=false}={}){
  if(!allowed()||busy)return;busy=true;const e=epoch; if(!quiet)status=""; // do not destroy typed text while waiting
  for(const x of $("community-content").querySelectorAll("button"))x.disabled=true;
- try{const x=await req(b);if(e!==epoch)return;loaded=x;lastLoad=Date.now();if(!quiet)status="ok";}
+ try{const x=await req(b);if(e!==epoch)return;loaded=x;lastLoad=Date.now();if(typeof drawCompetitionQR==="function")drawCompetitionQR();if(!quiet)status="ok";}
  catch(e2){if(e!==epoch)return;status=Object.hasOwn(words.lt,e2.message)?e2.message:"unavailable";if(b.action==="load")loaded=null;}
  finally{if(e===epoch){busy=false;render();}}
 }

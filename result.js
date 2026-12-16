@@ -347,9 +347,42 @@ function updateAddressPreview(){
   $("handle").textContent=/^[a-z0-9][a-z0-9_-]{2,23}$/.test(handle)?"trapfan.com/@"+handle:"—";
 }
 $("card-name").oninput=updateAddressPreview;
+Object.assign(lt,{
+ competitionQr:"Varžybų QR su profilio duomenimis",competitionClub:"Atstovaujamas klubas",competitionNoClub:"Be klubo",
+ competitionQrHint:"Parodyk tik organizatoriui. QR perduoda ID, slapyvardį, miestą, TFGUN numerį, avatarą, lytį (jei nurodyta) ir pasirinktą klubą. Duomenys išsaugomi varžybų valdiklyje.",
+ competitionQrError:"Nepavyko sukurti QR. Patikrink išsaugotą profilį."
+});
+Object.assign(en,{
+ competitionQr:"Competition QR with profile details",competitionClub:"Represented club",competitionNoClub:"No club",
+ competitionQrHint:"Show only to the organiser. The QR shares ID, nickname, city, TFGUN number, avatar, gender (if provided) and selected club. Data is saved on the competition controller.",
+ competitionQrError:"Could not create QR. Check your saved profile."
+});
+function drawCompetitionQR(){
+ const card=$("competition-card"),wrap=$("competition-qr-wrap"),canvas=$("competition-qr"),error=$("competition-qr-error"),select=$("competition-club");
+ wrap.hidden=true;error.hidden=true;canvas.width=canvas.height=0;
+ if(!card.open||!$("member-card").open||publicView||demo||!profile?.card)return;
+ try{
+  const clubs=globalThis.TrapCommunityProfile?.competitionClubs()||[],previous=select.value;
+  select.replaceChildren();
+  const option=document.createElement("option");option.value="";option.textContent=t("competitionNoClub");select.append(option);
+  for(const club of clubs){const o=document.createElement("option");o.value=club.id;o.textContent=club.displayName;select.append(o);}
+  select.value=clubs.some(c=>c.id===previous)?previous:"";
+  const club=clubs.find(c=>c.id===select.value);
+  const matrix=trapfanQR.profile({id:profile.id,name:profile.name,city:profile.card.city,age:profile.card.age,
+   gunSerial:profile.card.gunSerial,avatar:activeAvatar,gender:profile.card.gender,clubId:club?.id,clubName:club?.name});
+  const s=12,q=4,ctx=canvas.getContext("2d");canvas.width=canvas.height=(matrix.length+q*2)*s;
+  ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle="#000";
+  matrix.forEach((row,y)=>row.forEach((dark,x)=>{if(dark)ctx.fillRect((x+q)*s,(y+q)*s,s,s);}));wrap.hidden=false;
+ }catch{error.hidden=false;}
+}
+$("competition-club").onchange=drawCompetitionQR;
+$("competition-card").ontoggle=drawCompetitionQR;
+$("member-card").ontoggle=()=>{if(!$("member-card").open)$("competition-card").open=false;drawCompetitionQR();};
 function drawMemberQR(){
   const show=!!profile?.card&&!publicView&&!demo&&/^TF-\d{6}$/.test(profile.id);
   $("member-card").hidden=!show;
+  if(!show)$("competition-card").open=false;
+  drawCompetitionQR();
   if(!show)return;
   $("member-qr-id").textContent=visibleId(profile.id);
   $("member-qr-name").textContent=profile.name;
