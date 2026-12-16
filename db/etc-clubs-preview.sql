@@ -32,6 +32,14 @@ ALTER TABLE tf_community.messages ADD CONSTRAINT etc_message_kind CHECK(kind IN 
  (kind='club' AND recipient IS NULL AND team_id IS NULL AND club_id IS NOT NULL));
 CREATE INDEX etc_club_messages ON tf_community.messages(club_id,created_at DESC);
 REVOKE ALL ON tf_community.device_owners FROM PUBLIC,tf_training_preview_app;
-GRANT SELECT ON tf_community.device_owners TO tf_training_preview_app;
+CREATE FUNCTION tf_community.has_verified_device(p_participant integer) RETURNS boolean
+ LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $
+ SELECT EXISTS(SELECT 1 FROM tf_community.device_owners o
+ JOIN public.tf_result_devices d ON d.device=o.device
+ WHERE o.participant_id=p_participant AND o.revoked_at IS NULL AND d.enabled
+ AND EXISTS(SELECT 1 FROM public.tf_result_keys k WHERE k.device=d.device AND k.enabled))
+ $;
+REVOKE ALL ON FUNCTION tf_community.has_verified_device(integer) FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION tf_community.has_verified_device(integer) TO tf_training_preview_app;
 GRANT UPDATE(motto,intro,theme) ON tf_community.clubs TO tf_training_preview_app;
 COMMIT;

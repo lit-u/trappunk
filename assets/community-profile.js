@@ -98,9 +98,9 @@ function clubView(parent){
  const lt=ctx.lang==="lt",clubs=loaded.clubs||[];
  if(loaded.canCreateClub??loaded.admin)parent.append(details("NEW CLUB",form([
   input(lt?"Pavadinimas":"Name","name","text",{max:40}),
-  input(lt?"Trumpas pavadinimas QR":"Short QR name","label","text",{max:20}),
-  input(lt?"Miestas":"City","city","text",{max:40}),
-  input(lt?"Šalis (LT)":"Country (LT)","country","text",{max:2})
+  input(lt?"Trumpas pavadinimas QR":"Short QR name","label","text",{max:20,required:false}),
+  input(lt?"Miestas":"City","city","text",{max:40,required:false}),
+  input(lt?"Šalis (LT)":"Country (LT)","country","text",{max:2,required:false})
  ],lt?"Įsteigti ETC":"Create ETC",d=>run({action:"createClub",name:d.name,label:d.label||undefined,city:d.city,country:(d.country||"").toUpperCase()}))));
  if(loaded.etc&&!loaded.canCreateClub)parent.append(hint(tr("verified_tfgun_required")));
  if(!clubs.length)parent.append(hint(lt?"Dar nepriklausai klubui.":"You are not in a club yet."));

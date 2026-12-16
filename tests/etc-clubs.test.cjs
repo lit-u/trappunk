@@ -20,7 +20,7 @@ test("createClub refuses forged self-reported ownership before writes",async()=>
  const calls=[],db={query:async(sql,args)=>{
   calls.push(sql);if(sql.includes("pg_advisory"))return {rows:[{}]};
   if(sql.includes("WHERE p.recovery_hash"))return {rows:[{id:1,age_group:"22+",suspended:false,opted:false,created_at:new Date(0)}]};
-  if(sql.includes("device_owners"))return {rows:[]};throw Error("unexpected "+sql);
+  if(sql.includes("has_verified_device"))return {rows:[]};throw Error("unexpected "+sql);
  }};
  await assert.rejects(C.execute(db,{action:"createClub",name:"TEST",ownsTfgun:true,recoveryToken:"a".repeat(64)},{TF_ETC_ENABLED:"1"}),/verified_tfgun_required/);
  assert(!calls.some(s=>/^(INSERT|UPDATE|DELETE)/.test(s)));
