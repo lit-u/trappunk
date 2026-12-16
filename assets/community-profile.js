@@ -94,6 +94,48 @@ function messageView(parent){
  displayMessages(parent);pmSection(parent);
  if(loaded.blocks.length){parent.append(heading(tr("blocked")));for(const b of loaded.blocks){const row=node("div",null,"community-row");row.append(node("span",idLabel(b.id)),button(tr("unblock"),()=>run({action:"unblock",participantId:b.id})));parent.append(row);}}
 }
+function clubLife(row,c){
+ const l=c.life,lt=ctx.lang==="lt",T=(a,b)=>lt?a:b,day=v=>String(v||"").slice(0,10);
+ const awards={founder:T("Steigėjas","Founder"),contribution:T("Nuopelnai klubui","Club contribution"),progress:T("Pažanga","Progress"),fair_play:T("Garbingas žaidimas","Fair play"),team_spirit:T("Komandos dvasia","Team spirit")};
+ const kinds={celebration:T("Šventė","Celebration"),training:T("Treniruotė","Training"),meeting:T("Susitikimas","Meeting"),match:T("Varžybų planas","Match plan")};
+ const feed=node("div",null,"etc-life-feed");
+ feed.append(heading(T("Klubo gyvenimas","Club life")));
+ const activity=[];
+ for(const a of l.awards)activity.push({at:a.at,text:"🏅 "+a.name+" · "+awards[a.kind]});
+ for(const p of l.perfect)activity.push({at:p.at,text:"🎯 "+p.name+" · 25/25 · H"+p.h+"C"+p.c+" · "+T("QR pasiekimas","QR achievement")});
+ for(const p of l.joins)activity.push({at:p.at,text:"+"+" "+p.name+" · "+T("Prisijungė prie ETC","Joined ETC")});
+ for(const p of l.birthdays.filter(b=>b.date===l.today))feed.append(node("strong","🎂 "+T("Su gimtadieniu, ","Happy birthday, ")+p.name+"!"));
+ for(const p of activity.sort((a,b)=>new Date(b.at)-new Date(a.at)).slice(0,12)){
+  const line=node("div",null,"etc-life-line");line.append(node("strong",p.text),hint(new Date(p.at).toLocaleDateString(lt?"lt-LT":"en-GB")));feed.append(line);
+ }
+ row.append(feed);
+ const cal=node("div",null,"etc-life-feed");cal.append(heading("CALENDAR"));
+ for(const b of l.birthdays.slice(0,10))cal.append(hint(b.date+" · 🎂 "+b.name));
+ for(const e of l.calendar.slice(0,30)){
+  const line=item();line.append(node("strong",e.occurrence+" · "+e.title),hint(kinds[e.kind]+" · "+e.going+" "+T("dalyvaus","going")+(e.annual?" · "+T("kasmet","yearly"):"")));
+  if(l.canAct){const a=actions();for(const [v,label] of [["yes",T("Dalyvausiu","Going")],["maybe",T("Galbūt","Maybe")],["no",T("Nedalyvausiu","Not going")]])a.append(button((e.myResponse===v?"✓ ":"")+label,()=>run({action:"clubRsvp",clubId:c.id,eventId:e.id,occurrence:e.occurrence,response:v})));line.append(a);}
+  if(c.canManage)line.append(button(T("Atšaukti","Cancel"),()=>{if(confirm(T("Atšaukti renginį?","Cancel this event?")))run({action:"clubCalendarCancel",clubId:c.id,eventId:e.id});},"text-action"));cal.append(line);
+ }
+ if(c.canManage)cal.append(details(T("Naujas įvykis","New event"),form([
+  input(T("Pavadinimas","Title"),"title","text",{max:100}),input(T("Data","Date"),"date","date",{value:l.today}),
+  input(T("Tipas","Type"),"kind","select",{options:Object.entries(kinds)}),
+  input(T("Kartoti","Repeat"),"annual","select",{options:[["no",T("Vieną kartą","Once")],["yes",T("Kasmet (tik šventės)","Yearly (celebrations only)")]]})
+ ],T("Įrašyti","Save"),d=>run({action:"clubCalendarAdd",clubId:c.id,...d,annual:d.annual==="yes"}))));
+ row.append(cal);
+ const trophy=node("div",null,"etc-life-feed");trophy.append(heading("TROPHIES"),hint(T("Klubo garbės apdovanojimai. Ne oficialios sportinės žvaigždės.","Club honors, not official sporting stars.")));
+ for(const a of l.awards){const line=item();line.append(node("strong","🏅 "+a.name+" · "+awards[a.kind]));if(a.note)line.append(node("p",a.note));if(c.canManage)line.append(button(T("Atšaukti","Revoke"),()=>{if(confirm(T("Atšaukti apdovanojimą?","Revoke honor?")))run({action:"clubHonorRevoke",clubId:c.id,honorId:a.id});},"text-action"));trophy.append(line);}
+ if(c.canManage&&l.awardCandidates.length)trophy.append(details(T("Suteikti apdovanojimą","Grant honor"),form([
+  input(T("Narys","Member"),"participantId","select",{options:l.awardCandidates.map(p=>[String(p.id),p.name])}),
+  input(T("Apdovanojimas","Honor"),"kind","select",{options:Object.entries(awards)}),
+  input(T("Už ką","Note"),"note","text",{max:160,required:false})
+ ],T("Suteikti","Grant"),d=>run({action:"clubHonor",clubId:c.id,...d,participantId:Number(d.participantId)}))));
+ row.append(trophy);
+ if(l.canAct)row.append(details(T("Mano privatumas klube","My club privacy"),form([
+  input(T("Rodyti klube mano prisijungimą, naujus 25/25 QR ir klubo apdovanojimus","Share my membership, new 25/25 QR and club honors"),"share","select",{options:[["no",T("Ne","No")],["yes",T("Taip","Yes")]],value:l.pref.share?"yes":"no"}),
+  input(T("Gimtadienis MM-DD (nebūtina, mato klubo nariai)","Birthday MM-DD (optional, visible to club members)"),"birthday","text",{max:5,required:false,value:l.pref.birthday,placeholder:"06-15"})
+ ],T("Išsaugoti","Save"),d=>run({action:"clubLifePrefs",clubId:c.id,share:d.share==="yes",birthday:d.birthday}))));
+}
+
 function clubView(parent){
  const lt=ctx.lang==="lt",clubs=loaded.clubs||[];
  if(loaded.canCreateClub??loaded.admin)parent.append(details("NEW CLUB",form([
@@ -112,6 +154,7 @@ function clubView(parent){
   hero.append(node("strong",c.accepted+" "+(lt?"narių":"members")));
   row.append(hero);
   if(c.intro)row.append(node("p",c.intro,"community-message"));
+  if(c.life)clubLife(row,c);
   if(loaded.etc&&c.myState==="accepted"){
    row.append(heading(lt?"Klubo pranešimai":"Club announcements"));
    const news=loaded.messages.filter(m=>m.kind==="club"&&m.clubId===c.id);
