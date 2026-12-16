@@ -1,4 +1,4 @@
-/* Lithuanian translations for the public TrapFan website. Keep device labels in English. */
+/* Production editorial translations merged with Preview-only entries. */
 window.TRAPFAN_TRANSLATIONS = {
   "common": {
     "Supported builds include optional left, straight and right virtual drills and the UNTIL MISS challenge. These are separate from standard 25-target series.": "Palaikomose versijose yra pasirenkamos virtualios kairės, tiesios ir dešinės krypties treniruotės bei UNTIL MISS iššūkis. Jos atskirtos nuo standartinių 25 taikinių serijų.",
@@ -25,7 +25,7 @@ window.TRAPFAN_TRANSLATIONS = {
   "extra": {
     "Main menu": "Pagrindinis meniu",
     "Guide contents": "Instrukcijos turinys",
-    "TrapFan is a low-cost, gyroscope-controlled Olympic Trap practice device based on the ESP32-S3.": "TrapFan – nebrangus ESP32-S3 pagrindu veikiantis giroskopu valdomas olimpinio Trapo treniruoklis.",
+    "TrapFan is a low-cost, gyroscope-controlled Olympic Trap practice device based on the ESP32-S3.": "TrapFan – nebrangus ESP32-S3 pagrindu veikiantis giroskopu valdomas Olympic Trap šaudymo treniruoklis.",
     "Original Olympic Trap Champion START screen with an Olympic trap shooter, flying orange clay and training text": "Originalus START ekranas su olimpinio Trapo šauliu, oranžine lėkštele ir treniruočių tekstu",
     "Illustrative TrapFanGun showing its FLY, MOSQUITO and TRAP modes": "TrapFanGun iliustracija su FLY, MOSQUITO ir TRAP režimais",
     "Open board holder guide in full resolution": "Atverti laikiklio instrukciją visa raiška",
@@ -124,7 +124,12 @@ window.TRAPFAN_TRANSLATIONS = {
     "Japan": "Japonija",
     "Brazil": "Brazilija",
     "South Africa": "Pietų Afrika",
-    "Australia": "Australija"
+    "Australia": "Australija",
+    "Concept visualization of five e-trap competitors at the proposed 2027 world championship in Palanga": "Penkių e-trap dalyvių planuojamo 2027 m. pasaulio čempionato Palangoje koncepcijos vizualizacija",
+    "Illustration of an e-trap player holding a TrapFanGun in a cardboard holder, Palanga 2027 event concept": "E-trap žaidėja su TrapFanGun kartoniniame laikiklyje, Palangos 2027 m. renginio koncepcija",
+    "Open full-size TrapFanGun illustration": "Atverti viso dydžio TrapFanGun iliustraciją",
+    "English DIY holder template and instructions for a 3 mm cardboard device holder with 3.4 x 9.7 cm opening": "Angliška 3 mm kartoninio įrenginio laikiklio instrukcija su 3,4 × 9,7 cm anga",
+    "TrapFan device holder guide: cut 3 mm cardboard, make a 3.4 by 9.7 cm opening for the device, add side hand openings and position the device higher for thumb access": "TrapFan laikiklio instrukcija: 3 mm kartonas, 3,4 × 9,7 cm anga įrenginiui, šoninės angos rankoms ir aukštesnė įrenginio padėtis patogiam valdymui nykščiais"
   },
   "countries": {
     "Lithuania": "Lietuva",
@@ -146,7 +151,7 @@ window.TRAPFAN_TRANSLATIONS = {
   },
   "pages": {
     "index.html": {
-      "Olympic Trap Gyro Simulator · TrapFan": "Olimpinio Trapo giroskopinis simuliatorius · TrapFan",
+      "Olympic Trap Gyro Simulator · TrapFan": "Olympic Trap šaudymo treniruoklis · TrapFan",
       "HOME": "PRADŽIA",
       "BUY DEVICE": "PIRKTI",
       "FAQ": "DUK",
@@ -156,7 +161,7 @@ window.TRAPFAN_TRANSLATIONS = {
       "PUBLIC PREVIEW · WORK IN PROGRESS": "VIEŠA PERŽIŪRA · KURIAMA",
       "Small device.": "Mažas įrenginys.",
       "Big ambition.": "Didelės ambicijos.",
-      "OLYMPIC TRAP GYRO SIMULATOR": "OLIMPINIO TRAPO GIROSKOPINIS SIMULIATORIUS",
+      "OLYMPIC TRAP GYRO SIMULATOR": "OLYMPIC TRAP ŠAUDYMO TRENIRUOKLIS",
       "A compact gyroscope-controlled shooting simulator built around a dual-core ESP32-S3, touchscreen and six-axis motion sensor. Follow a flying clay, take a virtual shot, and study your movement with TrapFan COACH. Our key measurement is the time from clay appearance to the start of barrel movement.": "Kompaktiškas giroskopu valdomas šaudymo simuliatorius su dviejų branduolių ESP32-S3, jutikliniu ekranu ir šešių ašių judesio jutikliu. Sekite skrendančią lėkštelę, atlikite virtualų šūvį ir analizuokite savo judesius su TrapFan COACH. Svarbiausias mūsų matavimas – laikas nuo lėkštelės pasirodymo iki vamzdžių judėjimo pradžios.",
       "Explore the COACH": "Susipažinkite su COACH",
       "Ready to use · Battery included · Cardboard holder included · Dual-core ESP32-S3": "Paruoštas naudoti · Baterija komplekte · Kartoninis laikiklis komplekte · Dviejų branduolių ESP32-S3",
@@ -170,7 +175,7 @@ window.TRAPFAN_TRANSLATIONS = {
       "WHY TrapFan?": "KODĖL TrapFan?",
       "A personal simulator,": "Asmeninis simuliatorius,",
       "not a shooting range.": "ne šaudykla.",
-      "Training tools should be accessible. TrapFan explores a small standalone device for simulated Olympic Trap practice without a PC, TV, VR headset or a dedicated room.": "Treniruotės turėtų būti prieinamos. TrapFan kuriamas kaip mažas autonominis įrenginys virtualioms olimpinio Trapo treniruotėms be kompiuterio, TV, VR akinių ar specialios patalpos.",
+      "Training tools should be accessible. TrapFan explores a small standalone device for simulated Olympic Trap practice without a PC, TV, VR headset or a dedicated room.": "Treniruotės turėtų būti prieinamos. TrapFan kuriamas kaip mažas autonominis įrenginys virtualioms Olympic Trap treniruotėms be kompiuterio, TV, VR akinių ar specialios patalpos.",
       "01 · SIMULATE": "01 · SIMULIUOKITE",
       "Flying clays": "Skrendančios lėkštelės",
       "Five stations, 25-target series, trap settings and virtual hits and misses.": "Penkios pozicijos, 25 taikinių serijos, Trapo nustatymai ir virtualūs pataikymai bei nepataikymai.",
@@ -214,9 +219,14 @@ window.TRAPFAN_TRANSLATIONS = {
       "TrapFan is supplied as a tested device with installed software, a battery and a cardboard holder. The device price is €99, with shipping additional. Checkout is not yet open.": "TrapFan tiekiamas kaip išbandytas įrenginys su įdiegta programine įranga, baterija ir kartoniniu laikikliu. Įrenginio kaina – 99 €, pristatymas papildomai. Užsakymai dar nepriimami.",
       "View the €99 device": "Peržiūrėkite 99 € įrenginį",
       "Project community": "Projekto bendruomenė",
-      "· Olympic Trap Gyro Simulator": "· Olimpinio Trapo giroskopinis simuliatorius",
+      "· Olympic Trap Gyro Simulator": "· Olympic Trap šaudymo treniruoklis",
       "Independent project, not affiliated with IOC or ISSF.": "Nepriklausomas projektas, nesusijęs su IOC ar ISSF.",
-      "Community": "Bendruomenė"
+      "Community": "Bendruomenė",
+      "Event concept · Palanga 2027": "Renginio koncepcija · Palanga 2027",
+      "Illustrative event artwork · Palanga 2027": "Renginio koncepcijos iliustracija · Palanga 2027",
+      "TRAPFANGUN · 640 × 172 DISPLAY": "TRAPFANGUN · 640 × 172 EKRANAS",
+      "cardboard holder.": "kartoninį laikiklį.",
+      "Make it from 3 mm cardboard.": "Pagaminkite iš 3 mm kartono."
     },
     "order.html": {
       "Ready-to-play device · TrapFan": "Paruoštas žaisti įrenginys · TrapFan",
@@ -585,7 +595,10 @@ window.TRAPFAN_TRANSLATIONS = {
       "Installation status": "Diegimo būsena",
       "· Olympic Trap Gyro Simulator": "· Olimpinio Trapo giroskopinis simuliatorius",
       "Independent project, not affiliated with IOC or ISSF.": "Nepriklausomas projektas, nesusijęs su IOC ar ISSF.",
-      "Community": "Bendruomenė"
+      "Community": "Bendruomenė",
+      "Cardboard device holder": "Kartoninis įrenginio laikiklis",
+      "A practical, low-cost holder made from 3 mm cardboard.": "Praktiškas, nebrangus laikiklis iš 3 mm kartono.",
+      "Click to enlarge.": "Spustelėkite, kad padidintumėte."
     },
     "install.html": {
       "Installation · TrapFan": "Diegimas · TrapFan",
