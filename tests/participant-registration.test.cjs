@@ -161,3 +161,15 @@ test("explicit competition profile QR is bounded and legacy ID QR remains unchan
   assert.equal(qr(p.id).length,21);
   for(const bad of [{age:121},{gunSerial:"1000"},{name:"A|B"},{city:"x"},{id:"TF-12345X"}])assert.throws(()=>qr.profilePayload({...p,...bad}));
 });
+
+
+test("TFP2 optional preset, category and club reference are bounded",()=>{
+  const qr=require("../assets/participant-qr.js");
+  const p={id:"TF-123456",name:"TEST PLAYER",city:"PALANGA",age:64,gunSerial:"000",avatar:"robot"};
+  assert.equal(qr.profilePayload(p),"TFP2|TF-123456|TEST PLAYER|PALANGA|64|000|13|||");
+  const full={...p,name:"ABCDEFGHIJKLMNOPQRST",city:"ABCDEFGHIJKLMNOPQRST",age:120,avatar:"vampire",gender:"female",clubId:"1234567890abcdef",clubName:"ABCDEFGHIJKLMNOPQRST"};
+  assert.equal(qr.profilePayload(full).length,107);
+  assert.equal(qr.profile(full).length,45);
+  assert.equal(qr.profile(p).length,37);
+  for(const bad of [{avatar:"invalid"},{gender:"invalid"},{clubName:"CLUB"},{clubId:"0000000000000000",clubName:"CLUB"}])assert.throws(()=>qr.profilePayload({...p,...bad}));
+});

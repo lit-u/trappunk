@@ -1287,10 +1287,20 @@ matrix.profilePayload=function(p){
   if(typeof city!=="string"||(city&&!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(city))||
      (age!==""&&(!Number.isInteger(age)||age<0||age>120))||
      typeof gun!=="string"||(gun&&!/^[0-9]{1,3}$/.test(gun)))throw Error("Invalid profile fields");
-  return ["TFP1",p.id,p.name,city,String(age),gun].join("|");
+  const avatars=["silhouette","punk","goth","emo","ghost","neon","diva","witch","rockabilly","grandpa","professor","alien","robot","vampire"];
+  const avatar=p.avatar==null||p.avatar===""?0:avatars.indexOf(p.avatar)+1;
+  if(p.avatar!=null&&p.avatar!==""&&!avatar)throw Error("Invalid avatar");
+  const sex=p.gender==null||p.gender===""?"":p.gender==="male"||p.gender==="M"?"M":p.gender==="female"||p.gender==="F"?"F":null;
+  if(sex===null)throw Error("Invalid gender");
+  const clubId=p.clubId??"",clubName=p.clubName??"";
+  if(typeof clubId!=="string"||typeof clubName!=="string"||
+     (!!clubId!==!!clubName)||(clubId&&(!/^[a-f0-9]{16}$/.test(clubId)||/^0+$/.test(clubId)))||
+     (clubName&&!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(clubName)))throw Error("Invalid club");
+  if(!avatar&&!sex&&!clubId)return ["TFP1",p.id,p.name,city,String(age),gun].join("|");
+  return ["TFP2",p.id,p.name,city,String(age),gun,avatar?String(avatar):"",sex,clubId,clubName].join("|");
 };
 matrix.profile=function(p){
-  const payload=matrix.profilePayload(p),qr=new QR(5,M);
+  const payload=matrix.profilePayload(p),qr=new QR(payload.length<=84?5:7,M);
   qr.addData(payload);qr.make();
   return Array.from({length:qr.getModuleCount()},(_,r)=>Array.from({length:qr.getModuleCount()},(_,c)=>qr.isDark(r,c)));
 };

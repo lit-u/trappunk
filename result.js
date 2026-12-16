@@ -255,12 +255,12 @@ function updateAddressPreview(){
 $("card-name").oninput=updateAddressPreview;
 Object.assign(lt,{
   competitionQr:"Varžybų QR su profilio duomenimis",
-  competitionQrHint:"Parodyk tik organizatoriui. QR perduoda tavo ID, slapyvardį, miestą, amžių ir TFGUN numerį, jei jie nurodyti. Duomenys išsaugomi varžybų valdiklyje.",
+  competitionQrHint:"Parodyk tik organizatoriui. QR perduoda tavo ID, slapyvardį, miestą, amžių, TFGUN numerį (jei nurodyti) ir pasirinktą avatarą. Duomenys išsaugomi varžybų valdiklyje.",
   competitionQrError:"Nepavyko sukurti QR. Patikrink išsaugotą profilį."
 });
 Object.assign(en,{
   competitionQr:"Competition QR with profile details",
-  competitionQrHint:"Show only to the organiser. The QR shares your ID, nickname, city, age and TFGUN number if provided. The data is saved on the competition controller.",
+  competitionQrHint:"Show only to the organiser. The QR shares your ID, nickname, city, age, TFGUN number (if provided) and your selected avatar. The data is saved on the competition controller.",
   competitionQrError:"Could not create the QR. Check your saved profile."
 });
 function drawCompetitionQR(){
@@ -270,7 +270,7 @@ function drawCompetitionQR(){
   if(!card.open||!$("member-card").open||publicView||demo||!profile?.card)return;
   try{
     const matrix=trapfanQR.profile({id:profile.id,name:profile.name,city:profile.card.city,
-                                   age:profile.card.age,gunSerial:profile.card.gunSerial});
+                                   age:profile.card.age,gunSerial:profile.card.gunSerial,avatar:activeAvatar});
     const s=12,q=4,ctx=canvas.getContext("2d");
     canvas.width=canvas.height=(matrix.length+q*2)*s;
     ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle="#000";
