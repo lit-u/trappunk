@@ -1284,6 +1284,9 @@ matrix.profilePayload=function(p){
   if(!p||typeof p.id!=="string"||!/^TF-[0-9]{6}$/.test(p.id)||
      typeof p.name!=="string"||!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(p.name))throw Error("Invalid profile");
   const city=p.city??"",age=p.age??"",gun=p.gunSerial??"";
+  const grouped=Object.hasOwn(p,"ageGroup"),group=p.ageGroup??"";
+  // Wire allowlist: checked against profile-age-groups.js by regression test.
+  if(grouped&&(!["","2+","5+","10+","15+","18+","22+","60+"].includes(group)||age!==""))throw Error("Invalid age group");
   if(typeof city!=="string"||(city&&!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(city))||
      (age!==""&&(!Number.isInteger(age)||age<0||age>120))||
      typeof gun!=="string"||(gun&&!/^[0-9]{1,3}$/.test(gun)))throw Error("Invalid profile fields");
@@ -1296,6 +1299,7 @@ matrix.profilePayload=function(p){
   if(typeof clubId!=="string"||typeof clubName!=="string"||
      (!!clubId!==!!clubName)||(clubId&&(!/^[a-f0-9]{16}$/.test(clubId)||/^0+$/.test(clubId)))||
      (clubName&&!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(clubName)))throw Error("Invalid club");
+  if(grouped)return ["TFP3",p.id,p.name,city,group,gun,avatar?String(avatar):"",sex,clubId,clubName].join("|");
   if(!avatar&&!sex&&!clubId)return ["TFP1",p.id,p.name,city,String(age),gun].join("|");
   return ["TFP2",p.id,p.name,city,String(age),gun,avatar?String(avatar):"",sex,clubId,clubName].join("|");
 };

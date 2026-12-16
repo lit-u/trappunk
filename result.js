@@ -349,12 +349,12 @@ function updateAddressPreview(){
 $("card-name").oninput=updateAddressPreview;
 Object.assign(lt,{
  competitionQr:"Varžybų QR su profilio duomenimis",competitionClub:"Atstovaujamas klubas",competitionNoClub:"Be klubo",
- competitionQrHint:"Parodyk tik organizatoriui. QR perduoda ID, slapyvardį, miestą, TFGUN numerį, avatarą, lytį (jei nurodyta) ir pasirinktą klubą. Duomenys išsaugomi varžybų valdiklyje.",
+ competitionQrHint:"Parodyk tik organizatoriui. QR perduoda ID, slapyvardį, miestą, amžiaus grupę (jei nurodyta), TFGUN numerį, avatarą, lytį (jei nurodyta) ir pasirinktą klubą. Duomenys išsaugomi varžybų valdiklyje.",
  competitionQrError:"Nepavyko sukurti QR. Patikrink išsaugotą profilį."
 });
 Object.assign(en,{
  competitionQr:"Competition QR with profile details",competitionClub:"Represented club",competitionNoClub:"No club",
- competitionQrHint:"Show only to the organiser. The QR shares ID, nickname, city, TFGUN number, avatar, gender (if provided) and selected club. Data is saved on the competition controller.",
+ competitionQrHint:"Show only to the organiser. The QR shares ID, nickname, city, age group (if provided), TFGUN number, avatar, gender (if provided) and selected club. Data is saved on the competition controller.",
  competitionQrError:"Could not create QR. Check your saved profile."
 });
 function drawCompetitionQR(){
@@ -368,7 +368,7 @@ function drawCompetitionQR(){
   for(const club of clubs){const o=document.createElement("option");o.value=club.id;o.textContent=club.displayName;select.append(o);}
   select.value=clubs.some(c=>c.id===previous)?previous:"";
   const club=clubs.find(c=>c.id===select.value);
-  const matrix=trapfanQR.profile({id:profile.id,name:profile.name,city:profile.card.city,age:profile.card.age,
+  const matrix=trapfanQR.profile({id:profile.id,name:profile.name,city:profile.card.city,ageGroup:profile.card.ageGroup??null,
    gunSerial:profile.card.gunSerial,avatar:activeAvatar,gender:profile.card.gender,clubId:club?.id,clubName:club?.name});
   const s=12,q=4,ctx=canvas.getContext("2d");canvas.width=canvas.height=(matrix.length+q*2)*s;
   ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle="#000";
