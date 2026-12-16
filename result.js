@@ -52,7 +52,10 @@ lt.cardAgeGroup="Amžiaus grupė (nevieša)";en.cardAgeGroup="Age group (private
 lt.demoProfileNote="Demonstracinis profilis. Tikri duomenys nesaugomi.";en.demoProfileNote="Demo profile. No real data is stored.";lt.history=lt.confirmedHistory;en.history=en.confirmedHistory;
 Object.assign(lt,{cardGender:"Lytis (nevieša)",genderMale:"Vyriška",genderFemale:"Moteriška",notSpecified:"Nenurodyta",cardCountry:"Šalis",countryPublic:"Viešai rodyti šalį ir įtraukti į šalies filtrą.",countryResults:"Vieši patvirtinti rekordai pagal šalį",countryResultsHint:"Ne oficialus varžybų reitingas. Rodoma iki 100 įrašų.",countrySearch:"Rodyti",countryEmpty:"Viešų rekordų nėra.",invalid_country:"Pasirink šalį.",settingsHint:"Adresas sukuriamas pagal Nick. Amžius, lytis ir TFGUN numeris neviešinami."});
 Object.assign(en,{cardGender:"Gender (private)",genderMale:"Male",genderFemale:"Female",notSpecified:"Not specified",cardCountry:"Country",countryPublic:"Show my country publicly and include it in country filters.",countryResults:"Public verified bests by country",countryResultsHint:"Not official competition rankings. Up to 100 entries.",countrySearch:"Show",countryEmpty:"No public bests.",invalid_country:"Choose a country.",settingsHint:"Your address follows your Nick. Age, gender and TFGUN serial stay private."});
+Object.assign(lt,{title:"Profilis",subtitle:"Tavo rezultatai, treniruotės ir klubai.",goToProfile:"Profilis",tabAchievements:"Rekordai",showMore:"Rodyti daugiau",showLess:"Rodyti mažiau",filterAll:"Visi",sortLatest:"Naujausi",sortBest:"Geriausi",formDetails:"Paskutinės 8 serijos"});
+Object.assign(en,{title:"Profile",subtitle:"Your results, training and clubs.",goToProfile:"Profile",tabAchievements:"Best results",showMore:"Show more",showLess:"Show less",filterAll:"All",sortLatest:"Latest",sortBest:"Best",formDetails:"Last 8 series"});
 let activeTab="achievements",training=null,pending=[],trainingBusy=false,trainingLoadedFor=null;
+let historyCategory="all",historySort="latest",historyLimit=5;
 const tabs=["achievements","training","profile"];
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
@@ -159,8 +162,8 @@ function renderBests(container,records,history=null){
       form.setAttribute("aria-label",lang==="lt"?"Paskutinių serijų vidurkis procentais":"Recent series average in percent");
       form.append(node("strong",f.percent===null?"—":f.percent+"%"),node("small",f.recent.length+" "+t("series")));
       item.append(form);
-      const recent=node("div",null,"best-recent");
-      recent.append(node("small",f.recent.length?t("formRecent"):t("formUnknown")));
+      const recent=node(container.id==="records"?"details":"div",null,"best-recent");
+      recent.append(node(container.id==="records"?"summary":"small",f.recent.length?t("formRecent"):t("formUnknown")));
       if(f.recent.length){const chips=node("div",null,"recent-scores");for(const score of f.recent)chips.append(node("span",String(score),"recent-score"));recent.append(chips);}
       item.append(recent);
     }
@@ -477,6 +480,20 @@ $("training-public").onchange=async()=>{
  catch(e){$("training-status").textContent=t(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
  finally{trainingBusy=false;renderTraining();}
 };
+function renderBestHistory(){
+ const rows=(profile?.history||[]).map(x=>({...x,day:x.end?new Date(x.end*1000).toISOString().slice(0,10):null}));
+ const filtered=TrapResultView.select(rows,historyCategory,historySort,category);
+ renderSeries($("history"),filtered.slice(0,historyLimit),true);
+ $("history-empty").hidden=filtered.length>0;
+ $("history-count").textContent=Math.min(historyLimit,filtered.length)+"/"+filtered.length;
+ $("history-more").hidden=filtered.length<=5;
+ $("history-more").textContent=t(historyLimit>=filtered.length?"showLess":"showMore");
+ $("history-category").value=historyCategory;$("history-sort").value=historySort;
+ $("history-filters").hidden=!rows.length;
+}
+$("history-category").onchange=()=>{historyCategory=$("history-category").value;historyLimit=5;renderBestHistory();};
+$("history-sort").onchange=()=>{historySort=$("history-sort").value;historyLimit=5;renderBestHistory();};
+$("history-more").onclick=()=>{const n=TrapResultView.select(profile?.history||[],historyCategory,historySort,category).length;historyLimit=historyLimit>=n?5:historyLimit+10;renderBestHistory();};
 function renderProfile(){
   $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
   if(!profile)return;
@@ -490,15 +507,13 @@ function renderProfile(){
   $("avatar-picker").hidden=publicView;
   $("private-history").hidden=publicView;
   renderBests($("records"),profile.best||[],publicView?null:profile.history||[]);
-  $("history").replaceChildren();
-  renderSeries($("history"),(profile.history||[]).map(x=>({...x,day:x.end?new Date(x.end*1000).toISOString().slice(0,10):null})),true);
-  $("history-empty").hidden=(profile.history||[]).length>0;
+  renderBestHistory();
   renderBadges();renderTraining();
 }
 function render(){
   countryOptions();syncSettings();syncSkin();syncAvatar();syncTabs();
   document.documentElement.lang=lang;
-  document.title=lang==="lt"?"Olympic Trap – Mano pasiekimai":"Olympic Trap – My achievements";
+  document.title=lang==="lt"?"TrapFan – Profilis":"TrapFan – Profile";
   $("lang").textContent=lang==="lt"?"EN":"LT";
   for(const el of document.querySelectorAll("[data-msg]"))el.textContent=t(el.dataset.msg);
   $("footer-docs").href="/docs/index.html?lang="+lang;
@@ -543,6 +558,7 @@ function render(){
   renderProfile();
   globalThis.TrapProfileConnect?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
+  globalThis.TrapPhotoDemo?.sync({enabled:profileDemo&&!publicView,lang});
 }
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
 const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
