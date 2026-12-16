@@ -14,7 +14,8 @@ module.exports=async(req,res)=>{
  }catch(e){return res.status(e instanceof GuestLinkError?e.status:400).json({error:e instanceof GuestLinkError?e.code:"invalid_request"});}
  let db;try{
   const {Client}=require("pg");db=new Client({connectionString:env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});
-  await db.connect();return res.status(200).json(await execute(db,b,req.headers.authorization,env));
+  await db.connect();const result=await execute(db,b,req.headers.authorization,env);
+  return res.status(200).json(b.action==="issue"?{code:result.code}:result);
  }catch(e){return res.status(e instanceof GuestLinkError?e.status:503).json({error:e instanceof GuestLinkError?e.code:"unavailable"});}
  finally{if(db)await db.end().catch(()=>{});}
 };
