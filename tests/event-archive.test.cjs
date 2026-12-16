@@ -16,3 +16,9 @@ test("upload verifies registered participants, returns idempotent receipt, confl
  await assert.rejects(upload({query:async()=>({rows:[]})},raw,auth,env),/unknown_participant/);
  await assert.rejects(upload({query:async(s)=>({rows:s.startsWith("SELECT")?[{id:2}]:[]})},raw,auth,env),/archive_conflict/);
 });
+
+test("full firmware range: 120 participants and 20 series",()=>{
+ const s={...raw,series:20,rows:Array.from({length:120},(_,i)=>({no:i+1,id:"LG-"+String(i+1).padStart(6,"0"),name:"DEMO",scores:Array.from({length:20},(_,j)=>(i+j)%26)}))};
+ const a=archive(s);assert.equal(a.series,20);assert.equal(a.rows.length,120);assert.ok(JSON.stringify(a).length<32768);
+ assert.throws(()=>archive({...s,series:21}));
+});
