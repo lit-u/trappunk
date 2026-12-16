@@ -1,0 +1,2 @@
+# World community landing
+Map-first FOREST retains original map/tree/path and query parameters; old hero and join content below map. World top tabs FOREST / CLUBS / PLAYERS / CHALLENGES; PROFILE links /me. Demo club search, player path links and local challenge draft. No live directory, actual challenge invites, database changes or publishing to production. All fixture data explicitly demo. Next wire consented public directory and authenticated club challenge acceptance/result rules after existing Preview migrations and tests.

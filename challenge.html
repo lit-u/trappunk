@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#09131d">
 <meta name="description" content="Explore the TrapFan challenge forest: who challenged whom, who gifted a device, and how the chain keeps growing.">
-<title>Challenge Forest · TrapFan</title>
+<title>TrapFan World</title>
 <link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/challenge.css">
 <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="any">
 <script defer src="/_vercel/insights/script.js"></script>
@@ -12,27 +12,17 @@
 <body>
 <header><div class="wrap top"><a class="brand" href="index.html"><img class="brand-logo" src="assets/trapfan-header-logo.webp" width="360" height="92" alt="TrapFan" decoding="async"></a><nav aria-label="Main menu"><a href="index.html">HOME</a><a href="order.html">BUY DEVICE</a><a href="faq.html">FAQ</a></nav><div class="site-language" role="group" aria-label="Language"><a href="?lang=en" data-site-lang="en" lang="en" aria-current="true">EN</a><a href="?lang=lt" data-site-lang="lt" lang="lt">LT</a></div></div></header>
 <main class="wrap challenge-main">
-<section class="challenge-hero" aria-labelledby="challenge-title">
-  <div class="challenge-hero-copy">
-    <span class="pill">CHALLENGE FOREST · PUBLIC CONCEPT</span>
-    <h1 id="challenge-title">Try it.<br><em>Pass it on.</em></h1>
-    <p class="lead">A shooter challenges another. Try TrapFan first. If you enjoy it, you can gift a new device to a friend, pass along your own, or simply keep playing. No obligation. Every reported connection has its own story.</p>
-    <div class="btns"><a class="btn primary" href="#explorer">Explore the forest</a><a class="btn" href="#join">Pass on a challenge</a></div>
-    <p class="small">An idea in development. No purchases or registrations are available on this page yet.</p>
-  </div>
-  <div class="challenge-hero-art" aria-hidden="true">
-    <svg viewBox="0 0 480 300" role="presentation">
-      <defs><linearGradient id="branchGradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffbd78"/><stop offset="1" stop-color="#91ddc0"/></linearGradient><radialGradient id="nodeGlow"><stop stop-color="#193d38"/><stop offset="1" stop-color="#10252d"/></radialGradient></defs>
-      <g stroke="url(#branchGradient)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M240 49V75 Q240 94 206 94H120 Q92 94 92 116V142"/><path d="M240 49V75 Q240 94 274 94H360 Q388 94 388 116V142"/><path d="M92 181V201 Q92 210 69 210H49V247"/><path d="M92 181V201 Q92 210 115 210H143V247"/><path d="M388 181V201 Q388 210 365 210H337V247"/><path d="M388 181V201 Q388 210 411 210H431V247"/></g>
-      <g stroke="#ffcf8c" stroke-width="2"><circle cx="240" cy="35" r="27" fill="url(#nodeGlow)"/><circle cx="92" cy="163" r="21" fill="#183439"/><circle cx="388" cy="163" r="21" fill="#183439"/></g>
-      <g stroke="#8ce3bc" stroke-width="2" fill="#183439"><circle cx="49" cy="265" r="17"/><circle cx="143" cy="265" r="17"/><circle cx="337" cy="265" r="17"/><circle cx="431" cy="265" r="17"/></g>
-      <g fill="#f5f4e8" font-family="system-ui,sans-serif" font-weight="750" text-anchor="middle"><text x="240" y="40" font-size="17">A</text><text x="92" y="168" font-size="14">B</text><text x="388" y="168" font-size="14">C</text><text x="49" y="270" font-size="12">D</text><text x="143" y="270" font-size="12">E</text><text x="337" y="270" font-size="12">F</text><text x="431" y="270" font-size="12">G</text></g>
-      <g fill="#ffb76b"><circle cx="175" cy="91" r="4"/><circle cx="304" cy="94" r="4"/><circle cx="116" cy="208" r="3"/></g>
-    </svg>
-    <span class="challenge-art-caption">Every branch begins with a person.</span>
-  </div>
+<section class="world-heading" aria-labelledby="world-title">
+ <div><p class="eyebrow">TRAPFAN</p><h1 id="world-title">World</h1><p id="world-subtitle">Explore the community.</p></div>
+ <a id="world-profile" class="btn" href="/me">PROFILE</a>
 </section>
-<section id="explorer" class="challenge-section" aria-labelledby="explorer-title">
+<nav class="world-nav" id="world-nav" aria-label="Community">
+ <button type="button" data-world="forest" aria-pressed="true">FOREST</button>
+ <button type="button" data-world="clubs" aria-pressed="false">CLUBS</button>
+ <button type="button" data-world="players" aria-pressed="false">PLAYERS</button>
+ <button type="button" data-world="challenges" aria-pressed="false">CHALLENGES</button>
+</nav>
+<div id="world-forest"><section id="explorer" class="challenge-section" aria-labelledby="explorer-title">
   <div class="challenge-section-head"><div><p class="eyebrow">THE CHALLENGE EXPLORER</p><h2 id="explorer-title">Discover the <em>forest.</em></h2><p>Choose a tree, follow a person, and see how a challenge travels.</p></div><span class="demo-flag">ILLUSTRATIVE DATA</span></div>
   <div class="challenge-stat-row" aria-label="Demo statistics">
     <div><strong id="statShooters">—</strong><span>Shooters</span></div><div><strong id="statTrees">—</strong><span>Independent trees</span></div><div><strong id="statCountries">—</strong><span>Countries</span></div><div><strong id="statGifts">—</strong><span>Device gifts</span></div>
@@ -91,11 +81,35 @@
     <div class="legend" aria-label="Connection legend"><span><i class="legend-line gift"></i> Device gifted</span><span><i class="legend-line invite"></i> Challenge only</span><span><i class="legend-line pass"></i> Own device passed on</span><span><i class="legend-root"></i> Independent start</span></div>
   </div>
 </section>
+<section class="challenge-hero" aria-labelledby="challenge-title">
+  <div class="challenge-hero-copy">
+    <span class="pill">CHALLENGE FOREST · PUBLIC CONCEPT</span>
+    <h1 id="challenge-title">Try it.<br><em>Pass it on.</em></h1>
+    <p class="lead">A shooter challenges another. Try TrapFan first. If you enjoy it, you can gift a new device to a friend, pass along your own, or simply keep playing. No obligation. Every reported connection has its own story.</p>
+    <div class="btns"><a class="btn primary" href="#explorer">Explore the forest</a><a class="btn" href="#join">Pass on a challenge</a></div>
+    <p class="small">An idea in development. No purchases or registrations are available on this page yet.</p>
+  </div>
+  <div class="challenge-hero-art" aria-hidden="true">
+    <svg viewBox="0 0 480 300" role="presentation">
+      <defs><linearGradient id="branchGradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffbd78"/><stop offset="1" stop-color="#91ddc0"/></linearGradient><radialGradient id="nodeGlow"><stop stop-color="#193d38"/><stop offset="1" stop-color="#10252d"/></radialGradient></defs>
+      <g stroke="url(#branchGradient)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M240 49V75 Q240 94 206 94H120 Q92 94 92 116V142"/><path d="M240 49V75 Q240 94 274 94H360 Q388 94 388 116V142"/><path d="M92 181V201 Q92 210 69 210H49V247"/><path d="M92 181V201 Q92 210 115 210H143V247"/><path d="M388 181V201 Q388 210 365 210H337V247"/><path d="M388 181V201 Q388 210 411 210H431V247"/></g>
+      <g stroke="#ffcf8c" stroke-width="2"><circle cx="240" cy="35" r="27" fill="url(#nodeGlow)"/><circle cx="92" cy="163" r="21" fill="#183439"/><circle cx="388" cy="163" r="21" fill="#183439"/></g>
+      <g stroke="#8ce3bc" stroke-width="2" fill="#183439"><circle cx="49" cy="265" r="17"/><circle cx="143" cy="265" r="17"/><circle cx="337" cy="265" r="17"/><circle cx="431" cy="265" r="17"/></g>
+      <g fill="#f5f4e8" font-family="system-ui,sans-serif" font-weight="750" text-anchor="middle"><text x="240" y="40" font-size="17">A</text><text x="92" y="168" font-size="14">B</text><text x="388" y="168" font-size="14">C</text><text x="49" y="270" font-size="12">D</text><text x="143" y="270" font-size="12">E</text><text x="337" y="270" font-size="12">F</text><text x="431" y="270" font-size="12">G</text></g>
+      <g fill="#ffb76b"><circle cx="175" cy="91" r="4"/><circle cx="304" cy="94" r="4"/><circle cx="116" cy="208" r="3"/></g>
+    </svg>
+    <span class="challenge-art-caption">Every branch begins with a person.</span>
+  </div>
+</section>
 <section id="join" class="challenge-section challenge-join" aria-labelledby="join-title"><p class="eyebrow">THE GOODWILL CHAIN</p><h2 id="join-title">You don't have to buy.<br><em>You can just play.</em></h2><p class="lead">Try a device. If you like it, you can buy a ready-to-play one for a friend, hand over your own, or just tell someone about the game. All three are welcome, and none is required. If buying a new device, arrange payment and shipping privately with the seller.</p>
   <div class="cards challenge-steps"><div class="card"><p class="number">01 · CHALLENGE</p><h3>Invite a person</h3><p>Send a friendly challenge through email or Facebook. They can say yes, no, or simply try it.</p></div><div class="card"><p class="number">02 · SHARE (OPTIONAL)</p><h3>New or passed on</h3><p>Buy a ready-to-play board for a friend, pass on your own, or invite them to get one themselves. No purchase is required.</p></div><div class="card"><p class="number">03 · GROW</p><h3>Leave a trace, if you wish</h3><p>Tell us who challenged whom so the forest can grow. Private handovers we never hear about stay outside the public tree.</p></div></div>
   <div class="challenge-message"><div><h3>Start with a message.</h3><p>Copy an invitation and send it using your own email or Facebook account. No public address forms.</p></div><div class="challenge-message-actions"><button type="button" class="btn primary" id="copyInvite">Copy challenge invitation</button><button type="button" class="btn" id="copyGift">Copy gift request</button></div></div>
   <p class="small">The forest will show only voluntarily reported connections, not every device handover. Preview only: there is no checkout, personal-data collection or official challenge registration yet. <a href="https://github.com/lit-u/trappunk/discussions">Project Discussions</a></p><p class="small" id="copyStatus" role="status" aria-live="polite"></p>
 </section>
+</div>
+<section id="world-clubs" class="world-panel" hidden aria-labelledby="world-clubs-title"><div class="challenge-section-head"><div><h2 id="world-clubs-title">WORLD ETRAP CLUBS</h2><p id="world-clubs-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><label class="challenge-field"><span id="club-search-label">Find a club</span><input id="world-club-search" type="search" autocomplete="off"></label><div id="world-club-list" class="world-directory"></div></section>
+<section id="world-players" class="world-panel" hidden aria-labelledby="world-players-title"><div class="challenge-section-head"><div><h2 id="world-players-title">PLAYERS</h2><p id="world-players-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><label class="challenge-field"><span id="player-search-label">Find a player</span><input id="world-player-search" type="search" autocomplete="off"></label><div id="world-player-list" class="world-directory"></div></section>
+<section id="world-challenges" class="world-panel" hidden aria-labelledby="world-challenges-title"><div class="challenge-section-head"><div><h2 id="world-challenges-title">CHALLENGES</h2><p id="world-challenges-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><div id="world-challenge-list" class="world-directory"></div><form id="world-challenge-form" class="world-challenge-form"><h3 id="world-draft-title">Challenge a club</h3><label class="challenge-field"><span id="world-from-label">From</span><select id="world-from"></select></label><label class="challenge-field"><span id="world-to-label">To</span><select id="world-to"></select></label><label class="challenge-field"><span id="world-format-label">Format</span><select id="world-format"><option>x2</option><option>x1+1</option><option selected>x3</option><option>x5</option></select></label><label class="challenge-field"><span id="world-category-label">Category</span><select id="world-category"><option>MASTER</option><option selected>PRO</option><option>FAN</option><option>FUNNY</option></select></label><button class="btn primary" id="world-create" type="submit">Preview challenge</button><p id="world-draft-status" class="small" role="status"></p></form></section>
 </main>
 <footer class="footer"><div class="wrap foot"><div><strong>TrapFan</strong> · Olympic Trap Gyro Simulator<br>Independent project, not affiliated with IOC or ISSF.</div><div class="links"><a href="mailto:info@trapfan.com">info@trapfan.com</a><a href="/docs/index.html">DOCS</a><a href="/challenge.html">Challenge Forest</a></div></div></footer>
 <script type="application/json" id="demoData">[
@@ -120,4 +134,5 @@
 ]</script>
 <script src="assets/challenge.js" defer></script>
 <script src="assets/challenge-map.js" defer></script>
+<script src="assets/challenge-world.js" defer></script>
 </body></html>
