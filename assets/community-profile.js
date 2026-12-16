@@ -92,12 +92,30 @@ function messageView(parent){
  displayMessages(parent);pmSection(parent);
  if(loaded.blocks.length){parent.append(heading(tr("blocked")));for(const b of loaded.blocks){const row=node("div",null,"community-row");row.append(node("span",idLabel(b.id)),button(tr("unblock"),()=>run({action:"unblock",participantId:b.id})));parent.append(row);}}
 }
+function clubView(parent){
+ const lt=ctx.lang==="lt",clubs=loaded.clubs||[];
+ if(loaded.admin)parent.append(details(lt?"Sukurti klubą":"Create club",form([
+  input(lt?"Pavadinimas":"Name","name","text",{max:40}),
+  input(lt?"Trumpas pavadinimas QR":"Short QR name","label","text",{max:20}),
+  input(lt?"Miestas":"City","city","text",{max:40}),
+  input(lt?"Šalis (LT)":"Country (LT)","country","text",{max:2})
+ ],tr("create"),d=>run({action:"createClub",name:d.name,label:d.label||undefined,city:d.city,country:(d.country||"").toUpperCase()}))));
+ if(!clubs.length)parent.append(hint(lt?"Dar nepriklausai klubui.":"You are not in a club yet."));
+ for(const c of clubs){
+  const row=item();row.append(node("strong",c.name),hint([c.city,c.country,c.accepted+" "+(lt?"narių":"members")].filter(Boolean).join(" · ")));
+  if(c.members?.length)row.append(hint(c.members.map(m=>m.name+" ("+tr(m.state)+")").join(" · ")));
+  if(c.myState==="invited"){const a=actions();a.append(button(tr("accept"),()=>run({action:"respondClub",clubId:c.id,accept:true})),button(tr("decline"),()=>run({action:"respondClub",clubId:c.id,accept:false})));row.append(a);}
+  if(loaded.admin&&c.state==="active")row.append(form([input(tr("recipient"),"participantId","text",{max:9,placeholder:"TF-100002"})],tr("invite"),d=>run({action:"inviteClub",clubId:c.id,participantId:d.participantId})));
+  if(c.myState==="accepted")row.append(button(tr("leave"),()=>{if(confirm(tr("leaveConfirm")))run({action:"leaveClub",clubId:c.id});},"text-action"));
+  parent.append(row);
+ }
+}
 function teamView(parent){
  parent.append(hint(tr("teamChatRule")));
- if(loaded.admin)parent.append(details(tr("create"),form([input(tr("name"),"name","text",{max:40}),input(tr("size"),"size","select",{options:[["2","Team x2"],["3","Team x3"],["5","Team x5"]]})],tr("create"),d=>run({action:"createTeam",name:d.name,size:Number(d.size)}))));
+ if(loaded.admin)parent.append(details(tr("create"),form([input(tr("name"),"name","text",{max:40}),input(tr("size"),"format","select",{options:[["x1+1","x1+1"],["x2","x2"],["x3","x3"],["x5","x5"]]}),input(ctx.lang==="lt"?"Klubas":"Club","clubId","select",{options:[["","—"],...(loaded.clubs||[]).filter(c=>c.state==="active").map(c=>[c.id,c.name])]})],tr("create"),d=>run({action:"createTeam",name:d.name,format:d.format,clubId:d.clubId||null}))));
  else parent.append(button(tr("requestTeam"),()=>{mode="messages";supportPrefill=tr("teamRequest");render();}));
  if(!loaded.teams.length)parent.append(hint(tr("noTeams")));
- for(const t of loaded.teams){const row=item();row.append(node("strong",t.name+" · "+(`Team x${t.size}`)),hint(tr(t.state)+" · "+(t.state==="archived"?"—":t.accepted+"/"+t.size)+(t.myState?" · "+tr(t.myState):"")));
+ for(const t of loaded.teams){const row=item();row.append(node("strong",t.name+" · "+(t.format||("x"+t.size))),hint(tr(t.state)+" · "+(t.state==="archived"?"—":t.accepted+"/"+t.size)+(t.myState?" · "+tr(t.myState):"")));
   if(t.members.length){row.append(hint(t.members.map(m=>m.name+" ("+tr(m.state)+")"+(loaded.admin?" "+idLabel(m.id):"")).join(" · ")));}
   if(t.myState==="invited"&&t.state==="draft"){const a=actions();a.append(button(tr("accept"),()=>run({action:"respondTeam",teamId:t.id,accept:true})),button(tr("decline"),()=>run({action:"respondTeam",teamId:t.id,accept:false})));row.append(a);}
   if(loaded.admin&&t.state==="draft"&&t.accepted+t.invited<t.size)row.append(form([input(tr("recipient"),"participantId","text",{max:9,placeholder:"TF-100002"})],tr("invite"),d=>run({action:"inviteTeam",teamId:t.id,participantId:d.participantId})));
@@ -115,18 +133,20 @@ function render(){
  const count=$("community-count"),alert=$("community-alert");
  $("community-messages").textContent="✉ "+tr("messages");
  $("community-teams").textContent=tr("teams");
+ $("community-clubs").textContent=ctx.lang==="lt"?"KLUBAI":"CLUBS";
+ $("community-clubs").setAttribute("aria-expanded",String(open&&mode==="clubs"));
  $("community-messages").setAttribute("aria-expanded",String(open&&mode==="messages"));
  $("community-teams").setAttribute("aria-expanded",String(open&&mode==="teams"));
  const invitations=(loaded?.teams||[]).filter(t=>t.myState==="invited"&&t.state==="draft").length+(loaded?.contacts||[]).filter(c=>c.state==="pending"&&c.requestedBy!==selfId()).length;
- const n=(loaded?.unread||0)+invitations;alert.hidden=!showEntry||!n;count.hidden=!n;count.textContent=n>99?"99+":String(n);
+ const n=(loaded?.unread||0)+invitations+(loaded?.clubs||[]).filter(c=>c.myState==="invited").length;alert.hidden=!showEntry||!n;count.hidden=!n;count.textContent=n>99?"99+":String(n);
  alert.setAttribute("aria-label",tr("messages")+" · "+String(n));alert.setAttribute("aria-expanded",String(open&&mode==="messages"));
  if(!showEntry||!open)return;
- $("community-title").textContent=tr(mode);$("community-close").setAttribute("aria-label",ctx.lang==="lt"?"Uždaryti":"Close");
+ $("community-title").textContent=mode==="clubs"?(ctx.lang==="lt"?"KLUBAI":"CLUBS"):tr(mode);$("community-close").setAttribute("aria-label",ctx.lang==="lt"?"Uždaryti":"Close");
  const demoRole=$("community-demo-role");demoRole.hidden=!ctx.demo;demoRole.replaceChildren();
  if(ctx.demo){const label=input(tr("role"),"demo-id","select",{options:fixture.actors.map(p=>[String(p.id),p.name+" · "+p.group+" · "+idLabel(p.id)]),value:String(who)});label.querySelector("select").onchange=e=>{who=Number(e.target.value);loaded=null;selectedFilter="all";epoch++;busy=false;run({action:"load"},{quiet:true});};demoRole.className="community-demo-role";demoRole.append(hint(tr("demo")),label);}
  const parent=$("community-content");parent.replaceChildren();
  parent.append(button(tr("refresh"),()=>run({action:"load"},{quiet:true}),"text-action"),hint(tr("safety")));
- if(loaded){if(mode==="teams")teamView(parent);else messageView(parent);}
+ if(loaded){if(mode==="clubs")clubView(parent);else if(mode==="teams")teamView(parent);else messageView(parent);}
  $("community-status").textContent=status?tr(status):"";
 }
 function sync(next){
@@ -137,8 +157,8 @@ function sync(next){
  if(changed||languageChanged)render();
  if(ctx.demo){if(!loaded&&!busy)run({action:"load"},{quiet:true});}else check();
 }
-$("community-messages").onclick=()=>show("messages",$("community-messages"));$("community-teams").onclick=()=>show("teams",$("community-teams"));$("community-alert").onclick=()=>show("messages",$("community-alert"));$("community-close").onclick=()=>{open=false;render();(lastTrigger&&!lastTrigger.hidden?lastTrigger:$("community-messages")).focus();};
+$("community-messages").onclick=()=>show("messages",$("community-messages"));$("community-teams").onclick=()=>show("teams",$("community-teams"));$("community-clubs").onclick=()=>show("clubs",$("community-clubs"));$("community-alert").onclick=()=>show("messages",$("community-alert"));$("community-close").onclick=()=>{open=false;render();(lastTrigger&&!lastTrigger.hidden?lastTrigger:$("community-messages")).focus();};
 window.addEventListener("focus",()=>{if(allowed()&&!ctx.demo&&Date.now()-lastLoad>20000)run({action:"load"},{quiet:true});});
 setInterval(()=>{if(allowed()&&!ctx.demo&&!open&&!document.hidden)run({action:"load"},{quiet:true});},60000);
-globalThis.TrapCommunityProfile={sync};sync({profile,credential,publicView,demo:profileDemo,lang});
+globalThis.TrapCommunityProfile={sync,competitionClubs:()=>((loaded?.clubs||[]).filter(c=>c.state==="active"&&c.myState==="accepted").map(c=>({id:c.code,name:c.label,displayName:c.name})))};sync({profile,credential,publicView,demo:profileDemo,lang});
 })();
