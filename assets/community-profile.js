@@ -115,7 +115,7 @@ function teamView(parent){
  if(loaded.admin)parent.append(details(tr("create"),form([input(tr("name"),"name","text",{max:40}),input(tr("size"),"format","select",{options:[["x1+1","x1+1"],["x2","x2"],["x3","x3"],["x5","x5"]]}),input(ctx.lang==="lt"?"Klubas":"Club","clubId","select",{options:[["","—"],...(loaded.clubs||[]).filter(c=>c.state==="active").map(c=>[c.id,c.name])]})],tr("create"),d=>run({action:"createTeam",name:d.name,format:d.format,clubId:d.clubId||null}))));
  else parent.append(button(tr("requestTeam"),()=>{mode="messages";supportPrefill=tr("teamRequest");render();}));
  if(!loaded.teams.length)parent.append(hint(tr("noTeams")));
- for(const t of loaded.teams){const row=item();row.append(node("strong",t.name+" · "+(t.format||("x"+t.size))),hint(tr(t.state)+" · "+(t.state==="archived"?"—":t.accepted+"/"+t.size)+(t.myState?" · "+tr(t.myState):"")));
+ for(const t of loaded.teams){const row=item();row.append(node("strong",(t.format||("x"+t.size))+" "+t.name),hint(tr(t.state)+" · "+(t.state==="archived"?"—":t.accepted+"/"+t.size)+(t.myState?" · "+tr(t.myState):"")));
   if(t.members.length){row.append(hint(t.members.map(m=>m.name+" ("+tr(m.state)+")"+(loaded.admin?" "+idLabel(m.id):"")).join(" · ")));}
   if(t.myState==="invited"&&t.state==="draft"){const a=actions();a.append(button(tr("accept"),()=>run({action:"respondTeam",teamId:t.id,accept:true})),button(tr("decline"),()=>run({action:"respondTeam",teamId:t.id,accept:false})));row.append(a);}
   if(loaded.admin&&t.state==="draft"&&t.accepted+t.invited<t.size)row.append(form([input(tr("recipient"),"participantId","text",{max:9,placeholder:"TF-100002"})],tr("invite"),d=>run({action:"inviteTeam",teamId:t.id,participantId:d.participantId})));
