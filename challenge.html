@@ -18,7 +18,6 @@
 </section>
 <nav class="world-nav" id="world-nav" aria-label="Community">
  <button type="button" data-world="clubs" aria-pressed="false">CLUBS</button>
- <button type="button" data-world="profiles" aria-pressed="false">PROFILES</button>
  <button type="button" data-world="competitions" aria-pressed="false">COMPETITIONS</button>
  <button type="button" data-world="forest" aria-pressed="true">FOREST</button>
 </nav>
@@ -33,6 +32,7 @@
       <button type="button" role="tab" id="forestTab" aria-controls="forestView" aria-selected="false" data-view="forest">WORLD FOREST</button>
       <button type="button" role="tab" id="treeTab" aria-controls="treeView" aria-selected="false" data-view="tree">MY TREE</button>
       <button type="button" role="tab" id="pathTab" aria-controls="pathView" aria-selected="false" data-view="path">MY PATH</button>
+      <button type="button" role="tab" id="ambassadorsTab" aria-controls="ambassadorsView" aria-selected="false" data-view="ambassadors">AMBASSADORS</button>
     </div>
     <div class="challenge-toolbar">
       <label class="challenge-field">Find a shooter<input id="searchInput" type="search" placeholder="Name or country" autocomplete="off" aria-describedby="searchHelp"></label>
@@ -78,6 +78,7 @@
       <div class="challenge-view-intro"><h3>Where did my challenge come from?</h3><p>Follow a single person back to the first recorded member of the tree. Only voluntarily reported invitations and gifts appear here.</p></div>
       <div id="pathTrail" class="path-trail"></div><div id="pathSummary" class="path-summary"></div>
     </section>
+    <section id="ambassadorsView" class="challenge-view" role="tabpanel" hidden aria-labelledby="ambassadorsTab"><div class="challenge-section-head"><div><h2 id="world-players-title">AMBASSADORS</h2><p id="world-players-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><label class="challenge-field"><span id="player-search-label">Find an ambassador</span><input id="world-player-search" type="search" autocomplete="off"></label><div id="world-player-list" class="world-directory"></div></section>
     <div class="legend" aria-label="Connection legend"><span><i class="legend-line gift"></i> Device gifted</span><span><i class="legend-line invite"></i> Challenge only</span><span><i class="legend-line pass"></i> Own device passed on</span><span><i class="legend-root"></i> Independent start</span></div>
   </div>
 </section>
@@ -108,7 +109,6 @@
 </section>
 </div>
 <section id="world-clubs" class="world-panel" hidden aria-labelledby="world-clubs-title"><div class="challenge-section-head"><div><h2 id="world-clubs-title">WORLD ETRAP CLUBS</h2><p id="world-clubs-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><label class="challenge-field"><span id="club-search-label">Find a club</span><input id="world-club-search" type="search" autocomplete="off"></label><div id="world-club-list" class="world-directory"></div></section>
-<section id="world-profiles" class="world-panel" hidden aria-labelledby="world-players-title"><div class="challenge-section-head"><div><h2 id="world-players-title">PROFILES</h2><p id="world-players-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><label class="challenge-field"><span id="player-search-label">Find a player</span><input id="world-player-search" type="search" autocomplete="off"></label><div id="world-player-list" class="world-directory"></div></section>
 <section id="world-competitions" class="world-panel" hidden aria-labelledby="world-challenges-title"><div class="challenge-section-head"><div><h2 id="world-challenges-title">COMPETITIONS</h2><p id="world-challenges-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><nav id="competition-nav" class="competition-nav" aria-label="Competitions">
 <button type="button" data-competition="live" aria-pressed="false">LIVE</button>
 <button type="button" data-competition="upcoming" aria-pressed="false">UPCOMING</button>

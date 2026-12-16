@@ -152,3 +152,11 @@
 @media(max-width:480px){.world-heading{padding:14px 0 6px}.world-nav{gap:4px}.world-nav button{padding:11px 2px}.world-entry{flex-wrap:wrap}.world-entry .challenge-soft-btn{width:100%}.world-challenge-form{padding:10px}}
 
 .competition-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}.competition-nav button{padding:10px 4px;min-width:0;background:#142b36;color:#c9dce3;border:1px solid #365365;border-radius:8px;font:inherit;font-weight:800;font-size:.75rem;cursor:pointer}.competition-nav button[aria-pressed=true]{color:#ffc47b;border-color:#ff9848;background:#25343b}#competition-challenges[hidden],#competition-overview[hidden]{display:none!important}@media(min-width:700px){.competition-nav{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:480px){.world-nav button{font-size:clamp(.56rem,2.2vw,.72rem)}}
+
+/* Separate Forest ambassadors from the private Profile entry. */
+.world-nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+#world-profile.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;min-width:148px;padding:14px 24px;font-size:1.04rem;letter-spacing:.045em;font-weight:900;background:#ff9145;color:#14202b;border:1px solid #ffbd82;border-radius:10px;box-shadow:0 4px 16px #ff914530;text-decoration:none}
+#world-profile.btn:hover{background:#ffb477;color:#14202b}
+#world-profile.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.challenge-toolbar[hidden],#searchHelp[hidden],.challenge-workspace>.legend[hidden]{display:none!important}
+@media(max-width:480px){#world-profile.btn{min-width:110px;min-height:48px;padding:10px 14px;font-size:.88rem}.world-nav button{font-size:clamp(.65rem,2.6vw,.8rem)}}

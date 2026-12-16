@@ -9,7 +9,7 @@
   const statusLabels = { invited: "Challenge sent", accepted: "Accepted", delivered: "Device received", recorded: "Result recorded" };
   const params = new URLSearchParams(window.location.search);
   let selectedId = byId.has(params.get("person")) ? params.get("person") : people[0].id;
-  let activeView = ["map", "forest", "tree", "path"].includes(params.get("view")) ? params.get("view") : "map";
+  let activeView = ["profiles","players","ambassadors"].includes(params.get("section")) ? "ambassadors" : ["map", "forest", "tree", "path", "ambassadors"].includes(params.get("view")) ? params.get("view") : "map";
 
   function parentOf(person) {
     if (person.invitedBy && byId.has(person.invitedBy)) return person.invitedBy;
@@ -288,6 +288,9 @@
       tab.setAttribute("aria-selected", current ? "true" : "false");
       $(tab.dataset.view + "View").hidden = !current;
     }
+    document.querySelector(".challenge-toolbar").hidden = activeView === "ambassadors";
+    $("searchHelp").hidden = activeView === "ambassadors";
+    document.querySelector(".challenge-workspace > .legend").hidden = activeView === "ambassadors";
     $("personSelect").value = selectedId;
     renderForest();
     if (activeView === "tree") drawTree();
