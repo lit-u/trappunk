@@ -17,10 +17,10 @@
  <a id="world-profile" class="btn" href="/me">PROFILE</a>
 </section>
 <nav class="world-nav" id="world-nav" aria-label="Community">
- <button type="button" data-world="forest" aria-pressed="true">FOREST</button>
  <button type="button" data-world="clubs" aria-pressed="false">CLUBS</button>
- <button type="button" data-world="players" aria-pressed="false">PLAYERS</button>
- <button type="button" data-world="challenges" aria-pressed="false">CHALLENGES</button>
+ <button type="button" data-world="profiles" aria-pressed="false">PROFILES</button>
+ <button type="button" data-world="competitions" aria-pressed="false">COMPETITIONS</button>
+ <button type="button" data-world="forest" aria-pressed="true">FOREST</button>
 </nav>
 <div id="world-forest"><section id="explorer" class="challenge-section" aria-labelledby="explorer-title">
   <div class="challenge-section-head"><div><p class="eyebrow">THE CHALLENGE EXPLORER</p><h2 id="explorer-title">Discover the <em>forest.</em></h2><p>Choose a tree, follow a person, and see how a challenge travels.</p></div><span class="demo-flag">ILLUSTRATIVE DATA</span></div>
@@ -108,8 +108,17 @@
 </section>
 </div>
 <section id="world-clubs" class="world-panel" hidden aria-labelledby="world-clubs-title"><div class="challenge-section-head"><div><h2 id="world-clubs-title">WORLD ETRAP CLUBS</h2><p id="world-clubs-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><label class="challenge-field"><span id="club-search-label">Find a club</span><input id="world-club-search" type="search" autocomplete="off"></label><div id="world-club-list" class="world-directory"></div></section>
-<section id="world-players" class="world-panel" hidden aria-labelledby="world-players-title"><div class="challenge-section-head"><div><h2 id="world-players-title">PLAYERS</h2><p id="world-players-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><label class="challenge-field"><span id="player-search-label">Find a player</span><input id="world-player-search" type="search" autocomplete="off"></label><div id="world-player-list" class="world-directory"></div></section>
-<section id="world-challenges" class="world-panel" hidden aria-labelledby="world-challenges-title"><div class="challenge-section-head"><div><h2 id="world-challenges-title">CHALLENGES</h2><p id="world-challenges-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><div id="world-challenge-list" class="world-directory"></div><form id="world-challenge-form" class="world-challenge-form"><h3 id="world-draft-title">Challenge a club</h3><label class="challenge-field"><span id="world-from-label">From</span><select id="world-from"></select></label><label class="challenge-field"><span id="world-to-label">To</span><select id="world-to"></select></label><label class="challenge-field"><span id="world-format-label">Format</span><select id="world-format"><option>x2</option><option>x1+1</option><option selected>x3</option><option>x5</option></select></label><label class="challenge-field"><span id="world-category-label">Category</span><select id="world-category"><option>MASTER</option><option selected>PRO</option><option>FAN</option><option>FUNNY</option></select></label><button class="btn primary" id="world-create" type="submit">Preview challenge</button><p id="world-draft-status" class="small" role="status"></p></form></section>
+<section id="world-profiles" class="world-panel" hidden aria-labelledby="world-players-title"><div class="challenge-section-head"><div><h2 id="world-players-title">PROFILES</h2><p id="world-players-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><label class="challenge-field"><span id="player-search-label">Find a player</span><input id="world-player-search" type="search" autocomplete="off"></label><div id="world-player-list" class="world-directory"></div></section>
+<section id="world-competitions" class="world-panel" hidden aria-labelledby="world-challenges-title"><div class="challenge-section-head"><div><h2 id="world-challenges-title">COMPETITIONS</h2><p id="world-challenges-note"></p></div><span class="demo-flag" data-world-demo>DEMO</span></div><nav id="competition-nav" class="competition-nav" aria-label="Competitions">
+<button type="button" data-competition="live" aria-pressed="false">LIVE</button>
+<button type="button" data-competition="upcoming" aria-pressed="false">UPCOMING</button>
+<button type="button" data-competition="challenges" aria-pressed="true">CHALLENGES</button>
+<button type="button" data-competition="results" aria-pressed="false">RESULTS</button>
+<button type="button" data-competition="rankings" aria-pressed="false">RANKINGS</button>
+<button type="button" data-competition="records" aria-pressed="false">RECORDS</button>
+</nav>
+<div id="competition-overview" class="world-directory" hidden></div>
+<div id="competition-challenges"><div id="world-challenge-list" class="world-directory"></div><form id="world-challenge-form" class="world-challenge-form"><h3 id="world-draft-title">Challenge a club</h3><label class="challenge-field"><span id="world-from-label">From</span><select id="world-from"></select></label><label class="challenge-field"><span id="world-to-label">To</span><select id="world-to"></select></label><label class="challenge-field"><span id="world-format-label">Format</span><select id="world-format"><option>x2</option><option>x1+1</option><option selected>x3</option><option>x5</option></select></label><label class="challenge-field"><span id="world-category-label">Category</span><select id="world-category"><option>MASTER</option><option selected>PRO</option><option>FAN</option><option>FUNNY</option></select></label><button class="btn primary" id="world-create" type="submit">Preview challenge</button><p id="world-draft-status" class="small" role="status"></p></form></div></section>
 </main>
 <footer class="footer"><div class="wrap foot"><div><strong>TrapFan</strong> · Olympic Trap Gyro Simulator<br>Independent project, not affiliated with IOC or ISSF.</div><div class="links"><a href="mailto:info@trapfan.com">info@trapfan.com</a><a href="/docs/index.html">DOCS</a><a href="/challenge.html">Challenge Forest</a></div></div></footer>
 <script type="application/json" id="demoData">[
