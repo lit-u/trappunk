@@ -253,9 +253,38 @@ function updateAddressPreview(){
   $("handle").textContent=/^[a-z0-9][a-z0-9_-]{2,23}$/.test(handle)?"trapfan.com/@"+handle:"—";
 }
 $("card-name").oninput=updateAddressPreview;
+Object.assign(lt,{
+  competitionQr:"Varžybų QR su profilio duomenimis",
+  competitionQrHint:"Parodyk tik organizatoriui. QR perduoda tavo ID, slapyvardį, miestą, amžių ir TFGUN numerį, jei jie nurodyti. Duomenys išsaugomi varžybų valdiklyje.",
+  competitionQrError:"Nepavyko sukurti QR. Patikrink išsaugotą profilį."
+});
+Object.assign(en,{
+  competitionQr:"Competition QR with profile details",
+  competitionQrHint:"Show only to the organiser. The QR shares your ID, nickname, city, age and TFGUN number if provided. The data is saved on the competition controller.",
+  competitionQrError:"Could not create the QR. Check your saved profile."
+});
+function drawCompetitionQR(){
+  const card=$("competition-card"),wrap=$("competition-qr-wrap"),canvas=$("competition-qr"),error=$("competition-qr-error");
+  wrap.hidden=true;error.hidden=true;
+  canvas.width=canvas.height=0;
+  if(!card.open||!$("member-card").open||publicView||demo||!profile?.card)return;
+  try{
+    const matrix=trapfanQR.profile({id:profile.id,name:profile.name,city:profile.card.city,
+                                   age:profile.card.age,gunSerial:profile.card.gunSerial});
+    const s=12,q=4,ctx=canvas.getContext("2d");
+    canvas.width=canvas.height=(matrix.length+q*2)*s;
+    ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle="#000";
+    matrix.forEach((row,y)=>row.forEach((dark,x)=>{if(dark)ctx.fillRect((x+q)*s,(y+q)*s,s,s);}));
+    wrap.hidden=false;
+  }catch{error.hidden=false;}
+}
+$("competition-card").ontoggle=drawCompetitionQR;
+$("member-card").ontoggle=()=>{if(!$("member-card").open)$("competition-card").open=false;drawCompetitionQR();};
 function drawMemberQR(){
   const show=!!profile?.card&&!publicView&&!demo&&/^TF-\d{6}$/.test(profile.id);
   $("member-card").hidden=!show;
+  if(!show)$("competition-card").open=false;
+  drawCompetitionQR();
   if(!show)return;
   $("member-qr-id").textContent=visibleId(profile.id);
   $("member-qr-name").textContent=profile.name;

@@ -1278,5 +1278,21 @@ var cache={};
 function require(id){if(cache[id])return cache[id].exports;var m={exports:{}};cache[id]=m;modules[id](m,m.exports,require);return m.exports;}
 var QR=require('./index'), M=require('./QRErrorCorrectLevel').M;
 function matrix(id){if(!/^TF-[0-9]{6}$/.test(id))throw Error('Invalid ID');var qr=new QR(1,M);qr.addData(id);qr.make();return Array.from({length:qr.getModuleCount()},function(_,r){return Array.from({length:qr.getModuleCount()},function(_,c){return qr.isDark(r,c);});});}
+// Separate, explicitly displayed offline competition QR. The legacy ID-only
+// function remains unchanged. This is profile data, not an identity signature.
+matrix.profilePayload=function(p){
+  if(!p||typeof p.id!=="string"||!/^TF-[0-9]{6}$/.test(p.id)||
+     typeof p.name!=="string"||!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(p.name))throw Error("Invalid profile");
+  const city=p.city??"",age=p.age??"",gun=p.gunSerial??"";
+  if(typeof city!=="string"||(city&&!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(city))||
+     (age!==""&&(!Number.isInteger(age)||age<0||age>120))||
+     typeof gun!=="string"||(gun&&!/^[0-9]{1,3}$/.test(gun)))throw Error("Invalid profile fields");
+  return ["TFP1",p.id,p.name,city,String(age),gun].join("|");
+};
+matrix.profile=function(p){
+  const payload=matrix.profilePayload(p),qr=new QR(5,M);
+  qr.addData(payload);qr.make();
+  return Array.from({length:qr.getModuleCount()},(_,r)=>Array.from({length:qr.getModuleCount()},(_,c)=>qr.isDark(r,c)));
+};
 if(typeof module==='object'&&module.exports)module.exports=matrix;else root.trapfanQR=matrix;
 })(globalThis);

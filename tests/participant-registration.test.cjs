@@ -149,3 +149,15 @@ test("recovered card opens the unified editor when the result-profile pilot is a
   assert.equal(get("open-profile").hidden,false);assert.equal(get("open-profile").href,"/me?lang=lt");assert.equal(get("edit").hidden,true);
   assert.equal(get("recover").hidden,true);assert.equal(get("extras").hidden,false);assert.equal(calls.length,1);
 });
+
+
+test("explicit competition profile QR is bounded and legacy ID QR remains unchanged",()=>{
+  const qr=require("../assets/participant-qr.js");
+  const p={id:"TF-123456",name:"TEST PLAYER",city:"PALANGA",age:64,gunSerial:"000"};
+  assert.equal(qr.profilePayload(p),"TFP1|TF-123456|TEST PLAYER|PALANGA|64|000");
+  assert.equal(qr.profilePayload({...p,city:null,age:null,gunSerial:null}),"TFP1|TF-123456|TEST PLAYER|||");
+  assert.equal(qr.profilePayload({...p,name:"ABCDEFGHIJKLMNOPQRST",city:"ABCDEFGHIJKLMNOPQRST",age:120,gunSerial:"999"}).length,64);
+  assert.equal(qr.profile(p).length,37);
+  assert.equal(qr(p.id).length,21);
+  for(const bad of [{age:121},{gunSerial:"1000"},{name:"A|B"},{city:"x"},{id:"TF-12345X"}])assert.throws(()=>qr.profilePayload({...p,...bad}));
+});
