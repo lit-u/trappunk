@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="theme-color" content="#37216d">
 <title>TrapFan – Profilis</title>
-<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/assets/training-import.js"></script><script defer src="/assets/profile-countries.js"></script><script defer src="/assets/profile-locations.js"></script><script defer src="/assets/profile-age-groups.js"></script><script defer src="/assets/result-view.js"></script><script defer src="/assets/photo-resizer.js"></script><script defer src="/assets/qr-charts-profile.js"></script><script defer src="/result.js"></script><script defer src="/assets/photo-demo.js"></script><script defer src="/assets/profile-connect.js"></script><link rel="stylesheet" href="/assets/community.css"><script defer src="/assets/community-demo.js"></script><script defer src="/assets/community-profile.js"></script>
+<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/assets/training-import.js"></script><script defer src="/assets/profile-countries.js"></script><script defer src="/assets/profile-locations.js"></script><script defer src="/assets/profile-age-groups.js"></script><script defer src="/assets/result-view.js"></script><script defer src="/assets/photo-resizer.js"></script><script defer src="/assets/qr-charts-profile.js"></script><link rel="stylesheet" href="/assets/suns-profile.css"><script defer src="/assets/suns-profile.js"></script><script defer src="/result.js"></script><script defer src="/assets/photo-demo.js"></script><script defer src="/assets/profile-connect.js"></script><link rel="stylesheet" href="/assets/community.css"><script defer src="/assets/community-demo.js"></script><script defer src="/assets/community-profile.js"></script>
 </head>
 <body>
 <main>
@@ -98,6 +98,7 @@
     <button class="primary" type="submit" id="save-settings" data-msg="saveSettings">Išsaugoti profilį</button>
     <p class="small" id="settings-status" role="status" aria-live="polite"></p>
     <a class="profile-link-text" id="public-link" hidden></a>
+    <section id="suns-panel" hidden><div class="suns-head"><h3>SUNS</h3><span id="suns-balance"></span></div><p id="suns-intro"></p><p id="suns-note"></p><details><summary id="suns-history-title">History</summary><ul id="suns-history"></ul></details></section>
     <div id="charts-consent-panel" hidden><label class="agreement public-agreement"><input id="charts-consent" type="checkbox" disabled><span id="charts-consent-title">Participate in CHARTS</span></label><p class="small" id="charts-consent-note"></p><p class="small" id="charts-consent-status" role="status"></p><a id="charts-open" class="profile-link-text" href="/charts-preview.html">CHARTS</a></div>
   </form>
   <section class="connect-box" id="profile-connect" hidden aria-labelledby="connect-title">
