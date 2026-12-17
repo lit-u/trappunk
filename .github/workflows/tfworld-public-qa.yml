@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -19,6 +19,14 @@ jobs:
       - run: npm install --ignore-scripts --no-audit --no-fund
       - name: Node regression suite
         run: npm test
+      - name: Compare original Production baseline
+        if: always()
+        run: |
+          git fetch --depth=1 origin 408d223748ae800d3a9cfa427d93ec0deecad8e2
+          git worktree add --detach /tmp/tfworld-baseline FETCH_HEAD
+          ln -s "$PWD/node_modules" /tmp/tfworld-baseline/node_modules
+          cd /tmp/tfworld-baseline
+          npm test
       - name: Install browser tooling
         if: always()
         run: |
