@@ -1,0 +1,24 @@
+name: Clubhouse QA
+on:
+  push:
+    branches:
+      - qa/clubhouse-20261217
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node --check assets/clubhouse.js && node --check assets/community-charts-page.js
+      - run: node --test tests/clubhouse.test.cjs tests/community-charts-api.test.cjs tests/community-charts-preview.test.cjs tests/community-clubs-teams.test.cjs tests/community.test.cjs tests/etc-clubs.test.cjs tests/result-receipt.test.cjs tests/owner-pilot.test.cjs tests/qr-charts-api.test.cjs tests/qr-charts-preview.test.cjs tests/records.test.cjs tests/records-teams.test.cjs
+      - run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/clubhouse-browser.cjs
