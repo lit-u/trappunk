@@ -9,3 +9,6 @@ header .top nav{justify-content:flex-end;min-width:0}
 .cp-page .cp-hero{padding-top:36px}
 @media(max-width:1000px){header .top{grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;padding-top:10px;padding-bottom:10px}header .top .brand{grid-column:1;grid-row:1}header .top .site-language{grid-column:2;grid-row:1}header .top nav{grid-column:1/-1;grid-row:2;justify-content:flex-start;flex-wrap:wrap;max-width:100%;overflow:visible}header .top .brand-logo{width:min(252px,100%)}}
 @media(max-width:580px){header .top .brand-logo{width:min(205px,100%)}header .top nav a{font-size:.72rem;padding:6px 7px}.fair-play-grid{grid-template-columns:1fr}.fair-play-mark{max-width:260px;grid-template-columns:auto auto;justify-content:center;gap:8px 18px}.fair-play-mark small{grid-column:1/-1}.fair-play-mark span{font-size:2.5rem}.fair-play-mark strong{font-size:2.3rem}}
+
+/* Respect explicit language visibility even on styled inline-block buttons. */
+[data-lang][hidden]{display:none!important}
