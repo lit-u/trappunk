@@ -46,8 +46,11 @@ module.exports=async function handler(req,res){
           (body.card?.ageGroup!=null && !require("../assets/profile-age-groups.js").adult(body.card.ageGroup)) ||
           (body.card?.age!=null && body.card.age!=="" && Number(body.card.age)<18)))
         return res.status(403).json({error:"pilot_private"});
-      // Registration is an explicit step; a QR can never create a pilot participant.
-      if(body.action==="claim"){delete body.nickname;delete body.consent;}
+    }
+    // Both the registration API and the QR claim path honor closed enrollment.
+    // Existing authenticated profiles may still claim signed receipts.
+    if(body.action==="claim"&&(restricted||!pilotEnabled(process.env,"TF_PARTICIPANT_REGISTRATION_ENABLED"))){
+      delete body.nickname;delete body.consent;
     }
     const {Client}=require("pg");
     db=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});
