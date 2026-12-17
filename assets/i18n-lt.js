@@ -1,4 +1,4 @@
-/* Lithuanian translations for the public TrapFan website. Keep device labels in English. */
+/* Production editorial translations merged with Preview-only entries. */
 window.TRAPFAN_TRANSLATIONS = {
   "common": {
     "Supported builds include optional left, straight and right virtual drills and the UNTIL MISS challenge. These are separate from standard 25-target series.": "Palaikomose versijose yra pasirenkamos virtualios kairės, tiesios ir dešinės krypties treniruotės bei UNTIL MISS iššūkis. Jos atskirtos nuo standartinių 25 taikinių serijų.",
@@ -27,12 +27,9 @@ window.TRAPFAN_TRANSLATIONS = {
     "Guide contents": "Instrukcijos turinys",
     "TrapFan is a low-cost, gyroscope-controlled Olympic Trap practice device based on the ESP32-S3.": "TrapFan – nebrangus ESP32-S3 pagrindu veikiantis giroskopu valdomas Olympic Trap šaudymo treniruoklis.",
     "Original Olympic Trap Champion START screen with an Olympic trap shooter, flying orange clay and training text": "Originalus START ekranas su olimpinio Trapo šauliu, oranžine lėkštele ir treniruočių tekstu",
-    "Concept visualization of five e-trap competitors at the proposed 2027 world championship in Palanga": "Penkių e-trap dalyvių planuojamo 2027 m. pasaulio čempionato Palangoje koncepcijos vizualizacija",
     "Illustrative TrapFanGun showing its FLY, MOSQUITO and TRAP modes": "TrapFanGun iliustracija su FLY, MOSQUITO ir TRAP režimais",
-    "Illustration of an e-trap player holding a TrapFanGun in a cardboard holder, Palanga 2027 event concept": "E-trap žaidėja su TrapFanGun kartoniniame laikiklyje, Palangos 2027 m. renginio koncepcija",
-    "Open full-size TrapFanGun illustration": "Atverti viso dydžio TrapFanGun iliustraciją",
     "Open board holder guide in full resolution": "Atverti laikiklio instrukciją visa raiška",
-    "English DIY holder template and instructions for a 3 mm cardboard device holder with 3.4 x 9.7 cm opening": "Angliška 3 mm kartoninio įrenginio laikiklio instrukcija su 3,4 × 9,7 cm anga",
+    "English DIY holder template and instructions for a 3 mm cardboard ESP board holder with 3.4 x 9.7 cm opening": "Angliška 3 mm kartoninio ESP laikiklio instrukcija su 3,4 × 9,7 cm anga",
     "Explore the three TrapFan modes": "Susipažinkite su trimis TrapFan režimais",
     "Illustrative TrapFan FLY game with colourful insects and touchscreen FIRE control": "FLY žaidimo iliustracija su spalvotais vabzdžiais ir FIRE valdikliu",
     "Illustrative MOSQUITO overview with a pyramid, seaside and five stations": "MOSQUITO iliustracija su piramide, pajūriu ir penkiomis pozicijomis",
@@ -68,7 +65,7 @@ window.TRAPFAN_TRANSLATIONS = {
     "Open Waveshare ESP32-S3 Touch LCD 3.49 product page": "Atverti Waveshare ESP32-S3 Touch LCD 3.49 gaminio puslapį",
     "Two upright blue Waveshare ESP32-S3 Touch LCD 3.49 development boards in their cases": "Dvi mėlynos Waveshare ESP32-S3 Touch LCD 3.49 plokštės korpusuose",
     "Open full-size cardboard holder guide": "Atverti viso dydžio kartoninio laikiklio instrukciją",
-    "TrapFan device holder guide: cut 3 mm cardboard, make a 3.4 by 9.7 cm opening for the device, add side hand openings and position the device higher for thumb access": "TrapFan laikiklio instrukcija: 3 mm kartonas, 3,4 × 9,7 cm anga įrenginiui, šoninės angos rankoms ir aukštesnė įrenginio padėtis patogiam valdymui nykščiais",
+    "TrapFan board holder guide: cut 3 mm cardboard, make an ESP opening of 3.4 by 9.7 cm, add side hand openings and position the ESP higher for thumb access": "TrapFan laikiklio instrukcija: 3 mm kartonas, 3,4 × 9,7 cm ESP anga, šoninės angos rankoms ir aukštesnė ESP padėtis nykščiui",
     "Information about TrapFan and the supported Waveshare ESP32-S3 Touch LCD 3.49B V2 hardware.": "Informacija apie TrapFan ir palaikomą Waveshare ESP32-S3 Touch LCD 3.49B V2 aparatinę įrangą.",
     "TF COMPETE competition organizer, pilot status and illustrated step-by-step guide.": "TF COMPETE varžybų organizavimas, bandomosios versijos būsena ir iliustruota žingsnių instrukcija.",
     "Language": "Kalba",
@@ -127,7 +124,12 @@ window.TRAPFAN_TRANSLATIONS = {
     "Japan": "Japonija",
     "Brazil": "Brazilija",
     "South Africa": "Pietų Afrika",
-    "Australia": "Australija"
+    "Australia": "Australija",
+    "Concept visualization of five e-trap competitors at the proposed 2027 world championship in Palanga": "Penkių e-trap dalyvių planuojamo 2027 m. pasaulio čempionato Palangoje koncepcijos vizualizacija",
+    "Illustration of an e-trap player holding a TrapFanGun in a cardboard holder, Palanga 2027 event concept": "E-trap žaidėja su TrapFanGun kartoniniame laikiklyje, Palangos 2027 m. renginio koncepcija",
+    "Open full-size TrapFanGun illustration": "Atverti viso dydžio TrapFanGun iliustraciją",
+    "English DIY holder template and instructions for a 3 mm cardboard device holder with 3.4 x 9.7 cm opening": "Angliška 3 mm kartoninio įrenginio laikiklio instrukcija su 3,4 × 9,7 cm anga",
+    "TrapFan device holder guide: cut 3 mm cardboard, make a 3.4 by 9.7 cm opening for the device, add side hand openings and position the device higher for thumb access": "TrapFan laikiklio instrukcija: 3 mm kartonas, 3,4 × 9,7 cm anga įrenginiui, šoninės angos rankoms ir aukštesnė įrenginio padėtis patogiam valdymui nykščiais"
   },
   "countries": {
     "Lithuania": "Lietuva",
@@ -156,9 +158,6 @@ window.TRAPFAN_TRANSLATIONS = {
       "TREE": "MEDIS",
       "DISCUSSIONS": "DISKUSIJOS",
       "Original simulator START artwork": "Originalus simuliatoriaus START vaizdas",
-      "Event concept · Palanga 2027": "Renginio koncepcija · Palanga 2027",
-      "Illustrative event artwork · Palanga 2027": "Renginio koncepcijos iliustracija · Palanga 2027",
-      "TRAPFANGUN · 640 × 172 DISPLAY": "TRAPFANGUN · 640 × 172 EKRANAS",
       "PUBLIC PREVIEW · WORK IN PROGRESS": "VIEŠA PERŽIŪRA · KURIAMA",
       "Small device.": "Mažas įrenginys.",
       "Big ambition.": "Didelės ambicijos.",
@@ -169,8 +168,8 @@ window.TRAPFAN_TRANSLATIONS = {
       "Illustrative product render; final appearance may vary.": "Iliustracinis gaminio vaizdas; galutinė išvaizda gali skirtis.",
       "DIY MAKER GUIDE": "PASIDARYK PATS",
       "Build your own": "Pasigaminkite savo",
-      "cardboard holder.": "kartoninį laikiklį.",
-      "Make it from 3 mm cardboard.": "Pagaminkite iš 3 mm kartono.",
+      "ESP holder.": "ESP laikiklį.",
+      "Make it from 3 mm cardboard. The full-size guide shows the exact ESP opening and simple assembly steps.": "Pagaminkite jį iš 3 mm kartono. Didelės raiškos instrukcijoje parodyta tiksli ESP anga ir paprasti surinkimo žingsniai.",
       "Click to enlarge.": "Spustelėkite, kad padidintumėte.",
       "Detailed BUILD guide →": "Išsami gamybos instrukcija →",
       "WHY TrapFan?": "KODĖL TrapFan?",
@@ -222,7 +221,12 @@ window.TRAPFAN_TRANSLATIONS = {
       "Project community": "Projekto bendruomenė",
       "· Olympic Trap Gyro Simulator": "· Olympic Trap šaudymo treniruoklis",
       "Independent project, not affiliated with IOC or ISSF.": "Nepriklausomas projektas, nesusijęs su IOC ar ISSF.",
-      "Community": "Bendruomenė"
+      "Community": "Bendruomenė",
+      "Event concept · Palanga 2027": "Renginio koncepcija · Palanga 2027",
+      "Illustrative event artwork · Palanga 2027": "Renginio koncepcijos iliustracija · Palanga 2027",
+      "TRAPFANGUN · 640 × 172 DISPLAY": "TRAPFANGUN · 640 × 172 EKRANAS",
+      "cardboard holder.": "kartoninį laikiklį.",
+      "Make it from 3 mm cardboard.": "Pagaminkite iš 3 mm kartono."
     },
     "order.html": {
       "Ready-to-play device · TrapFan": "Paruoštas žaisti įrenginys · TrapFan",
@@ -571,9 +575,9 @@ window.TRAPFAN_TRANSLATIONS = {
       "THE WAVESHARE BOARD": "WAVESHARE PLOKŠTĖ",
       "Waveshare product photo. Confirm the V2 (Rev1.1) board before buying.": "Waveshare gaminio nuotrauka. Prieš pirkdami patvirtinkite V2 (Rev1.1) plokštę.",
       "DIY MAKER GUIDE": "PASIDARYK PATS",
-      "Cardboard device holder": "Kartoninis įrenginio laikiklis",
-      "A practical, low-cost holder made from 3 mm cardboard.": "Praktiškas, nebrangus laikiklis iš 3 mm kartono.",
-      "Click to enlarge.": "Spustelėkite, kad padidintumėte.",
+      "Cardboard ESP board holder": "Kartoninis ESP plokštės laikiklis",
+      "A practical, low-cost holder made from 3 mm cardboard. The English guide shows the 3.4 × 9.7 cm board opening, adjustable hand openings and step-by-step assembly.": "Praktiškas, nebrangus laikiklis iš 3 mm kartono. Angliškoje instrukcijoje parodyta 3,4 × 9,7 cm anga plokštei, reguliuojamos angos rankoms ir surinkimo žingsniai.",
+      "Tap the guide to view it at full resolution. This is an illustrated assembly guide, not a 1:1 printable cutting stencil. Measure the opening before cutting.": "Spustelėkite instrukciją, kad atvertumėte visą raišką. Tai iliustruota surinkimo instrukcija, ne 1:1 mastelio spausdinamas pjovimo šablonas. Prieš pjaudami išmatuokite angą.",
       "Core components": "Pagrindiniai komponentai",
       "01 · THE BOARD": "01 · PLOKŠTĖ",
       "640 × 172 IPS capacitive touchscreen, onboard QMI8658 6-axis sensor, ESP32-S3 and microSD functionality.": "640 × 172 IPS talpinis jutiklinis ekranas, integruotas QMI8658 šešių ašių jutiklis, ESP32-S3 ir microSD funkcija.",
@@ -591,7 +595,10 @@ window.TRAPFAN_TRANSLATIONS = {
       "Installation status": "Diegimo būsena",
       "· Olympic Trap Gyro Simulator": "· Olimpinio Trapo giroskopinis simuliatorius",
       "Independent project, not affiliated with IOC or ISSF.": "Nepriklausomas projektas, nesusijęs su IOC ar ISSF.",
-      "Community": "Bendruomenė"
+      "Community": "Bendruomenė",
+      "Cardboard device holder": "Kartoninis įrenginio laikiklis",
+      "A practical, low-cost holder made from 3 mm cardboard.": "Praktiškas, nebrangus laikiklis iš 3 mm kartono.",
+      "Click to enlarge.": "Spustelėkite, kad padidintumėte."
     },
     "install.html": {
       "Installation · TrapFan": "Diegimas · TrapFan",
