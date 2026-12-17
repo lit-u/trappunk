@@ -20,7 +20,7 @@
   if(!next.profile||next.publicView||next.profile.restrictedPilot||(!next.credential&&!next.demo)){generation++;ref=null;cred=null;wallet=null;$("suns-panel").hidden=true;return;}
   if(ref===next.profile&&cred===next.credential){draw();return;}
   ref=next.profile;cred=next.credential;wallet=null;const id=++generation;$("suns-panel").hidden=true;
-  if(next.demo){wallet={balance:104,qrIntro:4,history:[{kind:"qr_intro",amount:1},{kind:"first_club",amount:100}]};draw();$("suns-panel").hidden=false;return;}
+  if(next.demo){wallet={balance:104,qrIntro:4,history:[...Array.from({length:4},()=>({kind:"qr_intro",amount:1})),{kind:"first_club",amount:100}]};draw();$("suns-panel").hidden=false;return;}
   try{
    const cap=await fetch("/api/suns",{cache:"no-store"}).then(r=>r.ok?r.json():null);if(id!==generation||!cap?.enabled)return;
    const r=await fetch("/api/suns",{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify({action:"wallet",recoveryToken:next.credential})});
