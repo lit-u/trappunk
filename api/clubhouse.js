@@ -1,7 +1,8 @@
 "use strict";
 const {enabled:chartsEnabled}=require("./community-charts.js");
 const {execute,ACTIONS}=require("../lib/clubhouse.cjs");
-const enabled=e=>chartsEnabled(e)&&e.TF_CLUBHOUSE_ENABLED==="1";
+const QA=require("../lib/clubhouse-qa-scope.cjs");
+const enabled=e=>chartsEnabled(e)&&e.TF_CLUBHOUSE_ENABLED==="1"&&QA.enabled(e);
 function handler(env=process.env,makeClient=()=>{const {Client}=require("pg");return new Client({connectionString:env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});}){
  return async(req,res)=>{
   res.setHeader("Cache-Control","private, no-store");res.setHeader("Referrer-Policy","no-referrer");res.setHeader("X-Content-Type-Options","nosniff");
