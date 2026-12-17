@@ -9,10 +9,10 @@
   const tabs={chat:"💬 CHAT",events:"📅 EVENTS",honors:"🏅 TROPHIES"};
   const labels={founder:T("Steigėjas","Founder"),contribution:T("Indėlis","Contribution"),progress:T("Pažanga","Progress"),fair_play:"Fair play",team_spirit:T("Komandos dvasia","Team spirit")};
   const faces={grandpa:"🧔",robot:"🤖",alien:"👽",fox:"🦊",owl:"🦉",punk:"🤘"};
-  const button=(txt,fn,cls)=>{const b=el("button",txt,cls);b.type="button";b.disabled=working;b.onclick=fn;return b;};
+  const button=(txt,fn,cls)=>{const b=el("button",txt,cls);b.type="button";b.onclick=fn;return b;};
   const status=el("p","","small");status.setAttribute("role","status");
   function demoAction(b){
-   if(!demoStates.has(club.id))demoStates.set(club.id,initial(club));const d=demoStates.get(club.id);
+   if(!demoStates.has(club.id))demoStates.set(club.id,club.id==="demo-family"?initial(club):{owner:club.owner,rights:{chat:true,events:true,pm:false},posts:[],events:[],honors:[],birthdays:[],perfect:[],prefs:{share:false,birthday:""}});const d=demoStates.get(club.id);
    if(b.action==="post")d.posts.push({id:String(Math.random()),kind:b.kind,text:b.text,handle:"Tėtis",avatar:"grandpa",self:true});
    if(b.action==="calendarAdd")d.events.push({id:String(Math.random()),title:b.title,kind:b.kind,occurrence:b.date,response:null});
    if(b.action==="calendarCancel")d.events=d.events.filter(e=>e.id!==b.eventId);
