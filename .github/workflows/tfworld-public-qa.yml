@@ -1,0 +1,29 @@
+name: TFWorld public QA
+on:
+  push:
+    branches:
+      - qa/tfworld-public-20261217
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Node regression suite
+        run: npm test
+      - name: Install browser tooling
+        if: always()
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Chromium responsive checks
+        if: always()
+        run: node tests/tfworld-browser.cjs
