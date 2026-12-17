@@ -2,7 +2,7 @@
 const {test}=require("node:test"),assert=require("node:assert/strict");
 const {execute,capabilities}=require("../lib/clubhouse-life.cjs");
 const {enabled,handler}=require("../api/clubhouse-life.js");
-const env={VERCEL_ENV:"preview",TF_QR_CHARTS_ENABLED:"1",TF_QR_CHARTS_ISOLATED_DB:"1",TF_RESULT_RECEIPTS_ENABLED:"1",TF_COMMUNITY_CHARTS_ENABLED:"1",TF_CLUBHOUSE_ENABLED:"1",TF_CLUBHOUSE_LIFE_ENABLED:"1",DATABASE_URL:"postgresql://tf_training_preview_app:dummy@ep-gentle-sky-bc322g4p.c-16.us-east-1.aws.neon.tech/neondb"};
+const env={VERCEL_ENV:"preview",TF_QR_CHARTS_ENABLED:"1",TF_QR_CHARTS_ISOLATED_DB:"1",TF_RESULT_RECEIPTS_ENABLED:"1",TF_COMMUNITY_CHARTS_ENABLED:"1",TF_CLUBHOUSE_ENABLED:"1",TF_CLUBHOUSE_QA_ONLY:"1",TF_CLUBHOUSE_QA_IDS:"1,2",TF_CLUBHOUSE_LIFE_ENABLED:"1",DATABASE_URL:"postgresql://tf_training_preview_app:dummy@ep-gentle-sky-bc322g4p.c-16.us-east-1.aws.neon.tech/neondb"};
 const A="ab".repeat(32),C="00000000-0000-4000-8000-000000000001",P="00000000-0000-4000-8000-000000000002";
 function fixture(){const p={id:1,age:30,age_group:"22+",suspended:false};let accepted=true,founder=1,posts=[],events=[],calls=[];
  const db={connect:async()=>{},end:async()=>{},query:async(sql,v=[])=>{calls.push([sql,v]);const row=x=>({rows:x==null?[]:[x]}),rows=x=>({rows:x});
