@@ -30,6 +30,10 @@ const server=http.createServer((req,res)=>{const u=new URL(req.url,"http://127.0
   assert.ok(!(await p.locator("#results").innerText()).includes("DEMO"));
   const dims=await p.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth}));assert.ok(dims.s<=dims.w+1,"horizontal overflow "+JSON.stringify(dims));
   await upload({...snapshot,series:[{...snapshot.series[0],score:1}]});await p.locator("#results .empty").waitFor({state:"visible"});
+  await p.evaluate(snapshot=>sessionStorage.setItem("trapfan.private.charts.once.v1",JSON.stringify({expires:Date.now()+60000,snapshot})),snapshot);
+  await p.goto(origin+"/records?private=1&from=profile&lang="+lang);await p.locator("#results .best").filter({hasText:"200/200"}).waitFor({state:"visible"});
+  assert.equal(await p.evaluate(()=>sessionStorage.getItem("trapfan.private.charts.once.v1")),null);
+  await p.reload();await p.locator("#results .empty").waitFor({state:"visible"});
   assert.deepEqual(network,[]);assert.deepEqual(errors,[]);await c.close();console.log("PASS CHARTS "+width+" "+lang+" club routing, private file, current/best, chart/hits, invalid file, no network");
  }}finally{await browser.close();server.close()}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1});

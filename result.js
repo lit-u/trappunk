@@ -494,6 +494,12 @@ function renderBestHistory(){
 $("history-category").onchange=()=>{historyCategory=$("history-category").value;historyLimit=5;renderBestHistory();};
 $("history-sort").onchange=()=>{historySort=$("history-sort").value;historyLimit=5;renderBestHistory();};
 $("history-more").onclick=()=>{const n=TrapResultView.select(profile?.history||[],historyCategory,historySort,category).length;historyLimit=historyLimit>=n?5:historyLimit+10;renderBestHistory();};
+$("my-charts").onclick=()=>{
+ if(publicView||demo||profileDemo||!credential||!Array.isArray(profile?.history)||!profile.history.length)return;
+ const snapshot={format:"trapfan-private-qr-snapshot-v1",nick:profile.name,series:profile.history.map(s=>({h:s.h,c:s.c,program:s.program,first:s.first,second:s.second,score:s.score,ended:s.end}))};
+ try{sessionStorage.setItem("trapfan.private.charts.once.v1",JSON.stringify({expires:Date.now()+60000,snapshot}));location.href="/records?private=1&from=profile&lang="+lang;}
+ catch{$("my-charts-status").textContent=lang==="lt"?"Nepavyko atidaryti privačios peržiūros.":"Could not open private view.";}
+};
 function renderProfile(){
   $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
   if(!profile)return;
@@ -506,6 +512,8 @@ function renderProfile(){
   $("player-id").hidden=publicView;
   $("avatar-picker").hidden=publicView;
   $("private-history").hidden=publicView;
+  $("my-charts").hidden=publicView||demo||profileDemo||!credential||!Array.isArray(profile.history)||!profile.history.length;
+  $("my-charts").textContent=lang==="lt"?"MANO CHARTS":"MY CHARTS";
   renderBests($("records"),profile.best||[],publicView?null:profile.history||[]);
   renderBestHistory();
   renderBadges();renderTraining();
