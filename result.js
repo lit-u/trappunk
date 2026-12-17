@@ -567,6 +567,7 @@ function render(){
   globalThis.TrapProfileConnect?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapQrChartsProfile?.sync({profile,credential,publicView,demo,lang});
   globalThis.TrapSunsProfile?.sync({profile,credential,publicView,demo,lang});
+  globalThis.TrapFamilyProfile?.sync({profile,credential,publicView,demo,profileDemo,familyDemo:query.get("family")==="1",lang,data,saved});
   globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapPhotoDemo?.sync({enabled:profileDemo&&!publicView,lang});
 }
@@ -614,7 +615,17 @@ $("profile-settings").onsubmit=async e=>{
   finally{$("save-settings").disabled=false;render();}
 };
 $("claim").onsubmit=async e=>{
-  e.preventDefault();if(saved||!data)return;
+  e.preventDefault();if(saved||!data||$("save").disabled)return;
+  $("save").disabled=true;
+  try{
+    const target=await globalThis.TrapFamilyProfile?.choose();
+    if(target){
+      const r=await globalThis.TrapFamilyProfile.claimSelected(target,proof,data.result);
+      newRecord=false;saved=true;if(!demo)history.replaceState(null,"",location.pathname+location.search);
+      setStatus(demo?"demo":r.created?"done":"duplicate");return;
+    }
+  }catch(e){if(e.message!=="family_choose")setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");return;}
+  finally{$("save").disabled=false;render();}
   if(demo){
     newRecord=isNewBest(data.result);
     profile.history.unshift({...data.result});
