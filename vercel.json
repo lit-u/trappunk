@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api/family",
+      "destination": "/api/suns?module=family"
+    },
+    {
       "source": "/me",
       "destination": "/result.html"
     },
