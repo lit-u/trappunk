@@ -3,7 +3,7 @@ const {test}=require("node:test"),assert=require("node:assert/strict");
 const {generateKeyPairSync,sign}=require("node:crypto");
 const {hashToken}=require("../lib/participant-registration.cjs");
 const {execute}=require("../lib/family.cjs");
-const {enabled,handler}=require("../api/family.js");
+const {enabled,handler}=require("../lib/family-api.cjs");
 const env={VERCEL_ENV:"preview",TF_QR_CHARTS_ENABLED:"1",TF_QR_CHARTS_ISOLATED_DB:"1",TF_RESULT_RECEIPTS_ENABLED:"1",TF_CLUBHOUSE_QA_ONLY:"1",TF_CLUBHOUSE_QA_IDS:"1,2",TF_FAMILY_ENABLED:"1",TF_FAMILY_SUNS_QA_ENABLED:"1",DATABASE_URL:"postgresql://tf_training_preview_app:dummy@ep-gentle-sky-bc322g4p.c-16.us-east-1.aws.neon.tech/neondb"};
 const A="ab".repeat(32),B="cd".repeat(32),C="ef".repeat(32),M="00000000-0000-4000-8000-000000000001",N="00000000-0000-4000-8000-000000000002",K="00000000-0000-4000-8000-000000000003";
 const keys=generateKeyPairSync("ec",{namedCurve:"prime256v1"}),wrong=generateKeyPairSync("ec",{namedCurve:"prime256v1"}),der=keys.publicKey.export({format:"der",type:"spki"});
