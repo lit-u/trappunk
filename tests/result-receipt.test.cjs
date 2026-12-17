@@ -541,3 +541,25 @@ test("age group save/clear never infers or rewrites legacy age, rejects unsuppor
   }
   await assert.rejects(updateProfile(db,{...body,card:{...body.card,ageGroup:"33"}}),{code:"invalid_card"});
 });
+
+test("closed Preview registration cannot be bypassed via a signed QR claim",async()=>{
+  const vm=require("node:vm"),fs=require("node:fs");
+  const core=require("../lib/result-receipt.cjs"),{hashToken}=require("../lib/participant-registration.cjs");
+  const db=memory(),env={VERCEL_ENV:"preview",DATABASE_URL:"mock",TF_RESULT_RECEIPTS_ENABLED:"1",TF_PARTICIPANT_REGISTRATION_ENABLED:"0"};
+  const module={exports:{}};
+  class Client{async connect(){}async end(){}}
+  vm.runInNewContext(fs.readFileSync(require.resolve("../api/result-receipt.js"),"utf8"),{
+    module,process:{env},require:x=>x==="pg"?{Client}:x==="../lib/result-receipt-db.cjs"?{withTransaction:async(client,fn)=>fn(db)}:require(x)
+  });
+  const callApi=async(payload)=>{
+    const res={setHeader(){},status(n){this.code=n;return this;},json(data){this.data=data;return this;}};
+    return module.exports({method:"POST",headers:{host:"preview.example",origin:"https://preview.example","content-type":"application/json"},body:payload},res);
+  };
+  const unknown=await callApi({action:"claim",...body(make())});
+  assert.equal(unknown.code,404);assert.equal(unknown.data.error,"profile_required");
+  assert.equal(db.members.size,0);assert.equal(db.attempts.size,0);
+  await db.createMember(hashToken(a),"TEST ALPHA");
+  const known=await callApi({action:"claim",...body(make())});
+  assert.equal(known.code,200);assert.equal(known.data.verified,true);
+  assert.equal(db.members.size,1);assert.equal(db.attempts.size,1);
+});
