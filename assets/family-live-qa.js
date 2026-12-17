@@ -43,7 +43,7 @@
    success=true;
   }catch(e){line("FAIL "+String(e.message).slice(0,180));}
   finally{for(const m of created){try{await family(m.p,"archive",{memberId:m.id});}catch{success=false;line("FAIL archive cleanup");}}
-   if(success){const x=await family(a,"load"),y=await family(b,"load");check(x.members.every(m=>!m.alias.startsWith("QA ROBOT ")&&!m.alias.startsWith("QA FOX "))&&y.members.every(m=>!m.alias.startsWith("QA STAR ")),"QA cleanup: test profiles archived; no active test members");}
+   if(success){try{const x=await family(a,"load"),y=await family(b,"load");check(x.members.every(m=>!m.alias.startsWith("QA ROBOT ")&&!m.alias.startsWith("QA FOX "))&&y.members.every(m=>!m.alias.startsWith("QA STAR ")),"QA cleanup: test profiles archived; no active test members");}catch{success=false;line("FAIL final cleanup check");}}
    $("status").textContent=success?"ALL PASS":"FAIL – žr. logą";running=false;$("file").disabled=false;$("run").disabled=false;}
  };
 })();
