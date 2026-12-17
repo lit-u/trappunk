@@ -7,7 +7,7 @@ const pool=R.route("/events/palanga-pool-demo",new URLSearchParams("entry=teams"
 const fixture=(id,members,props={})=>({id,name:"DEMO TEAM "+id,country:"LT",city:"Palanga",scope:"world",event:null,size:members.length,members,publicRoster:true,...props});
 const scores=(playerId,scores,hc="H1C1",scope="world",event=null)=>scores.map((score,i)=>({id:`${scope}-${event}-${hc}-${playerId}-${i}`,playerId,nick:"DEMO "+playerId,scope,event,source:"qr",hc,score,first:score,second:0,miss:25-score,date:"2026-12-01",playedAt:`2026-12-01T08:${String(i*2).padStart(2,"0")}:00Z`}));
 test("TEAMS route reuses world source; event teams only on administrator-configured event page",()=>{
-  assert.deepEqual(R.SCOPES,["world","teams","events","schools","competitions"]);
+  assert.deepEqual(R.SCOPES,["world","teams","events","clubs","competitions"]);
   assert.ok(world.every(r=>r.scope==="world"&&r.event===null&&r.source==="qr"));
   assert.deepEqual(cfg,{scope:"world",event:null,series:8,world:true});
   assert.deepEqual(poolConfig,{scope:"events",event:"palanga-pool-demo",series:1,world:false});

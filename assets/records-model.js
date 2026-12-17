@@ -4,10 +4,10 @@
   const AGE_GROUPS=ages.groups,ageGroup=ages.fromAge;
   const modeFor=hc=>Object.keys(MODES).find(k=>MODES[k].includes(hc))||null;
   const RECORD_SERIES=8;
-  const SCOPES=Object.freeze(["world","teams","events","schools","competitions"]);
+  const SCOPES=Object.freeze(["world","teams","events","clubs","competitions"]);
   const EVENTS=Object.freeze([
     {slug:"palanga-pool-demo",scope:"events",title:{lt:"PALANGOS BASEINAS · DEMO",en:"PALANGA SWIMMING POOL · DEMO"},place:{lt:"Palanga, Lietuva",en:"Palanga, Lithuania"},date:"2026-12-06",description:{lt:"Išgalvotas renginio scenarijus, ne tikras paskelbtas renginys.",en:"Fictional event scenario, not an announced real event."}},
-    {slug:"school-cup-demo",scope:"schools",title:{lt:"MOKYKLŲ TAURĖ · DEMO",en:"SCHOOL CUP · DEMO"},place:{lt:"Demo mokykla",en:"Demo school"},date:"2026-12-05",description:{lt:"Išgalvotos mokyklos įskaita. Tikrų mokinių duomenys nenaudojami.",en:"Fictional school division. No real student data."}},
+    {slug:"school-cup-demo",scope:"clubs",title:{lt:"MOKYKLŲ TAURĖ · DEMO",en:"SCHOOL CUP · DEMO"},place:{lt:"Demo mokykla",en:"Demo school"},date:"2026-12-05",description:{lt:"Išgalvotos mokyklos įskaita. Tikrų mokinių duomenys nenaudojami.",en:"Fictional school division. No real student data."}},
     {slug:"compete-demo",scope:"competitions",title:{lt:"TF COMPETE · DEMO",en:"TF COMPETE · DEMO"},place:{lt:"Demo varžybos",en:"Demo competition"},date:"2026-12-04",description:{lt:"Gyvų TF COMPETE pasaulio rekordų įskaitos demonstracija. Ne tikri oficialūs rezultatai ir ne asmeniniai QR.",en:"Live TF COMPETE world-record division demo. Not actual official results or personal QR."}}
   ]);
   const eventBySlug=slug=>EVENTS.find(e=>e.slug===slug)||null;
@@ -15,7 +15,7 @@
     const m=/^\/events\/([^/]+)\/?$/.exec(path);
     const slug=m?m[1]:params.get("event");
     if(slug){const event=eventBySlug(slug);return event?{scope:event.scope,event,notFound:false}:{scope:"events",event:null,notFound:true};}
-    const scope=params.get("scope");return {scope:SCOPES.includes(scope)?scope:"world",event:null,notFound:false};
+    const scope=params.get("scope");return {scope:scope==="schools"?"clubs":SCOPES.includes(scope)?scope:"world",event:null,notFound:false};
   }
   // All fixtures are fictional and never come from participant or receipt tables.
   const players=[
@@ -85,7 +85,7 @@
   // The history is the chronological sequence of submitted and verified series
   // in one exact H/C division. A missing physical attempt cannot be detected
   // from voluntarily uploaded standalone QR receipts. Do not select top 8.
-  function bestEight(history){
+  function bestEight(history,latest=false){
     if(history.length<RECORD_SERIES)return null;
     const series=history.map(r=>({...r,time:typeof r.playedAt==="string"?Date.parse(r.playedAt):NaN})).sort((a,b)=>a.time-b.time);
     // Do not guess order or rank unknown/tied timestamps.
@@ -96,10 +96,10 @@
       if(i>=RECORD_SERIES)sum-=series[i-RECORD_SERIES].score;
       if(i>=RECORD_SERIES-1&&sum>best){best=sum;start=i-RECORD_SERIES+1;}
     }
-    const block=series.slice(start,start+RECORD_SERIES).map(({time,...r})=>r);
+    const block=(latest?series.slice(-RECORD_SERIES):series.slice(start,start+RECORD_SERIES)).map(({time,...r})=>r);if(latest)best=block.reduce((n,r)=>n+r.score,0);
     return {score:best,series:block,first:block.reduce((n,r)=>n+r.first,0),second:block.reduce((n,r)=>n+r.second,0),miss:block.reduce((n,r)=>n+r.miss,0)};
   }
-  function aggregate(source){
+  function aggregate(source,ranking="best"){
     const byGroup=new Map(),seen=new Set();
     for(const r of source){
       if(seen.has(r.id))continue;seen.add(r.id);
@@ -112,7 +112,7 @@
     return [...byGroup.values()].sort((a,b)=>a.hc.localeCompare(b.hc)||String(a.event).localeCompare(String(b.event))).map(g=>{
       const world=g.targetCount===200;
       const players=[...g.players.values()].map(p=>{
-        const record=world?bestEight(p.history):null;
+        const record=world?bestEight(p.history,ranking==="current"):null;
         return {...p,best:world?(record?.score??null):p.best,record,avg:p.sum/p.series,history:p.history.sort((a,b)=>String(b.playedAt??b.date).localeCompare(String(a.playedAt??a.date)))};
       });
       const ranked=players.filter(p=>p.best!==null).sort((a,b)=>b.best-a.best||a.nick.localeCompare(b.nick));
@@ -123,6 +123,17 @@
       return {...rest,results:[...results,...pending.map(p=>({...p,rank:null}))].slice(0,100),total:players.length,ranked:ranked.length,pending:pending.length};
     });
   }
+  // Private local snapshot viewer: imported data is not a public verified claim.
+  function privateRows(snapshot){
+    if(!snapshot||snapshot.format!=="trapfan-private-qr-snapshot-v1"||typeof snapshot.nick!=="string"||!snapshot.nick.trim()||snapshot.nick.length>48||!Array.isArray(snapshot.series)||snapshot.series.length>5000)throw Error("Invalid snapshot");
+    const seen=new Set();
+    return snapshot.series.map((s,i)=>{
+      if(!s||![s.h,s.c,s.program,s.first,s.second,s.score,s.ended].every(Number.isInteger)||s.h<1||s.h>3||s.c<1||s.c>2||s.program<1||s.program>10||s.first<0||s.second<0||s.score<0||s.score>25||s.first+s.second!==s.score||s.ended<1||s.ended>4294967295)throw Error("Invalid series");
+      const hc="H"+s.h+"C"+s.c,playedAt=new Date(s.ended*1000).toISOString(),key=[hc,s.program,s.first,s.second,s.ended].join("|");
+      if(seen.has(key))throw Error("Duplicate series");seen.add(key);
+      return {id:"local-"+i,playerId:"local-owner",nick:snapshot.nick.trim(),country:null,city:null,gender:null,ageGroup:null,hc,mode:modeFor(hc),program:s.program,first:s.first,second:s.second,score:s.score,miss:25-s.score,date:playedAt.slice(0,10),playedAt,event:null,scope:"world",source:"qr"};
+    });
+  }
   const totals=source=>({players:new Set(source.map(r=>r.playerId)).size,series:source.length,targets:25*source.length,first:source.reduce((n,r)=>n+r.first,0),second:source.reduce((n,r)=>n+r.second,0),miss:source.reduce((n,r)=>n+r.miss,0)});
-  return {MODES,RECORD_SERIES,AGE_GROUPS,ageGroup,modeFor,hasClayChoice,clayFor,EVENTS,SCOPES,eventBySlug,route,contextRows,defaults,filterRows,options,bestEight,aggregate,totals,project,cityValue};
+  return {MODES,RECORD_SERIES,AGE_GROUPS,ageGroup,modeFor,hasClayChoice,clayFor,EVENTS,SCOPES,eventBySlug,route,contextRows,defaults,filterRows,options,bestEight,aggregate,totals,project,cityValue,privateRows};
 });

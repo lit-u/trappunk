@@ -94,7 +94,9 @@ test("playful NOTFORMAL QR label is distinct from official live COMPETE world re
   assert.equal((page.match(/competitions:"COMPETE · WORLD RECORDS"/g)||[]).length,2);
   assert.match(page,/Neoficialus QR reitingas/);assert.match(page,/Unofficial QR rankings/);
   assert.match(page,/gyvose TF COMPETE varžybose/);assert.match(page,/live TF COMPETE competition/);
-  assert.match(html,/id="page-title">NOTFORMAL \:\) WORLD RECORDS/);
+  assert.match(html,/id="page-title">CHARTS/);
   assert.equal(R.route("/records",new URLSearchParams("scope=world")).scope,"world");
   assert.equal(R.route("/records",new URLSearchParams("scope=competitions")).scope,"competitions");
 });
+
+test("latest eight vs best historical eight, private snapshot only and school legacy alias",()=>{const rows=series("A",[25,25,25,25,25,25,25,25,10,10]);assert.equal(R.aggregate(rows,"current")[0].results[0].best,170);assert.equal(R.aggregate(rows,"best")[0].results[0].best,200);assert.equal(R.route("/records",new URLSearchParams("scope=schools")).scope,"clubs");const s={format:"trapfan-private-qr-snapshot-v1",nick:"Local",series:[{h:1,c:2,program:1,first:17,second:2,score:19,ended:1797499842}]};assert.equal(R.privateRows(s)[0].score,19);assert.throws(()=>R.privateRows({...s,series:[s.series[0],s.series[0]]}));assert.throws(()=>R.privateRows({...s,series:[{...s.series[0],score:25}]}));});

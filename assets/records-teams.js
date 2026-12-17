@@ -19,10 +19,10 @@
     [5,"SCHOOL FIVE",null,null,[5,6,7,8,9]]
   ];
   const registry=(scope,event,items)=>items.map(([size,name,country,city,ids],i)=>Object.freeze({id:`demo-team-${event||scope}-${i+1}`,scope,event,size,name:"DEMO "+name,country,city,members:Object.freeze(ids.map(n=>"demo-"+n)),publicRoster:true}));
-  const TEAMS=Object.freeze([...registry("world",null,worldTeams),...registry("events","palanga-pool-demo",poolTeams),...registry("schools","school-cup-demo",schoolTeams)]);
+  const TEAMS=Object.freeze([...registry("world",null,worldTeams),...registry("events","palanga-pool-demo",poolTeams),...registry("clubs","school-cup-demo",schoolTeams)]);
   // Only these administrator-configured DEMO events offer team divisions.
   // One predetermined chronological series per member, not the best of repeated attempts.
-  const EVENT_RULES=Object.freeze({"palanga-pool-demo":Object.freeze({scope:"events",series:1}),"school-cup-demo":Object.freeze({scope:"schools",series:1})});
+  const EVENT_RULES=Object.freeze({"palanga-pool-demo":Object.freeze({scope:"events",series:1}),"school-cup-demo":Object.freeze({scope:"clubs",series:1})});
   function config(context){
     if(context.notFound)return null;
     if(context.scope==="teams"&&!context.event)return {scope:"world",event:null,series:R.RECORD_SERIES,world:true};
