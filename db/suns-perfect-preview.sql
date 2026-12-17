@@ -1,8 +1,8 @@
 -- Isolated Preview only. Each new signed standalone 25/25 earns 1..6 SUNS.
 BEGIN;
 ALTER TABLE tf_suns.ledger DROP CONSTRAINT ledger_kind_check, DROP CONSTRAINT ledger_check,
- ADD CONSTRAINT ledger_kind_check CHECK(kind IN ('qr_intro','first_club','admin_grant','perfect_25')),
- ADD CONSTRAINT ledger_check CHECK((kind='qr_intro' AND amount=1) OR (kind='first_club' AND amount=100) OR kind='admin_grant' OR (kind='perfect_25' AND amount BETWEEN 1 AND 6));
+ ADD CONSTRAINT ledger_kind_check CHECK(kind IN ('qr_intro','first_club','admin_grant','perfect_25','near_24')),
+ ADD CONSTRAINT ledger_check CHECK((kind='qr_intro' AND amount=1) OR (kind='first_club' AND amount=100) OR kind='admin_grant' OR (kind='perfect_25' AND amount BETWEEN 1 AND 6) OR (kind='near_24' AND amount BETWEEN 1 AND 2));
 CREATE OR REPLACE FUNCTION tf_suns.reconcile(p_id integer) RETURNS void
  LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
 DECLARE start_at timestamptz; c uuid; d text; remaining integer;
@@ -43,5 +43,14 @@ BEGIN
  AND NOT EXISTS(SELECT 1 FROM tf_suns.ledger l WHERE l.kind='perfect_25' AND l.source=a.device||':'||a.attempt::text)
  ORDER BY a.claimed_at,a.device,a.attempt
  ON CONFLICT(kind,source) DO NOTHING;
-END $;
+ -- Provisional pilot rate: PRO 24/25 = 1, MASTER 24/25 = 2.
+ INSERT INTO tf_suns.ledger(participant_id,kind,source,amount,note)
+ SELECT p_id,'near_24',a.device||':'||a.attempt::text,CASE WHEN a.c=1 THEN 2 ELSE 1 END,
+ CASE WHEN a.c=1 THEN 'MASTER' ELSE 'PRO' END||' H1C'||a.c||' · 24/25'
+ FROM public.tf_attempt_owners a
+ WHERE a.participant_id=p_id AND a.school_id IS NULL AND a.score=24 AND a.h=1 AND a.claimed_at>=start_at
+ AND NOT EXISTS(SELECT 1 FROM tf_suns.ledger l WHERE l.kind='near_24' AND l.source=a.device||':'||a.attempt::text)
+ ORDER BY a.claimed_at,a.device,a.attempt
+ ON CONFLICT(kind,source) DO NOTHING;
+END $$;
 COMMIT;
