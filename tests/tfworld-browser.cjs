@@ -18,6 +18,7 @@ const server=http.createServer((req,res)=>{
  try{
  for(const width of [320,390,1440])for(const lang of ["lt","en"]){
   const context=await browser.newContext({viewport:{width,height:900}}),page=await context.newPage(),errors=[];
+  page.setDefaultTimeout(8000);
   page.on("pageerror",e=>errors.push(e.message));
   await page.route("**/*",route=>route.request().url().startsWith(origin+"/")?route.continue():route.abort());
   const go=async p=>{await page.goto(origin+p);await page.waitForLoadState("domcontentloaded");};
@@ -25,7 +26,7 @@ const server=http.createServer((req,res)=>{
   const hidden=async s=>assert.equal(await page.locator(s).isVisible(),false,s);
   const fit=async label=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),label+" horizontal overflow "+width+" "+lang);
   await go("/?lang="+lang);await visible('a[href="/me?lang='+lang+'"]');await hidden('a[href="/me?lang='+(lang==="lt"?"en":"lt")+'"]');await fit("HOME");
-  await page.locator('nav[aria-label="Main menu"] a[href*="challenge.html"]').click();
+  await page.locator('header .top nav a[href*="challenge.html"]').click();
   await visible("#public-forest");await hidden("#explorer");await hidden("#world-demo-banner");
   assert.equal(await page.locator("#public-world-map circle").count(),0);
   assert.ok(await page.locator("#public-world-map path").count()>0);
