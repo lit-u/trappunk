@@ -22,4 +22,12 @@ function handler(env=process.env,makeClient=()=>{const {Client}=require("pg");re
   finally{if(db)await db.end().catch(()=>{});}
  };
 }
-module.exports=handler();module.exports.handler=handler;module.exports.enabled=enabled;
+const suns=handler(),family=require("../lib/family-api.cjs");
+module.exports=(req,res)=>{
+ let url;try{url=new URL(req.url||"/api/suns","https://local.invalid");}catch{return res.status(400).json({error:"invalid_request"});}
+ const mode=req.query?.module??url.searchParams.get("module");
+ if(mode==="family"||url.pathname==="/api/family")return family(req,res);
+ if(mode!=null)return res.status(404).json({error:"not_found"});
+ return suns(req,res);
+};
+module.exports.handler=handler;module.exports.enabled=enabled;
