@@ -18,3 +18,6 @@ jobs:
           node-version: '22'
       - run: node --check assets/qr-charts-profile.js && node --check assets/qr-charts-page.js && node --check result.js
       - run: node --test tests/qr-charts-api.test.cjs tests/qr-charts-preview.test.cjs tests/records.test.cjs tests/records-teams.test.cjs
+      - run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/qr-charts-browser.cjs
