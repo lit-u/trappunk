@@ -30,7 +30,7 @@ function renderHeader(){
  $("lang").textContent=lang==="lt"?"EN":"LT";$("private-snapshot").hidden=!privateMode;$("private-link-wrap").hidden=privateMode;$("private-link").href="/records?private=1&lang="+lang;$("demo-back").href="/records?lang="+lang;$("scopes").hidden=privateMode;$("data-notice").textContent=t(privateMode?"privateNotice":"demo");$("ranking-switch").hidden=context.scope!=="world";$("ranking-switch").replaceChildren(...[["current","CURRENT"],["best","RECORDS"]].map(([key,label])=>{const b=btn(label,()=>{ranking=key;render();},ranking===key?"active":"");b.setAttribute("aria-pressed",String(ranking===key));return b;}));$("profile-link").href=privateMode?"https://trapfan.com/me?lang="+lang:"/me?demo=1&profile=1&lang="+lang;if(privateMode)$("profile-link").textContent=lang==="lt"?"MANO PROFILIS":"MY PROFILE";$("docs-link").href="/docs/index.html?lang="+lang;
  const max=teamView?f.teamSize*teamConfig.series*25:context.scope==="world"?200:25;$("hero-mark").classList.toggle("team-mark",teamView);$("results-panel").classList.toggle("team-view",teamView);$("hero-mark").replaceChildren(document.createTextNode(String(max)),element("span","","/"+max));
  $("page-title").textContent=privateMode?t("privateTitle"):context.notFound?t("notFound"):context.event?context.event.title[lang]:scopeLabel(context.scope);
- $("subtitle").textContent=privateMode?t(ranking==="current"?"currentHint":"worldRankHint"):context.notFound?t("notFoundHint"):context.event?context.event.place[lang]+" · "+context.event.date+" · "+context.event.description[lang]:t(context.scope==="world"?"worldSubtitle":context.scope==="teams"?"teamSubtitle":context.scope==="events"?"eventsSubtitle":context.scope==="clubs"?"clubsSubtitle":"competeSubtitle");
+ $("subtitle").textContent=privateMode?t(ranking==="current"?"currentHint":"worldRankHint"):context.notFound?t("notFoundHint"):context.event?context.event.place[lang]+" · "+context.event.date+" · "+context.event.description[lang]:t(context.scope==="world"?(ranking==="current"?"currentHint":"worldSubtitle"):context.scope==="teams"?"teamSubtitle":context.scope==="events"?"eventsSubtitle":context.scope==="clubs"?"clubsSubtitle":"competeSubtitle");
  $("scopes").replaceChildren(...M.SCOPES.map(s=>{const a=element("a",context.scope===s?"active":"",scopeLabel(s));a.href=href(s);if(context.scope===s)a.setAttribute("aria-current","page");return a;}));
  $("event-picker").hidden=context.scope==="world"||context.scope==="teams";
  $("entry-switch").hidden=!context.event||!teamConfig;
@@ -63,7 +63,7 @@ function detail(p,g){
  const list=element("div","detail-list");for(const [i,h] of history.entries()){const s=element("span","",(world&&p.record?(i+1)+". ":"")+h.score+"/25 · HIT1 "+h.first+" · HIT2 "+h.second);s.append(element("small","",h.date));list.append(s);}
  panel.replaceChildren(head,element("p","hint",title),list);panel.scrollIntoView({block:"nearest",behavior:"smooth"});
 }
-function rankCell(p){return element("td","rank-"+p.rank,p.rank===1?"1 🥇":p.rank===2?"2 🥈":p.rank===3?"3 🥉":p.rank===null?"—":String(p.rank));}
+function rankCell(p){if(privateMode)return element("td","","—");return element("td","rank-"+p.rank,p.rank===1?"1 🥇":p.rank===2?"2 🥈":p.rank===3?"3 🥉":p.rank===null?"—":String(p.rank));}
 function renderTable(g){
  const table=element("table"),thead=element("thead"),tr=element("tr");
  tr.append(element("th","","#"),element("th","","Nick / "+t("city")));
