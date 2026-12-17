@@ -31,3 +31,27 @@ function cases(projectQrCharts,readQrCharts,check) {
   return Promise.all(tests.map(async ([name,fn])=>{check(await fn(),name);return name;}));
 }
 test("QR charts projection, privacy and preview gates",async()=>{await cases(projectQrCharts,readQrCharts,(ok,name)=>assert.ok(ok,name));});
+
+const {setChartsConsent}=require("../lib/qr-charts-preview.cjs");
+const {hashToken}=require("../lib/participant-registration.cjs");
+test("consent uses authenticated identity and never request participant ID",async()=>{
+ const token="ab".repeat(32),env={VERCEL_ENV:"preview",TF_QR_CHARTS_ENABLED:"1",TF_QR_CHARTS_ISOLATED_DB:"1"};
+ let calls=[],member={id:7,age:30,age_group:"22+"},publicProfile=true;
+ const client={query:async(sql,params)=>{
+  calls.push([sql,params]);
+  if(sql.startsWith("SELECT"))return {rows:params[0]===hashToken(token)&&member?[member]:[]};
+  assert.equal(params[0],7);
+  return {rows:!params[1]||publicProfile?[{charts_public:params[1]}]:[]};
+ }};
+ assert.deepEqual(await setChartsConsent(client,{recoveryToken:token,enabled:true,participantId:8},env),{enabled:true});
+ assert.match(calls[0][0],/FOR UPDATE/);
+ assert.deepEqual(await setChartsConsent(client,{recoveryToken:token,enabled:false},env),{enabled:false});
+ await assert.rejects(setChartsConsent(client,{recoveryToken:"cd".repeat(32),enabled:true},env),/profile_required/);
+ await assert.rejects(setChartsConsent(client,{recoveryToken:"bad",enabled:true},env),/profile_required/);
+ publicProfile=false;
+ await assert.rejects(setChartsConsent(client,{recoveryToken:token,enabled:true},env),/charts_ineligible/);
+ member.age=15;
+ await assert.rejects(setChartsConsent(client,{recoveryToken:token,enabled:true},env),/charts_ineligible/);
+ assert.deepEqual(await setChartsConsent(client,{recoveryToken:token,enabled:false},env),{enabled:false});
+ await assert.rejects(setChartsConsent(client,{recoveryToken:token,enabled:true},{...env,VERCEL_ENV:"production"}),/charts_closed/);
+});
