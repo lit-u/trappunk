@@ -22,7 +22,7 @@ const fmtAvg=n=>n.toFixed(1);
 const sizeLabel=n=>`Team x${n}`;
 const clayLabel=c=>t(c==="C1"?"smallClay":"largeClay");
 const divisionLabel=g=>g.mode+(M.hasClayChoice(g.mode)?" · "+clayLabel(M.clayFor(g.hc)):"");
-const scopeLabel=s=>t(s==="events"?"eventNav":s);
+const scopeLabel=s=>s==="world"?"CHARTS":t(s==="events"?"eventNav":s);
 const href=(scope,event=null,entry=null)=>event?"/events/"+encodeURIComponent(event.slug)+"?lang="+lang+(entry==="teams"?"&entry=teams":""):"/records?scope="+scope+"&lang="+lang;
 function renderHeader(){
  document.documentElement.lang=lang;
@@ -131,5 +131,15 @@ $("snapshot-file").onchange=async e=>{
  try{if(file.size>2000000)throw Error("large");source=M.privateRows(JSON.parse(await file.text()));$("snapshot-status").textContent=t("loaded")+source.length;}
  catch{$("snapshot-status").textContent=t("badFile");}render();
 };
+// One-time private hand-off from the authenticated profile, no network or credentials.
+try{
+ const key="trapfan.private.charts.once.v1",raw=sessionStorage.getItem(key);sessionStorage.removeItem(key);
+ if(privateMode&&params.get("from")==="profile"&&raw){
+   const item=JSON.parse(raw);
+   if(Number.isFinite(item.expires)&&item.expires>Date.now()&&item.expires<=Date.now()+60000){
+      source=M.privateRows(item.snapshot);$("snapshot-status").textContent=t("loaded")+source.length;
+   }
+ }
+}catch{source=privateMode?[]:source;}
 render();
 })();
