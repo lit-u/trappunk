@@ -565,6 +565,7 @@ function render(){
   }
   renderProfile();
   globalThis.TrapProfileConnect?.sync({profile,credential,publicView,demo:profileDemo,lang});
+  globalThis.TrapQrChartsProfile?.sync({profile,credential,publicView,demo,lang});
   globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapPhotoDemo?.sync({enabled:profileDemo&&!publicView,lang});
 }
