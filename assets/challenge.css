@@ -165,3 +165,21 @@
 #explorer[hidden],#public-forest[hidden],#world-demo-banner[hidden],[data-world-demo][hidden],#world-club-search-field[hidden]{display:none!important}
 #public-world-map{display:block;width:100%;height:auto;max-height:480px}
 .world-status{border:1px solid #ffbd82;border-radius:10px;padding:12px 16px;margin:10px 0;color:#ffdfac;background:#26353b}.world-status a{color:#fff;text-decoration:underline}
+
+/* Narrow phones: shrink grid/flex children, wrap translated text rather than clip the page. */
+.world-heading>div,.challenge-section-head>div,.challenge-hero-copy,.challenge-message>div,.world-directory>*,.challenge-field{min-width:0}
+.world-heading h1,.challenge-hero h1,.challenge-section-head h2,.world-entry p,.world-status,.challenge-main .btn,.challenge-main button{overflow-wrap:anywhere}
+.challenge-main .btn,.challenge-main button{max-width:100%;white-space:normal}
+@media(max-width:760px){.challenge-hero,.map-layout,.tree-layout{grid-template-columns:minmax(0,1fr)}.challenge-stat-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){
+ .world-heading{flex-wrap:wrap;align-items:flex-start}
+ .world-heading>div{flex:1 1 100%}
+ #world-profile.btn{min-width:110px}
+ .challenge-hero h1{font-size:clamp(2rem,10vw,3rem)}
+ .challenge-hero-art{min-width:0}
+ .challenge-message-actions{width:100%;min-width:0}
+ .challenge-message-actions .btn{width:100%}
+ .challenge-toolbar,.forest-grid{grid-template-columns:minmax(0,1fr)}
+ .challenge-field input,.challenge-field select,.tree-controls select{min-width:0;max-width:100%}
+ .competition-nav button{font-size:.68rem}
+}
