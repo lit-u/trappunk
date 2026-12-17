@@ -2,7 +2,7 @@
 (()=>{
  const $=id=>document.getElementById(id),faces={robot:"🤖",alien:"👽",fox:"🦊",owl:"🦉",rocket:"🚀",star:"⭐",grandpa:"🧔",punk:"🤘"};
  const ages=["2+","5+","10+","15+","18+","22+","60+"];
- let state=null,ref=null,cred=null,generation=0,pending=null,available=false,busy=false,selected="",savedAlias="",members=[],demoCreated=0;
+ let state=null,ref=null,cred=null,generation=0,pending=null,available=false,loadFailed=false,busy=false,selected="",savedAlias="",members=[],demoCreated=0;
  const T=(lt,en)=>state?.lang==="lt"?lt:en;
  const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
  const button=(label,fn)=>{const b=el("button",label,"secondary family-button");b.type="button";b.onclick=fn;return b;};
@@ -10,7 +10,7 @@
  const demoMembers=()=>[{id:"demo-robot",alias:"Robotas",ageGroup:"10+",avatar:"robot",series:2,best:[{h:3,c:2,score:24}],history:[{h:3,c:2,score:24},{h:3,c:2,score:21}],sunsTest:{balance:2,qrIntro:2}},{id:"demo-fox",alias:"Kosmoso lapė",ageGroup:"5+",avatar:"fox",series:1,best:[{h:3,c:1,score:22}],history:[{h:3,c:1,score:22}],sunsTest:{balance:1,qrIntro:1}}];
  async function request(b){const r=await fetch("/api/family",{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify({...b,recoveryToken:state.credential})});const d=await r.json();if(!r.ok)throw Error(d.error||"unavailable");return d;}
  function refreshChooser(){
-  const box=$("family-choose"),opts=$("family-options");const show=available&&members.length>0&&state?.data&&!state.saved&&!state.profileDemo&&!state.data.school&&(state.demo||state.data.verified===true);
+  const box=$("family-choose"),opts=$("family-options");const show=available&&members.length>0&&state?.data&&(!state.demo||state.familyDemo)&&!state.saved&&!state.profileDemo&&!state.data.school&&(state.demo||state.data.verified===true);
   box.hidden=!show;opts.replaceChildren();if(!show){if(savedAlias&&state?.saved){$("owner").hidden=false;$("owner").textContent=T("Išsaugota: ","Saved for: ")+savedAlias;}return;}
   if(selected!=="self"&&!members.some(m=>m.id===selected))selected="";
   $("family-question").textContent=T("Kas žaidė?","Who played?");
@@ -61,20 +61,22 @@
  async function sync(next){
   state=next;
   const eligible=!!next.profile&&!next.publicView&&!next.profile.restrictedPilot&&(next.demo||/^[a-f0-9]{64}$/.test(next.credential||""));
-  if(!eligible){generation++;ref=null;cred=null;available=false;members=[];selected="";savedAlias="";pending=null;draw();return;}
+  if(!eligible){generation++;ref=null;cred=null;available=false;loadFailed=false;members=[];selected="";savedAlias="";pending=null;draw();return;}
   if(ref===next.profile&&cred===next.credential){draw();return;}
   const changed=cred!==next.credential;ref=next.profile;cred=next.credential;const g=++generation;
-  if(changed){selected="";savedAlias="";members=[];available=false;}
+  if(changed){selected="";savedAlias="";members=[];available=false;loadFailed=false;}
   if(next.demo){if(!available)members=demoMembers();available=true;draw();return;}
   pending=(async()=>{try{
    const cap=await fetch("/api/family",{cache:"no-store"}).then(r=>r.ok?r.json():null);if(g!==generation)return;
-   if(!cap?.enabled){available=false;members=[];draw();return;}
-   const d=await request({action:"load"});if(g!==generation)return;members=d.members;available=true;draw();
-  }catch{if(g===generation){available=false;members=[];draw();}}})();
+   if(!cap){throw Error("family_unavailable");}if(!cap.enabled){if(available&&members.length)throw Error("family_unavailable");available=false;loadFailed=false;members=[];draw();return;}
+   const d=await request({action:"load"});if(g!==generation)return;members=d.members;available=true;loadFailed=false;draw();
+  }catch(e){if(g===generation){if(e.message==="family_forbidden"&&!available){members=[];loadFailed=false;}else{loadFailed=true;msg("FAMILY nepasiekiama. Atnaujink puslapį.","FAMILY unavailable. Reload the page.");}draw();}}})();
   await pending;if(g===generation)pending=null;
  }
  async function choose(){
   if(pending)await pending;
+  if(state?.demo&&!state.familyDemo||state?.data?.school)return null;
+  if(loadFailed){$("family-choose").hidden=false;$("family-choose-status").textContent=T("Nepavyko patikrinti FAMILY. Atnaujink puslapį.","Could not check FAMILY. Reload the page.");throw Error("family_choose");}
   if(!available||!members.length||state?.data?.school)return null;
   if(selected==="self")return null;
   const m=members.find(x=>x.id===selected);if(!m){$("family-choose-status").textContent=T("Pirmiausia pasirink, kas žaidė.","Select who played first.");throw Error("family_choose");}
