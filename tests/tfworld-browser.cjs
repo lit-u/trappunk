@@ -24,7 +24,10 @@ const server=http.createServer((req,res)=>{
   const go=async p=>{await page.goto(origin+p);await page.waitForLoadState("domcontentloaded");};
   const visible=async s=>assert.equal(await page.locator(s).isVisible(),true,s);
   const hidden=async s=>assert.equal(await page.locator(s).isVisible(),false,s);
-  const fit=async label=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),label+" horizontal overflow "+width+" "+lang);
+  const fit=async label=>{
+   const layout=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,overflow:[...document.querySelectorAll("body *")].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.right>innerWidth+1&&!e.closest(".tree-scroll,.path-trail,.challenge-workspace")}).slice(0,12).map(e=>({tag:e.tagName,id:e.id,cls:String(e.className).slice(0,80),right:Math.round(e.getBoundingClientRect().right)}))}));
+   assert.ok(layout.scroll<=layout.width+1,label+" horizontal overflow "+width+" "+lang+" "+JSON.stringify(layout));
+  };
   await go("/?lang="+lang);await visible('a[href="/me?lang='+lang+'"]');await hidden('a[href="/me?lang='+(lang==="lt"?"en":"lt")+'"]');await fit("HOME");
   await page.locator('header .top nav a[href*="challenge.html"]').click();
   await visible("#public-forest");await hidden("#explorer");await hidden("#world-demo-banner");
