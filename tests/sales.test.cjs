@@ -76,7 +76,8 @@ assert.match(order, /€99/);
 assert.match(order, /preinstalled software, a battery and a cardboard holder/);
 assert.match(order, /Ready to use/);
 const faq = fs.readFileSync(path.join(root, "faq.html"), "utf8");
-assert.match(faq, /a battery and a cardboard holder/);
+// The current FAQ omits articles; the included accessories must still be stated.
+assert.match(faq, /(?:a )?battery and (?:a )?cardboard holder/);
 assert.match(order, /microSD card/);
 assert.match(order, /Shipping is additional/);
 assert.doesNotMatch(order, /holder or SD card is not promised/);
