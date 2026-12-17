@@ -1,0 +1,46 @@
+"use strict";
+const {test}=require("node:test"),assert=require("node:assert/strict");
+const {execute,capabilities}=require("../lib/clubhouse-life.cjs");
+const {enabled,handler}=require("../api/clubhouse-life.js");
+const env={VERCEL_ENV:"preview",TF_QR_CHARTS_ENABLED:"1",TF_QR_CHARTS_ISOLATED_DB:"1",TF_RESULT_RECEIPTS_ENABLED:"1",TF_COMMUNITY_CHARTS_ENABLED:"1",TF_CLUBHOUSE_ENABLED:"1",TF_CLUBHOUSE_LIFE_ENABLED:"1",DATABASE_URL:"postgresql://tf_training_preview_app:dummy@ep-gentle-sky-bc322g4p.c-16.us-east-1.aws.neon.tech/neondb"};
+const A="ab".repeat(32),C="00000000-0000-4000-8000-000000000001",P="00000000-0000-4000-8000-000000000002";
+function fixture(){const p={id:1,age:30,age_group:"22+",suspended:false};let accepted=true,founder=1,posts=[],events=[],calls=[];
+ const db={connect:async()=>{},end:async()=>{},query:async(sql,v=[])=>{calls.push([sql,v]);const row=x=>({rows:x==null?[]:[x]}),rows=x=>({rows:x});
+ if(/^(BEGIN|COMMIT|ROLLBACK|SELECT pg_advisory)/.test(sql))return rows([]);
+ if(sql.includes("FROM public.tf_participants m LEFT JOIN"))return row(p);
+ if(sql.startsWith("SELECT c.id,c.founder_id"))return row(accepted?{id:C,founder_id:founder}:null);
+ if(sql.startsWith("SELECT count(*) AS n"))return row({n:0});
+ if(sql.startsWith("INSERT INTO tf_community.clubhouse_posts")){posts.push({id:P,kind:v[2],text:v[3],self:true});return rows([]);}
+ if(sql.startsWith("SELECT m.id,m.sender FROM"))return row({id:P,sender:2});
+ if(sql.startsWith("INSERT INTO tf_community.clubhouse_reports"))return rows([]);
+ if(sql.startsWith("INSERT INTO tf_community.club_calendar(")){events.push({id:P,title:v[1],kind:v[2],date:v[3],annual:v[4]});return rows([]);}
+ if(sql.startsWith("SELECT to_char(event_date"))return row(events[0]);
+ if(sql.startsWith("INSERT INTO tf_community.club_calendar_rsvp"))return rows([]);
+ if(sql.startsWith("SELECT m.id,m.kind,m.body"))return rows([...posts].reverse());
+ if(sql.startsWith("SELECT id,title,kind,to_char"))return rows(events.map(x=>({...x})));
+ if(sql.startsWith("SELECT event_id,to_char")||sql.startsWith("SELECT h.id,h.kind")||sql.startsWith("SELECT f.handle,lp.birthday_md")||sql.startsWith("SELECT f.handle,a.h"))return rows([]);
+ if(sql.startsWith("SELECT share_since"))return row(null);
+ throw Error("unhandled "+sql.slice(0,100));
+ }};
+ return {db,p,calls,member:x=>accepted=x,owner:x=>founder=x};
+}
+test("existing seven groups and numeric age never raise peer rights",()=>{for(const g of ["2+","5+","10+","15+","18+","22+","60+"]){const n=parseInt(g);const r=capabilities({age_group:g,suspended:false},true);assert.equal(r.teamChat,n>=10);assert.equal(r.eventInvites,n>=15);assert.equal(r.pm,n>=18);}assert.equal(capabilities({age_group:"22+",age:7},true).pm,false);assert.equal(capabilities({age_group:"15+",age:7},true).teamChat,false);assert.equal(capabilities({age_group:"60+",suspended:true},true).pm,false);});
+test("private adult-only club access, founder announcements, report and contact filter",async()=>{const x=fixture(),run=(action,rest={})=>execute(x.db,{recoveryToken:A,action,clubId:C,...rest},env);
+ x.p.age=12;await assert.rejects(run("load"),/forbidden/);x.p.age=30;
+ x.member(false);await assert.rejects(run("load"),/forbidden/);x.member(true);
+ x.owner(2);await assert.rejects(run("post",{kind:"announcement",text:"hello"}),/forbidden/);
+ await assert.rejects(run("post",{kind:"chat",text:"https://example.com"}),/contact_details/);
+ const r=await run("post",{kind:"chat",text:"FUNNY 25!"});assert.equal(r.posts[0].text,"FUNNY 25!");assert.equal(r.rights.pm,false);
+ assert.ok(x.calls.some(([s])=>s.includes("tf_community.blocks")&&s.includes("m.sender")));
+ await run("report",{postId:P,reason:"unsafe"});
+ x.owner(1);const a=await run("post",{kind:"announcement",text:"Training tomorrow"});assert.equal(a.posts.length,2);
+});
+test("calendar founder creates, accepted members RSVP only for exact occurrence",async()=>{const x=fixture(),run=(action,rest={})=>execute(x.db,{recoveryToken:A,action,clubId:C,...rest},env);
+ const date="2099-01-01";const r=await run("calendarAdd",{title:"FUNNY cup",kind:"match",date,annual:false});assert.equal(r.events[0].occurrence,date);
+ x.owner(2);await assert.rejects(run("calendarAdd",{title:"Other",kind:"match",date,annual:false}),/forbidden/);
+ await assert.rejects(run("rsvp",{eventId:P,occurrence:"2099-01-02",response:"yes"}),/not_available/);
+ await run("rsvp",{eventId:P,occurrence:date,response:"yes"});
+});
+test("separate feature gate and closed HTTP no database",async()=>{assert.equal(enabled(env),true);assert.equal(enabled({...env,TF_CLUBHOUSE_LIFE_ENABLED:"0"}),false);assert.equal(enabled({...env,TF_CLUBHOUSE_ENABLED:"0"}),false);assert.equal(enabled({...env,VERCEL_ENV:"production"}),false);
+ const api=handler({...env,TF_CLUBHOUSE_LIFE_ENABLED:"0"},()=>{throw Error("unexpected connection");});const res={setHeader(){},status(n){this.code=n;return this;},json(v){this.body=v;return this;}};await api({method:"POST",headers:{},body:{}},res);assert.equal(res.code,503);
+});
