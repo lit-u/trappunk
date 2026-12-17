@@ -1,6 +1,25 @@
 (()=>{"use strict";
  const $=id=>document.getElementById(id),lt=window.tfLang==="lt",T=(a,b)=>lt?b:a,country=window.tfCountry||(s=>s);
  const tabs=["clubs","competitions","forest"];
+ const demo=window.tfWorldDemo===true;
+ if(!demo){
+  const names={forest:T("FOREST","MIŠKAS"),clubs:T("CLUBS","KLUBAI"),competitions:T("COMPETITIONS","VARŽYBOS")};
+  const compNames={live:T("LIVE","GYVAI"),upcoming:T("UPCOMING","ARTĖJANČIOS"),challenges:T("CHALLENGES","IŠŠŪKIAI"),results:T("RESULTS","REZULTATAI"),rankings:T("RANKINGS","REITINGAI"),records:T("RECORDS","REKORDAI")};
+  const notes={live:T("Live competition results are not connected yet.","Tiesioginiai varžybų rezultatai dar neprijungti."),upcoming:T("No public competition calendar is available yet.","Viešas varžybų kalendorius dar neprieinamas."),challenges:T("Club challenges are not open yet.","Klubų iššūkiai dar neatidaryti."),results:T("Official archived results are not available yet.","Oficialūs varžybų rezultatai dar neprieinami."),rankings:T("Verified rankings are not available yet.","Patvirtinti reitingai dar neprieinami."),records:T("Verified competition records are not available yet.","Patvirtinti varžybų rekordai dar neprieinami.")};
+  const showComp=v=>{if(!Object.hasOwn(compNames,v))v="challenges";for(const b of document.querySelectorAll("[data-competition]")){b.textContent=compNames[b.dataset.competition];b.setAttribute("aria-pressed",String(b.dataset.competition===v));}const box=$("competition-overview");box.hidden=false;box.replaceChildren();const p=document.createElement("p");p.textContent=notes[v];p.setAttribute("role","status");box.append(p);};
+  const show=tab=>{if(tab==="challenges")tab="competitions";if(!tabs.includes(tab))tab="forest";for(const name of tabs){$("world-"+name).hidden=name!==tab;const b=document.querySelector('[data-world="'+name+'"]');b.setAttribute("aria-pressed",String(name===tab));b.textContent=names[name];}const url=new URL(location.href);if(tab==="forest")url.searchParams.delete("section");else url.searchParams.set("section",tab);url.searchParams.delete("demo");url.searchParams.delete("view");url.searchParams.delete("person");history.replaceState(null,"",url);for(const a of document.querySelectorAll("[data-site-lang]")){const target=new URL(location.href);target.searchParams.set("lang",a.dataset.siteLang);a.href=target.href;}};
+  $("world-title").textContent=T("World","Pasaulis");$("world-subtitle").textContent=T("Clubs, profiles and competitions.","Klubai, profiliai ir varžybos.");
+  $("world-profile").textContent=T("PROFILE","PROFILIS");$("world-profile").href="/me?lang="+(lt?"lt":"en");
+  $("world-clubs-title").textContent=T("E-TRAP CLUBS","E-TRAP KLUBAI");
+  $("world-clubs-note").textContent=T("The club directory is not open yet. Interested in trying E-TRAP with your existing club or friends?","Klubų katalogas dar neatidarytas. Norėtumėte išbandyti E-TRAP savo klube ar su draugais?");
+  const contact=document.createElement("a");contact.className="btn";contact.href="mailto:info@trapfan.com";contact.textContent=T("Ask about an introductory session","Pasiteirauti dėl pažintinio užsiėmimo");$("world-club-list").append(contact);
+  $("world-challenges-title").textContent=T("COMPETITIONS","VARŽYBOS");$("world-challenges-note").textContent=T("Competition services are being prepared. No registrations or official standings here yet.","Varžybų sistema ruošiama. Registracija ir oficialios įskaitos dar neatidarytos.");
+  document.querySelectorAll("[data-world]").forEach(b=>b.onclick=()=>show(b.dataset.world));document.querySelectorAll("[data-competition]").forEach(b=>b.onclick=()=>showComp(b.dataset.competition));
+  showComp("challenges");show(new URLSearchParams(location.search).get("section")||"forest");return;
+ }
+ document.querySelectorAll("[data-world-demo]").forEach(e=>e.hidden=false);
+ $("world-club-search-field").hidden=false;
+ $("world-exit-demo").href="challenge.html?lang="+(lt?"lt":"en");
  const people=JSON.parse($("demoData").textContent);
  // Invented fixtures only; not claimed clubs or real participant records.
  const clubs=[{id:"sventoji",name:"ETC Šventoji",city:"Šventoji",country:"Lithuania",members:6},{id:"palanga",name:"ETC Palanga",city:"Palanga",country:"Lithuania",members:8},{id:"falcons",name:"ETC Baltic Falcons",city:"Vilnius",country:"Lithuania",members:12},{id:"sample-helsinki",name:"ETC Northern Demo",city:"Helsinki",country:"Finland",members:5}];

@@ -160,3 +160,8 @@
 #world-profile.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .challenge-toolbar[hidden],#searchHelp[hidden],.challenge-workspace>.legend[hidden]{display:none!important}
 @media(max-width:480px){#world-profile.btn{min-width:110px;min-height:48px;padding:10px 14px;font-size:.88rem}.world-nav button{font-size:clamp(.65rem,2.6vw,.8rem)}}
+
+/* Public world view: no example counts or actions without explicit demo. */
+#explorer[hidden],#public-forest[hidden],#world-demo-banner[hidden],[data-world-demo][hidden],#world-club-search-field[hidden]{display:none!important}
+#public-world-map{display:block;width:100%;height:auto;max-height:480px}
+.world-status{border:1px solid #ffbd82;border-radius:10px;padding:12px 16px;margin:10px 0;color:#ffdfac;background:#26353b}.world-status a{color:#fff;text-decoration:underline}
