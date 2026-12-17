@@ -71,6 +71,10 @@ MIC is for PULL, not FIRE. If a competing real sound causes unexpected releases,
 
 MASTER = H1C1; PRO = H1C2; FAN = H2C1 or H2C2; FUNNY = H3C1 or H3C2. H and C are separate choices. Start with comfortable virtual difficulty. Do not compare results across different exact C/H settings as if they were identical. See [scores and stars](https://trapfan.com/docs/results-qr.md).
 
+In TRAP, virtual clay trajectories are based on the 10 ISSF schemes. Within each scheme, the flight paths are the same at every difficulty, from MASTER to FUNNY. Difficulty changes the clay size and hit allowance, not the flight paths. Tap the AIM crosshair icon and start with the easiest setting, FUNNY (Hit3 Clay2). As you get comfortable, try harder settings.
+
+No dominant-eye test is required to use TFGUN. The virtual sight and clay are displayed on the same screen, and the motion sensor measures the device’s orientation, not which eye you use. Hold TFGUN at a comfortable height and look at the screen with both eyes open if comfortable, or use one eye if you prefer. You do not need to change the device settings based on your dominant eye. Individual vision can still affect your results.
+
 Some versions offer directional practice via TRAINING: RANDOM, LEFT, CENTER/STRAIGHT or RIGHT, plus 25 CLAYS or UNTIL MISS. UNTIL MISS ends at the first missed virtual target or at 25. These drill results are kept separate from normal series and are not eligible for official Challenge categories or regular-series stars. Earlier screens may call TRAP overview FUDZI.
 
 ## MOSQUITO

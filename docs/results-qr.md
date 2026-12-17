@@ -1,6 +1,6 @@
 # TF GUN scores, stars, RESULT QR and Challenge
 
-Updated: 2026-12-03. Local practice and event standings are distinct from verified public records.
+Offline QR tip updated: 2026-12-06. Local practice and event standings are distinct from verified public records.
 
 ## Score and categories
 
@@ -30,8 +30,18 @@ If the compatible pilot build offers QR RESULT:
 1. Before the series, in standalone TRAINING check SETTINGS for TIME OK. The QR pilot needs a valid device clock before play; it cannot assign a new time to an already played series.
 2. Finish one ordinary 25-target TRAP series, unchanged presets, with all targets resolved. Drills, COMPETE, FLY/MOSQUITO, aborted runs, imported archives, repeated/unfired releases or invalid timing may be ineligible for QR.
 3. At SERIES COMPLETE, tap QR RESULT (green in newer pilot). Wait for the black-and-white QR. Some pilot versions also offer it in current COACH/RESULTS. Hold the device steady and use the phone's normal camera QR scanner; include the full white border, avoid glare.
-4. Follow the TrapFan website URL only if it is the real official domain. The production result intake and online save are not operational as of this date; a missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
+4. Follow the TrapFan website URL only if it is the real official domain. Online saving is restricted to the owner-only pilot and is not open to the public; a missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
 5. After closing the QR, the current result may be reopened via HOME → LAST RESULT on newer pilot. An older archived result can be read-only without QR. Once a newer attempt begins, an older QR must not be expected to regenerate. NEW SERIES is a short tap in the latest pilot after completion; save/share as appropriate first.
+
+### No internet? Save your RESULT QR for later
+
+1. After completing a series, open QR RESULT and take a clear photo of the whole QR code, including its white border, with your phone’s normal Camera app. The photo is saved in your phone’s gallery.
+2. Keep shooting. Take a separate photo after each series, before starting NEW SERIES or handing TFGUN to another player.
+3. When you have internet, open the photo in your gallery and recognize the QR with Google Lens on Android or Photos on iPhone (depending on your phone). Open the official trapfan.com link and confirm the result in your own profile when the service is available.
+
+Alternatively, if your QR scanner lets you copy the link, save the entire link (including #p= and everything after it) in an offline note. Do not rely on an open browser tab alone.
+
+The photo/link has not yet saved the result to your online profile. Keep it private until you have claimed it successfully; a QR proves the device result, not the player. Online claiming is currently a restricted pilot, not open public registration.
 
 ### Standalone time setup (supported clock pilot)
 
