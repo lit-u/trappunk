@@ -1,0 +1,21 @@
+name: Clubhouse live pilot QA
+on:
+  push:
+    branches:
+      - qa/clubhouse-live-20261217
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node --check assets/clubhouse-live-qa.js && node --check assets/clubhouse.js && node --check assets/clubhouse-life-ui.js
+      - run: node --test tests/clubhouse-life.test.cjs tests/clubhouse.test.cjs tests/community-charts-api.test.cjs tests/community-charts-preview.test.cjs tests/community-clubs-teams.test.cjs tests/community.test.cjs tests/etc-clubs.test.cjs tests/result-receipt.test.cjs tests/owner-pilot.test.cjs tests/qr-charts-api.test.cjs tests/qr-charts-preview.test.cjs tests/records.test.cjs tests/records-teams.test.cjs
