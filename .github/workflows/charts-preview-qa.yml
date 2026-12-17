@@ -1,0 +1,23 @@
+name: CHARTS private preview QA
+on:
+  push:
+    branches:
+      - qa/charts-20261217
+permissions:
+  contents: read
+jobs:
+  charts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/records.test.cjs tests/records-teams.test.cjs
+      - run: |
+          npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: node tests/charts-browser.cjs
