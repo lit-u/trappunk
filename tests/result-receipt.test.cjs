@@ -140,7 +140,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
       if(!k.startsWith("trapfan-profile-skin-v1:")&&!k.startsWith("trapfan-profile-avatar-v1:"))throw Error("unexpected storage write");
       preferences.set(k,v);
     }},
-    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileAgeGroups:require("../assets/profile-age-groups.js"),ProfileCountries:require("../assets/profile-countries.js"),ProfileLocations:require("../assets/profile-locations.js"),TrapTraining:require("../assets/training-import.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
+    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileAgeGroups:require("../assets/profile-age-groups.js"),ProfileCountries:require("../assets/profile-countries.js"),ProfileLocations:require("../assets/profile-locations.js"),TrapTraining:require("../assets/training-import.js"),TrapResultView:require("../assets/result-view.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
   const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
   return {get,ready,writes,root:ctx.document.documentElement,preferences,qrPayloads};
 }
