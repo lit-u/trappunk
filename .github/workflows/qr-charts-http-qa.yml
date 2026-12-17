@@ -1,0 +1,20 @@
+name: QR charts HTTP QA
+on:
+  push:
+    branches:
+      - qa/qr-charts-http-20261217
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/qr-charts-profile.js && node --check assets/qr-charts-page.js && node --check result.js
+      - run: node --test tests/qr-charts-api.test.cjs tests/qr-charts-preview.test.cjs tests/records.test.cjs tests/records-teams.test.cjs
