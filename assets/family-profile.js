@@ -11,7 +11,7 @@
  async function request(b){const r=await fetch("/api/family",{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify({...b,recoveryToken:state.credential})});const d=await r.json();if(!r.ok)throw Error(d.error||"unavailable");return d;}
  function refreshChooser(){
   const box=$("family-choose"),opts=$("family-options");const show=available&&members.length>0&&state?.data&&(!state.demo||state.familyDemo)&&!state.saved&&!state.profileDemo&&!state.data.school&&(state.demo||state.data.verified===true);
-  box.hidden=!show;opts.replaceChildren();if(!show){if(savedAlias&&state?.saved){$("owner").hidden=false;$("owner").textContent=T("Išsaugota: ","Saved for: ")+savedAlias;}return;}
+  box.hidden=!show;opts.replaceChildren();if(loadFailed&&state?.data&&!state.saved&&!state.profileDemo&&!state.data.school){box.hidden=false;$("family-question").textContent="FAMILY";$("owner").hidden=true;$("record-celebration").hidden=true;return;}if(!show){if(savedAlias&&state?.saved){$("owner").hidden=false;$("owner").textContent=T("Išsaugota: ","Saved for: ")+savedAlias;}return;}
   if(selected!=="self"&&!members.some(m=>m.id===selected))selected="";
   $("family-question").textContent=T("Kas žaidė?","Who played?");
   for(const m of [{id:"self",alias:T("Aš","Me"),avatar:"grandpa"},...members]){
