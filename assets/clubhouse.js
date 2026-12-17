@@ -23,7 +23,7 @@
   if(c.owner&&t.state==="draft"){actions.append(btn(T("+ Narys","+ Member"),()=>edit("inviteTeam",c,t)));if(!demo&&!t.membership)actions.append(btn(T("+ Aš","+ Me"),()=>run({action:"inviteTeam",teamId:t.id,self:true})));}
   if(c.owner&&t.state==="active")actions.append(btn(t.charts?T("CHARTS: ON","CHARTS: ON"):T("CHARTS: OFF","CHARTS: OFF"),()=>run({action:"setTeamCharts",teamId:t.id,enabled:!t.charts})));
   if(demo&&c.owner)actions.append(btn(T("Stilius","Style"),()=>edit("demoTeamStyle",c,t)));
-  if(c.owner||t.membership==="accepted")actions.append(btn(T("Archyvuoti","Archive"),()=>{if(confirm(T("Archyvuoti šią komandą?","Archive this team?")))run({action:c.owner?"archiveTeam":"leaveTeam",teamId:t.id});}));
+  if(c.owner||t.membership==="accepted")actions.append(btn(c.owner?T("Archyvuoti","Archive"):T("Palikti komandą","Leave team"),()=>{if(confirm(c.owner?T("Archyvuoti šią komandą?","Archive this team?"):T("Palikus komandą, ji bus archyvuota. Tęsti?","Leaving archives the team. Continue?")))run({action:c.owner?"archiveTeam":"leaveTeam",teamId:t.id});}));
   if(actions.children.length)d.append(actions);return d;
  }
  function render(){identity();$("new-club").hidden=!state.canCreate;$("new-club").disabled=busy;$("clubs").replaceChildren();
