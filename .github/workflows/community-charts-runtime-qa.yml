@@ -19,3 +19,6 @@ jobs:
       - run: npm install --ignore-scripts --no-audit --no-fund
       - run: node --check assets/community-charts-page.js && node --check assets/qr-charts-page.js
       - run: node --test tests/community-charts-api.test.cjs tests/community-charts-preview.test.cjs tests/community-clubs-teams.test.cjs tests/community.test.cjs tests/etc-clubs.test.cjs tests/result-receipt.test.cjs tests/owner-pilot.test.cjs tests/qr-charts-api.test.cjs tests/qr-charts-preview.test.cjs tests/records.test.cjs tests/records-teams.test.cjs
+      - run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/community-charts-browser.cjs
