@@ -21,6 +21,17 @@ CREATE TABLE tf_community.club_invites (
 );
 CREATE INDEX club_invites_scope ON tf_community.club_invites(club_id,issued_at);
 REVOKE ALL ON tf_community.club_directory,tf_community.club_join_pilot,tf_community.club_invites FROM PUBLIC;
+CREATE FUNCTION tf_community.reset_listing_on_edit() RETURNS trigger
+ LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $
+BEGIN
+ IF (OLD.name,OLD.city,OLD.country,OLD.emblem,OLD.theme,OLD.state,OLD.founder_id)
+ IS DISTINCT FROM (NEW.name,NEW.city,NEW.country,NEW.emblem,NEW.theme,NEW.state,NEW.founder_id) THEN
+  UPDATE tf_community.club_directory SET listed=false WHERE club_id=NEW.id;
+ END IF;
+ RETURN NEW;
+END $;
+REVOKE ALL ON FUNCTION tf_community.reset_listing_on_edit() FROM PUBLIC;
+CREATE TRIGGER club_directory_reset AFTER UPDATE OF name,city,country,emblem,theme,state,founder_id ON tf_community.clubs FOR EACH ROW EXECUTE FUNCTION tf_community.reset_listing_on_edit();
 CREATE FUNCTION tf_community.public_clubs() RETURNS jsonb
  LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
  SELECT coalesce(jsonb_agg(to_jsonb(x) ORDER BY x.name,x.city),'[]'::jsonb) FROM (
