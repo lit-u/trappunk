@@ -75,7 +75,7 @@
     const raw = a.getAttribute("href");
     if (a.hasAttribute("data-site-lang") || !raw || raw.startsWith("#")) return;
     const target = new URL(raw,location.href);
-    if (target.origin === location.origin && /(?:\/|\.html)$/.test(target.pathname)) {
+    if (target.origin === location.origin && (target.pathname === "/me" || /(?:\/|\.html)$/.test(target.pathname))) {
       target.searchParams.set("lang",lang);
       a.href = target.href;
     }

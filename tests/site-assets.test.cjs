@@ -37,7 +37,7 @@ for (const file of htmlFiles) {
   assert.match(html, /DISCUSSIONS/);
   for (const ref of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
     const target = ref[1].split("?")[0];
-    if (!target || target.startsWith("#") || /^(?:https?:|mailto:|tel:|\/_vercel\/)/.test(target)) continue;
+    if (!target || target === "/me" || target.startsWith("#") || /^(?:https?:|mailto:|tel:|\/_vercel\/)/.test(target)) continue;
     assert.ok(fs.existsSync(path.join(root, target)), `${file} has a missing local asset: ${target}`);
   }
 }
