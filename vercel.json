@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api/gallery",
+      "destination": "/api/suns?module=gallery"
+    },
+    {
       "source": "/api/owner-club",
       "destination": "/api/suns?module=owner-club"
     },
