@@ -22,18 +22,9 @@ Prijunkite jau veikiantį, ne užimtą įrenginį prie PC duomenų laidu. USB RE
 
 Palaikomuose variantuose trumpas PHOTO/BOOT mygtukas ar HOME kameros simbolis išsaugo ekrano nuotrauką; palaikius apie 3 s atidaromas REC. STOP/SAVE ir palaukti WAV; VOL ± keičia garsiakalbio garsumą. REC nėra MIC PULL.
 
-## Kaip surengti vietines TF COMPETE varžybas?
+## TF COMPETE
 
-TFCOMPETE — atskiras organizatoriaus valdiklis; jam reikalinga veikianti SD, o TF GUN turi būti iš anksto suderinamas ir susietas. Vietinis vienos poros pilotas išbandytas nuo registracijos iki užbaigto renginio. Nenaudokite nepatikrintų funkcijų dideliam turnyrui.
-
-1. TF COMPETE: PLAYERS → SCAN QR → QR OK → ADD, patikrinkite kortelę, NAME/NICK, OWN TF GUN, SAVE. ID — dalyvis; NO. — renginio eilės numeris; TFG003 — įrenginys. Nuotrauka neprivaloma ir tik su sutikimu.
-2. TF GUN → ADD TFG → įveskite tikrą įrenginio numerį → SAVE. Inventoriaus papildymas nėra radijo poravimas.
-3. EVENT → GROUP SIZE 1, SERIES 1 pradinei patikrai → SAVE; SETTINGS → HIT, CLAY, SKY, ISSF ir 25 target → SAVE.
-4. EVENT → GROUPS → DRAW → patikrinkite priskyrimą → SAVE.
-5. TF GUN HOME → COMPETE. Valdiklyje COMPETE → PREPARE. TF GUN patikrina vardą/Nick, grupę ir seriją; prieš READY naujesnėje versijoje galima AIM/LOOK.
-6. Dalyvis spaudžia READY; valdiklyje patvirtintas READY. Naujesniame suderinamame pilote organizatorius spaudžia START SERIES. Dalyvis atlieka 25 virtualių taikinių seriją. Sename READY-only variante toliau neinama.
-7. Patikrinkite RX25/25, SCORE CONFIRMED, SAVED TO SD ir rezultatų sutapimą; judėkite į kitą grupę/seriją. EVENT COMPLETE → RESULTS; NEW EVENT tik baigus ankstesnį renginį. PREV/NEXT gali būti neaktyvūs, jei nėra kitų puslapių.
-8. Vietiniai rezultatai išlieka valdiklio SD. WIFI OK / NOW OK nėra publikavimo įrodymas. SYNC RESULTS ir SYNC + PHOTOS bei viešos rezultatų lentelės dar ne gamybinė paslauga.
+TF COMPETE – planuojamas varžybų valdiklis. Dar kuriamas, todėl nėra prieinamas kaip baigtas produktas ar vieša varžybų paslauga.
 
 ## QR, laikas ir mokyklos
 
@@ -59,7 +50,7 @@ Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME �
 - SD ERROR: palaukite/saugiai išjunkite, patikrinkite tinkamą lizdą ir kortelę; prieš bet kokį formatavimą padarykite kopiją.
 - USB READ ONLY: normalu, galima kopijuoti iš kortelės; jei nepasirodo, patikrinkite USB duomenų laidą.
 - WIFI FAIL / NOW OK arba NTP FAIL / NOW OK: tinklo ar laiko užklausa nepavyko, vietinis radijas galėjo grįžti. Patikrinkite ONLINE.
-- Išjungimas: naujesniame TFGUN HOME OFF ir TFCOMPETE fizinis PWR palaikymas apie 2 s. 10 min. neveikimo funkcija bandoma; nepasikliaukite ja aktyviai serijai. Akumuliatoriaus krovimas išjungus ir darbo trukmė nėra galutinai patvirtinti; tikrinkite konkretaus įrenginio instrukciją.
+- Išjungimas: naujesniame TFGUN HOME OFF. 10 min. neveikimo funkcija bandoma; nepasikliaukite ja aktyviai serijai. Akumuliatoriaus krovimas išjungus ir darbo trukmė nėra galutinai patvirtinti; tikrinkite konkretaus įrenginio instrukciją.
 - Jei reikia pagalbos, [trapfan.com FAQ](https://trapfan.com/faq.html) ir [Discussions](https://github.com/lit-u/trappunk/discussions). Nurodykite įrenginį, versiją, būseną, veiksmus, SD/USB/maitinimą ir klaidą. Jokio viešo slaptažodžių, klientų kontaktų, mokinių identifikavimo, oficialaus QR ar privačių duomenų perdavimo.
 
 Tai virtualus žaidimas ir treniruoklis, ne oficialus IOC/ISSF įrenginys, ne medicininė ar tikro šaudymo rezultatų diagnostika.

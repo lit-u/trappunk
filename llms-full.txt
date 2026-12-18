@@ -1,6 +1,6 @@
 # TrapFan — complete user-support documentation and Olympic Trap introduction
 
-Updated: 2026-12-08. Canonical topic documents at https://trapfan.com/llms.txt. Development pilots are not production releases. 
+Updated: 2026-12-18. Canonical topic documents at https://trapfan.com/llms.txt. Development pilots are not production releases. 
 
 Support: info@trapfan.com. Give a web-enabled AI assistant https://trapfan.com/ and ask a question; if it cannot access the site, share https://trapfan.com/llms-full.txt or its text. AI may make mistakes. If the documentation does not establish the answer, contact Support.
 
@@ -17,14 +17,14 @@ Updated: 2026-12-03. Language: English. Scope: public user support, including de
 ## What are the devices?
 
 - **TrapFanGun**, abbreviated **TFGUN** or **TF GUN**: handheld standalone gyroscope-controlled virtual sports simulator. A touchscreen and motion sensor control what you see and the virtual actions. Three games: TRAP (virtual clays), MOSQUITO and FLY. Nothing is physically fired; no ammunition or real firearm is needed.
-- **TF COMPETE**, also written TFCOMPETE or TFCompete: separate touchscreen event controller for registration, group allocation, compatible TF GUN assignments and virtual competition scoring. It has a camera on the development unit for player QR and optional portraits, and separate local microSD storage.
-- **TrapFan COACH**: review and analysis of simulated sessions, including an offline browser document exported from TF GUN. It is not TF COMPETE.
-- **TF LIVE**: optional computer/TV or online spectators' view, in development; not required for the demonstrated one-controller, one-TF GUN local competition pilot.
+- **TF COMPETE**: Planned competition controller; still in development and is not available as a finished product or public competition service.
+- **TrapFan COACH**: review and analysis of simulated sessions, including an offline browser document exported from TF GUN. 
+- **TF LIVE**: optional computer/TV or online spectators' view, in development.
 - **TRAINING** on TF GUN HOME refers to the standalone software profile. Within TRAP, TRAINING can also mean a specific practice drill. A normal completed 25-target series in the standalone profile differs from a directional drill.
 
 ## Product facts
 
-TF GUN uses a 3.49-inch 640 × 172 IPS touchscreen, dual-core ESP32-S3 and six-axis inertial motion sensor. Prepared units arrive with software already installed. No PC, phone, account, internet or microSD card is required for normal standalone play. The optional card stores files when the relevant export or recording feature is available. The card is not included in the announced €99 package (device, battery, cardboard holder); shipping is extra. Checkout is not open as of this documentation date. See [BUY DEVICE](https://trapfan.com/order.html) for current terms. Do not promise delivery, price permanence, warranty terms, availability or compatibility with unrelated boards. TF COMPETE price and final package are not confirmed here.
+TF GUN uses a 3.49-inch 640 × 172 IPS touchscreen, dual-core ESP32-S3 and six-axis inertial motion sensor. Prepared units arrive with software already installed. No PC, phone, account, internet or microSD card is required for normal standalone play. The optional card stores files when the relevant export or recording feature is available. The card is not included in the announced €99 package (device, battery, cardboard holder); shipping is extra. Checkout is not open as of this documentation date. See [BUY DEVICE](https://trapfan.com/order.html) for current terms. Do not promise delivery, price permanence, warranty terms, availability or compatibility with unrelated boards.
 
 TrapFan is an independent simulator project, not affiliated with IOC or ISSF. Simulator scores and sensor measurements are not certified sporting results, medical assessments or validated measurements of real-world ability. The long-term goal is comparable simulated competition settings; no claim that all hardware or firmware versions are already equivalent.
 
@@ -34,14 +34,9 @@ TrapFan is an independent simulator project, not affiliated with IOC or ISSF. Si
 | --- | --- |
 | TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE | Established development functionality; exact UI varies by build |
 | Local results, COACH microSD HTML/JSON, USB read-only access, screenshot, audio recording and voice PULL | Tested in development; specific exports/recording require supported firmware and SD |
-| TRAINING ↔ COMPETE profiles | Tested; compatible prepared devices required |
-| TF COMPETE registration, saved groups, player assignment, READY, START SERIES, repeated 25-target series, EVENT COMPLETE and local results | Demonstrated with one paired TF GUN, including sharing the device sequentially among players; not a commercial release or multi-gun stress test |
-| TF COMPETE camera and QR registration | Development functionality; scan success depends on readable code and conditions |
-| TF COMPETE Wi-Fi TEST and clock synchronization | Tested in a configured pilot; not evidence of live online results publishing |
 | TF GUN single-series RESULT QR | Prototype: real display-to-phone QR scan and signature tested; latest direct button flow and production claiming are not yet fully verified |
 | TF GUN persistent clock, local two-second OFF, idle shutdown | Development versions; check actual controls and status. Battery charging behavior, run time and low-battery cutoff still require verification |
 | Public event scoreboard online sync, personal online profiles, SCHOOL CUP, verified CHALLENGE QR | In development, not available as a production service |
-| Multiple simultaneously active TF GUNs, tournament-scale operation, 25+25 turn, automated TV/LIVE | Not established by the one-device pilot |
 
 Firmware is private. There is no public source release, public firmware installer, flashing instructions or code in this user documentation. If a button is missing, verify installed version rather than assuming it is broken; the hardware in a pilot may differ from released hardware. Do not instruct users to bypass scoring or overwrite device data.
 
@@ -49,7 +44,6 @@ Firmware is private. There is no public source release, public firmware installe
 
 - [TF GUN controls and first use](https://trapfan.com/docs/tfgun.md)
 - [COACH, exports and storage](https://trapfan.com/docs/coach-storage.md)
-- [TF COMPETE event workflow](https://trapfan.com/docs/tf-compete.md)
 - [Scores, stars, QR and sharing](https://trapfan.com/docs/results-qr.md)
 - [Troubleshooting](https://trapfan.com/docs/troubleshooting.md)
 
@@ -79,7 +73,7 @@ Some versions require approximately 5 seconds motionless for calibration; waitin
 | MOSQUITO | Open the separate moving-target game |
 | FLY | Open the separate garden/flies tracking game |
 | COACH | Open saved results and optional detailed review/export |
-| COMPETE | Switch standalone unit to the compatible competition profile to be assigned by TF COMPETE; finish active work first; switching may restart |
+| COMPETE | Development mode; not yet available for public competitions |
 | TRAINING | Return to standalone profile from competition after the event work is safe; profile switch may restart |
 | Camera icon | Save an image of the current simulator screen to SD on supported versions |
 | REC | Open local audio recorder on supported TRAINING builds; not voice PULL |
@@ -146,7 +140,7 @@ Select FLY from HOME. Move the device to follow moving on-screen flies in the ga
 
 ## TRAINING or COMPETE?
 
-TRAINING is for personal standalone play, games and local COACH. COMPETE is for an organizer-controlled virtual TRAP series, with player assignment, READY and organizer START. On competition builds settings may be locked and local personal awards/exports unavailable. A missing START in TF GUN COMPETE is normal before the organizer issues START SERIES. See [TF COMPETE](https://trapfan.com/docs/tf-compete.md).
+TRAINING is for personal standalone play, games and local COACH. TF COMPETE, the planned competition controller, is still in development and is not available as a finished product or public competition service.
 
 ---
 
@@ -334,82 +328,11 @@ On firmware with screen capture, use the HOME camera icon or the short physical 
 
 Source: https://trapfan.com/docs/tf-compete.md
 
-# TF COMPETE — organizer and player guide
+# TF COMPETE
 
-Updated: 2026-12-03. TFCOMPETE / TFCompete is the separate event controller for the virtual TF GUN simulator. This guide describes a one-paired-device development pilot, not a commercial release. The illustrated [29 November READY guide](https://trapfan.com/compete.html) shows setup screens; subsequent local START, scoring and repeated series have been demonstrated, so use this text for the newer pilot status. Actual screen layouts and optional buttons depend on the installed build. Do not copy fictional sample identities into an event.
+TF COMPETE, the planned competition controller, is still in development and is not available as a finished product or public competition service.
 
-## Quick flow
-
-Power on prepared devices → PLAYERS → TF GUN inventory → EVENT → SETTINGS → GROUPS/DRAW/SAVE → COMPETE/PREPARE → TF GUN READY → controller START SERIES → virtual 25-target series → SCORE CONFIRMED / SAVED TO SD → next group/series → EVENT COMPLETE → RESULTS.
-
-## 1. Prepare equipment
-
-- Use compatible, previously paired TF COMPETE and TF GUN devices. Adding a device number to inventory is not the same as configuring or pairing radio hardware.
-- With power off, install a working FAT32 microSD card in the controller's ESP/camera board card slot, not the display slot indicated in the older prototype illustration. Exact production enclosure can differ. The event roster, assignments and scoring history are local to the controller; verify SD before creating a real event.
-- Power on TF COMPETE, open PLAYERS and resolve SD errors first.
-- On TF GUN, complete or stop the standalone session and save any needed files. From HOME select COMPETE. The competition profile may restart; wait for its normal HOME and WAIT PLAYER. The TF COMPETE HOME indicator should show the configured TF GUN ONLINE. Use one paired unit for the demonstrated pilot. No PC or internet is necessary for that local autonomous test when devices are already prepared.
-
-## 2. Register players
-
-On TF COMPETE choose PLAYERS → SCAN QR. Hold a valid player identification QR facing the camera. Include the white border; adjust distance, focus and lighting gently. When QR OK appears, verify the displayed player ID and press ADD. ALREADY ADDED means open the existing record instead of making a duplicate. Registration QR identifies a player record, not a shooting result. A public profile generator is still in development; don't invent a player ID or provide a forged QR.
-
-Open a player row. NAME / NICK controls the displayed participant label. Enter CITY or other optional fields only as appropriate and with permission. The on-screen keyboard uses SP = space, DEL = delete, OK = accept. If the participant brings a prepared TF GUN, select/enter its actual number in OWN TF GUN; otherwise leave NONE. Optional PROFILE PHOTO: PHOTO → CAPTURE; COLOR changes the stylized portrait if offered, SAVE accepts and RETAKE retries. Obtain consent; do not require or publish a child's face or identifying details. Press SAVE on the player card.
-
-### Three different numbers
-
-- ID 123: permanent player identifier (older UI may show TF-123). The QR representation can differ.
-- NO. / START NO.: start number inside this event, which may change between events. Older screen may use BIB.
-- TFG003: physical device identifier, not the player or their start number.
-- OWN TF GUN describes a player's own device; an assigned shared unit is not automatically owned by the player.
-
-## 3. Device inventory
-
-Open TF GUN → ADD TFG, enter the actual three-digit serial of each shared eligible device and press SAVE. Numbers need not be consecutive. Check player-owned units separately. An inventory entry does not prove radio connectivity. Avoid assigning the same physical device to two simultaneous players in one group. In the tested sequential pilot, the same shared unit was reused by different players across groups.
-
-## 4. Event configuration
-
-Open EVENT. Enter a recognizable event name where NAME / RENAME is available; use GROUP SIZE − / + and SERIES − / +. For an initial local verification choose group size 1 and one 25-target series. Press SAVE; confirm the player and estimated group counts.
-
-Open SETTINGS. Choose identical virtual HIT H1–H3, CLAY C1–C2, SKY BLUE/DARK and ISSF program rules for participants. Use 25 targets per turn for a documented pilot. If ISSF AUTO/DRAW is offered, draw the program schedule and check it before saving. The exact pilot draw algorithm and allowed counts can differ by version; 25+25 turns and simultaneous multi-unit use are not established by the one-device test. Press SAVE.
-
-Return to EVENT → GROUPS → DRAW. PREV/NEXT display the drawn groups; where supported tap two eligible players to swap before finalizing. Confirm participant, assigned device, group and settings, then SAVE. A group represents a shooting turn, not necessarily a team. Keep the saved assignment throughout the event. Do not casually redraw after scoring; later pilot locks protect event settings/roster/assignments after START.
-
-## 5. Prepare, player check and READY
-
-1. On the controller open COMPETE. Check the current group, series and correct participant/device. Press PREPARE. Wait for the TF GUN to receive the offered assignment.
-2. Give the correctly assigned device to the current player. Verify player name/Nick, group/series, H/C and ISSF display. Never press READY for the wrong player or device.
-3. On newer COMPETE HOME before READY, AIM and LOOK may be available. AIM permits the virtual center adjustment and virtual calibration wall without changing organizer-locked H/C/ISSF; LOOK previews paths without scoring. BACK returns to the assigned competition HOME. These are not available after the final READY/START in the corresponding pilot.
-4. On TF GUN press READY. The controller must also show the assignment confirmed READY. If the display says WAIT PLAYER, check the device and have its assigned player confirm. If OFFLINE, NO PAIR, BUSY or mismatched assignment appears, do not start. Correct it or have the organizer cancel/re-PREPARE in a safe state.
-
-## 6. Start and complete a series
-
-In newer compatible local-pilot builds, after READY is confirmed, the organizer presses START SERIES on TF COMPETE. TF GUN then enters the event's virtual TRAP series; the player uses the displayed PULL and FIRE controls and plays the assigned 25 virtual targets. In some builds the player first taps the newly available TRAP control. Do not look for organizer START on the player's TF GUN; it comes from the controller. Settings are controlled by the organizer.
-
-Watch the controller's LIVE score/target progress. The expected completion includes a 25-target result, RX25/25, SCORE CONFIRMED and SAVED TO SD (wording depends on build). Compare both screens and make sure the participant is correct. If results are incomplete, not confirmed or not saved, pause the event and resolve it; do not create or alter scores by hand or assume a missing target is a zero.
-
-Between series follow the controller's next group/series prompt and repeat PREPARE → READY → START. Sequential shared-device use and repeated local series have been tested. Stop at READY if operating the older, explicitly READY-only firmware. Do not assume the multi-device or repeated-series capacity of an untested build.
-
-## 7. Event results and new events
-
-- Open RESULTS on TF COMPETE for the active event. In newer pilots the table shows NO., NAME/NICK, series columns and TOT; a completed zero differs from an unfinished/blank series. Some older builds order by NO., not by rank.
-- 25 may be red, 24 green; missing scores display a dash. PREV/NEXT and player/series paging arrows may be absent/disabled when there is only one page. This is not necessarily a touch defect.
-- On supported TF GUN competition builds, tap the hit counter between targets to see current series RESULTS (5×5); after completion or from that view, COMPETE RESULTS can request the shared controller scoreboard. BACK returns to the previous safe view. REFRESH rereads a read-only snapshot when present. STALE means the displayed copy may not be current. The controller's confirmed SD results are the primary local record. This table is not standalone TRAINING star history.
-- After all event entries/series are confirmed, EVENT COMPLETE is shown. Use RESULTS to review. Where offered, NEW EVENT starts a fresh named event only after the completed event is closed/archived. Inspect prior totals first. Do not clear the SD or redraw to fix a historical mismatch.
-- Prior-event paging and recovery after interruption vary by build and still need full validation. For an interrupted event, keep the SD archive, do not start a fresh event over an incomplete one, and contact the organizer/support if recovery is uncertain.
-
-## 8. Wi-Fi and clock (optional pilots)
-
-The local paired competition link is distinct from Wi-Fi internet. On versions with WIFI TEST, when no series is active and edits/saves are finished, use the controller HOME test with the preconfigured compatible 2.4 GHz hotspot. WIFI OK means Wi-Fi association/IP succeeded, not that an upload succeeded. NOW OK means that local radio service was restored; separately check TFGUN ONLINE. WIFI FAIL / NOW OK can mean internet connection failed but local play recovered. RADIO ERROR needs attention before proceeding.
-
-If HOME shows SYNC TIME, use it only between series with a configured hotspot and internet access. TIME OK / NOW OK indicates successful clock update and radio restoration; NTP FAIL / NOW OK means clock network request failed but local radio returned. A compatible TF GUN can receive time while idle in COMPETE. UTC can differ from local civil time. Do not claim that clock sync proves identity or authenticates competition scores.
-
-SYNC RESULTS and SYNC + PHOTOS may be visible on development builds. They are intended for optional manual publication between series; local scores stay on SD. The actual public online publishing workflow is not yet a production feature. Avoid testing with real personal data or sharing private event links. The one-controller local scoring pilot does not require internet or online sharing.
-
-## Power and safety
-
-Finish active event work and pending SD/camera/export operations before powering off. Newer controller pilot: physical PWR hold about two seconds then release, or use the visible OFF control. Ten-minute idle shutdown was demonstrated in a safe HOME state under USB power; active/unsaved work is intended to inhibit it. Do not rely on timeout to end a series. If USB-powered screen remains off, reconnect the USB power/data cable after safe shutdown to restart; do not assume the remaining indicator LED means play is active. Battery-only behavior and run time are not yet fully verified.
-
-See [troubleshooting](https://trapfan.com/docs/troubleshooting.md) for READY, radio and storage errors.
+TF COMPETE – planuojamas varžybų valdiklis. Dar kuriamas, todėl nėra prieinamas kaip baigtas produktas ar vieša varžybų paslauga.
 
 ---
 
@@ -493,7 +416,7 @@ Put TF GUN on a stable flat surface, power on and leave it completely still unti
 Lift your finger and tap the exact enabled control once. Check whether a series, USB READ ONLY, recording, camera, QR generation, save, or organizer READY/START makes the action unavailable. During an active virtual target BACK and some settings are deliberately locked. Paging PREV/NEXT may be inactive at a boundary. Wait for ongoing work; safe power cycle only when no write/series is ongoing. If still frozen, record the screen and steps; a hardware fault is not established by one freeze.
 
 **It turns itself off after waiting.**
-Several development builds implement about ten minutes idle auto-off (tested on TF COMPETE HOME and TF GUN READY under USB). Active series and data work are intended to inhibit it. Short holds or ordinary movement/touch may affect the idle interval depending on build. Check the battery and activity; do not assume an unexplained mid-series shutdown is normal. Some USB-powered controller builds go to sleep and need USB reconnect to restart.
+Several development builds implement about ten minutes idle auto-off. Active series and data work are intended to inhibit it. Short holds or ordinary movement/touch may affect the idle interval depending on build. Check the battery and activity; do not assume an unexplained mid-series shutdown is normal.
 
 **How do I charge, and must HOME remain on?**
 Charge using the supplied/approved USB power arrangement and compatible installed rechargeable battery. The display's bars are an approximate battery indicator, not confirmation of charging state, voltage or full capacity. Charging with the display/system OFF versus ON has not been conclusively documented across the two devices; follow the device's supplied charging instructions or ask support for the exact revision instead of assuming leaving HOME on is necessary. A USB indicator can remain lit after shutdown. Do not open the case, substitute loose batteries, rewire or bypass protection. Stop using/charging if the battery is swollen, unusually hot, leaking, damaged or smells abnormal. No general battery endurance or charge-time claim is supported yet.
@@ -504,7 +427,7 @@ Save needed data while possible and recharge safely. Low-battery warning and cut
 ## Virtual play
 
 **The target appears but tapping FIRE does nothing.**
-If the version has SETTINGS → FIRE INPUT, check TOUCH rather than EXTERNAL (external trigger is optional/development). Wait until PULL has released an active virtual target and FIRE is enabled. If the second virtual attempt is still locked briefly, wait for the UI prompt. In COMPETE check the organizer has issued START and the correct player assignment is active. If the issue persists in a fresh stationary-calibrated normal TRAP series, report exact screen and settings.
+If the version has SETTINGS → FIRE INPUT, check TOUCH rather than EXTERNAL (external trigger is optional/development). Wait until PULL has released an active virtual target and FIRE is enabled. If the second virtual attempt is still locked briefly, wait for the UI prompt. If the issue persists in a fresh stationary-calibrated normal TRAP series, report exact screen and settings.
 
 **MIC triggers unexpectedly / does not follow my voice.**
 MIC enables sound-triggered PULL, not FIRE or dictation. Toggle MIC OFF for noisy surroundings; tap PULL manually. Test MIC ON only in a ready non-active state. A REC WAV working does not guarantee voice detector success, and vice versa.
@@ -513,7 +436,7 @@ MIC enables sound-triggered PULL, not FIRE or dictation. Toggle MIC OFF for nois
 Restart motion calibration on the stable surface and use RECENTER when offered. Check AIM virtual calibration, if enabled, and return to the game. Do not change organizer-locked settings during competition. Persistent repeatable drift with correct calibration needs support.
 
 **Why can't I change H/C/ISSF or open LOOK/AIM?**
-Settings may be locked during a live series or after READY in COMPETE. Stop/finish the current work safely or ask the organizer to prepare the correct session. In the newer pilot AIM and LOOK are only accessible during the configured pre-READY stage, not after START.
+Settings may be locked during a live series. Stop/finish the current work safely.
 
 **Why does my higher score not earn a star?**
 Ensure it is a normal completed 25-target series (not TRAINING drill, FLY, MOSQUITO or COMPETE) with the exact same H/C combination as the qualifying previous consecutive series. 1 star = 16/25; 2 = 42/50 across two consecutive completed series. Other levels/version rules differ. Local stars do not equal an official record. See [results](https://trapfan.com/docs/results-qr.md).
@@ -521,7 +444,7 @@ Ensure it is a normal completed 25-target series (not TRAINING drill, FLY, MOSQU
 ## SD, USB and files
 
 **SD ERROR, warning or export fails.**
-Wait for the current SD operation to finish. Power off safely, reseat the card in the correct board's card slot, then retry. Check the card with a computer and back up data. FAT32 32 GB/32 KB was a working tested configuration; format only if backed up and required, never as the first response. Do not use the display's wrong slot on TF COMPETE.
+Wait for the current SD operation to finish. Power off safely, reseat the card in the correct board's card slot, then retry. Check the card with a computer and back up data. FAT32 32 GB/32 KB was a working tested configuration; format only if backed up and required, never as the first response.
 
 **USB disk doesn't appear / Windows says read-only.**
 TF GUN USB READ ONLY is intentional. Start the simulator normally first, then connect a known data cable to a computer; wait through preparation. USB charge-only cables cannot expose a drive. Some cards take 20–30 seconds. If the disk shows read-only, copy existing files off; do not try to write, repair or format it through that mode. Try safe eject/disconnect/reconnect while idle, or use the powered-off card reader method. USB READ ONLY can temporarily stop normal simulator actions. Avoid unplugging during writes.
@@ -535,28 +458,9 @@ Check VOL +/− (0 means muted), correct TRAINING profile, working SD and comple
 **Recordings or exports show an old date (e.g. 1980) or UTC.**
 Clock may not have been set before creation. On a compatible clock build check TIME OK, then create a new file to verify. FAT has no time zone; UTC and local display may differ. Old timestamps need not change. Never invent dates for historical results.
 
-## TF COMPETE organizer
+## TF COMPETE
 
-**WAIT PLAYER / READY not confirmed.**
-Verify both compatible paired devices are powered, TF GUN is in COMPETE, correct serial/name/group and series are displayed, correct saved group and settings exist, and TF COMPETE PREPARE has completed. Player presses READY only after checking identity. The controller must agree. If the offer expired, cancel and repeat PREPARE when safe.
-
-**OFFLINE / NO PAIR.**
-Verify power, compatible prepared firmware/radio pairing, proximity and correct device number. ADD TFG does not automatically pair an unconfigured device. Check ONLINE before START. Move the devices closer for a test; no guaranteed range. Contact support if pairing was never configured. Do not ask for or share radio credentials.
-
-**BUSY or START SERIES does nothing.**
-A series/assignment/saving operation may already be active. Wait and inspect the controller and TF GUN. Do not start twice, change assignments or power-cycle halfway through. Older READY-only pilot has no autonomous START. Newer pilot START requires matched READY and complete setup. Use controller START SERIES, not a start button on the player device.
-
-**CHECK GROUP / TFG, ID mismatch, wrong person.**
-Check EVENT, SETTINGS, PLAYERS, TF GUN inventory and saved GROUPS. Before any scoring use correct assignment and PREPARE. After scoring, do not redraw or reassign records casually; seek organizer/support review. ID, START NO. and TFG serial are different.
-
-**Results not equal, RX less than 25 or SAVED TO SD absent.**
-Pause before advancing to the next group. Record the current event/group/series and both screens. Keep SD files; do not manually fabricate scores or start NEW EVENT to hide an incomplete one. Confirm corrected link and controller result first. A zero score in a resolved complete series differs from missing data.
-
-**PREV/NEXT not responding.**
-When only one page of players or series exists, paging buttons may be disabled or hidden. If the current event has previous saved events and the history control is missing/unresponsive, preserve the SD and ask which build is installed.
-
-**WIFI OK / NOW OK but no website results.**
-WIFI TEST only verifies connection to a configured hotspot; NOW OK only verifies local radio reinitialization. Check ONLINE and saved local data. Public sync is not an established production service. NTP FAIL / NOW OK means clock sync failed; do not claim TIME OK. Internet and local radio are distinct.
+TF COMPETE, the planned competition controller, is still in development and is not available as a finished product or public competition service. For development-unit support, contact info@trapfan.com.
 
 ## QR, profiles and records
 
@@ -603,18 +507,9 @@ Prijunkite jau veikiantį, ne užimtą įrenginį prie PC duomenų laidu. USB RE
 
 Palaikomuose variantuose trumpas PHOTO/BOOT mygtukas ar HOME kameros simbolis išsaugo ekrano nuotrauką; palaikius apie 3 s atidaromas REC. STOP/SAVE ir palaukti WAV; VOL ± keičia garsiakalbio garsumą. REC nėra MIC PULL.
 
-## Kaip surengti vietines TF COMPETE varžybas?
+## TF COMPETE
 
-TFCOMPETE — atskiras organizatoriaus valdiklis; jam reikalinga veikianti SD, o TF GUN turi būti iš anksto suderinamas ir susietas. Vietinis vienos poros pilotas išbandytas nuo registracijos iki užbaigto renginio. Nenaudokite nepatikrintų funkcijų dideliam turnyrui.
-
-1. TF COMPETE: PLAYERS → SCAN QR → QR OK → ADD, patikrinkite kortelę, NAME/NICK, OWN TF GUN, SAVE. ID — dalyvis; NO. — renginio eilės numeris; TFG003 — įrenginys. Nuotrauka neprivaloma ir tik su sutikimu.
-2. TF GUN → ADD TFG → įveskite tikrą įrenginio numerį → SAVE. Inventoriaus papildymas nėra radijo poravimas.
-3. EVENT → GROUP SIZE 1, SERIES 1 pradinei patikrai → SAVE; SETTINGS → HIT, CLAY, SKY, ISSF ir 25 target → SAVE.
-4. EVENT → GROUPS → DRAW → patikrinkite priskyrimą → SAVE.
-5. TF GUN HOME → COMPETE. Valdiklyje COMPETE → PREPARE. TF GUN patikrina vardą/Nick, grupę ir seriją; prieš READY naujesnėje versijoje galima AIM/LOOK.
-6. Dalyvis spaudžia READY; valdiklyje patvirtintas READY. Naujesniame suderinamame pilote organizatorius spaudžia START SERIES. Dalyvis atlieka 25 virtualių taikinių seriją. Sename READY-only variante toliau neinama.
-7. Patikrinkite RX25/25, SCORE CONFIRMED, SAVED TO SD ir rezultatų sutapimą; judėkite į kitą grupę/seriją. EVENT COMPLETE → RESULTS; NEW EVENT tik baigus ankstesnį renginį. PREV/NEXT gali būti neaktyvūs, jei nėra kitų puslapių.
-8. Vietiniai rezultatai išlieka valdiklio SD. WIFI OK / NOW OK nėra publikavimo įrodymas. SYNC RESULTS ir SYNC + PHOTOS bei viešos rezultatų lentelės dar ne gamybinė paslauga.
+TF COMPETE – planuojamas varžybų valdiklis. Dar kuriamas, todėl nėra prieinamas kaip baigtas produktas ar vieša varžybų paslauga.
 
 ## QR, laikas ir mokyklos
 
@@ -640,7 +535,7 @@ Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME �
 - SD ERROR: palaukite/saugiai išjunkite, patikrinkite tinkamą lizdą ir kortelę; prieš bet kokį formatavimą padarykite kopiją.
 - USB READ ONLY: normalu, galima kopijuoti iš kortelės; jei nepasirodo, patikrinkite USB duomenų laidą.
 - WIFI FAIL / NOW OK arba NTP FAIL / NOW OK: tinklo ar laiko užklausa nepavyko, vietinis radijas galėjo grįžti. Patikrinkite ONLINE.
-- Išjungimas: naujesniame TFGUN HOME OFF ir TFCOMPETE fizinis PWR palaikymas apie 2 s. 10 min. neveikimo funkcija bandoma; nepasikliaukite ja aktyviai serijai. Akumuliatoriaus krovimas išjungus ir darbo trukmė nėra galutinai patvirtinti; tikrinkite konkretaus įrenginio instrukciją.
+- Išjungimas: naujesniame TFGUN HOME OFF. 10 min. neveikimo funkcija bandoma; nepasikliaukite ja aktyviai serijai. Akumuliatoriaus krovimas išjungus ir darbo trukmė nėra galutinai patvirtinti; tikrinkite konkretaus įrenginio instrukciją.
 - Jei reikia pagalbos, [trapfan.com FAQ](https://trapfan.com/faq.html) ir [Discussions](https://github.com/lit-u/trappunk/discussions). Nurodykite įrenginį, versiją, būseną, veiksmus, SD/USB/maitinimą ir klaidą. Jokio viešo slaptažodžių, klientų kontaktų, mokinių identifikavimo, oficialaus QR ar privačių duomenų perdavimo.
 
 Tai virtualus žaidimas ir treniruoklis, ne oficialus IOC/ISSF įrenginys, ne medicininė ar tikro šaudymo rezultatų diagnostika.

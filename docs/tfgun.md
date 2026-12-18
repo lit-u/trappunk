@@ -20,7 +20,7 @@ Some versions require approximately 5 seconds motionless for calibration; waitin
 | MOSQUITO | Open the separate moving-target game |
 | FLY | Open the separate garden/flies tracking game |
 | COACH | Open saved results and optional detailed review/export |
-| COMPETE | Switch standalone unit to the compatible competition profile to be assigned by TF COMPETE; finish active work first; switching may restart |
+| COMPETE | Development mode; not yet available for public competitions |
 | TRAINING | Return to standalone profile from competition after the event work is safe; profile switch may restart |
 | Camera icon | Save an image of the current simulator screen to SD on supported versions |
 | REC | Open local audio recorder on supported TRAINING builds; not voice PULL |
@@ -87,4 +87,4 @@ Select FLY from HOME. Move the device to follow moving on-screen flies in the ga
 
 ## TRAINING or COMPETE?
 
-TRAINING is for personal standalone play, games and local COACH. COMPETE is for an organizer-controlled virtual TRAP series, with player assignment, READY and organizer START. On competition builds settings may be locked and local personal awards/exports unavailable. A missing START in TF GUN COMPETE is normal before the organizer issues START SERIES. See [TF COMPETE](https://trapfan.com/docs/tf-compete.md).
+TRAINING is for personal standalone play, games and local COACH. TF COMPETE, the planned competition controller, is still in development and is not available as a finished product or public competition service.
