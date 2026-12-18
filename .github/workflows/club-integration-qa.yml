@@ -1,0 +1,23 @@
+name: Club integration QA
+on:
+  push:
+    branches: [qa/club-members-integration-20261218]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          export CHROMIUM_PATH="$(node -e 'console.log(require("playwright").chromium.executablePath())')"
+          node --test tests/club-admissions-gate.test.cjs tests/owner-club.test.cjs tests/clubhouse.test.cjs tests/clubhouse-life.test.cjs tests/owner-pilot.test.cjs tests/participant-registration.test.cjs tests/result-receipt.test.cjs tests/profile-navigation.test.cjs tests/private-gallery.test.cjs
+          node tests/inline-clubhome-browser.cjs
+          node tests/profile-connect-browser.cjs
+          node tests/training-browser.cjs
