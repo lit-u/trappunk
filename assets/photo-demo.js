@@ -8,7 +8,7 @@
  function render(){
   el.hidden=!enabled;if(!enabled)return;
   $("photo-title").textContent=T("FOTO AKIMIRKOS","PHOTO MOMENTS");
-  $("photo-note").textContent=demoMode?T("DEMO · tik šiame lange. Iki 600 × 400, 40 KB. Originalas nesiunčiamas.","DEMO · this tab only. Up to 600 × 400, 40 KB. Original never uploaded."):T("Privati vietinė peržiūra · nuotraukos dingsta perkrovus puslapį. Iki 600 × 400, 40 KB. Į serverį nesiunčiama.","Private local preview · photos disappear on reload. Up to 600 × 400, 40 KB. Nothing uploaded.");
+  $("photo-note").textContent=demoMode?T("DEMO · tik šiame lange. Originalas nesiunčiamas.","DEMO · this tab only. Original never uploaded."):T("Privati vietinė peržiūra · nuotraukos dingsta perkrovus puslapį. Į serverį nesiunčiama.","Private local preview · photos disappear on reload. Nothing uploaded.");
   $("photo-file-label").textContent=T("Pasirink nuotrauką","Choose photo");
   $("photo-caption-label").textContent=T("Trumpas aprašymas","Short caption");
   $("photo-add").textContent=T("Pridėti nuotrauką","Add photo");$("photo-add").disabled=busy||items.length>=12;
@@ -19,14 +19,14 @@
   sample.append(image,node("p",T("Pavyzdinė klubo akimirka","Sample club moment")),reaction);grid.append(sample);}
   for(const p of items){const card=node("article",null,"photo-card"),canvas=node("canvas");canvas.setAttribute("role","img");canvas.setAttribute("aria-label",p.caption||T("Nuotrauka","Photo"));void paint(canvas,p.blob);
    const del=node("button",T("Pašalinti","Remove"));del.type="button";del.onclick=()=>{items=items.filter(x=>x!==p);render();};
-   card.append(canvas,node("p",p.caption),node("p",p.width+" × "+p.height+" · "+(p.blob.size/1000).toFixed(1)+" KB"),...(demoMode?[node("p","☀ 0 "+T("Saulių","Suns"))]:[]),del);grid.append(card);
+   card.append(canvas,node("p",p.caption),...(demoMode?[node("p","☀ 0 "+T("Saulių","Suns"))]:[]),del);grid.append(card);
   }
  }
  form.onsubmit=async e=>{
   e.preventDefault();if(!enabled||busy||items.length>=12)return;
   let file=$("photo-file").files[0];if(!file)return;
   const g=epoch,caption=$("photo-caption").value.trim().slice(0,160);busy=true;$("photo-add").disabled=true;status.textContent=T("Mažinama…","Resizing…");
-  try{const p=await TrapPhotoResizer.resize(file);if(enabled&&g===epoch){items.unshift({...p,caption});$("photo-caption").value="";status.textContent=T("Paruošta: ","Ready: ")+p.blob.size+" B";}}
+  try{const p=await TrapPhotoResizer.resize(file);if(enabled&&g===epoch){items.unshift({...p,caption});$("photo-caption").value="";status.textContent=T("Nuotrauka pridėta.","Photo added.");}}
   catch{if(g===epoch)status.textContent=T("Nepavyko atverti ar sumažinti. Pabandyk JPEG, PNG arba WebP (iki 40 MB).","Could not decode or resize. Try JPEG, PNG or WebP (up to 40 MB).");}
   finally{file=null;$("photo-file").value="";busy=false;render();}
  };

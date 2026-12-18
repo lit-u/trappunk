@@ -209,3 +209,7 @@ button,.secondary{cursor:pointer}.primary,.secondary{display:block;text-align:ce
 
 /* Four tabs for private owner */
 .profile-tabs.has-club{grid-template-columns:repeat(4,minmax(0,1fr))}.profile-tabs.has-club button{font-size:clamp(.6rem,2.4vw,.88rem);overflow-wrap:anywhere}.profile-tabs button[hidden],#panel-club[hidden],#owner-club-tab-status[hidden]{display:none!important}
+
+/* Gallery caption must use the active profile palette in every skin. */
+#photo-caption{background:var(--panel);color:var(--ink);caret-color:var(--ink);border:1px solid var(--line);font:inherit}
+#photo-caption::placeholder{color:var(--muted);opacity:1}
