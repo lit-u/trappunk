@@ -4,7 +4,7 @@
  const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
  function initial(c){return {owner:c.owner,rights:{chat:true,events:true,pm:false},posts:[{id:"d1",kind:"announcement",text:"Šeštadienį – šeimos FUNNY iššūkis!",handle:"Tėtis",avatar:"grandpa",self:true},{id:"d2",kind:"chat",text:"Šiandien 24/25!",handle:"Robotas",avatar:"robot",self:false},{id:"d3",kind:"chat",text:"Rytoj bus 25!",handle:"Ateivis",avatar:"alien",self:false}],events:[{id:"d4",title:"FUNNY šeimos taurė",kind:"match",occurrence:"2027-01-09",response:null}],honors:[{id:"d5",kind:"team_spirit",handle:"Kosmoso lapė",note:"Už gerą nuotaiką"}],birthdays:[{handle:"Robotas",date:"2027-01-18"}],perfect:[{handle:"Ateivis",h:3,c:2}],prefs:{share:false,birthday:""}};}
  function mount(root,opts){
-  const {club,demo,lang,token}=opts,T=(lt,en)=>lang==="lt"?lt:en;
+  const {club,demo,lang,token,ownerMode=false}=opts,T=(lt,en)=>lang==="lt"?lt:en;
   let tab=null,data=null,working=false,generation=0;const section=el("section",null,"life-area"),nav=el("div",null,"life-nav"),body=el("div",null,"life-body");body.hidden=true;
   const tabs={chat:"💬 CHAT",events:"📅 EVENTS",honors:"🏅 TROPHIES"};
   const labels={founder:T("Steigėjas","Founder"),contribution:T("Indėlis","Contribution"),progress:T("Pažanga","Progress"),fair_play:"Fair play",team_spirit:T("Komandos dvasia","Team spirit")};
@@ -24,8 +24,8 @@
   }
   async function request(b){
    if(demo)return demoAction(b);
-   const cap=await fetch("/api/clubhouse-life",{cache:"no-store"}).then(r=>r.json());if(!cap.enabled)throw Error("closed");
-   const r=await fetch("/api/clubhouse-life",{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify({...b,clubId:club.id,recoveryToken:token})});const d=await r.json();if(!r.ok)throw Error(d.error||"unavailable");return d;
+   const endpoint=ownerMode?"/api/clubhome":"/api/clubhouse-life";const cap=await fetch(endpoint,{cache:"no-store"}).then(r=>r.json());if(!cap.enabled)throw Error("closed");
+   const r=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify({...b,action:ownerMode&&b.action==="load"?"lifeLoad":b.action,clubId:club.id,recoveryToken:token})});const d=await r.json();if(!r.ok)throw Error(d.error||"unavailable");return d;
   }
   async function send(b){
    if(working)return;working=true;const g=++generation;status.textContent=T("Atnaujinama…","Loading…");try{data=await request(b);if(g===generation){render();status.textContent=b.action==="report"?T("Pranešimas pateiktas.","Report submitted."):"";}}catch(e){if(g===generation)status.textContent=e.message==="closed"?T("Klubo gyvenimo pilotas dar uždarytas.","Club life pilot is not open yet."):e.message==="contact_details"?T("Kontaktų duomenų siųsti negalima.","Contact details are not allowed."):T("Veiksmas nepavyko.","Could not complete the action.");}finally{working=false;}
