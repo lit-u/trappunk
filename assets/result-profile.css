@@ -145,3 +145,6 @@ button,.secondary{cursor:pointer}.primary,.secondary{display:block;text-align:ce
 .recent-scores{display:flex;flex-wrap:wrap;gap:4px}
 .records .record .recent-score{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:3px 5px;color:var(--ink);font-weight:750;font-size:.73rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:370px){.records .record.with-form{grid-template-columns:58px minmax(0,1fr) auto minmax(45px,auto);gap:4px;padding:8px 6px}.records .record .best-form strong{font-size:1rem}.records .record strong{font-size:1.1rem}.best-form{padding-left:5px}.records .record .best-preset{font-size:.65rem}}
+
+/* Four tabs only for the authenticated private owner. */
+.profile-tabs.has-club{grid-template-columns:repeat(4,minmax(0,1fr))}.profile-tabs.has-club button{font-size:clamp(.6rem,2.4vw,.88rem);overflow-wrap:anywhere}.profile-tabs button[hidden],#panel-club[hidden],#owner-club-tab-status[hidden]{display:none!important}

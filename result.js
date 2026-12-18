@@ -44,13 +44,14 @@ Object.assign(lt,{cardName:"Nick",optionalDetails:"Papildomi duomenys (neprivalo
 Object.assign(en,{cardName:"Nick",optionalDetails:"Additional details (optional)",cardCity:"City",cardAge:"Age (private)",cardSerial:"TFGUN serial",invalid_card:"Check your name, city, age and TFGUN serial.",extraActions:"Additional actions",downloadQr:"Download QR (PNG)",backupRecovery:"Save private recovery link",backupHint:"Treat the recovery link like a password. Do not share it.",backupCopied:"Private link copied.",register:"Player QR card"});
 Object.assign(lt,{"avatar_silhouette":"Trafaretas","avatar_punk":"Pankas","avatar_goth":"Gotė","avatar_emo":"Emo","avatar_ghost":"Šmėkla","avatar_neon":"Neoninė mergina","avatar_diva":"Disco diva","avatar_witch":"Ragana","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Senis rokeris","avatar_professor":"Profesorius","avatar_alien":"Ateivis","avatar_robot":"Robotas","avatar_vampire":"Vampyras"});
 Object.assign(en,{"avatar_silhouette":"Silhouette","avatar_punk":"Punk","avatar_goth":"Goth","avatar_emo":"Emo","avatar_ghost":"Ghost","avatar_neon":"Neon girl","avatar_diva":"Disco diva","avatar_witch":"Witch","avatar_rockabilly":"Rockabilly","avatar_grandpa":"Rocking grandpa","avatar_professor":"Mad professor","avatar_alien":"Alien","avatar_robot":"Robot","avatar_vampire":"Vampire"});
-Object.assign(lt,{tabAchievements:"Pasiekimai",tabProfile:"Profilis",tabLabel:"Profilio skyriai"});
-Object.assign(en,{tabAchievements:"Achievements",tabProfile:"Profile",tabLabel:"Profile sections"});
+Object.assign(lt,{tabAchievements:"Pasiekimai",tabClub:"MY CLUB",clubLoading:"Kraunamas klubas…",clubUnavailable:"Klubas šiuo metu nepasiekiamas.",tabProfile:"Profilis",tabLabel:"Profilio skyriai"});
+Object.assign(en,{tabAchievements:"Achievements",tabClub:"MY CLUB",clubLoading:"Loading club…",clubUnavailable:"Club is currently unavailable.",tabProfile:"Profile",tabLabel:"Profile sections"});
 Object.assign(lt,{tabTraining:"Treniruotės",trainingHint:"JSON treniruotės · nepatvirtintos. Jos nekeičia QR rekordų, pasiekimų ar reitingų.",importJson:"IMPORT JSON",chooseRounds:"Pasirink savo serijas",chooseHint:"Patikrink žaidėją ir pažymėk tik savo serijas.",selectAll:"Pažymėti visas",importSave:"Išsaugoti pasirinktas",cancelImport:"Atšaukti",trainingPublic:"Viešai rodyti JSON treniruotes (nepatvirtintos).",trainingBests:"Asmeniniai treniruočių rekordai",trainingHistory:"Importuotos serijos",training_count:"Serijos",training_avg:"Vidurkis",training_format:"Nepalaikomas JSON formatas arba per didelis failas.",training_invalid:"Netinkami serijos duomenys.",training_closed:"Importas dar neatidarytas.",training_public_profile:"Pirma įjunk viešą profilį.",training_ignored:"Praleistos netinkamos ar nebaigtos serijos: ",training_added:"Naujai išsaugota: ",training_duplicate:"Pasikartojančios serijos neįrašytos.",training_private:"Treniruotės privačios. Viešumas galimas tik įjungus viešą profilį.",training_unknown:"Data nežinoma",confirmedHistory:"Patvirtintos QR serijos",targetLegend:"HIT1 · HIT2 · MISS"});
 Object.assign(en,{tabTraining:"Training",trainingHint:"JSON training · unverified. These do not change QR records, achievements or rankings.",importJson:"IMPORT JSON",chooseRounds:"Choose your series",chooseHint:"Check the player and select only your own series.",selectAll:"Select all",importSave:"Save selected",cancelImport:"Cancel",trainingPublic:"Share JSON training publicly (unverified).",trainingBests:"Personal training bests",trainingHistory:"Imported series",training_count:"Series",training_avg:"Average",training_format:"Unsupported JSON format or file too large.",training_invalid:"Invalid series data.",training_closed:"Import is not open yet.",training_public_profile:"Enable your public profile first.",training_ignored:"Invalid or incomplete series skipped: ",training_added:"Newly saved: ",training_duplicate:"Duplicate series were not saved.",training_private:"Training is private. Sharing requires a public profile.",training_unknown:"Unknown date",confirmedHistory:"Verified QR series",targetLegend:"HIT1 · HIT2 · MISS"});
 lt.demoProfileNote="Demonstracinis profilis. Tikri duomenys nesaugomi.";en.demoProfileNote="Demo profile. No real data is stored.";lt.history=lt.confirmedHistory;en.history=en.confirmedHistory;
 let activeTab="achievements",training=null,pending=[],trainingBusy=false,trainingLoadedFor=null;
-const tabs=["achievements","training","profile"];
+const tabs=["achievements","club","training","profile"];
+function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true;}
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 const t=k=>(lang==="en"?en:lt)[k]||k;
@@ -202,19 +203,21 @@ function renderBadges(){
 function canEditProfile(){return !!profile?.settings&&!!credential&&!publicView&&!demo;}
 function syncTabs(){
   const enabled=canEditProfile()||demo||!!(publicView&&training);
-  if(!enabled)activeTab="achievements";
+  if(!enabled||(activeTab==="club"&&!canViewClub()))activeTab="achievements";
+  $("profile-tabs").classList.toggle("has-club",canViewClub());
   $("profile-tabs").hidden=!enabled;$("profile-tabs").setAttribute("aria-label",t("tabLabel"));
   for(const name of tabs){
-    const selected=activeTab===name;
+    const allowed=name==="club"?canViewClub():name==="profile"?canEditProfile()||profileDemo:true;
+    const selected=activeTab===name&&allowed;
     $("tab-"+name).setAttribute("aria-selected",String(selected));$("tab-"+name).tabIndex=selected?0:-1;
-    $("panel-"+name).hidden=!selected||(name==="profile"&&!canEditProfile()&&!profileDemo);
-    $("tab-"+name).hidden=name==="profile"&&!canEditProfile()&&!profileDemo;
+    $("panel-"+name).hidden=!selected;
+    $("tab-"+name).hidden=!allowed;
   }
   // With no visible tabs (demo/public), the achievements region is ordinary content.
   if(enabled){$("panel-achievements").setAttribute("role","tabpanel");$("panel-achievements").setAttribute("aria-labelledby","tab-achievements");}
   else{$("panel-achievements").setAttribute("role","region");$("panel-achievements").removeAttribute("aria-labelledby");$("panel-achievements").setAttribute("aria-label",t("tabAchievements"));}
 }
-function selectTab(name){if(!canEditProfile()&&!demo&&!(publicView&&training))return;if(publicView&&name==="profile")return;activeTab=name;syncTabs();if(name==="training")loadTraining();}
+function selectTab(name){if(!canEditProfile()&&!demo&&!(publicView&&training))return;if((publicView&&name==="profile")||(name==="club"&&!canViewClub()))return;activeTab=name;syncTabs();if(name==="training")loadTraining();}
 for(const name of tabs){
   const button=$("tab-"+name);button.onclick=()=>selectTab(name);
   button.onkeydown=e=>{

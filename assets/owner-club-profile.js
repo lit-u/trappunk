@@ -1,7 +1,7 @@
 "use strict";
 (()=>{
  const $=id=>document.getElementById(id),emblems={clay:"🎯",fox:"🦊",owl:"🦉",rocket:"🚀",wave:"🌊",bolt:"⚡",crown:"👑",star:"⭐"},themes={violet:"#634c9a",ocean:"#185b78",forest:"#276949",sunset:"#a95d39"};
- let state=null,ref=null,token=null,generation=0,data=null,busy=false,emblem="clay",theme="violet";
+ let state=null,ref=null,token=null,generation=0,data=null,busy=false,loading=false,emblem="clay",theme="violet";
  const T=(a,b)=>state?.lang==="lt"?a:b;
  const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
  async function request(b){const r=await fetch("/api/owner-club",{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify({...b,recoveryToken:token})});if(!r.ok)throw Error("unavailable");return r.json();}
@@ -10,7 +10,7 @@
   for(const [id,items,selected,change] of [["owner-club-emblems",emblems,emblem,k=>emblem=k],["owner-club-themes",themes,theme,k=>theme=k]]){const box=$(id);box.replaceChildren();for(const [k,v] of Object.entries(items)){const b=node("button",id.endsWith("emblems")?v:"●","club-option");b.type="button";b.setAttribute("aria-label",k);b.setAttribute("aria-pressed",String(k===selected));b.dataset.value=k;if(id.endsWith("themes"))b.style.color=v;b.onclick=()=>{change(k);picks();};box.append(b);}}
  }
  function render(){
-  const panel=$("owner-club-panel");panel.hidden=!data;if(!data)return;
+  const panel=$("owner-club-panel"),notice=$("owner-club-tab-status");panel.hidden=!data;notice.hidden=!!data;notice.dataset.msg=loading?"clubLoading":"clubUnavailable";notice.textContent=loading?T("Kraunamas klubas…","Loading club…"):T("Klubas šiuo metu nepasiekiamas.","Club is currently unavailable.");if(!data)return;
   const club=data.club,card=$("owner-club-card");card.replaceChildren();
   if(club){const box=node("div",null,"owner-club-display");box.dataset.theme=club.theme;const face=node("span",emblems[club.emblem]||"🎯","owner-club-emblem"),info=node("div");info.append(node("strong",club.name),node("p",club.city||""),node("small",club.members+" "+T("narys / nariai","member(s)")+" · "+club.mySeries+" "+T("mano QR serijų","my QR series")));box.append(face,info);card.append(box);}
   else card.append(node("p",T("Vienas TFGUN. Vienas žmogus. Vienas klubas.","One TFGUN. One person. One club.")));
@@ -30,9 +30,10 @@
   if(!next.profile?.restrictedPilot||!next.credential||next.publicView||next.demo){generation++;ref=null;token=null;data=null;$("owner-club-form").hidden=true;render();return;}
   if(ref===next.profile&&token===next.credential){render();return;}
   if(token!==next.credential){data=null;$("owner-club-form").hidden=true;render();}
-  ref=next.profile;token=next.credential;const g=++generation;
+  ref=next.profile;token=next.credential;const g=++generation;loading=true;render();
   try{const cap=await fetch("/api/owner-club",{cache:"no-store"}).then(r=>r.ok?r.json():null);if(g!==generation)return;if(!cap?.enabled){data=null;render();return;}const r=await request({action:"load"});if(g!==generation)return;data=r;render();}
   catch{if(g===generation){data=null;render();}}
+  finally{if(g===generation){loading=false;render();}}
  }
  window.TrapOwnerClub={sync};
 })();
