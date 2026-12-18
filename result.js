@@ -111,7 +111,7 @@ $("avatar-select").onchange=()=>{
   if(profile?.settings)return;
   try{localStorage.setItem(key,activeAvatar);}catch{}
 };
-function setStatus(key){statusKey=key;$("status").textContent=t(key);}
+function setStatus(key){statusKey=key;$("status").textContent=t(key);$("status").hidden=key==="ownerReady";}
 function node(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;}
 function category(x){
   if(x.h===1)return x.c===1?"MASTER":"PRO";
@@ -532,7 +532,7 @@ function render(){
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
   drawMemberQR();
   $("backup-recovery").hidden=!!credential?.startsWith("s1_");
-  $("status").textContent=t(statusKey);
+  $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady";
   $("skin-picker").hidden=publicView;
   $("own-profile-link").hidden=!publicView;
   $("country-results").hidden=demo||!profile||!!profile.restrictedPilot;
@@ -540,7 +540,7 @@ function render(){
   if(publicView){
     $("page-title").textContent=profile?"@"+profile.handle:t("publicReady");
     $("page-subtitle").textContent=t("publicReady");
-    $("profile-label").textContent=t("publicReady");
+    $("profile-label").hidden=false;$("profile-label").textContent=t("publicReady");
   }
   $("current").hidden=!data||profileDemo;
   if(data){
