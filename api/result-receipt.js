@@ -67,6 +67,7 @@ module.exports=async function handler(req,res){
       if(invited){const hash=hashToken(body.recoveryToken);allowed=(club&&await tx.invitedAllowed(hash))||(qr&&await tx.qrAllowed(hash));
         if(!allowed&&!(signup&&["inspect","claim"].includes(body.action)))throw new ReceiptError("pilot_invite",403);}
       if((anonymous||invited&&!allowed)&&body.action==="inspect"){
+        if(invited&&await tx.member(hashToken(body.recoveryToken)))throw new ReceiptError("pilot_invite",403);
         const response=await inspect(tx,body.token,null);
         const raw=decode(body.token),claimed=!!await tx.attempt(raw.device,raw.attempt);
         return {...response,signupPilot:true,signupAvailable:signup&&!response.school&&!claimed,alreadyClaimed:claimed};

@@ -38,7 +38,7 @@
   <p id="owner" class="owner" hidden></p>
   <form id="claim" hidden>
     <section id="family-choose" hidden><p id="family-question">Kas žaidė?</p><div id="family-options"></div><p id="family-choose-status" class="small" role="status"></p></section>
-    <div id="new-profile" hidden><label for="nickname" data-msg="nickname">Tavo slapyvardis</label><input id="nickname" name="nickname" type="text" maxlength="20" autocomplete="off" placeholder="NICK"><label class="agreement"><input type="checkbox" id="consent"><span data-msg="consent">Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.</span></label></div>
+    <div id="new-profile" hidden><label for="nickname" data-msg="nickname">Tavo slapyvardis</label><input id="nickname" name="nickname" type="text" maxlength="20" autocomplete="off" placeholder="NICK"><div id="qr-signup-fields" hidden><label for="qr-age-group" data-msg="qrAgeGroup">Amžiaus grupė (nevieša)</label><select id="qr-age-group" name="ageGroup"><option value="" data-msg="qrChooseAge">Pasirink</option><option value="18+">18+</option><option value="22+">22+</option><option value="60+">60+</option></select><p class="small"><a id="qr-privacy-link" href="/privacy.html" data-msg="qrPrivacy">Privatumo informacija</a> · <span data-msg="qrPrivate">Profilis privatus, klubui nepriskiriamas.</span></p></div><label class="agreement"><input type="checkbox" id="consent"><span data-msg="consent">Sutinku su testinio profilio sukūrimu šiame privačiame bandyme.</span></label></div>
     <button class="primary" type="submit" id="save" data-msg="save">Išsaugoti rezultatą</button>
     <a class="secondary connect-login" id="connect-claim-login" href="/connect.html" data-pair="login" hidden>Prisijungti iš kito įrenginio</a>
   </form>

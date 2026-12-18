@@ -60,6 +60,8 @@ const tabs=["achievements","club","training","profile"];
 function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true;}
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
+Object.assign(lt,{qrAgeGroup:"Amžiaus grupė (nevieša)",qrChooseAge:"Pasirink",qrPrivacy:"Privatumo informacija",qrPrivate:"Profilis privatus, klubui nepriskiriamas.",qrConsent:"Esu pilnametis, perskaičiau privatumo informaciją ir sutinku su privataus profilio sukūrimu bei rezultato išsaugojimu.",qrCreate:"Sukurti profilį ir išsaugoti rezultatą",adult_required:"Šis pilotas skirtas tik pilnamečiams.",signup_capacity:"Registracijos pilotas pasiekė dalyvių limitą.",profile_changed:"Šioje naršyklėje pasikeitė profilis. Perkrauk puslapį.",qrFirstSaved:"Profilis sukurtas, rezultatas išsaugotas. Profilio skiltyje išsisaugok privačią atkūrimo nuorodą."});
+Object.assign(en,{qrAgeGroup:"Age group (private)",qrChooseAge:"Choose",qrPrivacy:"Privacy information",qrPrivate:"Your profile is private; no club membership is created.",qrConsent:"I am an adult, have read the privacy information and agree to create a private profile and save the result.",qrCreate:"Create profile and save result",adult_required:"This pilot is for adults only.",signup_capacity:"The registration pilot has reached its participant limit.",profile_changed:"The profile in this browser has changed. Reload the page.",qrFirstSaved:"Profile created and result saved. Save your private recovery link in the Profile tab."});
 const t=k=>(lang==="en"?en:lt)[k]||k;
 // A skin is purely presentation. Never derive scoring categories or credentials from it.
 const SKINS=new Set(["master","pro","fan","funny","play"]);
@@ -559,11 +561,18 @@ function render(){
     $("record-celebration").classList.toggle("celebrate",newRecord);
     $("owner").hidden=!profile||!canClaim;
     if(profile)$("owner").textContent=t("for")+": "+profile.name;
-    $("claim").hidden=!canClaim||saved||!!(data.school&&!profile);
-    $("new-profile").hidden=!!profile||demo;
-    $("nickname").required=!profile&&!demo;
-    $("consent").required=!profile&&!demo;
-    $("save").textContent=t(demo?"saveDemo":"save");
+    const signup=!profile&&!demo&&data.signupPilot===true&&data.signupAvailable===true;
+    const closedSignup=!profile&&data.signupPilot===true&&!signup;
+    $("claim").hidden=!canClaim||saved||!!(data.school&&!profile)||closedSignup;
+    $("new-profile").hidden=!!profile||demo||closedSignup;
+    $("nickname").required=!profile&&!demo&&!closedSignup;
+    $("nickname").minLength=signup?3:1;
+    $("consent").required=!profile&&!demo&&!closedSignup;
+    $("qr-signup-fields").hidden=!signup;
+    $("qr-age-group").required=signup;
+    $("qr-privacy-link").href="/privacy.html#"+lang;
+    if(signup){const label=$("consent").parentElement?.querySelector("[data-msg=consent]");if(label)label.textContent=t("qrConsent");}
+    $("save").textContent=t(demo?"saveDemo":signup?"qrCreate":"save");
     $("saved").hidden=!saved; if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
   }
   renderProfile();
@@ -583,6 +592,7 @@ function readCredential(){try{const v=localStorage.getItem(KEY);return /^(?:s1_)
 function createCredential(){
   const v=Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,"0")).join("");
   // Keep the SAME recovery credential as register.html, including retries.
+  if(localStorage.getItem(KEY))throw Error("profile_changed");
   localStorage.setItem(KEY,v);return v;
 }
 async function request(body){
@@ -641,11 +651,13 @@ $("claim").onsubmit=async e=>{
   if(!data.verified)return;
   $("save").disabled=true;
   try{
+    if(credential&&readCredential()!==credential)throw Error("profile_changed");
     if(!credential)credential=createCredential();
     const body={action:"claim",token:proof,recoveryToken:credential};
-    if(!profile){body.nickname=$("nickname").value;body.consent=$("consent").checked;}
+    const newQrProfile=!profile&&data.signupPilot===true;
+    if(!profile){body.nickname=$("nickname").value;body.consent=$("consent").checked;if(newQrProfile)body.ageGroup=$("qr-age-group").value;}
     const improves=isNewBest(data.result);
-    const r=await request(body);profile=r.profile;newRecord=r.created===true&&improves&&previousBest(data.result)===data.result.score;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus(r.created?"done":"duplicate");
+    const r=await request(body);profile=r.profile;newRecord=r.created===true&&improves&&previousBest(data.result)===data.result.score;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus(newQrProfile?"qrFirstSaved":r.created?"done":"duplicate");
   }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
   finally{$("save").disabled=false;render();}
 };
@@ -669,7 +681,7 @@ $("claim").onsubmit=async e=>{
       if(hash.getAll("p").length!==1)throw Error("invalid_qr");
       proof=hash.get("p");const r=await request({action:"inspect",token:proof,recoveryToken:credential});
       data=r;profile=r.profile;
-      setStatus(r.kind==="test"?"test":r.school&&!profile?"school_enrollment":"ready");
+      setStatus(r.kind==="test"?"test":r.alreadyClaimed?"already_claimed":r.school&&!profile?"school_enrollment":"ready");
     }else if(credential){
       const r=await request({action:"profile",recoveryToken:credential});
       profile=r.profile;setStatus("ownerReady");
