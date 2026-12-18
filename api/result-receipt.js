@@ -3,6 +3,7 @@ const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,loa
 const {connectEnabled}=require("../lib/profile-connect.cjs");
 const {withTransaction}=require("../lib/result-receipt-db.cjs");
 const {restrictedPilot,pilotEnabled,pilotAuthorized,hashToken}=require("../lib/participant-registration.cjs");
+const {qrAccess,qrSignup,clubAccess}=require("../lib/qr-signup.cjs");
 function enabled(){return pilotEnabled(process.env,"TF_RESULT_RECEIPTS_ENABLED");}
 function sameOrigin(req){
   const origin=req.headers.origin,host=req.headers.host;
@@ -14,7 +15,7 @@ module.exports=async function handler(req,res){
   res.setHeader("X-Content-Type-Options","nosniff");
   const restricted=restrictedPilot(process.env);
   const publicGet=req.method==="GET"&&req.query?.handle!==undefined;
-  if(req.method==="GET"&&!publicGet)return res.status(200).json({enabled:enabled(),restricted});
+  if(req.method==="GET"&&!publicGet)return res.status(200).json({enabled:enabled(),restricted,...(qrSignup(process.env)?{qrSignup:true}:{})});
   if(req.method!=="POST"&&!publicGet){res.setHeader("Allow","GET, POST");return res.status(405).json({error:"method"});}
   if(!publicGet&&!sameOrigin(req))return res.status(403).json({error:"origin"});
   if(!publicGet&&!String(req.headers["content-type"]||"").toLowerCase().startsWith("application/json"))
@@ -27,7 +28,7 @@ module.exports=async function handler(req,res){
       throw Error("body");
     if(!["inspect","claim","profile","updateProfile","publicProfile","publicResults"].includes(body.action))throw Error("action");
   }catch{return res.status(400).json({error:"invalid_request"});}
-  let db,invited=false;
+  let db,invited=false,anonymous=false;const signup=qrSignup(process.env),qr=qrAccess(process.env),club=clubAccess(process.env);
   try{
     // Current physical pilot keys cannot be authenticated by the site. Show
     // decoded TEST data only; never let a reserved test proof reach any DB.
@@ -42,8 +43,11 @@ module.exports=async function handler(req,res){
     if(restricted){
       if(["publicProfile","publicResults"].includes(body.action))return res.status(404).json({error:"public_not_found"});
       if(!pilotAuthorized(process.env,body.recoveryToken)){
-        if(process.env.TF_CLUB_ACCESS_ENABLED!=="1"||process.env.TF_CLUB_ONBOARDING_ENABLED!=="1")return res.status(403).json({error:"pilot_invite"});
-        try{hashToken(body.recoveryToken);invited=true;}catch{return res.status(403).json({error:"pilot_invite"});}
+        if(signup&&body.action==="inspect"&&body.recoveryToken==null)anonymous=true;
+        else{
+          if(!club&&!qr)return res.status(403).json({error:"pilot_invite"});
+          try{hashToken(body.recoveryToken);invited=true;}catch{return res.status(403).json({error:"pilot_invite"});}
+        }
       }
       if(body.action==="updateProfile"&&(body.isPublic!==false ||
           (body.card?.ageGroup!=null && !require("../assets/profile-age-groups.js").adult(body.card.ageGroup)) ||
@@ -52,14 +56,25 @@ module.exports=async function handler(req,res){
     }
     // Both the registration API and the QR claim path honor closed enrollment.
     // Existing authenticated profiles may still claim signed receipts.
-    if(body.action==="claim"&&(restricted||!pilotEnabled(process.env,"TF_PARTICIPANT_REGISTRATION_ENABLED"))){
+    if(body.action==="claim"&&(!signup&&(restricted||!pilotEnabled(process.env,"TF_PARTICIPANT_REGISTRATION_ENABLED")))){
       delete body.nickname;delete body.consent;
     }
     const {Client}=require("pg");
     db=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});
     await db.connect();
     const response=await withTransaction(db,async tx=>{
-      if(invited&&!await tx.invitedAllowed(hashToken(body.recoveryToken)))throw new ReceiptError("pilot_invite",403);
+      let allowed=false;
+      if(invited){const hash=hashToken(body.recoveryToken);allowed=(club&&await tx.invitedAllowed(hash))||(qr&&await tx.qrAllowed(hash));
+        if(!allowed&&!(signup&&["inspect","claim"].includes(body.action)))throw new ReceiptError("pilot_invite",403);}
+      if((anonymous||invited&&!allowed)&&body.action==="inspect"){
+        const response=await inspect(tx,body.token,null);
+        const raw=decode(body.token),claimed=!!await tx.attempt(raw.device,raw.attempt);
+        return {...response,signupPilot:true,signupAvailable:signup&&!response.school&&!claimed,alreadyClaimed:claimed};
+      }
+      if(invited&&!allowed&&body.action==="claim"){
+        if(!signup||typeof body.nickname!=="string")throw new ReceiptError("pilot_invite",403);
+        return claim(tx,body,{qrSignup:true,denyExisting:true});
+      }
       if(invited&&body.action==="updateProfile"&&body.card&&Object.hasOwn(body.card,"ageGroup")&&!require("../assets/profile-age-groups.js").adult(body.card.ageGroup))throw new ReceiptError("pilot_private",403);
       if(body.action==="inspect")return inspect(tx,body.token,body.recoveryToken);
       if(body.action==="profile")return loadProfile(tx,body.recoveryToken);
@@ -68,7 +83,7 @@ module.exports=async function handler(req,res){
       if(body.action==="publicResults")return loadPublicResults(tx,body.country);
       return claim(tx,body);
     },{restricted,connect:connectEnabled(process.env),previewScoped:process.env.VERCEL_ENV==="preview"&&process.env.TF_TRAINING_ENABLED==="1"});
-    if(restricted&&body.action==="inspect"&&!response.profile)return res.status(404).json({error:"profile_required"});
+    if(restricted&&body.action==="inspect"&&!response.profile&&!response.signupPilot)return res.status(404).json({error:"profile_required"});
     if(restricted&&response.profile){response.profile.restrictedPilot=true;if(invited)response.profile.clubMemberPilot=true;}
     return res.status(200).json(response);
   }catch(e){

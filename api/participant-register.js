@@ -1,6 +1,7 @@
 "use strict";
 const {isSession,accessHash,accessWhere,connectEnabled}=require("../lib/profile-connect.cjs");
 const { Client } = require("pg");
+const {qrAccess,clubAccess}=require("../lib/qr-signup.cjs");
 const cards=require("../lib/compete-profile-lookup.cjs");
 const { authorized } = require("../lib/compete-sync.cjs");
 const { normalizeProfile, hashToken, publicProfile, parseIds, restrictedPilot, pilotEnabled, pilotAuthorized } = require("../lib/participant-registration.cjs");
@@ -46,7 +47,7 @@ module.exports = async function handler(req, res) {
           !["register","recover","update"].includes(body.action))
         return res.status(403).json({error:"Pilot invitation required"});
       if(!pilotAuthorized(process.env,body.token)){
-        if(body.action!=="recover"||process.env.TF_CLUB_ACCESS_ENABLED!=="1"||process.env.TF_CLUB_ONBOARDING_ENABLED!=="1"||Object.keys(body).some(k=>!["action","token"].includes(k)))return res.status(403).json({error:"Pilot invitation required"});
+        if(body.action!=="recover"||(!clubAccess(process.env)&&!qrAccess(process.env))||Object.keys(body).some(k=>!["action","token"].includes(k)))return res.status(403).json({error:"Pilot invitation required"});
         hashToken(body.token);invitedRecovery=true;
       }
     }
@@ -76,8 +77,10 @@ module.exports = async function handler(req, res) {
     await db.connect();
     if(invitedRecovery){
       await db.query("BEGIN");
-      const a=await db.query("SELECT tf_community.invited_profile_allowed($1) AS allowed",[hash]);
-      if(a.rows[0]?.allowed!==true){await db.query("ROLLBACK");return res.status(403).json({error:"Pilot invitation required"});}
+      let allowed=false;
+      if(clubAccess(process.env))allowed=(await db.query("SELECT tf_community.invited_profile_allowed($1) AS allowed",[hash])).rows[0]?.allowed===true;
+      if(!allowed&&qrAccess(process.env))allowed=(await db.query("SELECT tf_community.qr_profile_allowed($1) AS allowed",[hash])).rows[0]?.allowed===true;
+      if(!allowed){await db.query("ROLLBACK");return res.status(403).json({error:"Pilot invitation required"});}
       const r=await db.query("SELECT "+fields+" FROM public.tf_participants WHERE recovery_hash=$1",[hash]);
       await db.query("COMMIT");
       if(r.rowCount!==1)return res.status(404).json({error:"Card not found"});
