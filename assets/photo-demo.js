@@ -53,7 +53,7 @@
   if(items.length>=12)return;const file=$("photo-file").files[0];if(!file)return;
   const g=epoch,credential=token;busy=true;status.textContent=T("Išsaugoma…","Saving…");updateForm();
   try{
-   if(!pending||pending.file!==file||pending.caption!==caption){const p=await TrapPhotoResizer.resize(file);if(g!==epoch)return;pending={...p,file,caption,id:crypto.randomUUID(),image:remote?await to64(p.blob):null};if(g!==epoch)return;}
+   if(!pending||pending.file!==file||pending.caption!==caption){const p=await TrapPhotoResizer.resize(file);if(g!==epoch)return;const image=remote?await to64(p.blob):null;if(g!==epoch)return;pending={...p,file,caption,id:crypto.randomUUID(),image};}
    const p=pending;
    if(remote){const rows=await request({action:"add",id:p.id,caption:p.caption,image:p.image},credential);if(g!==epoch)return;items=rows;}
    else items.unshift({id:p.id,blob:p.blob,caption:p.caption});
