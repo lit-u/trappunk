@@ -1,0 +1,26 @@
+name: Inline CLUBHOME QA
+on:
+  push:
+    branches: [qa/inline-clubhome-20261218]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm install --no-save playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          export CHROMIUM_PATH="$(node -e 'console.log(require("playwright").chromium.executablePath())')"
+          node --check assets/clubhouse.js
+          node --check assets/owner-club-profile.js
+          node tests/inline-clubhome-browser.cjs
+          node tests/profile-connect-browser.cjs
+          node tests/training-browser.cjs
+          node --test tests/owner-club.test.cjs tests/clubhouse.test.cjs tests/clubhouse-life.test.cjs
