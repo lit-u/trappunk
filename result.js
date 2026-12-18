@@ -573,7 +573,7 @@ function render(){
   globalThis.TrapOwnerClub?.sync({profile,credential,publicView,demo,lang});
   globalThis.TrapFamilyProfile?.sync({profile,credential,publicView,demo,profileDemo,familyDemo:query.get("family")==="1",lang,data,saved});
   globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
-  globalThis.TrapPhotoDemo?.sync({enabled:!publicView&&(profileDemo||canEditProfile()),demo:profileDemo,owner:profile?.id,lang});
+  globalThis.TrapPhotoDemo?.sync({enabled:!publicView&&(profileDemo||canEditProfile()),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
 }
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
 const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
