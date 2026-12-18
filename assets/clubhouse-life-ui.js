@@ -24,6 +24,7 @@
   }
   async function request(b){
    if(demo)return demoAction(b);
+   if(!root.isConnected)throw Error("closed");
    const endpoint=ownerMode?"/api/clubhome":"/api/clubhouse-life";const cap=await fetch(endpoint,{cache:"no-store"}).then(r=>r.json());if(!cap.enabled)throw Error("closed");
    const r=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify({...b,action:ownerMode&&b.action==="load"?"lifeLoad":b.action,clubId:club.id,recoveryToken:token})});const d=await r.json();if(!r.ok){if(r.status===403){data=null;body.replaceChildren(status);}throw Error(d.error||"unavailable");}return d;
   }

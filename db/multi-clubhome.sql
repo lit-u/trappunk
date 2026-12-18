@@ -97,7 +97,8 @@ BEGIN
   SELECT coalesce(jsonb_agg(to_jsonb(x) ORDER BY x.created_at),'[]'::jsonb) INTO items FROM (
    SELECT tm.id,tm.name,tm.format,tm.size,tm.emblem,tm.theme,tm.state,false AS charts,tm.created_at,
    (SELECT count(*) FROM tf_community.members mm WHERE mm.team_id=tm.id AND mm.state='accepted') AS ready,
-   (SELECT mm.state FROM tf_community.members mm WHERE mm.team_id=tm.id AND mm.participant_id=who) AS membership
+   (SELECT mm.state FROM tf_community.members mm WHERE mm.team_id=tm.id AND mm.participant_id=who) AS membership,
+   (SELECT coalesce(jsonb_agg(jsonb_build_object('handle',fp.handle,'self',mm.participant_id=who,'state',mm.state) ORDER BY mm.created_at,mm.participant_id),'[]'::jsonb) FROM tf_community.members mm JOIN tf_community.club_members cm ON cm.club_id=cid AND cm.participant_id=mm.participant_id AND cm.state='accepted' LEFT JOIN public.tf_profile_preferences fp ON fp.participant_id=mm.participant_id WHERE mm.team_id=tm.id AND mm.state IN ('accepted','invited')) AS members
    FROM tf_community.teams tm WHERE tm.club_id=cid AND tm.state<>'archived' ORDER BY tm.created_at LIMIT 20
   ) x;
   RETURN jsonb_build_object('canCreate',false,'ownerPilot',true,'clubs',jsonb_build_array(jsonb_build_object('id',cid,'name',c.name,'city',c.city,'country',c.country,'emblem',c.emblem,'theme',c.theme,'owner',founder,'membership','accepted','charts',false,
