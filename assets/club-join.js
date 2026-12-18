@@ -2,6 +2,8 @@
 (()=>{
  const $=id=>document.getElementById(id),lang=new URLSearchParams(location.search).get("lang")==="en"?"en":"lt",T=(a,b)=>lang==="lt"?a:b;
  document.documentElement.lang=lang;
+ // A new invitation can be opened while the same page is already displayed.
+ window.addEventListener("hashchange",()=>{const v=new URLSearchParams(location.hash.slice(1)).get("invite");if(/^[a-f0-9]{64}$/.test(v||""))location.reload();});
  const u=new URLSearchParams(location.hash.slice(1)),invite=u.get("invite")||"";
  if(location.hash)history.replaceState(null,"",location.pathname+location.search);
  const KEY="trapfan-participant-recovery-v1";let credential=null;try{credential=localStorage.getItem(KEY);}catch{}
