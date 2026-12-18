@@ -1,0 +1,24 @@
+name: MY CLUB tab QA
+on:
+  push:
+    branches:
+      - qa/my-club-tab-20261218
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node --check assets/owner-club-profile.js && node --check result.js
+      - run: node --test tests/owner-club.test.cjs tests/owner-pilot.test.cjs tests/participant-registration.test.cjs tests/result-receipt.test.cjs tests/training-profile.test.cjs tests/profile-navigation.test.cjs
+      - run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/owner-club-browser.cjs
