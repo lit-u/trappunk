@@ -1,0 +1,29 @@
+name: Full profile integration QA
+on:
+  push:
+    branches:
+      - qa/full-profile-integration-20261218
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node --check result.js && node --check assets/photo-demo.js && node --check api/suns.js
+      - name: Run regression suites
+        shell: bash
+        run: |
+          node --test tests/*.test.cjs > /tmp/full.log 2>&1 || { grep -E '^# (tests|pass|fail)|^not ok ' /tmp/full.log; cat /tmp/full.log | tail -100; exit 1; }
+          grep -E '^# (tests|pass|fail)' /tmp/full.log
+      - run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/owner-club-browser.cjs
