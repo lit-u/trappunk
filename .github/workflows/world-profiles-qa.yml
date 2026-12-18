@@ -1,0 +1,42 @@
+name: World and profiles QA
+on:
+  push:
+    branches:
+      - qa/world-profiles-20261218
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node --test tests/profile-navigation.test.cjs
+      - run: node --check assets/challenge-world.js && node --check assets/challenge.js && node --check assets/challenge-map.js
+      - name: Check existing regressions against deployed baseline
+        shell: bash
+        run: |
+          git worktree add --detach /tmp/tf-baseline 408d223748ae800d3a9cfa427d93ec0deecad8e2
+          ln -s "$GITHUB_WORKSPACE/node_modules" /tmp/tf-baseline/node_modules
+          (cd /tmp/tf-baseline && node --test tests/*.test.cjs) > /tmp/tf-baseline.log 2>&1 || true
+          node --test tests/*.test.cjs > /tmp/tf-candidate.log 2>&1 || true
+          echo "BASELINE"; grep -E '^# (tests|pass|fail)|^not ok ' /tmp/tf-baseline.log || true
+          echo "CANDIDATE"; grep -E '^# (tests|pass|fail)|^not ok ' /tmp/tf-candidate.log || true
+          python - <<'PY'
+          import re
+          def failures(p): return set(re.findall(r'^not ok \d+ - (.+)$',open(p).read(),re.M))
+          a,b=failures('/tmp/tf-baseline.log'),failures('/tmp/tf-candidate.log')
+          assert b <= a, 'New failing tests: '+str(b-a)
+          print('PASS: no new failing tests; existing failures:', len(b))
+          PY
+      - run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/profile-navigation-browser.cjs
+      - run: node tests/tfworld-browser.cjs
