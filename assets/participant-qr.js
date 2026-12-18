@@ -1313,5 +1313,6 @@ matrix.profile=function(p){
   qr.addData(payload);qr.make();
   return Array.from({length:qr.getModuleCount()},(_,r)=>Array.from({length:qr.getModuleCount()},(_,c)=>qr.isDark(r,c)));
 };
-if(typeof module==='object'&&module.exports)module.exports=matrix;else root.trapfanQR=matrix;
+function connectMatrix(url){if(typeof url!=='string'||url.length>300||!/^https:\/\/[a-zA-Z0-9.-]+(?::[0-9]+)?\/connect\.html\?(?:lang=(?:lt|en)&)?(?:demo=1&)?v=1#c=[0-9a-f]{64}$/.test(url))throw Error('Invalid connect URL');var qr=new QR(0,M);qr.addData(url);qr.make();return Array.from({length:qr.getModuleCount()},function(_,r){return Array.from({length:qr.getModuleCount()},function(_,c){return qr.isDark(r,c);});});}
+if(typeof module==='object'&&module.exports){module.exports=matrix;module.exports.connectMatrix=connectMatrix;}else{root.trapfanQR=matrix;root.trapfanConnectQR=connectMatrix;}
 })(globalThis);
