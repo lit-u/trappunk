@@ -22,10 +22,11 @@ function handler(env=process.env,makeClient=()=>{const {Client}=require("pg");re
   finally{if(db)await db.end().catch(()=>{});}
  };
 }
-const suns=handler(),family=require("../lib/family-api.cjs"),ownerClub=require("../lib/owner-club.cjs").handler(),gallery=require("../lib/private-gallery.cjs").handler();
+const suns=handler(),family=require("../lib/family-api.cjs"),ownerClub=require("../lib/owner-club.cjs").handler(),gallery=require("../lib/private-gallery.cjs").handler(),avatar=require("../lib/club-avatar.cjs").handler();
 module.exports=(req,res)=>{
  let url;try{url=new URL(req.url||"/api/suns","https://local.invalid");}catch{return res.status(400).json({error:"invalid_request"});}
  const mode=req.query?.module??url.searchParams.get("module");
+ if(mode==="club-avatar"||url.pathname==="/api/club-avatar")return avatar(req,res);
  if(mode==="gallery"||url.pathname==="/api/gallery")return gallery(req,res);
  if(mode==="owner-club"||url.pathname==="/api/owner-club")return ownerClub(req,res);
  if(mode==="family"||url.pathname==="/api/family")return family(req,res);

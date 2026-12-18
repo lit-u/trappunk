@@ -33,5 +33,18 @@
    });
   }finally{bitmap.close();canvas.width=1;canvas.height=1;}
  }
- return {MAX_BYTES,MAX_WIDTH,MAX_HEIGHT,fit,compress,resize};
+ async function resizeSquare(file){
+  if(!file||!Number.isFinite(file.size)||file.size<1||file.size>MAX_INPUT)throw Error("photo_input");
+  let bitmap;try{bitmap=await createImageBitmap(file,{imageOrientation:"from-image"});}catch{throw Error("photo_format");}
+  const canvas=document.createElement("canvas");
+  try{
+   fit(bitmap.width,bitmap.height);const side=Math.min(bitmap.width,bitmap.height),size=Math.min(320,side);
+   return await compress(size,size,(w,h,q)=>{
+    canvas.width=w;canvas.height=h;const ctx=canvas.getContext("2d",{alpha:false});if(!ctx)throw Error("photo_format");
+    ctx.fillStyle="#fff";ctx.fillRect(0,0,w,h);ctx.drawImage(bitmap,(bitmap.width-side)/2,(bitmap.height-side)/2,side,side,0,0,w,h);
+    return new Promise(resolve=>canvas.toBlob(resolve,"image/jpeg",q));
+   });
+  }finally{bitmap.close();canvas.width=1;canvas.height=1;}
+ }
+ return {MAX_BYTES,MAX_WIDTH,MAX_HEIGHT,fit,compress,resize,resizeSquare};
 });
