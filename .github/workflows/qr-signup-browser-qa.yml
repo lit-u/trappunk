@@ -1,0 +1,24 @@
+name: QR signup browser QA
+on:
+  push:
+    branches: [qa/qr-signup-browser-20261218]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          export CHROMIUM_PATH="$(node -e 'console.log(require("playwright").chromium.executablePath())')"
+          node tests/qr-signup-browser.cjs
+          node tests/inline-clubhome-browser.cjs
+          node tests/multi-clubhome-browser.cjs
+          node tests/profile-connect-browser.cjs
+          node tests/training-browser.cjs
