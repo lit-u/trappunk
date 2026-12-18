@@ -213,3 +213,6 @@ button,.secondary{cursor:pointer}.primary,.secondary{display:block;text-align:ce
 /* Gallery caption must use the active profile palette in every skin. */
 #photo-caption{background:var(--panel);color:var(--ink);caret-color:var(--ink);border:1px solid var(--line);font:inherit}
 #photo-caption::placeholder{color:var(--muted);opacity:1}
+
+/* Compact photo composer: only open on request. */
+.photo-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.photo-heading h3{margin:0}.photo-heading #photo-toggle,.photo-actions button{width:auto;min-width:0;margin:0;padding:6px 10px;font-size:.78rem;line-height:1.3;border-radius:8px;box-shadow:none}.photo-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#photo-form[hidden]{display:none!important}.photo-grid:empty,#photo-status:empty{display:none}.photo-gallery #photo-note{margin:5px 0;font-size:.72rem}

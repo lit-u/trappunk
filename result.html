@@ -135,11 +135,11 @@
   <div id="panel-achievements" role="tabpanel" aria-labelledby="tab-achievements" tabindex="0">
   <h3 data-msg="records">Asmeniniai rekordai</h3><div id="records" class="records"></div>
   <section id="photo-gallery" class="photo-gallery" hidden aria-labelledby="photo-title">
-    <h3 id="photo-title">FOTO</h3><p id="photo-note" class="small"></p>
+    <div class="photo-heading"><h3 id="photo-title">FOTO</h3><button id="photo-toggle" type="button" class="secondary" aria-expanded="false" aria-controls="photo-form">+ Pridėti nuotrauką</button></div><p id="photo-note" class="small"></p>
     <div id="photo-grid" class="photo-grid"></div>
-    <form id="photo-form"><label id="photo-file-label" for="photo-file">Nuotrauka</label><input id="photo-file" type="file" accept="image/*,.heic,.heif" required>
+    <form id="photo-form" hidden><label id="photo-file-label" for="photo-file">Nuotrauka</label><input id="photo-file" type="file" accept="image/*,.heic,.heif" required>
     <label id="photo-caption-label" for="photo-caption">Trumpas aprašymas</label><input type="text" id="photo-caption" maxlength="160" autocomplete="off">
-    <button id="photo-add" type="submit" class="secondary">Pridėti</button></form>
+    <div class="photo-actions"><button id="photo-add" type="submit" class="secondary">Pridėti</button><button id="photo-cancel" type="button" class="secondary">Atšaukti</button></div></form>
     <p id="photo-status" class="small" role="status" aria-live="polite"></p>
   </section>
   <div id="private-history"><h3 data-msg="history">Patvirtintos QR serijos</h3><button type="button" class="secondary" id="my-charts" hidden>MY CHARTS</button><p class="small" id="my-charts-status" role="status"></p>
