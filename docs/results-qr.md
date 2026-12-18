@@ -19,7 +19,7 @@ H2 and H3 affect virtual allowance, not a real pellet pattern. C1/C2 affect virt
 
 The public [COACH page](https://trapfan.com/coach.html) lists 1 star at 16/25 in a completed regular series and 2 at combined 42/50 over two consecutive completed regular 25-target series of exactly the same H/C. Directional TRAINING / UNTIL MISS is separate. Higher levels on that public page are planned: 3 stars 90/100 or 134/150, 4 stars 96/100 or 143/150 or 190/200, 5 stars 195/200. Some newer pilot builds have higher-level local logic; do not assume availability on every unit. Existing awards and RUN/BEST are local and version-dependent; they do not prove an online record, human identity, ISSF qualification or achievement by the same person on a shared device.
 
-TF COMPETE event results are assigned to event players, not the personal local stars of a shared TF GUN.
+Personal local stars are separate from planned TF COMPETE event results.
 
 ## Single series RESULT QR — pilot, not public production claiming
 

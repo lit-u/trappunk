@@ -17,7 +17,7 @@ Updated: 2026-12-03. Language: English. Scope: public user support, including de
 ## What are the devices?
 
 - **TrapFanGun**, abbreviated **TFGUN** or **TF GUN**: handheld standalone gyroscope-controlled virtual sports simulator. A touchscreen and motion sensor control what you see and the virtual actions. Three games: TRAP (virtual clays), MOSQUITO and FLY. Nothing is physically fired; no ammunition or real firearm is needed.
-- **TF COMPETE**: Planned competition controller; still in development and is not available as a finished product or public competition service.
+- **TF COMPETE**: Planned competition controller; still in development and not yet available.
 - **TrapFan COACH**: review and analysis of simulated sessions, including an offline browser document exported from TF GUN. 
 - **TF LIVE**: optional computer/TV or online spectators' view, in development.
 - **TRAINING** on TF GUN HOME refers to the standalone software profile. Within TRAP, TRAINING can also mean a specific practice drill. A normal completed 25-target series in the standalone profile differs from a directional drill.
@@ -260,7 +260,7 @@ Source: https://trapfan.com/docs/coach-storage.md
 
 # COACH, SD card, USB, photo and audio — TF GUN
 
-Updated: 2026-12-03. Applies to supported standalone TRAINING builds. TF COMPETE has its own event storage.
+Updated: 2026-12-03. Applies to supported standalone TRAINING builds.
 
 ## Prepare a card
 
@@ -359,7 +359,7 @@ H2 and H3 affect virtual allowance, not a real pellet pattern. C1/C2 affect virt
 
 The public [COACH page](https://trapfan.com/coach.html) lists 1 star at 16/25 in a completed regular series and 2 at combined 42/50 over two consecutive completed regular 25-target series of exactly the same H/C. Directional TRAINING / UNTIL MISS is separate. Higher levels on that public page are planned: 3 stars 90/100 or 134/150, 4 stars 96/100 or 143/150 or 190/200, 5 stars 195/200. Some newer pilot builds have higher-level local logic; do not assume availability on every unit. Existing awards and RUN/BEST are local and version-dependent; they do not prove an online record, human identity, ISSF qualification or achievement by the same person on a shared device.
 
-TF COMPETE event results are assigned to event players, not the personal local stars of a shared TF GUN.
+Personal local stars are separate from planned TF COMPETE event results.
 
 ## Single series RESULT QR — pilot, not public production claiming
 
@@ -635,9 +635,9 @@ Snapshot, ISSF World Ranking version 1 December 2026: men — Qi Ying (CHN) 6,50
 
 ## The electronic counterpart
 
-TrapFan translates the idea of standardized virtual clay-target series, comparable settings and scored competition into a standalone electronic simulator. TFGUN records simulated results; TF COMPETE organizes compatible virtual competitions; COACH supports review of simulated sessions. These are independent virtual sports products, not ISSF-certified equipment or official Olympic competition. Virtual records do not enter ISSF rankings, and actual range performance cannot be inferred from virtual scores alone.
+TrapFan translates the idea of standardized virtual clay-target series, comparable settings and scored competition into a standalone electronic simulator. TFGUN records simulated results; TF COMPETE is planned for virtual competitions; COACH supports review of simulated sessions. These are independent virtual sports products, not ISSF-certified equipment or official Olympic competition. Virtual records do not enter ISSF rankings, and actual range performance cannot be inferred from virtual scores alone.
 
-Continue with [TrapFan product overview](product.html), [TFGUN guide](tfgun.html), [TF COMPETE guide](tf-compete.html), [COACH guide](coach-storage.html) or the [documentation index](index.html). [Lietuviškai](trap-history-lt.html).
+Continue with [TrapFan product overview](product.html), [TFGUN guide](tfgun.html), [TF COMPETE status](tf-compete.html), [COACH guide](coach-storage.html) or the [documentation index](index.html). [Lietuviškai](trap-history-lt.html).
 
 ---
 
@@ -734,6 +734,6 @@ ISSF 2026-12-01 pasaulio reitingo momentinė nuotrauka: vyrai – Qi Ying (CHN) 
 
 ## Elektroninis sporto variantas
 
-TRAPFAN iš standartizuotų serijų, palyginamų sąlygų ir varžybų rezultatų idėjos kuria atskirą elektroninį sportą. TFGUN fiksuoja virtualius rezultatus, TF COMPETE organizuoja suderinamų įrenginių virtualias varžybas, COACH leidžia peržiūrėti virtualių sesijų duomenis. Tai nepriklausomi elektroninio sporto gaminiai, o ne ISSF sertifikuota įranga ar oficialios olimpinės varžybos. Virtualūs rekordai nepatenka į ISSF reitingus, o virtualūs rezultatai savaime neįrodo rezultatų tikroje šaudykloje.
+TRAPFAN iš standartizuotų serijų, palyginamų sąlygų ir varžybų rezultatų idėjos kuria atskirą elektroninį sportą. TFGUN fiksuoja virtualius rezultatus, TF COMPETE dar kuriamas virtualioms varžyboms, COACH leidžia peržiūrėti virtualių sesijų duomenis. Tai nepriklausomi elektroninio sporto gaminiai, o ne ISSF sertifikuota įranga ar oficialios olimpinės varžybos. Virtualūs rekordai nepatenka į ISSF reitingus, o virtualūs rezultatai savaime neįrodo rezultatų tikroje šaudykloje.
 
-Toliau skaitykite [produkto apžvalgą](product.html), [TFGUN instrukciją](tfgun.html), [TF COMPETE instrukciją](tf-compete.html), [COACH instrukciją](coach-storage.html) arba [visų dokumentų turinį](index.html). [Lietuviška naudojimo atmintinė](lt.html). [English](trap-history.html).
+Toliau skaitykite [produkto apžvalgą](product.html), [TFGUN instrukciją](tfgun.html), [TF COMPETE būseną](tf-compete.html), [COACH instrukciją](coach-storage.html) arba [visų dokumentų turinį](index.html). [Lietuviška naudojimo atmintinė](lt.html). [English](trap-history.html).

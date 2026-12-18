@@ -1,6 +1,6 @@
 # TrapFan
 
-> Official public user-support documentation for TrapFanGun (TFGUN, TF GUN) the virtual sports simulator. No physical projectile is fired.
+> Official public user-support documentation for TrapFanGun (TFGUN, TF GUN), the virtual sports simulator. No physical projectile is fired.
 
 Base URL: https://trapfan.com/
 Support: info@trapfan.com

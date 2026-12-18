@@ -5,7 +5,7 @@ Updated: 2026-12-03. Language: English. Scope: public user support, including de
 ## What are the devices?
 
 - **TrapFanGun**, abbreviated **TFGUN** or **TF GUN**: handheld standalone gyroscope-controlled virtual sports simulator. A touchscreen and motion sensor control what you see and the virtual actions. Three games: TRAP (virtual clays), MOSQUITO and FLY. Nothing is physically fired; no ammunition or real firearm is needed.
-- **TF COMPETE**: Planned competition controller; still in development and is not available as a finished product or public competition service.
+- **TF COMPETE**: Planned competition controller; still in development and not yet available.
 - **TrapFan COACH**: review and analysis of simulated sessions, including an offline browser document exported from TF GUN. 
 - **TF LIVE**: optional computer/TV or online spectators' view, in development.
 - **TRAINING** on TF GUN HOME refers to the standalone software profile. Within TRAP, TRAINING can also mean a specific practice drill. A normal completed 25-target series in the standalone profile differs from a directional drill.

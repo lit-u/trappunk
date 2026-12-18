@@ -89,6 +89,6 @@ ISSF 2026-12-01 pasaulio reitingo momentinė nuotrauka: vyrai – Qi Ying (CHN) 
 
 ## Elektroninis sporto variantas
 
-TRAPFAN iš standartizuotų serijų, palyginamų sąlygų ir varžybų rezultatų idėjos kuria atskirą elektroninį sportą. TFGUN fiksuoja virtualius rezultatus, TF COMPETE organizuoja suderinamų įrenginių virtualias varžybas, COACH leidžia peržiūrėti virtualių sesijų duomenis. Tai nepriklausomi elektroninio sporto gaminiai, o ne ISSF sertifikuota įranga ar oficialios olimpinės varžybos. Virtualūs rekordai nepatenka į ISSF reitingus, o virtualūs rezultatai savaime neįrodo rezultatų tikroje šaudykloje.
+TRAPFAN iš standartizuotų serijų, palyginamų sąlygų ir varžybų rezultatų idėjos kuria atskirą elektroninį sportą. TFGUN fiksuoja virtualius rezultatus, TF COMPETE dar kuriamas virtualioms varžyboms, COACH leidžia peržiūrėti virtualių sesijų duomenis. Tai nepriklausomi elektroninio sporto gaminiai, o ne ISSF sertifikuota įranga ar oficialios olimpinės varžybos. Virtualūs rekordai nepatenka į ISSF reitingus, o virtualūs rezultatai savaime neįrodo rezultatų tikroje šaudykloje.
 
-Toliau skaitykite [produkto apžvalgą](product.html), [TFGUN instrukciją](tfgun.html), [TF COMPETE instrukciją](tf-compete.html), [COACH instrukciją](coach-storage.html) arba [visų dokumentų turinį](index.html). [Lietuviška naudojimo atmintinė](lt.html). [English](trap-history.html).
+Toliau skaitykite [produkto apžvalgą](product.html), [TFGUN instrukciją](tfgun.html), [TF COMPETE būseną](tf-compete.html), [COACH instrukciją](coach-storage.html) arba [visų dokumentų turinį](index.html). [Lietuviška naudojimo atmintinė](lt.html). [English](trap-history.html).

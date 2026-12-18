@@ -72,7 +72,7 @@ window.TRAPFAN_TRANSLATIONS = {
     "Open full-size cardboard holder guide": "Atverti viso dydžio kartoninio laikiklio instrukciją",
     "TrapFan device holder guide: cut 3 mm cardboard, make a 3.4 by 9.7 cm opening for the device, add side hand openings and position the device higher for thumb access": "TrapFan laikiklio instrukcija: 3 mm kartonas, 3,4 × 9,7 cm anga įrenginiui, šoninės angos rankoms ir aukštesnė įrenginio padėtis patogiam valdymui nykščiais",
     "Information about TrapFan and the supported Waveshare ESP32-S3 Touch LCD 3.49B V2 hardware.": "Informacija apie TrapFan ir palaikomą Waveshare ESP32-S3 Touch LCD 3.49B V2 aparatinę įrangą.",
-    "TF COMPETE competition organizer, pilot status and illustrated step-by-step guide.": "TF COMPETE varžybų organizavimas, bandomosios versijos būsena ir iliustruota žingsnių instrukcija.",
+    "TF COMPETE is in development and not yet available.": "TF COMPETE dar kuriamas ir kol kas neprieinamas.",
     "Language": "Kalba",
     "Challenge sent": "Iššūkis nusiųstas",
     "Accepted": "Priimtas",

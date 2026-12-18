@@ -89,6 +89,6 @@ Snapshot, ISSF World Ranking version 1 December 2026: men — Qi Ying (CHN) 6,50
 
 ## The electronic counterpart
 
-TrapFan translates the idea of standardized virtual clay-target series, comparable settings and scored competition into a standalone electronic simulator. TFGUN records simulated results; TF COMPETE organizes compatible virtual competitions; COACH supports review of simulated sessions. These are independent virtual sports products, not ISSF-certified equipment or official Olympic competition. Virtual records do not enter ISSF rankings, and actual range performance cannot be inferred from virtual scores alone.
+TrapFan translates the idea of standardized virtual clay-target series, comparable settings and scored competition into a standalone electronic simulator. TFGUN records simulated results; TF COMPETE is planned for virtual competitions; COACH supports review of simulated sessions. These are independent virtual sports products, not ISSF-certified equipment or official Olympic competition. Virtual records do not enter ISSF rankings, and actual range performance cannot be inferred from virtual scores alone.
 
-Continue with [TrapFan product overview](product.html), [TFGUN guide](tfgun.html), [TF COMPETE guide](tf-compete.html), [COACH guide](coach-storage.html) or the [documentation index](index.html). [Lietuviškai](trap-history-lt.html).
+Continue with [TrapFan product overview](product.html), [TFGUN guide](tfgun.html), [TF COMPETE status](tf-compete.html), [COACH guide](coach-storage.html) or the [documentation index](index.html). [Lietuviškai](trap-history-lt.html).

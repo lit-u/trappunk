@@ -1,6 +1,6 @@
 # COACH, SD card, USB, photo and audio — TF GUN
 
-Updated: 2026-12-03. Applies to supported standalone TRAINING builds. TF COMPETE has its own event storage.
+Updated: 2026-12-03. Applies to supported standalone TRAINING builds.
 
 ## Prepare a card
 
