@@ -1,0 +1,3305 @@
+Tianjin	CN
+Tokyo	JP
+Taipei	TW
+Tehran	IR
+Taiyuan	CN
+Tangshan	CN
+Taichung	TW
+Toronto	CA
+Tashkent	UZ
+Tangerang	ID
+Tijuana	MX
+Tainan	TW
+Thane	IN	Thāne
+Taizhou	CN
+Tirunelveli	IN
+Tabriz	IR
+The Bronx	US
+Tbilisi	GE
+Taguig	PH
+Tripoli	LY
+Tianshui	CN
+Touba	SN
+Trujillo	PE
+Tangier	MA
+Tiruchirappalli	IN
+Tiruppur	IN
+Taiz	YE
+Teresina	BR
+Tegucigalpa	HN
+Thanh Hoa	VN	Thanh Hóa
+Turin	IT
+Takeo	KH
+Taicang	CN
+Thiruvananthapuram	IN
+Tasikmalaya	ID
+Tyumen	RU
+Torreon	MX	Torreón
+Tolyatti	RU
+Tunis	TN
+Tabuk	SA
+Tlalnepantla	MX
+Tlaquepaque	MX
+Tshikapa	CD
+Tuxtla	MX
+Thuan An	VN	Thuận An
+Tanta	EG
+Tlalpan	MX
+Tomsk	RU
+Tucson	US
+Tanggu	CN
+Thu GJuc	VN	Thủ Đức
+Toulouse	FR
+Thembisa	ZA
+Tonghua	CN
+Tuen Mun	HK
+Talatona	AO
+Toluca	MX
+Tula	RU
+Taoyuan	TW
+The Hague	NL
+Tamale	GH
+Tieling	CN
+Tartus	SY	Ţarţūs
+Tel Aviv	IL
+Tando Bago	PK
+Toyota	JP
+Taman Petaling	MY
+Tando Allahyar	PK
+Tver	RU
+Thai Nguyen	VN	Thái Nguyên
+Takamatsu	JP
+Tirana	AL
+Tongchuan	CN
+Toyama	JP
+Tetouan	MA	Tétouan
+Tampa	US
+Tulsa	US
+Tseung Kwan O	HK
+Thoothukudi	IN
+Tonala	MX	Tonalá
+Tongling	CN
+Tarlac City	PH
+Toyonaka	JP
+Tallinn	EE
+Tanga	TZ
+Takoradi	GH
+Tanzhou	CN
+Toyohashi	JP
+Thu Dau Mot	VN	Thủ Dầu Một
+Takasaki	JP
+Tawau	MY
+Taraz	KZ
+Tete	MZ
+Takatsuki	JP
+Tarsus	TR
+Toamasina	MG
+Turmero	VE
+Tokorozawa	JP
+Temara	MA
+Tungi	BD
+Tepic	MX
+Tongshan	CN
+Taubate	BR	Taubaté
+Tantou	CN
+Tsuen Wan	HK
+Thessaloniki	GR	Thessaloníki
+Thies	SN	Thiès
+Thrissur	IN
+Tampico	MX
+Tabora	TZ
+Tumkur	IN	Tumkūr
+Tlahuac	MX	Tláhuac
+Toshima	JP
+Tegal	ID
+Tirupati	IN
+Tambov	RU
+Thanh Xuan	VN	Thanh Xuân
+Thanjavur	IN
+Tacna	PE
+Tin Shui Wai	HK
+Taganrog	RU
+Tanghe	CN
+Tsu	JP
+Tai Po	HK
+Taboao da Serra	BR	Taboão da Serra
+Turpan	CN
+Tokushima	JP
+Toledo	US
+Tampines Estate	SG
+Tongliao	CN
+Tampere	FI
+Tampines New Town	SG
+Tacloban	PH
+Tarakan	ID
+Thies Nones	SN	Thiès Nones
+Thika	KE
+Timisoara	RO	Timişoara
+Tiruvottiyur	IN	Tiruvottiyūr
+Thi Tran GJong Trieu	VN	Thị Trấn Đông Triều
+Thuqbah	SA
+Tehuacan	MX	Tehuacán
+Trabzon	TR
+Tri-Cities	US
+Toli-Toli	ID
+Tsukuba	JP
+Temuco	CL
+Thanh Pho Ba Ria	VN	Thành Phố Bà Rịa
+Teluk Intan	MY
+Taytay	PH
+Tuerkmenabat	TM	Türkmenabat
+Tripoli	LB
+Tanjung Pinang	ID
+Turkistan	KZ
+Takarazuka	JP
+Ternopil	UA
+Tongchuanshi	CN
+Tacoma	US
+Tilburg	NL
+Tulua	CO	Tuluá
+Tunduma	TZ
+Terrassa	ES
+Taiping	MY
+Trondheim	NO
+Tan An	VN	Tân An
+Targu Mures	RO	Târgu Mureş
+Taito	JP
+Ternate	ID
+Toledo	PH
+Turku	FI
+Trieste	IT
+Tallahassee	US
+Townsville	AU
+Thanh Khe	VN	Thanh Khê
+Talhar	PK
+Thuan Thanh	VN	Thuận Thanh
+Taranto	IT
+Talca	CL
+Torun	PL	Toruń
+Tebessa	DZ	Tébessa
+Taguatinga	BR
+Tanjungbalai	ID
+Tottori-shi	JP
+Toyokawa	JP
+Tachikawa	JP
+Tirmiz	UZ
+Tsing Yi Town	HK
+Tangail	BD
+Tsentralnyi	UA
+Thi Tran GJai Tu	VN	Thị Trấn Đại Từ
+Tiaret	DZ
+Toliara	MG
+Teresopolis	BR	Teresópolis
+Tempe	US
+Tan Chau	VN	Tân Châu
+Teluknaga	ID
+Tomakomai	JP
+Tambaram	IN
+Timon	BR
+Tando Adam	PK
+Tlemcen	DZ
+Tunja	CO
+Temirtau	KZ
+Takaoka	JP
+Toulon	FR
+Tay Ho	VN	Tây Hồ
+Tuguegarao	PH
+Tonk	IN
+Tam Ky	VN	Tam Kỳ
+Thenali	IN
+Tongzhou	CN
+Taza	MA
+Trang Bang	VN	Trảng Bàng
+Tacheng	CN
+Tauranga	NZ
+Toledo	BR
+Tra Vinh	VN	Trà Vinh
+Taunggyi	MM
+Tahoua	NE
+Tuxtepec	MX
+Tarija	BO
+Tochigi	JP
+Tempe Junction	US
+Thot Not	VN	Thốt Nốt
+Tiraspol	MD
+Tuy Hoa	VN	Tuy Hòa
+Tema	GH
+Telford	GB
+Thanesar	IN	Thānesar
+Thi Tran Thuan Chau	VN	Thị Trấn Thuận Châu
+Talcahuano	CL
+Tordher	PK
+Tambacounda	SN
+Tama	JP
+Taozhou	CN
+Taishan	CN
+Tiruvannamalai	IN
+Teixeira de Freitas	BR
+Trois-Rivieres	CA	Trois-Rivières
+Tsuchiura	JP
+Teshi Old Town	GH
+Torrance	US
+Tres Lagoas	BR	Três Lagoas
+Touggourt	DZ
+Tinh Bien	VN	Tịnh Biên
+Timika	ID
+Teofilo Otoni	BR	Teófilo Otoni
+Tuzla	BA
+Trindade	BR
+Toowoomba	AU
+Tours	FR
+Tarragona	ES
+Tobruk	LY
+Torbat-e Heydariyeh	IR	Torbat-e Ḩeydarīyeh
+Tariba	VE	Táriba
+Tuong Mai	VN	Tương Mai
+Tasek Glugor	MY
+Tumxuk	CN
+Tay Ninh	VN	Tây Ninh
+Tyre	LB
+Tahta	EG	Ţahţā
+Thandwe	MM
+Thornton	US
+Talisay	PH
+Tarime	TZ
+Tondabayashicho	JP	Tondabayashichō
+Tottenham	GB
+Tychy	PL
+Tokat	TR
+Thousand Oaks	US
+Tatui	BR	Tatuí
+Thanh pho Song Cong	VN	Thành phố Sông Công
+Titagarh	IN	Titāgarh
+Tengyue	CN
+Topeka	US
+Tsuruoka	JP
+Tyoply Stan	RU
+Targowek	PL	Targówek
+Thaton	MM
+Telde	ES
+Toba Tek Singh	PK
+Tsaritsyno	RU
+Tabuk	PH
+Tekirdag	TR	Tekirdağ
+Titiwangsa	MY
+Tuz Khurmatu	IQ	Ţūz Khūrmātū
+Trento	IT
+Toa Payoh New Town	SG
+Thon Buri	TH
+Tsentralno-Miskyi	UA
+Torrejon de Ardoz	ES	Torrejón de Ardoz
+Troparevo	RU	Troparëvo
+Tarnow	PL	Tarnów
+Tebingtinggi	ID
+Tigwav	HT
+Tacurong	PH
+Tubarao	BR	Tubarão
+Taldykorgan	KZ
+Thung Khru	TH
+Tinsukia	IN
+Tshilenge	CD
+Taganskiy	RU
+Tinaquillo	VE
+Tandil	AR
+Taunsa	PK
+Tianfu	CN
+Tayabas	PH
+Thornhill	CA
+Tucurui	BR	Tucuruí
+Tangara da Serra	BR	Tangará da Serra
+Tungipara	BD
+Tando Muhammad Khan	PK
+Tung Chung	HK
+Tobolsk	RU
+Tokai	JP	Tōkai
+Taourirt	MA
+Talkha	EG	Ţalkhā
+Taonan	CN
+Tadepalligudem	IN
+Taipa	MO
+Tocoa	HN
+Terrebonne	CA
+Tuscaloosa	US
+Terni	IT
+Turhal	TR
+Temecula	US
+Thoi Lai	VN	Thới Lai
+Thunder Bay	CA
+Trincomalee	LK
+Taibai	CN
+Tadpatri	IN
+Tajimi	JP
+Tieli	CN
+Thohoyandou	ZA
+Taungoo	MM
+Toufen	TW
+Tokoza	ZA
+Tanza	PH
+Taling Chan	TH
+Texcoco de Mora	MX
+Tuyen Quang	VN	Tuyên Quang
+Toride	JP
+Tizi Ouzou	DZ
+Totonicapan	GT	Totonicapán
+Tongren	CN
+Tyler	US
+Teziutlan	MX
+Turgutlu	TR
+Taitung	TW
+Tanjung Pandan	ID
+Tepexpan	MX
+Tivaouane	SN
+Tulancingo	MX
+Tsuyama	JP
+Tokuyama	JP
+Tima	EG	Ţimā
+Twifu Praso	GH
+Torbat-e Jam	IR	Torbat-e Jām
+Thakurgaon	BD	Thākurgaon
+Tiebo	SN	Tiébo
+Trier	DE
+Tucupita	VE
+Tucuruvi	BR
+Taman Melawati	MY
+Tourcoing	FR
+Talara	PE
+Thimphu	BT
+Tatuape	BR	Tatuapé
+Thayetmyo	MM
+Trelew	AR
+Temixco	MX
+Tha Raeng	TH
+Tellicherry	IN
+Tumbes	PE
+Tema New Town	GH
+Tiruchengode	IN
+Tiko	CM
+Tiflet	MA
+The Woodlands	US
+Tangwu	CN
+Tuebingen	DE	Tübingen
+Tuerkmenbasy	TM	Türkmenbaşy
+Tanfang	CN
+Tartu	EE
+Thakhek	LA	Thakhèk
+Tual	ID
+Trenton	US
+Tuggeranong	AU
+Tan Binh	VN	Tân Bình
+Talavera de la Reina	ES
+Toms River	US
+Thul	PK
+Takayama	JP
+Tanda	IN	Tāndā
+Taikkyi	MM
+Tagaytay	PH
+Takasago	JP
+Tiefu	CN
+Taroudant	MA
+Thuong Cat	VN	Thượng Cát
+Tracy	US
+Tumaco	CO
+Toledo	ES
+Tulcan	EC	Tulcán
+Tagbilaran City	PH
+Tajrish	IR	Tajrīsh
+Treviso	IT
+Tecoman	MX	Tecomán
+Tarut	SA	Tārūt
+Torre del Greco	IT
+Tlaxcala	MX
+Tanjay	PH
+Trinidad	BO
+Timbuktu	ML
+Techiman	GH
+Troy	US
+Torrevieja	ES
+Troitsk	RU
+Tres Rios	BR	Três Rios
+Tanashicho	JP	Tanashichō
+Tamworth	GB
+Tamanghasset	DZ
+Tangping	CN
+Timoteo	BR	Timóteo
+Tiznit	MA
+Tatebayashi	JP
+Tallaght	IE
+Tustin	US
+Tres Coracoes	BR	Três Corações
+Tan-Tan	MA
+Telemaco Borba	BR	Telêmaco Borba
+Taixing	CN
+Tangjiazhuang	CN
+Talagang	PK
+Tefe	BR	Tefé
+Tikamgarh	IN	Tīkamgarh
+Tumen	CN
+Thanhlyin	MM
+Tupi	PH
+Torrent	ES
+Toyooka	JP
+Tanuku	IN
+Tome	JP
+Tsubame	JP
+Tsurusaki	JP
+Tiangua	BR	Tianguá
+Thawi Watthana	TH
+Tuban	ID
+Thanh Liet	VN	Thanh Liệt
+Takefu	JP
+Tarub	ID
+Turbat	PK
+Tezpur	IN
+Trujillo Alto	PR
+Tekstylnyk	UA
+Topi	PK
+Tura	IN
+Troisdorf	DE
+Tatsuno	JP
+Tosu	JP
+Targu Jiu	RO	Târgu Jiu
+Tatvan	TR
+Taman Senai	MY
+Tamiyah	EG	Ţāmiyah
+Tindivanam	IN
+Thaba Nchu	ZA
+Tala	EG	Talā
+Tailandia	BR	Tailândia
+Taliparamba	IN
+Turlock	US
+Temple	US
+Thi Tran Mao Khe	VN	Thị Trấn Mạo Khê
+Tando Jam	PK
+Takestan	IR	Tākestān
+Tokmok	KG
+Triyuga	NP
+Trujillo	VE
+Tolanaro	MG	Tôlanaro
+Tenri	JP
+Tanabe	JP
+Tongyeong	KR
+Thenkasi	IN
+Tsurugashima	JP
+Taungdwingyi	MM
+Tacarigua	VE
+Tournai	BE
+Thanlyin	MM
+Tripunittura	IN
+Toyoake	JP
+Tuymazy	RU
+Taj Pul	IN
+Tsuruga	JP
+Tanauan	PH
+Tangzhai	CN
+Tanjung Selor	ID
+Tamano	JP
+Tsushima	JP
+Tome-Acu	BR	Tomé-Açu
+Trapani	IT
+Tejen	TM
+Tomaszow Mazowiecki	PL	Tomaszów Mazowiecki
+Tabatinga	BR
+Tianliu	CN
+Targoviste	RO	Târgovişte
+Tataouine	TN
+Tarn Taran	IN
+Trang	TH
+Tepi	ET	Tēpī
+Tailai	CN
+Taihe	CN
+Togane	JP	Tōgane
+Tangxiang	CN
+Thai Hoa	VN	Thái Hòa
+Tanjong Malim	MY
+Tissemsilt	DZ
+Turayf	SA	Ţurayf
+Tatabanya	HU	Tatabánya
+Tu Son	VN	Từ Sơn
+Tulcea	RO
+Tupa	BR	Tupã
+Torremolinos	ES
+Tendo	JP	Tendō
+Torquay	GB
+Tultepec	MX
+Tulungagung	ID
+Tandur	IN
+Tianzhuang	CN
+Tongaat	ZA
+Tecate	MX
+Tamarac	US
+Taunton	GB
+Tomigusuku	JP
+Talavera	PH
+Taman Senawang Indah	MY
+Tikhoretsk	RU
+Tamana	JP
+Taloqan	AF
+Tuapse	RU
+Tshela	CD
+Tadepalle	IN	Tādepalle
+Tirupattur	IN
+Tulangan Utara	ID
+Tohana	IN	Tohāna
+Thanh Pho Uong Bi	VN	Thành Phố Uông Bí
+Tetovo	MK
+Tagajo-shi	JP	Tagajō-shi
+Trnava	SK
+Tiquipaya	BO
+Tonypandy	GB
+Tulare	US
+Tanba	JP
+Tinongan	PH
+Tikhvin	RU
+Tenkodogo	BF
+Taoluo	CN
+Tempelhof	DE
+Trikala	GR	Tríkala
+Taylor	US
+Tamba	JP
+Tunasan	PH
+Tianchang	CN
+Tiptur	IN	Tiptūr
+Tarnowskie Gory	PL	Tarnowskie Góry
+Tahe	CN
+Terre Haute	US
+Tartagal	AR
+Tianpeng	CN
+Troyes	FR
+Towada	JP
+Tynemouth	GB
+Tacuarembo	UY	Tacuarembó
+Taylorsville	US
+Takaishi	JP
+Taitou	CN
+Tahara	JP
+Trinidad	CU
+Taozhuang	CN
+Tczew	PL
+Tanay	PH
+Temerluh	MY
+Tuanbao	CN
+Tutoia	BR	Tutóia
+Tashan	CN
+Taua	BR	Tauá
+Talnakh	RU
+Thiruvarur	IN
+Tessaoua	NE
+Tokoname	JP
+Taifu	CN
+Toki	JP
+Trencin	SK	Trenčín
+Taby	SE	Täby
+Tabaco	PH
+Taquara	BR
+Trang Bom	VN	Trảng Bom
+Taquaritinga	BR
+Talagante	CL
+Tiruvalla	IN
+Thanbyuzayat	MM
+Tinley Park	US
+Tilhar	IN
+Tres Pontas	BR	Três Pontas
+Taunton	US
+Tirurangadi	IN	Tirūrangādi
+Tennala	IN
+Talegaon Dabhade	IN	Talegaon Dābhāde
+Tarneit	AU
+Trairi	BR
+Teghra	IN
+Turbaco	CO
+Tiruvallur	IN
+Tirur	IN
+Toumodi	CI
+Tran Van Thoi	VN	Trần Văn Thời
+Tirhanimine	MA	Tirhanimîne
+Tsevie	TG	Tsévié
+Takizawa	JP
+Tlokweng	BW
+Tonsberg	NO	Tønsberg
+Tiruttangal	IN
+Taliwang	ID
+Torrelavega	ES
+Tamiami	US
+Towson	US
+Tallang-dong	KR
+Tharyarwady	MM
+Teramo	IT
+Trani	IT
+Timashyovsk	RU
+Tandoni	IN	Tāndoni
+Tuni	IN
+Tokamachi	JP	Tōkamachi
+Tome	CL	Tomé
+Tingo Maria	PE	Tingo María
+Tanjungagung	ID
+Thai Binh	VN	Thái Bình
+Tangzhang	CN
+Tha Maka	TH
+Tan Uyen	VN	Tân Uyên
+Taoyuan	CN
+Trichardt	ZA
+Tramandai	BR	Tramandaí
+Tukh	EG	Ţūkh
+Terbanggi Besar	ID
+Thongwa	MM
+Tomiya	JP
+Tarhuna	LY
+Tengrela	CI	Tengréla
+Tres Arroyos	AR
+Tavsanli	TR	Tavşanlı
+Tiberias	IL
+Tarbes	FR
+Ta Khmau	KH
+Thodupuzha	IN
+Thomazeau	HT
+Thi Tran Phuoc Buu	VN	Thị Trấn Phước Bửu
+Tiu Keng Leng	HK
+Tagawa	JP
+Tijucas	BR
+Tachilek	MM
+Takab	IR	Takāb
+The Villages	US
+Tuytepa	UZ	Tŭytepa
+Tarma	PE
+Tulun	RU
+Teoloyucan	MX
+Tigard	US
+Tirumangalam	IN
+The Trails of Frisco	US
+Tadmur	SY
+The Hammocks	US
+Tarif Kalba	AE	Ţarīf Kalbā
+Tundla	IN	Tūndla
+Tobias Barreto	BR
+Teplice	CZ
+Tocumen	PA
+Tolga	DZ
+Turbo	CO
+Tarnobrzeg	PL
+Tafo	GH
+Tuyserkan	IR	Tūyserkān
+Taxco de Alarcon	MX	Taxco de Alarcón
+Tubod	PH
+Torbali	TR	Torbalı
+Tateyama	JP
+Tirupparangunram	IN
+Taman Melati	MY
+Tipitapa	NI
+Treptow	DE
+Tukuyu	TZ
+Tabas	IR
+Tarkwa	GH
+Tsukubamirai	JP
+Takashimadaira	JP
+Thi Tran Ngai Giao	VN	Thị Trấn Ngải Giao
+Trstenik	RS
+Tanjung Balai	ID
+Takahama	JP
+Tucano	BR
+Talinding	GM
+Tonami	JP
+Tamluk	IN	Tamlūk
+Trollhaettan	SE	Trollhättan
+Torzhok	RU
+Tororo	UG
+Tafi Viejo	AR	Tafí Viejo
+Tovar	VE
+Titao	BF
+Tevragh Zeina	MR
+Takua Pa	TH
+Tunduru	TZ
+Tanalur	IN	Tānālūr
+Takeo	JP
+Tomioka	JP
+Tierra Blanca	MX
+Tremembe	BR	Tremembé
+Texas City	US
+Twin Falls	US
+Tire	TR
+Tsiroanomandidy	MG
+Thi Tran GJam Ha	VN	Thị Trấn Đầm Hà
+Tipton	GB
+Takashima	JP
+Tlapa de Comonfort	MX
+Tighri	IN
+Tizimin	MX	Tizimín
+Tombua	AO	Tômbua
+Twante	MM
+Tay Mo	VN	Tây Mỗ
+Timbauba	BR	Timbaúba
+Timbo	BR	Timbó
+Thoubal	IN	Thoubāl
+Tinghir	MA
+Tindouf	DZ
+Titusville	US
+Tangba	CN
+Takikawa	JP
+Taman Permas Jaya	MY
+Tuckahoe	US
+Tumsar	IN
+Thiruthani	IN
+Tikapur	NP	Ṭikāpur
+Thi Tran Sao Vang	VN	Thị Trấn Sao Vàng
+Tondalam	IN
+Thionville	FR
+Thatta	PK
+Tulkarm	PS	Ţūlkarm
+Turnhout	BE
+Tamworth	AU
+Tchaourou	BJ
+Tutayev	RU
+Tamu	MM
+Thun	CH
+Taketoyo	JP
+Torre Annunziata	IT
+Teupasenti	HN
+Turda	RO
+Tizayuca	MX
+Tarauaca	BR	Tarauacá
+Transcona	CA
+Tushan	CN
+Tucupido	VE
+Tuusula	FI
+Taifa	GH
+Tha Yang	TH
+Talence	FR
+Than	IN	Thān
+Tikrit	IQ	Tikrīt
+Thin Gan Kyun Gyi	MM
+Talghar	KZ
+Tieqiao	CN
+Tuntum	BR
+Tromso	NO	Tromsø
+Tres Cantos	ES
+Tadjenanet	DZ
+Tullus	SD
+Timmins	CA
+The Colony	US
+Tiancheng	CN
+Torres	BR
+Teboulba	TN
+Taman Greenwood	MY
+Tatkon	MM
+Tazoult-Lambese	DZ
+Trikonavattam	IN
+Tine Biougra	MA
+Tortuguitas	AR
+Triprangod	IN
+Timizart	DZ
+Tagbina	PH
+Tecuci	RO
+Toritama	BR
+Tebesbest	DZ
+Taounate	MA
+Tuxiang	CN
+Trowbridge	GB
+Talcher	IN	Tālcher
+Tumba	SE
+Turaif	SA
+Thottada	IN
+Tiel	NL
+Toyosu	JP
+Tarawa	KI
+Talas	KG
+Tosno	RU
+Tucuma	BR	Tucumã
+Taki	IN	Tāki
+Teaneck	US
+Tuquerres	CO	Túquerres
+Tubarjal	SA	Ţubarjal
+Tatsunocho-tominaga	JP	Tatsunochō-tominaga
+Taman Sri Sinar	MY
+Telychka	UA
+Trenque Lauquen	AR
+Tighenif	DZ
+Thakurdwara	IN
+Taal	PH
+Tamba-Sasayama	JP
+Tarutung	ID
+Tavda	RU
+Tay Tuu	VN	Tây Tựu
+Tera	NE	Téra
+Tetu	KE
+Tirkadavur	IN	Tirkadavūr
+Talipapa	PH
+Teotonio Vilela	BR	Teotônio Vilela
+Tulsipur	NP	Tulsi̇̄pur
+Talata Mafara	NG
+Tambopata	PE
+Tuvagudi	IN	Tuvāgudi
+The Acreage	US
+Taibao	TW
+Tallbisah	SY	Tallbīsah
+Tank	PK
+Tunuyan	AR	Tunuyán
+Tandlianwala	PK
+Tinaco	VE
+Tepotzotlan	MX	Tepotzotlán
+Thoi Binh	VN	Thới Bình
+Thanatpin	MM
+Tirupati NMA	IN
+Tasgaon	IN	Tāsgaon
+Tarikere	IN
+Tayshet	RU
+Tsubata	JP
+Tiete	BR	Tietê
+Tumeremo	VE
+Talattala	IN
+Taybad	IR	Tāybād
+Tonekabon	IR	Tonekābon
+Taman Tun Dr Ismail	MY
+Turiacu	BR	Turiaçu
+Tozeur	TN
+Tynda	RU
+Tanjung	ID
+Texarkana	US
+Tsz Wan Shan	HK
+Tomobe	JP
+Tinnanur	IN	Tinnanūr
+Tange	CN
+Tokar	SD	Tokār
+Tursunzoda	TJ
+Tamra	IL
+Talas	TR
+Tuensang	IN
+Tegel	DE
+Tilda Newra	IN
+Temryuk	RU
+Temblador	VE
+Tamamura	JP
+Temple City	US
+Truganina	AU
+Teruel	ES
+Tonbridge	GB
+Tchibanga	GA
+Tomelloso	ES
+Trumbull	US
+Teykovo	RU
+Tyldesley	GB
+Tanda	CI
+Talakkad	IN	Talakkād
+Tit Mellil	MA
+Tagudin	PH
+Tambolaka	ID
+Tupelo	US
+Tibati	CM
+Tangi	PK
+Torre-Pacheco	ES
+Tuljapur	IN	Tuljāpur
+Tremblay-en-France	FR
+Tala	MX
+Tai Koo	HK
+Tlapacoyan	MX
+Tahuna	ID
+Tha Bo	TH
+Taastrup	DK
+Tcheboa	CM	Tchéboa
+Tamura	JP
+Tunceli	TR
+Tortosa	ES
+Tangkak	MY
+Tiassale	CI	Tiassalé
+Torrington	US
+Tianzhong	TW
+Tuttlingen	DE
+Taikoo Shing	HK
+Targovishte	BG
+Theunissen	ZA
+Tudela	ES
+Teresa	PH
+Tadif	SY	Tādif
+Ti Port-de-Paix	HT
+Thabazimbi	ZA
+Tibiri	NE
+Tecpan Guatemala	GT	Tecpán Guatemala
+Teremky	UA
+Trekhgornyy	RU	Trëkhgornyy
+Trebic	CZ	Třebíč
+Tucacas	VE
+Tabor	CZ	Tábor
+Tsuma	JP
+Totton	GB
+Tobelo	ID
+Titlagarh	IN	Titlāgarh
+Tabount	MA
+Tudiyalur	IN	Tudiyalūr
+Toon	JP	Tōon
+Tai Kok Tsui	HK
+Throgs Neck	US
+Tabanan	ID
+Tangyan	MM
+Trinec	CZ	Třinec
+Thana Bhawan	IN	Thāna Bhawan
+Tondano	ID
+Trebinje	BA
+Tooele	US
+Thi Tran Lam Son	VN	Thị Trấn Lam Sơn
+Taiobeiras	BR
+Touros	BR
+Tumbi	TZ
+Tanggulangin	ID
+Tangua	BR	Tanguá
+Thi Tran Pho Lu	VN	Thị Trấn Phố Lu
+Teutonia	BR	Teutônia
+Ticul	MX
+Tangjin	KR
+Taranagar	IN	Tārānagar
+Tamalous	DZ
+Tenosique	MX
+Tewulike	CN
+Thuraiyur	IN
+Thivai	GR	Thívai
+Tawaramoto	JP
+Tiruchchendur	IN
+Tirat Karmel	IL
+Turaiyur	IN	Turaiyūr
+Thenhippalam	IN
+Taman Pelangi	MY
+Tatau	MY
+Thamesmead	GB
+Taolin	CN
+Tienen	BE
+Talikota	IN	Tālīkota
+Thonon-les-Bains	FR
+Turilandia	BR	Turilândia
+Takahashi	JP
+Tirumuruganpundi	IN	Tirumuruganpūndi
+Thanneermukkom	IN
+Tandalti	SD	Tandaltī
+Tracuateua	BR
+Tafas	SY	Ţafas
+Thornton-Cleveleys	GB
+Travnik	BA
+Tigre	AR
+Termoli	IT
+Taman Seremban Jaya	MY
+Tsuru	JP
+Terracina	IT
+Tsugaru	JP
+Toretsk	UA
+Tillaberi	NE	Tillabéri
+Tabuleiro do Norte	BR
+Tud	EG	Ţūd
+Tamesna	MA
+Tongjing	CN
+Tantoyuca	MX
+Topki	RU
+Takehara	JP
+Tarakeswar	IN
+Tifra	IN	Tifrā
+Tagoloan	PH
+Telimele	GN	Télimélé
+Toenisvorst	DE	Tönisvorst
+Tahla	MA
+Tlajomulco de Zuniga	MX	Tlajomulco de Zúñiga
+Taramangalam	IN	Tāramangalam
+Tirukkoyilur	IN
+Taunusstein	DE
+Teknaf	BD	Teknāf
+Tomi	JP	Tōmi
+Togitsu	JP
+Trau Quy	VN	Trâu Quỳ
+Tambo Grande	PE
+Taiping	CN
+Taman Scientex	MY
+Taman Universiti	MY
+Tianducheng	CN
+Tokai	MY
+Tulu Bolo	ET
+Talaja	IN	Talāja
+Tebourba	TN
+Triunfo	BR
+Tsiombe	MG
+Tongeren	BE
+Tequisquiapan	MX
+Tallkalakh	SY
+Tu Bong	VN	Tu Bông
+Thiais	FR
+Tangub	PH
+Tongxi	CN
+Tuomuwusitang	CN
+Tokmak	UA
+Turek	PL
+Tabou	CI
+Tirukkalikkunram	IN
+Thomson	SG
+Talakkolattur	IN
+Trutnov	CZ
+Thal	PK
+Tewksbury	US
+Tela	HN
+Trelleborg	SE
+Tarsadi	IN
+Timaru	NZ
+Tambunan	MY
+Tayyibat al Imam	SY	Ţayyibat al Imām
+Tenes	DZ	Ténès
+Totana	ES
+Tequila	MX
+Timbiras	BR
+Tabira	BR
+Tournefeuille	FR
+Tanah Merah	MY
+Tame	CO
+Trenggalek	ID
+Tocache	PE
+Tandag	PH
+Touboro	CM
+Touba	CI
+Turrialba	CR
+Tres Marias	BR	Três Marias
+Tiaoshi	CN
+Turnu Magurele	RO	Turnu Măgurele
+Tanuma	JP
+Tecamachalco	MX
+Tarnaveni	RO	Târnăveni
+Tekkali	IN
+Tula de Allende	MX
+Toshbuloq	UZ
+Tainai	JP
+Terme	TR
+Trappes	FR
+Tomilino	RU
+Truskavets	UA
+Turubah	SA
+Tampin	MY
+Thung Song	TH
+Tikil Dingay	ET
+Talamba	PK
+Tupanatinga	BR
+Terny	UA
+Tizi Gheniff	DZ
+Tharad	IN	Tharād
+Terneuzen	NL
+Tapah Road	MY
+Termas de Rio Hondo	AR	Termas de Río Hondo
+Toyoshina	JP
+Traipu	BR
+Trittala	IN	Trittāla
+Tristan Suarez	AR	Tristán Suárez
+Takahagi	JP
+Theniet el Had	DZ
+Tomohon	ID
+Tehri	IN
+Tucker	US
+Tanout	NE
+Tuxpan	MX
+Tepeaca	MX
+Tarui	JP
+Tamansourt	MA
+Teyateyaneng	LS
+Taverny	FR
+Tualatin	US
+Tanguieta	BJ	Tanguiéta
+Thomasville	US
+Tikkotti	IN
+Taupo	NZ
+Tara	RU
+Tawakule	CN
+Ternivka	UA
+Thuwal	SA
+Traralgon	AU
+Takada	JP
+Taungup	MM
+Triggiano	IT
+Tha Muang	TH
+Tekeli	KZ
+Tripoli	GR	Trípoli
+Teapa	MX
+Tujunga	US
+Tosayamadacho-nakano	JP	Tosayamadachō-nakano
+Tsaratanana	MG
+Tayu	ID
+Terdal	IN	Terdāl
+Taloda	IN
+Tougan	BF
+Tirmitine	DZ
+Telerghma	DZ
+Tierralta	CO
+Tamboril	BR
+Tekkalakote	IN
+Tono	JP	Tōno
+Tralee	IE
+Tianwei	TW
+Temse	BE
+Twentynine Palms	US
+Taman OUG	MY
+Tirawari	IN	Tirāwari
+Telabastagan	PH
+Treinta y Tres	UY
+Thodiyoor	IN
+Toyo	JP	Tōyō
+Terlizzi	IT
+Tha Kham	TH
+Tatarka	UA
+Toin	JP	Tōin
+Teluk Dalam	ID
+Tecax	MX
+Tosa	JP
+Temple Terrace	US
+Thetford-Mines	CA
+Tchamba	TG
+Tejupilco de Hidalgo	MX
+Tougue	GN	Tougué
+Talikkulam	IN
+The Palm Jumeirah	AE
+Tupaciguara	BR
+Thatcham	GB
+Tres Passos	BR	Três Passos
+Tocopilla	CL
+Thamaga	BW
+Tanabi	BR
+Tebedu	MY
+Taquari	BR
+Tirora	IN	Tirorā
+Tatarsk	RU
+Teluk Nibung	ID
+Tanjungtiram	ID
+Thazhecode	IN
+Taman Desa	MY
+Treviglio	IT
+Tres de Maio	BR	Três de Maio
+Tarana	IN	Tarāna
+Tacaratu	BR
+Thetford	GB
+Takum	NG
+Thirunavaya	IN
+Talwara	IN	Talwāra
+Tijara	IN	Tijāra
+Tres Isletas	AR
+Tattankuttai	IN	Tattānkuttai
+Tuwaite	CN
+Trafalgar	ES
+Tarpon Springs	US
+Tandai	SB
+Taluker Char Doani	BD
+Tamazunchale	MX
+Teck Whye	SG
+Tapejara	BR
+Tsim Sha Tsui	HK
+Tiruppuvanam	IN
+Tbilisskaya	RU
+Torres Vedras	PT
+Tres Coroas	BR	Três Coroas
+Tiebissou	CI	Tiébissou
+Thiruthuraipoondi	IN
+Torcy	FR
+Tombel	CM
+Tbeng Meanchey	KH
+Thi Tran Na Duong	VN	Thị Trấn Na Dương
+Triolet	MU
+Taquarituba	BR
+Tayga	RU
+Tak	TH
+Thi Tran Van Du	VN	Thị Trấn Vân Du
+Takelsa	TN
+Trotwood	US
+Topolcany	SK	Topoľčany
+Tegina	NG
+Tucani	VE	Tucaní
+Tosya	TR
+Teremky-II	UA
+Troitskaya	RU
+Teocaltiche	MX
+Tia Juana	VE	Tía Juana
+Tisaiyanvilai	IN
+Tansen	NP	Tānsen
+Thornlie	AU
+Tadotsu	JP
+Tash-Kumyr	KG
+Trucuk	ID
+Tacoronte	ES
+Tamandare	BR	Tamandaré
+Todaraisingh	IN
+Teloloapan	MX
+Tabay	VE
+Tallkayf	IQ
+Tuneri	IN	Tūnēri
+Takahata	JP
+thi xa Quang Tri	VN	thị xã Quảng Trị
+Terrytown	US
+Tamboril	DO
+Tonota	BW
+Tam Giang	VN
+Tapa	IN
+Turabah	SA
+Tecumseh	CA
+Tatsuno-kita	JP
+Tata	HU
+Tharangambadi	IN
+Tchollire	CM	Tcholliré
+Thiruvankulam	IN
+Tiruverumbur	IN	Tiruverumbūr
+Taesal-li	KR
+Trangsund	SE	Trångsund
+Tearce	MK
+Tochio-honcho	JP	Tochio-honchō
+Truro	GB
+Trikarpur South	IN	Trikarpūr South
+Todabhim	IN
+Tiruchanur	IN
+Termini Imerese	IT
+Trinidad	UY
+Tittagudi	IN
+Tremont	US
+Trebisov	SK	Trebišov
+Tocantinopolis	BR	Tocantinópolis
+Tsumeb	NA
+Tixtla de Guerrero	MX
+Tashtagol	RU
+Tomares	ES
+Torokszentmiklos	HU	Törökszentmiklós
+The Crossings	US
+Takabo	JP	Takabō
+Tortona	IT
+Tenno	JP	Tennō
+Takanawa	JP
+Tram Chim	VN	Tràm Chim
+Tog Wajaale	SO
+Takinomiya	JP
+Tongyangdao	CN
+Tequixquiac	MX
+Taoru	IN	Tāoru
+Tulsipur	IN	Tulsīpur
+Trizidela do Vale	BR
+Tha Mai	TH
+Tejar	CR
+Tizi-n-Tleta	DZ
+Triparappu	IN
+Tsirang	BT
+Timurni	IN
+Thornaby-on-Tees	GB
+Tanjung Sepat	MY
+Tabligbo	TG
+Tiverton	GB
+Tafire	CI	Tafiré
+Tupiza	BO
+Teodoro Sampaio	BR
+Thi Tran Tien Yen	VN	Thị Trấn Tiên Yên
+Timimoun	DZ
+Tinde	TZ
+Toubakoura	ML
+Tsurugi-asahimachi	JP
+Tekane	MR	Tékane
+Taveta	KE
+Tivoli	IT
+Tubmanburg	LR
+Torre del Mar	ES
+Toyohama	JP
+Taphan Hin	TH
+Toguchin	RU
+Tsz Ching Estate	HK
+Tongjiaxi	CN
+Tanglin	SG
+Tazah Khurmatu	IQ	Tāzah Khūrmātū
+Torrelodones	ES
+Tenango de Arista	MX
+Tauramena	CO
+Tiran	IR	Tīrān
+Tepecik	TR
+Tsukumiura	JP
+Tsetserleg	MN
+Timbiqui	CO	Timbiquí
+Taylors	US
+Toviklin	BJ
+Trat	TH
+Tsawwassen	CA
+The Beaches	CA
+Takaba	KE
+Tammampatti	IN
+Tanki Leendert	AW
+Tambau	BR	Tambaú
+Tustin Legacy	US
+Terrier Rouge	HT
+Tekari	IN	Tekāri
+Tiom	ID
+Telsiai	LT
+Taperoa	BR	Taperoá
+Traunreut	DE
+Taurage	LT
+Terek	RU
+Teofilandia	BR	Teofilândia
+Tinja	TN
+Troyan	BG
+Telhara	IN	Telhāra
+Thiene	IT
+Thorncliffe Park	CA
+Townline	CA
+Talala	IN
+Teliamura	IN
+Trussville	US
+Tabursuq	TN
+Taibet	DZ	Taïbet
+Torqabeh	IR	Ţorqabeh
+Tadmait	DZ	Tadmaït
+Tambuwal	NG
+Tornio	FI
+Thaikkattussery	IN
+Tai Wo Hau	HK
+Tor Lupara	IT
+Tortiya	CI
+Tchin Tabaraden	NE	Tchin Tabaradèn
+Trofa	PT
+Touih	CI
+Tervuren	BE
+Tibagi	BR
+Talwandi Sabo	IN	Talwandi Sābo
+Toktogul	KG
+Takanosu	JP
+Tilpat	IN
+Targu Neamt	RO	Târgu Neamţ
+Terrazas del Valle	MX
+Tufanganj	IN	Tufānganj
+Taloc	PH
+Tartar	AZ
+Tilili	ET	Tīlīlī
+Tanhacu	BR	Tanhaçu
+Timayy al Imdid	EG	Timayy al Imdīd
+Tewkesbury	GB
+Tomboco	AO	Tombôco
+Tubbergen	NL
+Takedamachi	JP
+Tata	MA
+Thi Tran Nuoc Hai	VN	Thị Trấn Nước Hai
+Tomaszow Lubelski	PL	Tomaszów Lubelski
+Tsuruda	JP
+Thomastown	AU
+Tegelen	NL
+Thi Tran GJat GJo	VN	Thị Trấn Đất Đỏ
+Takanabe	JP
+Thiadiaye	SN
+Thi Tran That Khe	VN	Thị Trấn Thất Khê
+Tyrnyauz	RU
+Timotes	VE
+Targu Secuiesc	RO	Târgu Secuiesc
+Tuqiang	CN
+Ternate	PH
+Torit	SS
+Tolu Viejo	CO	Tolú Viejo
+Tukwila	US
+Ticinese	IT
+Tupancireta	BR	Tupanciretã
+Tandahimba	TZ
+Templeton-Est	CA
+Tropicana Indah	MY
+Turmalina	BR
+Takhatpur	IN
+Tai Wai	HK
+Thambon Na Mueang	TH
+Telavi	GE
+Tias	ES	Tías
+Time	NO
+Tabarka	TN
+Talitay	PH
+Tres Barras	BR	Três Barras
+Tirumeshi	IN
+Tuscany	CA
+Tamuning	GU
+Tongelre	NL
+Tysons	US
+Tomba kanssa	GN
+Trostyanets	UA
+Tadjoura	DJ
+Teltow	DE
+Tunis	EG	Tūnis
+Teminabuan	ID
+Terrace	CA
+Trecate	IT
+Taquarana	BR
+Teguise	ES
+Tuen Mun San Hui	HK
+Telgte	DE
+Tamenglong	IN
+Tajerouine	TN
+Taung Thu Kone	MM
+Telok Blangah	SG
+Tiruppalai	IN	Tiruppālai
+Tielt	BE
+Tasova	TR	Taşova
+The Peak	HK
+Tumwater	US
+Tonggu	CN
+Tomar	PT
+Tutong	BN
+Tarumizu	JP
+Tullahoma	US
+Tha Ruea	TH
+Talitsa	RU
+Torur	IN	Torūr
+Tshitereke	ZA
+Thornbury	AU
+Tiruvattar	IN	Tiruvattār
+Torhout	BE
+Terra Santa	BR
+Tonantins	BR
+Twinsburg	US
+Tadikombu	IN	Tādikombu
+Trzebinia	PL
+Thorold	CA
+Tuohula	CN
+Tamazula de Gordiano	MX
+Takenotsuka	JP
+Torgau	DE
+Tiruvankod	IN
+Tak Long Estate	HK
+Tongle	CN
+Tillsonburg	CA
+Tyagadurgam	IN	Tyāgadurgam
+Toshloq	UZ
+Tutume	BW
+Tarko-Sale	RU
+Turinsk	RU
+Torquay	AU
+Taftan	PK
+Trudovoye	RU
+Tondi	IN
+Taft	IR
+Thoen	TH
+Traunstein	DE
+Turar Ryskulov	KZ
+Tsukawaki	JP
+Thakurganj	IN	Thākurganj
+Thasra	IN	Thāsra
+Tlaquiltenango	MX
+Taio	BR	Taió
+Talod	IN
+Taku	JP
+Tromsdalen	NO
+Tourlaville	FR
+Tulum	MX
+Thala	TN
+Trikarpur North	IN	Trikarpūr North
+Tiquisate	GT
+Tezu	IN
+Tarifa	ES
+Tettnang	DE
+Terra Roxa	BR
+Templeogue	IE
+Tamallalt	MA
+Thara	IN
+Tepa	GH
+Tolosa	ES
+Tirumala	IN
+Tarakea	TZ
+Tubize	BE
+Teloi Kanan	MY
+Tsuha	JP
+Tres de Mayo	MX
+Tiquisio	CO
+Titabor Town	IN
+Tizi Rached	DZ
+Tarabya	TR
+Thi Tran Trung Khanh	VN	Thị Trấn Trùng Khánh
+Tacony	US
+Tekwane	ZA
+Tral	IN	Trāl
+Teo	ES
+Tshiame	ZA
+Taufkirchen	DE
+Tinton Falls	US
+Tartarugalzinho	BR
+Tunapuna	TT
+Times Square	US
+Toba	JP
+Takoma Park	US
+Tharu Shah	PK
+Tiffin	US
+Toul	FR
+Terenos	BR
+Tai Shui Hang	HK
+Templin	DE
+Taradale	CA
+Tijucas do Sul	BR
+Tapolca	HU
+Tai Mei Tuk	HK
+Tebela	ET
+Tajpur	IN	Tājpur
+Tallmadge	US
+Thi Tran Ba Che	VN	Thị Trấn Ba Chẽ
+Taskoeprue	TR	Taşköprü
+Tuantian	CN
+Tembedgha	MR
+Tadigadapa	IN	Tādigadapa
+Tzaneen	ZA
+Tanji	GM
+Tillmans Corner	US
+Tonj	SS
+Tres Valles	MX
+Thorne	GB
+Tiszaujvaros	HU	Tiszaújváros
+Takhatgarh	IN
+Talwandi Bhai	IN
+Tui	ES
+Tak Bai	TH
+Te Atatu South	NZ
+Torvaianica	IT
+Tekkekoey	TR	Tekkeköy
+Tuchang	CN
+Terra Boa	BR
+Tsuiki	JP
+Tangla	IN
+Tena	EC
+Traiguen	CL	Traiguén
+Tanque Novo	BR
+Tejucuoca	BR	Tejuçuoca
+Tradate	IT
+Toay	AR
+Taleigao	IN
+Terzigno	IT
+Tirebolu	TR
+Tensta	SE
+Tangfang	CN
+Takanini	NZ
+Trentola-Ducenta	IT
+Teonthar	IN
+Takatsukadai	JP
+Tapaua	BR	Tapauá
+Taxkowruek	CN	Taxkowrük
+Ting Kau	HK
+Tado	CO	Tadó
+Trung Phung	VN	Trung Phụng
+Terrell	US
+Tapiramuta	BR	Tapiramutá
+Tulle	FR
+Templestowe	AU
+Torremaggiore	IT
+Tezoyuca	MX
+Teboulbou	TN
+Tibau do Sul	BR
+Terra Rica	BR
+Tassin-la-Demi-Lune	FR
+Trzcianka	PL
+Tobre	BJ	Tobré
+Tanakpur	IN
+Tanque Verde	US
+Tupungato	AR
+Torrox	ES
+Tiwi	PH
+Tuchkovo	RU
+Tin Wan	HK
+Thaba-Tseka	LS
+Togoshi	JP
+Tifton	US
+Thorapadi	IN
+Tuerkmengala	TM	Türkmengala
+Tobetsu	JP	Tōbetsu
+Touagui	CI
+Trajpar	IN
+Troutdale	US
+Thap Than	TH
+Tahlequah	US
+Tessenderlo	BE
+Tadaoka-higashi	JP
+Trinity-Bellwoods	CA
+Tarrega	ES	Tàrrega
+Tolentino	IT
+Tafresh	IR
+Turgutreis	TR
+Tasbuget	KZ
+Tita	BF
+Tostado	AR
+Tonder	DK	Tønder
+The Gap	AU
+Tianjia	CN
+Taree	AU
+Toukountouna	BJ
+Tamuin	MX	Tamuín
+Tingi	TZ
+Tikri Kalan	IN	Tikri Kalān
+Truckee	US
+Thimiri	IN
+Teolocholco	MX
+Teopisca	MX
+Tooting	GB
+Tremedal	BR
+Tocantins	BR
+Tukums	LV
+Thenia	DZ
+Thiruvaiyaru	IN
+Tarqui	CO
+Trubchevsk	RU
+Tevaram	IN	Tevāram
+Thi Tran Viet Quang	VN	Thị Trấn Việt Quang
+Tonga	CM
+To	BF	Tô
+Tongging	ID
+Trudivskyi	UA
+Tullinge	SE
+Torodi	NE
+Thulamahashi	ZA
+Tsotsin-Yurt	RU
+Telfs	AT
+Trento	PH
+Tlokoeng	ZA
+Taqah	OM	Ţāqah
+Thubelihle	ZA
+Tupi Paulista	BR
+Toma	BF
+Tadley	GB
+Tammenga	SR
+Thandla	IN
+Talladega	US
+Tintane	MR	Ṭinṭâne
+Taylor-Massey	CA
+Tieshan	CN
+Tarancon	ES	Tarancón
+To Kwa Wan	HK
+Tilst	DK
+Toyoyama	JP
+Terra Preta	BR
+Tullamore	IE
+Tubas	PS	Ţūbās
+Talacogon	PH
+Tachiarai	JP
+Tosham	IN	Toshām
+Toneri	JP
+Thap Khlo	TH
+Teodoro Schmidt	CL
+Titirangi	NZ
+Tergnier	FR
+Tindal	IN
+Tung Tau Estate	HK
+Tavares	US
+Tirthahalli	IN	Tīrthahalli
+Terrace Heights	US
+Taylors Hill	AU
+Turaru	BR
+Tocancipa	CO	Tocancipá
+Todi	IT
+Tordera	ES
+Taka-Toeoeloe	FI	Taka-Töölö
+Tsimlyansk	RU
+The Dalles	US
+Teolandia	BR	Teolândia
+Tuzantla	MX
+Tagas	PH
+Tapurah	BR
+Torredembarra	ES
+Tanjia	CN
+Thekkumkara	IN
+Tepeapulco	MX
+Trairao	BR	Trairão
+Tepalcatepec	MX
+Traverse City	US
+Te Atatu Peninsula	NZ
+Tasucu	TR	Taşucu
+Tipasa	DZ
+Taylors Lakes	AU
+Trbovlje	SI
+Tetla	MX
+Totteridge	GB
+Tavira	PT
+Toyoda	JP
+Tiong Bahru Estate	SG
+Tecpan de Galeana	MX	Técpan de Galeana
+Tirunageswaram	IN	Tirunāgeswaram
+Tottenham Hale	GB
+Three Lakes	US
+Thilogne	SN
+Tamaru	JP
+Tamarana	BR
+Trossingen	DE
+Tulchyn	UA
+Torres Novas	PT
+Takasaka	JP
+Tavros	GR	Távros
+Thompson	CA
+Troon	GB
+Tiergarten	DE
+Teignmouth	GB
+Tal	IN	Tāl
+Thottiyam	IN
+Tonawanda	US
+Tolland	US
+Taruma	BR	Tarumã
+Tenafly	US
+Tizapan el Alto	MX	Tizapán el Alto
+Tredegar	GB
+Tori-Bossito	BJ
+Tianhe	CN
+Tushi	CN
+Tlaxco	MX
+Thiruvidaimaruthur	IN
+Tel Mond	IL
+Tabalosos	PE
+Tarascon	FR
+Tarumirim	BR
+Trou aux Biches	MU
+Takanodai	JP
+Tapes	BR
+Thuin	BE
+Tosagua	EC
+Thornton Heath	GB
+Teixeira	BR
+Torre del Campo	ES
+Targuist	MA
+Teulada	ES
+Te Aro	NZ
+Thazhakara	IN
+Thibodaux	US
+Tuogerigaizi	CN
+Ternat	BE
+Taucha	DE
+Tranas	SE	Tranås
+Tantramar	CA
+Tonya	TR
+Tengampudur	IN	Tengampudūr
+Tecuala	MX
+Turnov	CZ
+Tokoroa	NZ
+Tenente Portela	BR
+Tabuse	JP
+Thornlands	AU
+Tabata	JP
+Taglio	IT
+Tracunhaem	BR	Tracunhaém
+That Phanom	TH
+Tihuatlan	MX
+Tendukheda	IN	Tendūkheda
+Tetiiv	UA
+Tako	JP
+Thermi	GR	Thérmi
+Tacaimbo	BR	Tacaimbó
+Tanakkangulam	IN
+Turvo	BR
+Taloje	IN
+Tapaninkylae	FI	Tapaninkylä
+Tachov	CZ
+Troja	CZ
+Telo	IN
+Tanjung Bungah	MY
+Tlaxcoapan	MX
+Toongabbie	AU
+Tarqumya	PS	Tarqūmyā
+Turuvekere	IN
+Toropets	RU
+Tilbury	GB
+Torredonjimeno	ES
+Thurayur	IN
+Torello	ES	Torelló
+Tailong	CN
+Turgun	CN
+Trepuzzi	IT
+Tepoztlan	MX	Tepoztlán
+Thi Tran Na Sam	VN	Thị Trấn Na Sầm
+Tavares	BR
+Templestowe Lower	AU
+Toulepleu Guere	CI	Toulépleu Gueré
+Tikkanbankad	IN
+Tho Tang	VN	Thổ Tăng
+Trancoso	MX
+Te Awamutu	NZ
+Tenambakkam	IN	Tenambākkam
+Takkolam	IN
+Tung Tau Tsuen	HK
+Travemuende	DE	Travemünde
+Trinitapoli	IT
+Tai Seng	SG
+Tanagura	JP
+Tryavna	BG
+Targu Frumos	RO	Târgu Frumos
+Talbahat	IN	Tālbahat
+Tikri Khurd	IN	Tīkri Khurd
+Toro	CO
+Tikadi	IN	Tikādi
+Thiers	FR
+Tsogni	GA
+Tremelo	BE
+Tokatkoey	TR	Tokatköy
+Tyazhinskiy	RU
+Tovarkovo	RU
+Tricase	IT
+Tuchola	PL
+Tekanpur	IN
+Thuy Phuong	VN	Thụy Phương
+Tirupporur	IN	Tirupporūr
+Tremestieri Etneo	IT
+Tocaima	CO
+Thach Ha	VN	Thạch Hà
+Tikri	IN	Tīkri
+Taishi	JP
+Tuineje	ES
+Tiszavasvari	HU	Tiszavasvári
+Tapiola	FI
+Tinogasta	AR
+Tai Yuen Estate	HK
+Tilang Pur Kotla	IN
+Tanumah	SA	Tanūmah
+Tessit	ML
+The Boldons	GB
+Tingalachi	IN	Tingalāchi
+Tibu	CO	Tibú
+Turpanyuezi	CN	Turpanyüzi
+Tin Hau	HK
+Tamaraceite	ES
+Taraclia	MD
+Twello	NL
+Tashiro	JP
+Tuqiao	CN
+Talanga	HN
+Timmapur	IN	Timmāpur
+Tarrafal	CV
+Tidjikja	MR
+Tukakgomo	ZA
+Tinchlik	UZ
+Thisted	DK
+Tedim	MM
+Timberwood Park	US
+Tucapel	CL
+Terebovlia	UA
+Testour	TN
+Thale	DE
+Talovaya	RU
+Timbo	GN
+Thulamahashe	ZA
+Thi Tran Binh Lieu	VN	Thị Trấn Bình Liêu
+Talne	UA
+Tomino	ES	Tomiño
+Tostedt	DE
+Tagtabazar	TM
+Thalwil	CH
+Tauberbischofsheim	DE
+Taromske	UA
+Tangara	BR	Tangará
+Telamba	BN
+Telisai	BN
+Tepetlixpa	MX
+Tirumullaivasal	IN	Tirumullaivāsal
+Tahannout	MA
+Ticuantepe	NI
+Torshavn	FO	Tórshavn
+Talodi	SD
+Teays Valley	US
+Tholey	DE
+Taiynsha	KZ
+Tucuran	PH
+Treuchtlingen	DE
+Targu Ocna	RO	Târgu Ocna
+Torrijos	ES
+Taldom	RU
+Trikur	IN	Trikūr
+Tornesch	DE
+Tavricheskoye	RU
+Thonex	CH	Thônex
+The Glebe	CA
+Thi Tran Ba Hang	VN	Thị Trấn Ba Hàng
+Tehachapi	US
+Tabi	AO
+Thonotosassa	US
+Toboso	PH
+Teremky-I	UA
+Tongkang Pechah	MY
+Tranovaho	MG
+Turgen	KZ
+Tattayyangarpettai	IN	Tāttayyangārpettai
+Thirukattupalli	IN
+Trastevere	IT
+Truro	CA
+Tchirozerine	NE	Tchirozérine
+Tarashcha	UA
+Taradale	NZ
+Tonosho	JP	Tonoshō
+Tierra Amarilla	CL
+Trebur	DE
+Tang Krasang	KH	Tăng Krâsăng
+Tati	IN	Tāti
+Toi	JP
+Tay GJang	VN	Tây Đằng
+Tsuruta	JP
+Thirumittacode-II	IN
+Travagliato	IT
+Toorak	AU
+Talainayar Agraharam	IN	Talaināyar Agrahāram
+Taggia	IT
+Tandarei	RO	Ţăndărei
+Tai Wo	HK
+Temanur	IN	Temanūr
+Tjakastad	ZA
+Tempio Pausania	IT
+Tavistock	GB
+Taguai	BR	Taguaí
+Tigbauan	PH
+Teegalpahad	IN
+Twistringen	DE
+Tovuz	AZ
+Toplita	RO	Topliţa
+Taopingxiang	CN
+Tukrah	LY	Tūkrah
+Tsimbeo	KM
+Triel-sur-Seine	FR
+Tanjung Tokong	MY
+Tempoal de Sanchez	MX	Tempoal de Sánchez
+Tototlan	MX	Tototlán
+Tigaon	PH
+Teror	ES
+Tulln	AT
+Tecalitlan	MX	Tecalitlán
+Tati Siding	BW
+Tosashimizu	JP
+Tokiwadai	JP
+Thummalamenta	IN
+Tamaraikkulam	IN	Tāmaraikkulam
+Tyup	KG
+Treharris	GB
+Tharike	IN	Tharīke
+Turtle Rock	US
+Thi Tran Yen Binh	VN	Thị Trấn Yên Bình
+Tumpat	MY
+Teixeiras	BR
+Temirlanovka	KZ
+Tercan	TR
+Tondon	GN
+Tissa	MA
+Trzebnica	PL
+Tucson Estates	US
+Tarimoro	MX
+Tower Hill	JM
+Timberlake	US
+Teverola	IT
+Tamagawa	JP
+Tirumalaiyampalaiyam	IN	Tirumalaiyampālaiyam
+Travilah	US
+Tamm	DE
+Tidworth	GB
+Teiri	CI	Téiri
+Talant	FR
+Tabua	PT	Tábua
+Trimbak	IN
+Tepalcingo	MX
+Timon	ES	Timón
+The Mountain	KY
+Tukzar	AF	Tukzār
+Titisee-Neustadt	DE
+Tomar do Geru	BR
+Tolna	HU
+Trieu Khuc	VN	Triều Khúc
+Topcular Mahallesi	TR	Topçular Mahallesi
+Tepelene	AL	Tepelenë
+Tarquinia	IT
+Tyukalinsk	RU
+Takapuna	NZ
+Traun	AT
+Tring	GB
+Tranent	GB
+Torrington Park	JM
+Teningen	DE
+Tori	EE
+Tiszafoldvar	HU	Tiszaföldvár
+Terryville	US
+Tibri	IN
+Tranekaer	DK	Tranekær
+Taskent	TR	Taşkent
+Trai Khoai	VN	Trại Khoai
+Turin	SV	Turín
+Timgad	DZ
+Tomesti	RO	Tomeşti
+Tetyushi	RU
+Tapiratiba	BR
+Turi	IT
+Toungo	NG
+Trophy Club	US
+Tomarza	TR
+Tiszakecske	HU	Tiszakécske
+Tongcheng	CN
+Trelaze	FR	Trélazé
+Trinidad	CO
+Tosmur	TR
+Todmorden	GB
+Turramurra	AU
+Thornbury	GB
+Taurianova	IT
+Trostberg an der Alz	DE
+Tchetaly	CI	Tchétaly
+Toeroekbalint	HU	Törökbálint
+Tshabong	BW
+The Ponds	AU
+Tavagnacco	IT
+Tenancingo	MX
+Tayug	PH
+Torroella de Montgri	ES	Torroella de Montgrí
+Theux	BE
+Tavas	TR
+Toongabbie West	AU
+Takieta	NE	Takiéta
+Tibaldi	IT
+Titron	IN
+Tarrytown	US
+Taviano	IT
+Tamanar	MA
+Tarnos	FR
+Tirurageswaram	IN	Tirurāgeswaram
+Tierra Colorada	MX
+Tomball	US
+Trapiche	PH
+Tsrar Sharif	IN	Tsrār Sharīf
+Tai Mong Tsai	HK
+Thouars	FR
+Talaiyur	IN	Talaiyūr
+Taukkyan	MM
+Thondamuthur	IN
+Tagami	JP
+Titay	PH
+Tala	KE
+Tai Hang	HK
+Taipu	BR
+Tassila	MA
+Tor Tre Teste	IT
+Tafalla	ES
+Tyngsboro	US
+Takalghat	IN	Tākalghāt
+Two Rivers	US
+Thame	GB
+Tabapua	BR	Tabapuã
+Timperley	GB
+Terra de Areia	BR
+Terrigal	AU
+The Wharf	US
+Tirumalarajanpatnam	IN	Tirumalarājanpatnam
+Tibigan	PH
+Tatsinskaya	RU
+Tiegba	CI	Tiégba
+Tarazona	ES
+Terre Rouge	MU
+Talibon	PH
+Tawang Town	IN
+Tanping	CN
+Tundhul	IN
+Toumoukro	CI
+Terra Nova	BR
+Tirupananthal	IN
+Tarboro	US
+Tupac Amaru	PE
+Tewantin	AU
+Tineo	ES
+Taltal	CL
+Twon-Brass	NG
+Tuyum	PH
+Tres Cachoeiras	BR	Três Cachoeiras
+Town and Country	US
+Tepatepec	MX
+Troitskiy	RU
+Tselina	RU
+Topoloveni	RO
+Tarragindi	AU
+Totowa	US
+Tottakkurichchi	IN
+Tixkokob	MX
+Thi Tran Na Hang	VN	Thị Trấn Na Hang
+Trinity	US
+Troitskoye	RU
+Taylorville	US
+Tiszafuered	HU	Tiszafüred
+Tiemelekro	CI	Tiémélékro
+Tenente Ananias	BR
+Tatarbunary	UA
+Thongju	IN
+Torresdale	US
+Tacuru	BR
+Tarare	FR
+Taurisano	IT
+Tekkumbagam	IN	Tekkumbāgam
+Tyrnavos	GR	Týrnavos
+Teteven	BG
+Toowong	AU
+Trofarello	IT
+Takaungu	KE
+Takai	NG
+Tulbagh	ZA
+Talgua	HN
+Thumane	AL	Thumanë
+Tielt-Winge	BE
+Tegueste	ES
+Torgelow	DE
+Trajano de Morais	BR
+Terra Nova do Norte	BR
+Tecolutilla	MX
+Takli	IN	Tākli
+Talgram	IN	Tālgrām
+Tapera	BR
+Tanglin Halt	SG
+Talen	IN
+Timau	KE
+Tournon-sur-Rhone	FR	Tournon-sur-Rhône
+Trou du Nord	HT
+Tlaltizapan	MX	Tlaltizapán
+Tarki	RU
+Thamarit	OM	Thamarīt
+Tobly Bangolo	CI
+Temple	CA
+The Pinery	US
+Tlaixpan	MX
+Te Puke	NZ
+Tangalle	LK
+Timra	SE	Timrå
+Temiskaming Shores	CA
+Tilogne Tokossel	SN
+Tres Rios	CR	Tres Ríos
+Trahe	CI	Trahé
+Tindwari	IN	Tindwāri
+Terra Alta	BR
+Tra Mhor	IE	Trá Mhór
+Taksimo	RU
+Tantangan	PH
+Tenman	JP
+Trzebiatow	PL	Trzebiatów
+Thanh Phu	VN	Thạnh Phú
+Tinambac	PH
+Tongqiao	CN
+Tello	CO
+Tabubil	PG
+Telwa	IN
+Timberlane	US
+Turbana	CO	Turbaná
+Takanomachi	JP
+Tori-Fatehpur	IN
+Tomono	CI
+Taipingchang	CN
+Tetela del Volcan	MX	Tetela del Volcán
+Tinqueux	FR
+Tatsumi	JP
+Tolbazy	RU
+Tarusa	RU
+Tankara	IN	Tankāra
+Toekoel	HU	Tököl
+Tacourably	CI
+Tokuwase	JP
+Trecastagni	IT
+Torslanda	SE
+Tanquian de Escobedo	MX	Tanquián de Escobedo
+Tammun	PS	Ţammūn
+Tavriysk	UA
+Trogir	HR
+Titu	RO
+Tillicum	CA
+Tsui Chuk Garden	HK
+Taman Ikan Emas	MY
+Tieupleu	CI
+Teluk Mas	MY
+Tsuno	JP	Tsunō
+Turkeve	HU	Túrkeve
+Taman Rajawali	MY
+Tarinkot	AF
+Tarnby	DK	Tårnby
+Telaga Batu	MY
+Tomok Bolon	ID
+Triandria	GR	Triandría
+Tirumakudal Narsipur	IN	Tirumakūdal Narsipur
+Terrasini	IT
+Teocelo	MX
+Tzucacab	MX
+Tsugawa	JP
+Teplodar	UA
+Thirsk	GB
+Tobati	PY	Tobatí
+Taobly	CI
+Tameslouht	MA
+Timonium	US
+Talsint	MA
+Tangermuende	DE	Tangermünde
+Tabapora	BR	Tabaporã
+Tangdhar	IN	Tangdhār
+Tipp City	US
+Thorigny-sur-Marne	FR
+Tungendorf	DE
+Tuzluca	TR
+Tekit	MX
+Tolworth	GB
+Tetlanohcan	MX	Tetlanohcán
+Tonneins	FR
+Torre Santa Susanna	IT
+Tinajdad	MA
+Thanniyam	IN
+Touwsrivier	ZA
+Trets	FR
+Topes de Collantes	CU
+Tlatlauquitepec	MX
+Turkan	AZ	Türkan
+Tieningboue	CI	Tiéningboué
+Tofol	FM
+Tamasi	HU	Tamási
+Tawa	NZ
+Terenozek	KZ
+Tiebiessou	CI	Tiébiéssou
+Tarlapalli	IN
+Texistepec	MX
+Tuam	IE
+Trujillo	HN
+Ter Aar	NL
+Tiruvennanallur	IN	Tiruvennanallūr
+Tirhassaline	MA
+Teddington	GB
+Tega Cay	US
+Therwil	CH
+Totoras	AR
+Tulunan	PH
+Terralba	IT
+Tianba	CN
+Trim	IE
+Todorovo	BA
+Tibbi Jay Singh	PK
+Toro	ES
+Twist	DE
+Tecklenburg	DE
+Tyuratam	KZ
+Teixeira Soares	BR
+Tanhuato de Guerrero	MX
+Teterow	DE
+Tolochin	BY
+Talpadi	IN	Talpādi
+Tosontsengel	MN
+Tutzing	DE
+Trescine	IT
+Tocuyo de La Costa	VE
+Tambura	SS
+Taft	US
+Taffuh	PS	Taffūḩ
+Tapukrah	IN	Tapukrāh
+Tasnad	RO	Tăşnad
+Tonla	CI
+Tortum	TR
+Taman	RU
+Tirschenreuth	DE
+Tapalque	AR	Tapalqué
+The Hamptons	CA
+The Village	US
+Toging am Inn	DE	Töging am Inn
+The Blue Mountains	CA
+Tazarka	TN
+Tsafe	NG
+Thompson	US
+Tomah	US
+Tirukurangudi	IN
+Torrinha	BR
+Tlapehuala	MX
+Tonyrefail	GB
+Trujillo	ES
+Takoreagui	CI	Takoréagui
+Topchikha	RU
+Tendrara	MA
+Tysmenytsia	UA
+Trabia	IT
+Tisnov	CZ	Tišnov
+Treviolo	IT
+Tangwani	PK
+Tulalip	US
+Tittachcheri	IN
+Tapping	AU
+Tiburon	US
+Tutrakan	BG
+Trebbin	DE
+Tecolotlan	MX	Tecolotlán
+Treuen	DE
+Tiptree	GB
+Tiruvalam	IN
+Torbeyevo	RU
+Tekoh	MX
+Timmendorfer Strand	DE
+Tara	JP
+Tittangulam	IN
+Tarnogaj	PL
+Tongouolan	CI
+Thi Tran GJong Khe	VN	Thị Trấn Đông Khê
+Tagaw-Bay	AF	Tagāw-Bāy
+Taragi	JP
+Tiruppundurutti	IN	Tiruppūndurutti
+Tocina	ES
+Tobarito	MX
+Taobin	CN
+Towcester	GB
+Tampakan	PH
+Tombokro	CI
+Thi Tran Binh Minh	VN	Thị Trấn Bình Minh
+Tommot	RU
+Tavernes Blanques	ES
+Thomaston	US
+Tomatlan	MX	Tomatlán
+Teisendorf	DE
+Tyachiv	UA
+Tweed Heads	AU
+Troya	CI
+Trudobelikovskiy	RU
+Tactic	GT
+Toppenish	US
+Tazhakudi	IN	Tāzhakudi
+Tarasovskiy	RU
+Tajiri	JP
+Terengkol	KZ	Terengköl
+Torshaella	SE	Torshälla
+Thi Tran GJong GJang	VN	Thị Trấn Đồng Đăng
+Tounfit	MA
+Tashqorghan	CN
+Tungao	PH
+Tlacotepec	MX
+Tsakani	ZA
+Tamanoi	JP
+Tongzi	CN
+Thi Tran Pho Rang	VN	Thị Trấn Phố Ràng
+Tlumach	UA
+Tlalixtac de Cabrera	MX
+Tirodi	IN
+Tujering	GM
+Tarecuato	MX
+Tasso Fragoso	BR
+Thyolo	MW
+Talpa de Allende	MX
+Tiruppalaikudi	IN	Tiruppālaikudi
+Tuskegee	US
+Tikkurila	FI
+Trois-Rivieres	GP	Trois-Rivières
+Tavua	FJ
+Tikaitnagar	IN
+Taw Pyar	MM
+Thi Tran Tan Yen	VN	Thị Trấn Tân Yên
+Tondela	PT
+Teok	IN
+Toulepleu	CI	Toulépleu
+Treze Tilias	BR	Treze Tílias
+Tvrdosin	SK	Tvrdošín
+Telica	NI
+Truong Son	VN	Trường Sơn
+Tarapur Pt VI	IN
+Thief River Falls	US
+Toukola	FI
+Tapulikaupunki	FI
+Tianguan	CN
+Tullibody	GB
+Tetepango	MX
+Thorncliffe	CA
+Treuenbrietzen	DE
+Talsi	LV
+Toss	CH	Töss (Kreis 4)
+Te Hapara	NZ
+Thi Tran Cao Loc	VN	Thị Trấn Cao Lộc
+Targu Carbunesti	RO	Târgu Cărbuneşti
+Takaharu	JP
+Tazeh Shahr	IR	Tāzeh Shahr
+Tarxien	MT
+Tuomarinkylae	FI	Tuomarinkylä
+Tacoaleche	MX
+Tuba City	US
+Tombos	BR
+Tuy	PH
+Torpa	IN
+Temirgoyevskaya	RU
+Tavarede	PT
+Tarleton	GB
+Turate	IT
+Thompsonville	US
+Toprakkale	TR
+Trorod	DK	Trørød
+Torre de Moncorvo	PT
+Thevur	IN	Thevūr
+Torri di Quartesolo	IT
+Temperance	US
+Tuan Giao	VN	Tuần Giáo
+Tlahuelilpan	MX
+Tin Wan Estate	HK
+Taseyevo	RU
+Trescore Balneario	IT
+Toritto	IT
+Tuscumbia	US
+Trawaininkro	CI
+Taco Pozo	AR
+Trebisacce	IT
+Titz	DE
+Targsoru Vechi	RO	Târgşoru Vechi
+Turceni	RO
+Trecase	IT
+Togur	RU
+Toyako-onsemmachi	JP	Tōyako-onsemmachi
+Tikipunga	NZ
+Thann	FR
+Tomazina	BR
+Troitsko-Pechorsk	RU
+Tres Lomas	AR
+Tibro	SE
+Thornleigh	AU
+Thurgoona	AU
+Talaban	PH
+Tionk Essil	SN
+Tung Loc	VN	Tùng Lộc
+Tianxingsi	CN
+Than-Khamharia	IN
+Tecumseh	US
+Tuparendi	BR
+Tomoura	JP
+Turuncova	TR	Turunçova
+Tanjung Piandang	MY
+Tavrichanka	RU
+Tirano	IT
+Tsengel	MN
+Tikarapara	IN	Tikarapāra
+Tompkinsville	US
+Tha Pyay Kone	MM
+Tiruvengadam	IN
+Tarabha	IN
+Tikam Batu	MY
+Tepetitla	MX
+Titiribi	CO	Titiribí
+Tournan-en-Brie	FR
+Toijala	FI
+Tyn nad Vltavou	CZ	Týn nad Vltavou
+Tura	HU
+Tamaseni	RO	Tămăşeni
+Tamugan	PH
+Topanga	US
+Tuerkeli	TR	Türkeli
+Tuschen	GY
+Toccoa	US
+Tordesillas	ES
+Tekman	TR
+Tsukiji	JP
+Tiekou-Carrefour	CI	Tiékou-Carrefour
+Tabo	CI
+Temnikov	RU
+Tangellamudi	IN	Tangellamūdi
+Trebon	CZ	Třeboň
+Tumayr	SA
+Tielou	CN
+Taiji	CN
+Totnes	GB
+Tidavur	IN	Tidāvūr
+Tremonton	US
+Tundra	IN
+Tweed Heads South	AU
+Tuburan	PH
+Timana	CO	Timaná
+Tanaina	US
+Triangle	US
+Tari	PG
+Tubara	CO	Tubará
+Talange	FR
+Tidaholm	SE
+Tie-Ine	CI	Tié-Iné
+Taraghin	LY	Tarāghin
+Taber	CA
+Tatahuicapan	MX
+Trinidad	US
+Taringa	AU
+Tukan	CN
+Tieme	CI	Tiéme
+Theobroma	BR
+Thorpe Hamlet	GB
+Treorchy	GB
+Torre Boldone	IT
+Tazirbu	LY	Tāzirbū
+Thi Tran Yen Minh	VN	Thị Trấn Yên Minh
+Tenextepango	MX
+Tolmezzo	IT
+Tupassi	BR	Tupãssi
+Tajpura	IN
+Tacotalpa	MX
+Tuneiras do Oeste	BR
+Toton	GB
+Totolapa	MX
+Tingalpa	AU
+Tarata	BO
+Tymovskoye	RU
+Tacima	BR
+Thaon-les-Vosges	FR
+Tuparetama	BR
+Tan Ninh	VN	Tân Ninh
+Tapirai	BR	Tapiraí
+Tarnok	HU	Tárnok
+Tlayacapan	MX
+Tafuna	AS	Tāfuna
+Talagutong	PH
+Tanr Balidih	IN
+Tonk Khurd	IN
+Talkhapur Dumra	IN
+Tovarkovskiy	RU
+Tqibuli	GE
+Tamala	RU
+Taznakht	MA
+Thuan Thien	VN	Thuần Thiện
+Tubay	PH
+Tapaninvainio	FI
+Terezopolis de Goias	BR	Terezópolis de Goias
+Tira Sujanpur	IN	Tīra Sujānpur
+Thurles	IE
+Tiefeng	CN
+Thuir	FR
+Trail	CA
+Tomarovka	RU
+Thi Tran GJong Van	VN	Thị Trấn Đồng Văn
+Tonse East	IN
+Trebaseleghe	IT
+Tilomar	TL
+Tobarra	ES
+Three Rivers	CA
+Tiros	BR
+Thornton	AU
+Tuli	IN
+Talakag	PH
+Temple Hills	US
+Torbay	CA
+Tezie	CI	Tézié
+Tashir	AM
+Trzemeszno	PL
+Tibanbang	PH
+Titabar	IN	Titābar
+Tambovka	RU
+Tortoli	IT	Tortolì
+Tribeca	US
+Tuek Kraham	KH
+Tutay	PH
+Tuira	FI
+Terekli-Mekteb	RU
+Tayud	PH
+Tombolo	IT
+Tapilon	PH
+Tolstoy-Yurt	RU
+Tingambato	MX
+Three Rivers	US
+Tismana	RO
+Tocantinia	BR	Tocantínia
+Tweeling	ZA
+Tiradentes	BR
+Tomislavgrad	BA
+Thaikattussery	IN
+Tanquinho	BR
+Torpoint	GB
+Thousand Palms	US
+Tottington	GB
+Torres de la Alameda	ES
+Tangapur	IN
+Tomblaine	FR
+Tullins	FR
+Trittau	DE
+Tagkawayan Sabang	PH
+Tamborine Mountain	AU
+Tarichar Kalan	IN	Tarīchar Kalān
+Templeton	US
+Terenure	IE
+Tokoji	JP	Tōkōji
+Tai	CI	Taï
+Truseni	MD	Truşeni
+Tuerkmenistan	TM	Türkmenistan
+Tibanesti	RO	Ţibăneşti
+Toppila	FI
+Teshikaga	JP
+Terur	IN	Terūr
+Tsingoni	YT
+Tlacotalpan	MX
+Tuol Tumpung	KH	Tuŏl Tumpung
+Tlachichuca	MX
+Testaccio	IT
+Tut	TR
+Trooz	BE
+Tiverton	US
+Trofaiach	AT
+Trn	BA
+Tesanj	BA	Tešanj
+Teresva	UA
+Tenabo	MX
+Tropical Gardens	KY
+Twyford	GB
+Tu Trung	VN	Tú Trưng
+Tarrafas	BR
+Tamines	BE
+Tasuj	IR	Tasūj
+Tuzamapan	MX
+Tlanalapa	MX
+Tornquist	AR
+Tulucesti	RO	Tuluceşti
+Tarapur	IN	Tārāpur
+Tadine	NC
+Tuding	PH
+Tambulig	PH
+Tluszcz	PL	Tłuszcz
+Tholen	NL
+Tenenkou	ML	Ténenkou
+Teteghem	FR	Téteghem
+Tholur	IN
+Torkaman	IR	Torkamān
+Twin Rivers	US
+Tapilula	MX
+Tokuru	IN	Tokūru
+Taligaman	PH
+Tha Wun Taw	MM
+Tallere	CI	Talléré
+Tamzawah	LY	Tamzāwah
+Teublitz	DE
+Tongerlo	BE
+Turka	UA
+Tumgaon	IN
+Tenares	DO
+Thurso	GB
+Tennodai	JP
+Tulpehocken	US
+Talavera	PE
+Tatishchevo	RU
+Treze de Maio	BR
+Ternitz	AT
+Talayuela	ES
+Taliouine	MA
+Taluksangay	PH
+Timbo Grande	BR	Timbó Grande
+Tauste	ES
+Tsarychanka	UA
+Torregrotta	IT
+Tabasco	MX
+Tarhjicht	MA
+Thrakomakedones	GR	Thrakomakedónes
+Tranbjerg	DK
+Tilaran	CR	Tilarán
+Tha Khanon	TH
+Thamewali	PK
+Tayo	CI
+Tabaloslos	PE
+Titchfield	GB
+Twin Lakes	CA
+Taga	JP
+Trombudo Central	BR
+Tevriz	RU
+Turbigo	IT
+Tarkastad	ZA
+Thenzawl	IN
+Tell City	US
+Toudu	CN
+Tateishi	JP
+Ta Dar Chaung	MM
+Tuerkler	TR	Türkler
+Talipadi	IN	Tālipādi
+Touza	TN
+Tranqueras	UY
+Teteringen	NL
+Tonnay-Charente	FR
+Tuscania	IT
+Trigueros	ES
+Tarlungeni	RO	Tărlungeni
+Talera	IN	Tālera
+Tsiolkovskiy	RU
+Tyrone	US
+Thi Tran Thanh Ha	VN	Thị Trấn Thanh Hà
+Tuba Zangariya	IL	Tūbā Zangarīya
+Thouare-sur-Loire	FR	Thouaré-sur-Loire
+Tila	MX
+Totskoye	RU
+Tobol	KZ
+Taipi Duidam	IN
+Trumann	US
+Troitske	UA
+Tutak	TR
+Thames	NZ
+Toyosato	JP
+Trignac	FR
+Tuszyn	PL
+Tham Phannara	TH
+Tenterden	GB
+Teius	RO	Teiuş
+Tsqaltubo	GE
+Tibana	RO	Ţibana
+Tokombere	NG
+Techirghiol	RO
+Tsz Hong Estate	HK
+Thrapston	GB
+Ten Hills	US
+Torata	PE
+Tiana	ES
+Tortosa	PH
+Tucume	PE	Túcume
+Turzovka	SK
+Trinidad de Copan	HN	Trinidad de Copán
+Tuxtla Chico	MX
+Toscolano Maderno	IT
+Trstena	SK	Trstená
+Tyonle	CI	Tyonlé
+Tolleson	US
+Tamalpais Valley	US
+Tanah Rata	MY
+Tarkhovka	RU
+Tres Postes	EC
+Tadworth	GB
+Teutschenthal	DE
+Tallulah	US
+Tileagd	RO
+Totolac	MX
+Tankessi	CI	Tankéssi
+Tasqala	KZ
+Tir Pul	AF	Tīr Pul
+Toumanguie	CI	Toumanguié
+Tarapur VII	IN
+Tagadi	CI
+Terra Branca	CV
+Tilodih	IN
+Todiresti	RO	Todireşti
+Tinhou	CI
+Taita	NZ
+Trevoux	FR	Trévoux
+Tona	ES
+Trino	IT
+Tugun	AU
+Taezedurmus	TM	Täzedurmuş
+Tweespruit	ZA
+Terbuny	RU
+Thelepte	TN
+Tafraout	MA
+Tremseh	SY
+Tingueindin	MX	Tingüindín
+Tanvald	CZ
+Tiji	LY	Tījī
+Trust Feed	ZA
+Taytayan	PH
+Treasure Island	US
+Tuart Hill	AU
+Tufts University	US
+Taquarivai	BR	Taquarivaí
+Tsuwano	JP
+Trelissac	FR	Trélissac
+Tsolo	ZA
+Teno	CL
+Thi Tran Meo Vac	VN	Thị Trấn Mèo Vạc
+Taglio di Po	IT
+Tiglauigan	PH
+Toazeo	CI	Toazéo
+Twardogora	PL	Twardogóra
+Tunes	PT
+Tolcayuca	MX
+Tamaqua	US
+Tomakivka	UA
+Tomelilla	SE
+Turki	RU
+Todi	IN
+Titahi Bay	NZ
+Tervel	BG
+Trebujena	ES
+Tuttle	US
+Tres Fronteiras	BR	Três Fronteiras
+Tiegang	CN
+Trazegnies	BE
+Tumbotino	RU
+Tirrenia	IT
+Torreperogil	ES
+Tesechoacan	MX
+Tuiuti	BR
+Tregunc	FR	Trégunc
+Taylor Mill	US
+Tohoun	TG
+Tornala	SK	Tornaľa
+Tanbi	CI
+Tancitaro	MX	Tancítaro
+Taneytown	US
+Terrace End	NZ
+Tullamarine	AU
+Tokonou	GN
+Trilofos	GR	Trílofos
+Tughyl	KZ
+Turt	RO	Turţ
+Thomson	US
+t Harde	NL
+Tuchow	PL	Tuchów
+Terville	FR
+Trancas	AR
+Tashla	RU
+Teya	RU
+Thermalito	US
+Ternevskaya	RU
+Tuntenhausen	DE
+Trochtelfingen	DE
+Thornhill	GB
+Telenesti	MD	Teleneşti
+Tarariras	UY
+Turkheim	DE	Türkheim
+Tapioszecso	HU	Tápiószecső
+Terwillegar Towne	CA
+Trzacka Rastela	BA	Tržačka Raštela
+Tochtepec	MX
+Troia	IT
+Tappan	US
+Traiskirchen	AT
+Takhlibilar Pathar	IN
+Thi Tran Khanh Yen	VN	Thị Trấn Khánh Yên
+Tamanredjo	SR
+Tayikkad	IN	Tayikkād
+Tojsici	BA	Tojšići
+Thi Tran Nguyen Binh	VN	Thị Trấn Nguyên Bình
+Thi Tran Cai Rong	VN	Thị Trấn Cái Rồng
+Treillieres	FR	Treillières
+Thien Loc	VN	Thiên Lộc
+Takasu	JP
+Temascal	MX
+Tra My	VN	Trà My
+Temozon	MX
+Taiuva	BR	Taiúva
+Tyrnaevae	FI	Tyrnävä
+Tarabai	BR
+Tequisistlan	MX	Tequisistlán
+Tvarditsa	BG
+Taxisco	GT
+Terezinha	BR
+Teofipol	UA
+Totkomlos	HU	Tótkomlós
+Tomala	HN	Tomalá
+Tropea	IT
+Tarcento	IT
+Tadcaster	GB
+Taigum	AU
+Tokaryovka	RU
+Tlapanaloya	MX
+Tyube	RU
+Topolovgrad	BG
+Trunovskoye	RU
+Thurmont	US
+Tola Mansaraut	IN	Tola Mansārāut
+Tzimol	MX
+Taretan	MX
+Tomondo	JP
+Tacana	GT	Tacaná
+Twin Brooks	CA
+Thal	CH
+Tuma	RU
+Tamayo	DO
+Tabagne	CI	Tabagné
+Talent	US
+Teculutan	GT	Teculután
+Tamesis	CO	Támesis
+Teslic	BA	Teslić
+Tagab	AF	Tagāb
+Trevelin	AR
+Trompsburg	ZA
+Tashtyp	RU
+Tananger	NO
+Thinadhoo	MV
+Tamarindo	CR
+Topolobampo	MX
+Telega	RO
+Trith-Saint-Leger	FR	Trith-Saint-Léger
+Tabuaco	PT	Tabuaço
+Tis	IR	Ţīs
+Tyniste nad Orlici	CZ	Týniště nad Orlicí
+Thannhausen	DE
+Tereze	RU
+Tamasi	RO	Tamaşi
+Toma	JP	Tōma
+Tseminyu	IN
+Temascalapa	MX
+Tehuixtla	MX
+Tencarola	IT
+Talugtug	PH
+Thames Ditton	GB
+Tamnag	PH
+Tudela de Duero	ES
+Tago	PH
+Templer Bestari	MY
+Thanh Nguyen	VN	Thanh Nguyên
+Talakan	RU
+Tuzla	RO
+Tsui Wan Estate	HK
+Teglas	HU	Téglás
+Tsyrkuny	UA
+Tivat	ME
+Texcalac	MX
+Tuncurry	AU
+Tongouson	PH
+Teras	MY
+Tung Hei Court	HK
+Taciba	BR
+Tenja	HR
+Turuntayevo	RU
+Trissino	IT
+Tweed Heads West	AU
+Teplyk	UA
+Tonacatepeque	SV
+Tucheng	CN
+Tadikarakonam	IN	Tadikārakonam
+Temax	MX
+Tlamacazapa	MX
+Tunstall	GB
+Tumbe	IN
+Timiryazevskoye	RU
+Titel	RS
+Trimbach	CH
+Tunas do Parana	BR	Tunas do Paraná
+Talaigua Viejo	CO
+Tapioszele	HU	Tápiószele
+Turcianske Teplice	SK	Turčianske Teplice
+Tarrant	US
+Toormina	AU
+Trebukhiv	UA
+Tanokuchi	JP
+Treffurt	DE
+Tortoreto Lido	IT
+Totolapan	MX
+Tianchi	CN
+Tapanila	FI
+Takamori	JP
+Tenkanidiyur	IN	Tenkanidiyūr
+Tuakau	NZ
+Torbole Casaglia	IT
+Tafihan	IR	Tafīhān
+Taqanak	IR	Ţāqānak
+Tumut	AU
+Teotlaltzingo	MX
+Turbiv	UA
+Taslicay	TR	Taşlıçay
+Tawara	CI
+Tres Marias	MX	Tres Marías
+Tarnova	RO	Târnova
+Trasacco	IT
+Tabu	PH
+Tugulym	RU
+Theodore	US
+Taksony	HU
+Tada Khandrika	IN
+Tar	IN	Tār
+Tiszalok	HU	Tiszalök
+Tilouline	DZ
+Teabo	MX
+Tvedestrand	NO
+Temizhbekskaya	RU
+Town Plat	CA
+Twin Lakes	US
+Tsarevo	BG
+Tittmoning	DE
+Topchanchi	IN	Topchānchi
+Takaro	NZ
+Tola Chain	IN
+Tavildara	TJ
+Tournus	FR
+Tatarka	RU
+Tinganga	KE
+Tarandacuao	MX
+Trinity Beach	AU
+Tarimbaro	MX	Tarímbaro
+Tsur Itshak	IL
+Talmon	IL
+Tangerhuette	DE	Tangerhütte
+Tichla	EH
+Tin Ma Court	HK
+Thones	FR	Thônes
+Taoyuan Ju	CN
+Turinskaya Sloboda	RU
+Traben-Trarbach	DE
+Tuzlukcu	TR	Tuzlukçu
+Talitsy	RU
+Terespol	PL
+Tlaltenango	MX
+Tatsugo	JP	Tatsugō
+Tanacu	RO
+Tombodu	SL
+Tangwei	CN
+Tazovsky	RU
+Terku Kallikulam	IN
+Talipaw	PH
+Trebes	FR	Trèbes
+Tsementnyy	RU
+Thabana Morena	LS
+Tajpur	BD	Tājpur
+Thalheim	DE
+Tinaan	PH
+Tammela	FI
+Teaca	RO
+Thabakgolo	ZA
+Tangstedt	DE
+Tsz Man Estate	HK
+Topsham	US
+Trapeang Chan	KH
+Thirroul	AU
+Tiapoum	CI
+Tenango del Aire	MX
+Tinerkouk	DZ
+Toledo	CO
+Terheijden	NL
+Talovyy	RU
+Templeuve-en-Pevele	FR	Templeuve-en-Pévèle
+Tsuruhashi	JP
+Tanglewilde	US
+Thum	DE
+Tumiritinga	BR
+Thornton	GB
+Trujillo	CO
+Tula	IR	Ţūlā
+Toksovo	RU
+Tola Pairamatihana	IN
+Thi Tran Tinh Tuc	VN	Thị Trấn Tĩnh Túc
+Trial Farm	BZ
+Talmaciu	RO	Tălmaciu
+Tecozautla	MX
+Tshandama	ZA
+Trosa	SE
+Tselinnoye	RU
+Tobong	ID
+Tierp	SE
+Toulouges	FR
+Taohuayuan	CN
+Turiisk	UA
+Tabango	PH
+Teia	ES	Teià
+Tulnici	RO
+Trest	CZ	Třešť
+Tuzhai	CN
+Tvardita	MD	Tvardița
+Temoac	MX
+Tierra Buena	US
+Tellico Village	US
+Taormina	IT
+Tufesti	RO	Tufeşti
+Talusan	PH
+Tola Nurpur	BD
+Tapalpa	MX
+Tsagan Aman	RU
+Tamayo	PH
+Tyumentsevo	RU
+Tirlyanskiy	RU
+Tuapejat	ID
+Trouville-sur-Mer	FR
+Trendelburg	DE
+Trusesti	RO	Truşeşti
+Tapira	BR
+Trooper	US
+Talni	IN
+Tahably Glode	CI	Tahably Glodé
+Talakkudi	IN	Tālakkudi
+Taos	US
+Togochi	JP	Togōchi
+Tynec nad Sazavou	CZ	Týnec nad Sázavou
+Taipas	PT
+Tamayong	PH
+Tarp	DE
+Tacherting	DE
+Tiksi	RU
+Townsend	GB
+Tolur	IN	Tolūr
+Tulay na Lupa	PH
+Torkalaki	IR	Torkālakī
+Tenleytown	US
+Teufen	CH
+Tune	DK
+Taiacu	BR	Taiaçu
+Tazacorte	ES
+Toronto	AU
+Tsentoroy	RU
+Tesanjka	BA	Tešanjka
+Tianyuan	CN
+Tukhmir Pur	IN
+Tatarusi	RO	Tătăruşi
+Tilcara	AR
+Tremp	ES
+Temamatla	MX
+Tiltil	CL
+Tequesta	US
+Timberlea	CA
+Tomika	JP
+Torreblanca	ES
+Tharandt	DE
+Thi Tran Sin Ho	VN	Thị Trấn Sìn Hồ
+Tutova	RO
+Tarfaya	MA
+The Pacifica	HK
+Trafaria	PT
+Tapioszentmarton	HU	Tápiószentmárton
+Teontepec	MX
+Tampella	FI
+Tricesimo	IT
+Tiefenbronn	DE
+Thourotte	FR
+Three Points	US
+Taradell	ES
+Tat	HU	Tát
+Taoudi	CI
+Tsoundzou 1	YT
+Tavernerio	IT
+Tasti Tea Garden	IN
+Tegheria	IN
+Tocatlan	MX	Tocatlán
+The Range	AU
+Thi Tran Vinh Tuy	VN	Thị Trấn Vĩnh Tuy
+Tlatenchi	MX
+Tiszaluc	HU	Tiszalúc
+Tucunduva	BR
+Titi	MY
+Tomas Romero Pereira	PY	Tomás Romero Pereira
+Trakai	LT
+Turan	RU
+Tutu	VI
+Tanintharyi	MM
+Turochak	RU
+The Pas	CA
+Tufilandia	BR	Tufilândia
+Tseri	CY	Tséri
+Tudor Vladimirescu	RO
+Thanna Mandi	IN
+Than Uyen	VN	Than Uyên
+Tigpalay	PH
+Tilisarao	AR
+Tetbury	GB
+Turner	US
+Taw Taik	MM
+Thorpe	GB
+Tomashpil	UA
+Tintafor	SL
+Torban	IN
+Tehuitzingo	MX
+Tilff	BE
+Terra Nova	CA
+Talisayan	PH
+Tura	RU
+Taishihe	CN
+Thalmassing	DE	Thalmässing
+Tudi	CN
+Tarnogskiy Gorodok	RU
+Tatarani	RO	Tătărani
+Tlet El Hanchane	MA
+Taiki	JP
+Triftern	DE
+Tebengau	MY
+Telopea	AU
+Tinana	AU
+Tonkino	RU
+Traversetolo	IT
+Theix	FR
+Tola Baliadih	IN
+Teple	UA
+Tiganesti	RO	Ţigăneşti
+Tajao	PH
+Tabuan	PH
+Timbe do Sul	BR	Timbé do Sul
+Timber Pines	US
+Thyez	FR
+Tibau	BR
+Tourvre	CI	Tourvré
+Talavera La Real	ES
+Tezonapa	MX
+Taltal	PH
+Tonnerre	FR
+Torrita di Siena	IT
+Terekti	KZ
+Tinpahar	IN	Tinpahār
+Transua	CI
+Tarasivtsi	UA
+Toupah	CI
+Taoyan	CN
+Topraisar	RO
+Toramangalam	IN
+Tranby	NO
+Tingjiang	CN
+Tefenni	TR
+Telciu	RO
+Targu Trotus	RO	Târgu Trotuş
+Turis	ES	Turís
+Taysan	PH
+Terrell Hills	US
+Tympaki	GR	Tympáki
+Tung Wui Estate	HK
+Tequexquinahuac	MX	Tequexquináhuac
+Torghay	KZ
+Tabuc Pontevedra	PH
+Triberg	DE
+Turtle Creek	US
+Tierra Nueva	MX
+Tecolotes	MX
+Ticleni	RO	Ţicleni
+Talalaivka	UA
+Tulcingo de Valle	MX
+Tonganoxie	US
+Tsetsebjwe	BW
+Tapon	PH
+Tarumovka	RU
+Tignieu	FR
+Torreglia	IT
+Toto	IN
+Taghazout	MA
+Tracyton	US
+Trifesti	RO	Trifeşti
+Tartaro	PH
+Triesen	LI
+Tibnah	JO
+Tinajo	ES
+Tiakur	ID
+Tiztoutine	MA
+Tamgaon	IN
+Tezontepec	MX
+Tiemen	CN
+Trans-en-Provence	FR
+Tifesti	RO	Ţifeşti
+Tlanchinol	MX
+Taeze eyyam	TM	Täze eýýam
+Tuban	PH
+Tannum Sands	AU
+Trenzano	IT
+Tianguismanalco	MX
+Tancacha	AR
+Tavazzano	IT
+Tisma	NI
+Troyitske	UA
+Tapa	EE
+Turgenevo	RU
+Tamontaka	PH
+Tepetzintla	MX
+Tuxedo Park	CA
+Tamaki	NZ
+Tillicoultry	GB
+Tufanbeyli	TR
+Tecali	MX
+Tieganlike	CN
+Teano	IT
+Tabalah	SA	Tabālah
+Teploye	RU	Tëploye
+Tenom	MY
+Todos Santos	MX
+Tipton	US
+Tottenham	CA
+Tudora	RO
+Tyukhtet	RU
+Torchiarolo	IT
+Tichigan	US
+Tiradentes do Sul	BR
+Tara Hills	US
+Tayoltita	MX
+Takhtamukay	RU
+Telese Terme	IT
+Trappenkamp	DE
+Termi	IN
+Telc	CZ	Telč
+Tayturka	RU
+Tuglie	IT
+Turpin Hills	US
+Tonho	CI
+Tamiahua	MX
+Turany	CZ	Tuřany
+Tharial	IN	Thariāl
+Taping	IN
+Trilport	FR
+Tvrdosovce	SK	Tvrdošovce
+Tabina	PH
+Todtnau	DE
+Tiszaalpar	HU	Tiszaalpár
+Torre a Mare	IT
+Teneriffe	AU
+Tumcon Ilawod	PH
+Tartasesti	RO	Tărtăşeşti
+Tinyahuarco	PE
+Tueri	EE	Türi
+Tayzhina	RU
+Turriff	GB
+Tacuba	SV
+Tremosna	CZ	Třemošná
+Tung Yuk Court	HK
+Tayaman	PH
+Turtas	RU
+Tecchiena	IT
+Tiaong	PH
+Tetritsqaro	GE
+Tambo	PE
+Thiells	US
+Tazehabad	IR	Tāzehābād
+Tupandi	BR
+Topa	IN
+Tucumcari	US
+Tamalin	MX	Tamalín
+Tahmoor	AU
+Toenning	DE	Tönning
+Tritenii de Jos	RO
+Terme	IT
+Tuzha	RU
+Tossa de Mar	ES
+Tres Palos	MX
+Tebnine	LB
+Thornhill	ZA
+Tretiy Zanasyp	UA
+Tsymbaliv Yar	UA
+Tuktuk Sonak	ID
+Tytuveneliai	LT	Tytuvėnėliai
+The Valley	AI
+Tytuvenai	LT	Tytuvėnai

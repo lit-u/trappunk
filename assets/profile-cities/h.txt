@@ -1,0 +1,2210 @@
+Ho Chi Minh City	VN
+Hangzhou	CN
+Harbin	CN
+Hefei	CN
+Hanoi	VN
+Hong Kong	HK
+Hyderabad	IN
+Hohhot	CN
+Huainan	CN
+Haikou	CN
+Huizhou	CN
+Haiphong	VN
+Houston	US
+Havana	CU
+Hamburg	DE
+Hyderabad	PK
+Harare	ZW
+Hue	VN	Huế
+Handan	CN
+Heze	CN
+Heshan	CN
+Hiroshima	JP
+Hong Kong Island	HK
+Huaibei	CN
+Hengyang	CN
+Howrah	IN
+Huzhou	CN
+Hanzhong	CN
+Hezhou	CN
+Huludao	CN
+Hubballi	IN
+Hermosillo	MX
+Hamamatsu	JP
+Hondlon	CN
+Homs	SY
+Hegang	CN
+Huangshi	CN
+Hlaingthaya	MM
+Hongkou	CN
+Helsinki	FI
+Huangpu	CN
+Honcho	JP	Honchō
+Hoji ya Henda	AO
+Hwaseong-si	KR
+Hebi	CN
+Huambo	AO
+Hachioji	JP	Hachiōji
+Herat	AF	Herāt
+Hamilton	CA
+Hamhung	KP	Hamhŭng
+Huaihua	CN
+Himeji	JP
+Hamadan	IR	Hamadān
+Hengshui	CN
+Hannover	DE
+Heroica Matamoros	MX
+Hathazari	BD	Hāthazāri
+Hecun	CN
+Higashiosaka	JP
+Hargeysa	SO
+Hongjiang	CN
+Halifax	CA
+Heyuan	CN
+Huangshan	CN
+Hamah	SY	Ḩamāh
+Huancayo	PE
+Hsinchu	TW
+Hirakata	JP
+Hancheng	CN
+Hechuan	CN
+Huanggang	CN
+Hrodna	BY
+Huocheng	CN
+Honolulu	US
+Hulunbuir	CN
+Hungnam	KP	Hŭngnam
+Hechi	CN
+Hoa Lu	VN	Hoa Lư
+Holguin	CU	Holguín
+Hafizabad	PK
+Hamburg-Nord	DE
+Hisar	IN
+Hai Ba Trung	VN	Hai Bà Trưng
+Hamburg-Mitte	DE
+Henderson	US
+Haifa	IL
+Hakodate	JP
+Hafar Al-Batin	SA
+Ha Long	VN	Hạ Long
+Ha Tinh	VN	Hà Tĩnh
+Hulan Ergi	CN
+Huayin	CN
+Hiratsuka	JP
+Hobart	AU
+Hanam	KR
+Hayy Khilda	JO	Ḩayy Khildā
+Hami	CN
+Hapur	IN	Hāpur
+Hai Duong	VN	Hải Dương
+Horlivka	UA
+Hachinohe	JP
+Hialeah	US
+Hortolandia	BR	Hortolândia
+Halwan	EG	Ḩalwān
+Huanren	CN
+Hosur	IN	Hosūr
+Hougang New Town	SG
+Heihe	CN
+Haeju	KP
+Huntsville	US
+Hailar	CN
+Hangu	CN
+Hurghada	EG
+Hosapete	IN
+Huntington Beach	US
+Hagen	DE
+Huanuco	PE	Huánuco
+Higashihiroshima	JP
+Hanfeng	CN
+Hetauda	NP
+Hub	PK
+Hepu	CN
+Hyesan	KP
+Hamilton	NZ
+Humen	CN
+Holon	IL	H̱olon
+Hat Yai	TH
+Haicheng	CN
+Hino	JP
+Huixing	CN
+Haridwar	IN
+Hamm	DE
+Hugli	IN
+Hashtsal	IN	Hashtsāl
+Hitachi	JP
+Herne	DE
+Haldia	IN
+Harburg	DE
+Hirosaki	JP
+Hoshiarpur	IN	Hoshiārpur
+Hasilpur	PK
+Horta-Guinardo	ES	Horta-Guinardó
+Hollywood	US
+Hengshan	CN
+Hawalli	KW	Ḩawallī
+Hadano	JP
+Haarlem	NL
+Hortaleza	ES
+Hebron	PS
+Hayward	US
+Harar	ET
+Hitachi-Naka	JP
+Hanumangarh	IN	Hanumāngarh
+Hassan	IN
+Hazaribagh	IN	Hazāribāgh
+Higashimurayama	JP
+Hindupur	IN
+Harunabad	PK
+Harrow	GB
+Huddersfield	GB
+Honggang	CN
+Hajipur	IN	Hājīpur
+Hoa Thanh	VN	Hòa Thành
+Huyen Lam Ha	VN	Huyện Lâm Hà
+Hailin	CN
+Huelva	ES
+Heidelberg	DE
+Haldwani	IN
+Habra	IN	Hābra
+Huadian	CN
+Hejiang	CN
+Hampton	US
+Huinong	CN
+Hoan Kiem	VN	Hoàn Kiếm
+Hinthada	MM
+High Wycombe	GB
+Hoofddorp	NL
+Hai Chau	VN	Hải Châu
+Hepo	CN
+Ho	GH
+Halisahar	IN	Hālīsahar
+Hathras	IN	Hāthras
+Hua Hin	TH
+Huicheng	CN
+Haimen	CN
+Huixquilucan	MX
+Hagonoy	PH
+Honmachi	JP
+Hoima	UG
+Hardoi	IN	Hardoī
+Huangzhou	CN
+Haveli Lakha	PK
+Hartford	US
+Heilbronn	DE
+Hoa Cuong	VN	Hòa Cường
+Huaraz	PE
+Hung Yen	VN	Hưng Yên
+Handa	JP
+Himamaylan	PH
+Heroica Guaymas	MX
+Higashikurume	JP
+Hofu	JP	Hōfu
+Harlem	US
+Hatsukaichi	JP
+Hikone	JP
+Hoang Mai	VN	Hoàng Mai
+Hammanskraal	ZA
+Herzliya	IL
+Hadejia	NG
+High Point	US
+Hailun	CN
+Habikino	JP
+Hulan	CN
+Handeni	TZ
+Hanjia	CN
+Hadera	IL
+Hirnytskyi	UA
+Hwado	KR
+Hammamet	TN
+Hindaun	IN
+Hoa Binh	VN	Hòa Bình
+Hidalgo del Parral	MX
+Helsingborg	SE
+Hildesheim	DE
+Hillsboro	US
+Hedong	CN
+Hinganghat	IN	Hinganghāt
+Huacheng	CN
+Hong Ngu	VN	Hồng Ngự
+Ha Tien	VN	Hà Tiên
+Hagere Hiywet	ET	Hāgere Hiywet
+Hwasong	KP	Hwasŏng
+Hualien City	TW
+Habbouch	LB	Habboûch
+Hyesan-dong	KP
+Houzhen	CN
+Highlands Ranch	US
+Hemel Hempstead	GB
+Huong Thuy	VN	Hương Thủy
+Hanamaki	JP
+Hayes	GB
+Harlow	GB
+Hesperia	US
+Heerlen	NL
+Heho	MM
+Hastings	GB
+High Peak	GB
+Hohoe	GH
+Higashi-Matsuyama	JP
+Huazhou	CN
+Hanting	CN
+Hradec Kralove	CZ	Hradec Králové
+Huddinge	SE
+Huaidian	CN
+Huaicheng	CN
+Houmt Souk	TN
+Hongseong	KR
+Hede	CN
+Harrogate	GB
+Hartlepool	GB
+Habiganj	BD
+Hanau am Main	DE
+Honghe	CN
+Hawthorne	US
+Hastings	NZ
+Hanchuan	CN
+Hounde	BF	Houndé
+Hacienda Santa Fe	MX
+Hansi	IN	Hānsi
+Hualpen	CL	Hualpén
+Hamakita	JP
+Heidelberg	ZA
+Helong	CN
+Hingoli	IN
+Hoover	US
+Heroica Zitacuaro	MX	Heróica Zitácuaro
+Hellersdorf	DE
+Higashiyamato	JP
+Hemet	US
+Hilversum	NL
+Hamma Bouziane	DZ
+Harihar	IN
+Havirov	CZ	Havířov
+Halifax	GB
+Hengelo	NL
+Huaiyang	CN
+Himatnagar	IN
+Homestead	US
+Hanno	JP	Hannō
+Huanglou	CN
+Hajiawa	IQ
+Huehuetenango	GT
+Hengbei	CN
+Honjo	JP	Honjō
+Huai Khwang	TH
+Huankou	CN
+Hakkari	TR	Hakkâri
+Hasselt	BE
+Huangmei	CN
+Hammond	US
+Hunchun	CN
+Hassi Bahbah	DZ
+Hujra Shah Muqim	PK
+Hove	GB
+Haninge	SE
+Hihya	EG	Hihyā
+Huilong	CN
+Helmond	NL
+Hyosha	CD
+Harda	IN
+Huayuan	CN
+Heguan	CN
+Huong Tra	VN	Hương Trà
+Huangchuan	CN
+Hekinan	JP
+Huashan	CN
+Hala	PK
+Horizonte	BR
+Hongwon	KP	Hongwŏn
+Halmstad	SE
+Haining	CN
+Hunedoara	RO
+Hoorn	NL
+Heishan	CN
+Haemeenlinna	FI	Hämeenlinna
+Hashima	JP
+Huamak	TH
+Hwadae	KP
+Huajing	CN
+Haveri	IN	Hāveri
+Hanyin Chengguanzhen	CN
+Hod HaSharon	IL
+Huinan	CN
+Hounslow	GB
+Huanan	CN
+Harlingen	US
+Huanghua	CN
+Herten	DE
+Hepingjie	CN
+Herford	DE
+Hita	JP
+Habirbari	BD	Habirbāri
+Hwawon	KR	Hwawŏn
+Haskovo	BG
+Halol	IN	Hālol
+Hull	CA
+Horad Zhodzina	BY
+Halton Hills	CA
+Haverhill	US
+Hamilton	US
+Holosiyiv	UA
+Huaral	PE
+Hushitai	CN
+Huoqiu Chengguanzhen	CN
+Hasuda	JP
+Horsens	DK
+Hashimoto	JP
+Hereford	GB
+Hpakan	MM	Hpākān
+Halesowen	GB
+Hyuga	JP	Hyūga
+Hurlingham	AR
+Heroica Caborca	MX
+Hwasun	KR
+Hamden	US
+Huntington Park	US
+Huiqu	CN
+Hezuo	CN
+Haizhou	CN
+Hanyu	JP	Hanyū
+Hameln	DE
+Hongqiao	CN
+Hardenberg	NL
+Hagere Maryam	ET
+Harsin	IR	Harsīn
+Huangpi	CN
+Hernals	AT
+Hasanpur	IN
+Halabja	IQ
+Hamada	JP
+Hoskote	IN
+Hendala	LK
+Haripur	PK
+Hattingen	DE
+Hilden	DE
+Hiriyur	IN	Hiriyūr
+Hutang	CN
+Honiara	SB
+Huauchinango	MX
+Humaita	BR	Humaitá
+Hermanus	ZA
+Hendersonville	US
+Hoang Liet	VN	Hoàng Liệt
+Hanford	US
+Hashtgerd	IR
+Ha Giang	VN	Hà Giang
+Hempstead	US
+Hidaka	JP
+Hulu Langat	MY
+Huangnihe	CN
+Highland	US
+Huguo	CN
+Huyton	GB
+Huerth	DE	Hürth
+Hamura	JP
+Huacho	PE
+Himimachi	JP
+Hamilton	GB
+Hietzing	AT
+Hacienda Heights	US
+Huesca	ES
+Hoboken	US
+Hvidovre	DK
+Hell-Ville	MG
+Hatogaya-honcho	JP	Hatogaya-honchō
+Huntersville	US
+Hualong	CN
+Harrisonburg	US
+Hannan	JP
+Hruzkyi	UA
+Hervey Bay	AU
+Hoffman Estates	US
+Huamantla	MX
+Horsham	GB
+Haabersti	EE
+Hilsa	IN
+Hikari	JP
+Ha GJong	VN	Hà Đông
+Hunsur	IN	Hunsūr
+Hinckley	GB
+Herning	DK
+Hyeres	FR	Hyères
+Hanyuan	CN
+Havertown	US
+Harrisburg	US
+Hodal	IN
+Hpa-An	MM
+Horishni Plavni	UA
+Hadali	PK
+Habaswein	KE
+Huancavelica	PE
+Hrazdan	AM
+Hof	DE
+Hacienda La Calera	CL
+Haiyang	CN
+Huntington	US
+Hitachi-ota	JP
+Hadero	ET
+Higashine	JP
+Horsholm	DK	Hørsholm
+Heerhugowaard	NL
+Herzogenrath	DE
+Hekou	CN
+Hanwang	CN
+Hedensted	DK
+Harpanahalli	IN
+Hokuto	JP
+Hattiesburg	US
+Hejing	CN
+Himora	ER
+Hokota	JP
+Hansestadt Stade	DE
+Havant	GB
+Hashtpar	IR
+Homa Bay	KE
+Hackensack	US
+Hegou	CN
+Hagi	JP
+Homburg	DE
+Halle-Neustadt	DE
+Homnabad	IN	Homnābād
+Hassi Messaoud	DZ
+Hinatuan	PH
+Hajiganj	BD	Hājīganj
+Hammam-Lif	TN
+Haltom City	US
+Hodmezovasarhely	HU	Hódmezővásárhely
+Himi	JP
+Hlotse	LS
+Hasanabad	IR	Ḩasanābād
+Hoeryong	KP	Hoeryŏng
+Haflong	IN	Hāflong
+Hoan Lao	VN	Hoàn Lão
+Hajjah	YE	Ḩajjah
+Hyvinge	FI
+Hilo	US
+Heerenveen	NL
+Huangji	CN
+Hammam Sousse	TN
+Henrietta	US
+Hisai-motomachi	JP
+Hutchinson	US
+Hicksville	US
+Heinsberg	DE
+Hladkivka	UA
+Hire	CI	Hiré
+Higuerote	VE
+Holloway	GB
+Huizen	NL
+Hatfield	GB
+Hadong	KR
+Hondomachi-hondo	JP
+Holyoke	US
+Harderwijk	NL
+Hilton Head Island	US
+Hagerstown	US
+Hickory	US
+Hirai	JP
+Haugesund	NO
+Had Soualem	MA
+Heliopolis	DZ	Héliopolis
+Huejutla de Reyes	MX
+Hasimara	IN	Hāsimāra
+Hueckelhoven	DE	Hückelhoven
+Huaquillas	EC
+Hwange	ZW
+Halberstadt	DE
+Hinigaran	PH
+Hallandale Beach	US
+Hamanoichi	JP
+Hitachiomiya	JP
+Hasaki	JP
+Heemskerk	NL
+Higashimatsushima	JP
+Hurst	US
+Hlegu	MM
+Hoogeveen	NL
+Haguenau	FR
+Hung My	VN	Hưng Mỹ
+Hobbs	US
+Hetoudian	CN
+Hanover Park	US
+Hillsborough	US
+Harbel	LR
+Huber Heights	US
+Haltern am See	DE
+Hegeng	CN
+Hanover	US
+Hitoyoshi	JP
+Horn	DE
+Heist-op-den-Berg	BE
+Hermitage	US
+Hofheim am Taunus	DE
+Haedo	AR
+Holesovice	CZ	Holešovice
+Havelian	PK
+Hemer	DE
+Hollister	US
+Harasta	SY	Ḩarastā
+Hoppers Crossing	AU
+Hilton Head	US
+Heston	GB
+Hong Linh	VN	Hồng Lĩnh
+Hanawa	JP
+Hojai	IN	Hojāi
+Houghton-Le-Spring	GB
+Hang Hau	HK
+Haomen	CN
+Herstal	BE
+Hovsan	AZ	Hövsan
+Hangu	PK
+Heunghae	KR
+Hato Mayor del Rey	DO
+Humbe	AO
+Hyde	GB
+Hwangju-up	KP	Hwangju-ŭp
+Hot Springs	US
+Harper	LR
+Hinis	TR	Hınıs
+Hillerod	DK	Hillerød
+Hendek	TR
+Hitchin	GB
+Hoddesdon	GB
+Heqiao	CN
+Helsingor	DK	Helsingør
+Hoogvliet	NL
+Hoetting	AT	Hötting
+Hebbagodi	IN
+Humansdorp	ZA
+Homagama	LK
+Huangdi	CN
+Haitou	CN
+Hastings-Sunrise	CA
+Halle	BE
+Hoboken	BE
+Hirara	JP
+Hadishahr	IR	Hādīshahr
+Houma	US
+Herrenberg	DE
+Hamirpur	IN	Hamīrpur
+Haywards Heath	GB
+Hadjout	DZ
+Hikiso	JP
+Holland	US
+Hermosa	PH
+Hilliard	US
+Hailakandi	IN	Hailākāndi
+Higashinozoe	JP
+Ham Ninh	VN	Hàm Ninh
+Hinesville	US
+Harrismith	ZA
+Hotaka	JP
+Huntington Station	US
+Heilbron	ZA
+Hoi An	VN
+Hoexter	DE	Höxter
+Hisua	IN
+Heba	CN
+Haojiaqiao	CN
+Hatta	IN
+Howick	ZA
+Haruta	JP
+Hayy al Quwaysimah	JO	Ḩayy al Quwaysimah
+Huzhai	CN
+Hopkinsville	US
+Harir	IQ	Ḩarir
+Hizume	JP
+Helena	US
+Holstebro	DK
+Huixtla	MX
+Halvad	IN
+Hajduboszormeny	HU	Hajdúböszörmény
+Hit	IQ	Hīt
+Hyde Park	US
+Hlukhiv	UA
+Hakonegasaki	JP
+Hayama	JP
+Hartbeestfontein-A	ZA
+Hafnarfjoerdur	IS	Hafnarfjörður
+Hispanoamerica	ES	Hispanoamérica
+Holly Springs	US
+Hakenfelde	DE
+Huatusco	MX
+Hirado	JP
+Houilles	FR
+Heusden	BE
+Hellin	ES	Hellín
+Hirakawa	JP
+Hadithah	IQ	Ḩadīthah
+Holladay	US
+Herriman	US
+Hoyerswerda	DE
+Hawtah Bani Tamim	SA	Ḥawṭah Banī Tamīm
+Harpenden	GB
+Huatabampo	MX
+Humenne	SK	Humenné
+Honghu	CN
+Hufeng	CN
+Hirakud	IN	Hīrākud
+Helchteren	BE
+Houthalen	BE
+Holenarasipura	IN
+Haji Zeynalabdin	AZ
+Huyanghe	CN
+Hurstville	AU
+Highland Park	US
+Hucknall	GB
+Hengchun	TW
+Holbaek	DK	Holbæk
+Hamar	NO
+Haan	DE
+Husainabad	IN	Husainābād
+Hajin	SY	Hajīn
+Hoshakuji	JP	Hōshakuji
+Harker Heights	US
+Husi	RO	Huşi
+Heswall	GB
+Hendijan	IR	Hendījān
+Hajira	PK
+Hupari	IN
+Humberto de Campos	BR
+Horki	BY
+Hammamet	DZ
+Hiji	JP
+Horikiri	JP
+Hobart	US
+Hosadurga	IN
+Hutan Melintang	MY
+Harrison	US
+Higashikagawa	JP
+Hadapu Zhen	CN
+Hangal	IN	Hāngal
+Honda	CO
+Hiratacho	JP	Hiratachō
+Holmesburg	US
+Heywood	GB
+Hojo	JP	Hōjō
+Hadagalli	IN
+Houqiao	CN
+Haaga	FI
+Heiligenhaus	DE
+Hoerde	DE	Hörde
+Hebao	CN
+Horyuji	JP	Hōryūji
+Huruta	ET
+Hadgaon	IN	Hadgāon
+Hamminkeln	DE
+Huimanguillo	MX
+Hendrina	ZA
+Hayang	KR
+Hunts Point	US
+Holbrook	US
+Horten	NO
+Hidirbey	TR	Hıdırbey
+Haverhill	GB
+Huatugou	CN
+Hopital Saint-Louis	FR	Hôpital Saint-Louis
+Horn Lake	US
+Hiragi	JP
+Hartbeespoort	ZA
+Highbury	GB
+Hualmay	PE
+Holubivka	UA
+Horta	ES
+Hennaya	DZ
+Hazro City	PK
+Haqqulobod	UZ
+Hong Kah	SG
+Howard Beach	US
+Hikarigaoka	JP
+Hennigsdorf	DE
+Hampton Park	AU
+Herttoniemi	FI
+Huntley	US
+Harelbeke	BE
+Hmaw Bi	MM
+Hayashino	JP
+Hammam Bou Hadjar	DZ
+Herentals	BE
+Hertford	GB
+Huolu	CN
+Haysyn	UA
+Homewood	US
+Huejotzingo	MX
+Hazelwood	US
+Horb am Neckar	DE
+Haql	SA	Ḩaql
+Hjorring	DK	Hjørring
+Herdecke	DE
+Heemstede	NL
+Helmstedt	DE
+Hawarden	GB
+Hornchurch	GB
+Harur	IN	Harūr
+Hukkyo-ri	KP	Hŭkkyo-ri
+Henin-Beaumont	FR	Hénin-Beaumont
+Haludbani	IN
+Hercules	US
+Hervanta	FI
+Harvey	US
+Herblay-sur-Seine	FR
+Hachimantai	JP
+Hannoversch Muenden	DE	Hannoversch Münden
+Hattersheim	DE
+Haernoesand	SE	Härnösand
+Hindley	GB
+Hoensbroek	NL
+Hakha	MM
+Hastings	US
+Hunucma	MX	Hunucmá
+Herne Bay	GB
+Hazleton	US
+Hehua	CN
+Hillside	US
+Hatonuevo	CO
+Hinjilicut	IN
+Herndon	US
+Hakui	JP
+Hobaramachi	JP
+Harbu	ET
+Hudkeshwar Buzurg	IN
+Hucheng	CN
+Hun	LY	Hūn
+Homer Glen	US
+Hualqui	CL
+Hitokawame	JP
+Haitang	CN
+Haliyal	IN
+Herzogenaurach	DE
+Harsewinkel	DE
+Hirna	ET	Hīrna
+Heiloo	NL
+Haaksbergen	NL
+Hastinapur	IN	Hastināpur
+Hisor	TJ
+Holt	US
+Huntingdon	GB
+Haenam	KR
+Hialeah Gardens	US
+High Park-Swansea	CA
+Hunt Valley	US
+Hajduszoboszlo	HU	Hajdúszoboszló
+Hanworth	GB
+Harappa	PK
+Hadyach	UA
+Hlubocepy	CZ	Hlubočepy
+Hailsham	GB
+Halfaya	SY	Ḩalfāyā
+Havlickuv Brod	CZ	Havlíčkův Brod
+Hopin	MM
+Hodonin	CZ	Hodonín
+Hajjiabad	IR	Ḩājjīābād
+Hazebrouck	FR
+Heverlee	BE
+Hinakallu	IN
+Heanor	GB
+Hoheluft-Ost	DE
+Haciqabul	AZ	Hacıqabul
+Hura	IL	H̱ura
+Huimin	CN
+Hukeri	IN
+Hwacheon	KR
+Helao Nafidi	NA
+Hanwella Ihala	LK
+Hamme	BE
+Hennenman	ZA
+Hollola	FI
+Haines City	US
+Hutto	US
+Halifax West End	CA
+Horgen	CH
+Haren	DE
+Hida	JP
+Hornsby	AU
+Hudson	US
+Holiday	US
+Hopewell	US
+Hawthorn	AU
+Hartbeesfontein	ZA
+Hingorja	PK
+High Park North	CA
+Hajnowka	PL	Hajnówka
+Hidrolandia	BR	Hidrolândia
+Haje	CZ	Háje
+Hamidiyeh	IR	Ḥamīdiyeh
+Higashigo	JP	Higashigō
+Haderslev	DK
+Hamtramck	US
+Hartishek	ET	Hartīshēk
+Heavitree	GB
+Hoxtolgay	CN
+Halden	NO
+Heredia	CR
+Hellevoetsluis	NL
+Hohen Neuendorf	DE
+Huetamo de Nunez	MX	Huetamo de Núñez
+Huamachuco	PE
+Hulbuk	TJ
+Herval dOeste	BR
+Hadley Wood	GB
+Honglu	CN
+Hlanganani	ZA
+Havza	TR
+Huskvarna	SE
+H Street NE	US
+Hoogezand	NL
+Halle	DE
+Habhab	IQ
+Hafshejan	IR	Hafshejān
+Hebburn	GB
+Hongzhou	CN
+Haidong Zhen	CN
+Horley	GB
+Hawthorn South	AU
+Hacilar	TR	Hacılar
+Hoeyang	KP
+Hays	US
+Hlohlolwane	ZA
+Halhul	PS	Ḩalḩūl
+Ha Tsuen	HK
+Hansestadt Salzwedel	DE
+Haney	CA
+Hendrik-Ido-Ambacht	NL
+Hedaru	TZ
+Holzminden	DE
+Harstad	NO
+Hola	KE
+Heli Mandi	IN
+Hsipaw	MM
+Hauppauge	US
+Hungund	IN
+Hongbao	CN
+Husum	DE
+Hassloch	DE	Haßloch
+Halac	TM	Halaç
+Hiddenhausen	DE
+Heqing	CN
+Harwich	GB
+Huaura	PE
+Heqian	CN
+Hockenheim	DE
+Heide	DE
+Hashtrud	IR	Hashtrūd
+Hythe	GB
+Haramachi	JP
+Herborn	DE
+Halewood	GB
+Hong Lok Yuen	HK
+Humacao	PR
+Havelock	US
+Hulu Yam Lama	MY
+Haldensleben I	DE
+Hardi	IN
+Hollis	US
+Harij	IN	Hārij
+Hatvan	HU
+Hernani	ES
+Haiger	DE
+Halluin	FR
+Hazel Grove	GB
+Hessisch Oldendorf	DE
+Hadim	TR
+Haddington	US
+Hebian	CN
+Heusweiler	DE
+Hampton	GB
+Hambantota	LK
+Huy	BE
+Hirokawa	JP
+Hayesville	US
+Halifax South End	CA
+Hoerstel	DE	Hörstel
+Hlohovec	SK
+Hermosa Beach	US
+Ho Man Tin	HK
+Huntsville	CA
+Hayrabolu	TR
+Hartranft	US
+Huissen	NL
+Holtsville	US
+Hem	FR
+Heyan	CN
+Herceg Novi	ME
+Henichesk	UA
+Hoveyzeh	IR
+Hazel Dell	US
+Hechingen	DE
+Halwan	AE
+Horizontina	BR
+Horsforth	GB
+Haessleholm	SE	Hässleholm
+Hamina	FI
+Horizon City	US
+Helin	CN
+Howard	US
+Haslett	US
+Herent	BE
+Hoopstad	ZA
+Hirekerur	IN	Hirekerūr
+Hostivar	CZ	Hostivař
+Honnavar	IN
+Heusenstamm	DE
+Haesselby Villastad	SE	Hässelby Villastad
+Hook	GB
+Harmanli	BG
+Humberstone	GB
+Horizon Hills	MY
+Hellerup	DK
+Henderson	NZ
+Huby	PL
+Horwich	GB
+Haldaur	IN
+Huanta	PE
+Hrubieszow	PL	Hrubieszów
+Hinche	HT
+Haji Shah	PK
+Half Way Tree	JM
+Hudiyuzi	CN
+Harpalpur	IN	Harpālpur
+Hoogstraten	BE
+Hyattsville	US
+Hoang Cau	VN
+Happy Valley	US
+Haibara-akanedai	JP
+Hemmingen	DE
+Hostomel	UA
+Hespeler	CA
+Hillegom	NL
+Hasune	JP
+Highton	AU
+Hutagalli	IN
+Howli	IN
+Hadleigh	GB
+Heckmondwike	GB
+Heiligensee	DE
+Humanes de Madrid	ES
+Hok Yuen	HK
+Hajdunanas	HU	Hajdúnánás
+Hanahan	US
+Hedge End	GB
+Heng Fa Chuen	HK
+Hedehusene	DK
+Hang Dong	TH
+Honnali	IN	Honnāli
+Hranice	CZ
+Handia	IN	Handiā
+Hannibal	US
+Holzwickede	DE
+Hlybokaye	BY
+Heinola	FI
+Hunting Park	US
+Hohenems	AT
+Harvestehude	DE
+Halver	DE
+Huercal-Overa	ES
+Hazorasp	UZ
+Hinsdale	US
+Hopkins	US
+Haar	DE
+Hopa	TR
+Hat Piplia	IN	Hāt Piplia
+Hongguang Qidui	CN
+Huilango	MX
+Hummelsbuettel	DE	Hummelsbüttel
+Houba	CN
+Huoshilafu	CN
+Haydock	GB
+Hillside	AU
+Hokmali	AZ
+Haukipudas	FI
+Haslemere	GB
+Hermiston	US
+Heishui	CN
+Harlesden	GB
+Haaltert	BE
+Hexing	CN
+Horasan	TR
+Hochheim am Main	DE
+Heysham	GB
+Holden	US
+Hilvan	TR
+Horsham	AU
+Hukumpeta	IN
+Huwei	CN
+Hillcrest Village	CA
+Hausbruch	DE
+Hincesti	MD	Hînceşti
+Hayling Island	GB
+Helensvale	AU
+Huckarde	DE
+Hanumana	IN
+Holzkirchen	DE
+High Blantyre	GB
+Harsud	IN	Harsūd
+Hermsdorf	DE
+Hale	GB
+Heidenau	DE
+Hazel Park	US
+Huai Yot	TH
+Hille	DE
+Herve	BE
+Hohenstein-Ernstthal	DE
+Hitoto	JP
+Hidalgo	MX
+Herzele	BE
+Harringay	GB
+Harpen	DE
+Haselhorst	DE
+Hillcrest Heights	US
+Hilchenbach	DE
+Hofgeismar	DE
+Hueckeswagen	DE	Hückeswagen
+Hough	US
+Huenfeld	DE	Hünfeld
+Hartley	GB
+Hochfeld	DE
+Hatti	IN
+Hopatcong Hills	US
+Halstenbek	DE
+Hibbing	US
+Huarmey	PE
+Hope Mills	US
+Highland Village	US
+Harlingen	NL
+Hualin	CN
+Hudiksvall	SE
+Hoi Lai Estate	HK
+Ham Lake	US
+Horodok	UA
+Hakuromachi	JP	Hakurōmachi
+Hindoria	IN
+Hoge Vucht	NL
+Hajo	IN	Hājo
+Hovelhof	DE	Hövelhof
+Hostafrancs	ES
+Hettstedt	DE
+Hoyland Nether	GB
+Haftkel	IR
+Hybla Valley	US
+Holalkere	IN
+Herisau	CH
+Hunts Cross	GB
+Henry Farm	CA
+Highland Springs	US
+Hueytown	US
+Handlova	SK	Handlová
+Haubourdin	FR
+Harnoli	PK
+Humble	US
+Haripad	IN	Haripād
+Husainpur	IN
+Hude	DE
+Higashigotanda	JP
+Humbermede	CA
+Hautmont	FR
+Hernando	US
+Hayange	FR
+Hurricane	US
+Huanuni	BO
+Heusy	BE
+Houshan	CN
+Hatta	AE	Ḩattā
+Horni Mecholupy	CZ	Horní Měcholupy
+Hizan	TR
+Hamilton East	NZ
+Houhai	CN
+Haslingden	GB
+Highview	US
+Humboldtkolonie	DE
+Holambra	BR
+Hatton	LK
+Hereford	US
+Huchuan	CN
+Hollogne-aux-Pierres	BE
+Huercal de Almeria	ES	Huércal de Almería
+Hiep GJuc	VN	Hiệp Đức
+Homberg	DE
+Havelock North	NZ
+Headstone	GB
+Halifax North End	CA
+Hoellviken	SE	Höllviken
+Haneda	JP
+Horsham	US
+Hawthorn East	AU
+Hadley	GB
+Heixi	CN
+Head of Westport	US
+Hoeganaes	SE	Höganäs
+Hima	UG
+Hollins	US
+Hazar	TM
+Hammonton	US
+Haverfordwest	GB
+Hawaiian Gardens	US
+Hayvoron	UA
+Hopatcong	US
+Hartselle	US
+Hongtu	CN
+Halls Head	AU
+Homai	NZ
+Hattin	IN	Hattīn
+Hendaye	FR
+Hetton-Le-Hole	GB
+Hugo	US
+Harbour Landing	CA
+Humewood-Cedarvale	CA
+Higashimoricho	JP	Higashimorichō
+High River	CA
+Hunters Creek	US
+Heggadadevankote	IN
+Houdeng-Goegnies	BE
+Huliyar	IN	Huliyār
+Harrow Weald	GB
+Horni Pocernice	CZ	Horní Počernice
+Hennebont	FR
+Harnai	PK
+Hadgood	IN
+Hara-machida	JP
+Hershey	US
+Hewitt	US
+Hirobaba	JP
+Hlaw Kar	MM
+Hayden	US
+Hannut	BE
+Hickory Hills	US
+Hyannis	US
+Hazel Crest	US
+Haldibari	IN	Haldībāri
+Hankey	ZA
+Huangsha	CN
+Hloubetin	CZ	Hloubětín
+Halawa	US	Hālawa
+Holliston	US
+Horizon West	US
+Hall in Tirol	AT
+Hekimhan	TR
+Hockley	GB
+Horikoshi	JP
+Hidaj	IR	Hīdaj
+Harper Woods	US
+Hatcho-muta	JP	Hatchō-muta
+Hongo	JP	Hongō
+Hard	AT
+Homosassa Springs	US
+Huellhorst	DE	Hüllhorst
+Heiwadai	JP
+Hung Hom	HK
+Hindalgi	IN
+Huenxe	DE	Hünxe
+Hidalgo	US
+Honefoss	NO	Hønefoss
+Hoseynabad-e Qorqi	IR	Ḩoseynābād-e Qorqī
+Harran	TR
+Hara	JP
+Halswell	NZ
+Horodyshche	UA
+Henghe	CN
+Hampton Bays	US
+Handwara	IN	Handwāra
+Hau-ri	KP
+Harnes	FR
+Huangshui	CN
+Hassfurt	DE	Haßfurt
+Hatoyama	JP
+Hola Prystan	UA
+Hockessin	US
+Hampton	AU
+Hawick	GB
+Havre de Grace	US
+Hatten	DE
+Herselt	BE
+Hojambaz	TM
+Hamza	UZ
+Hevie	BJ	Hévié
+Hulyaypole	UA
+Hoheluft-West	DE
+Hikawadai	JP
+Halawa Heights	US	Hālawa Heights
+Hunasamaranahalli	IN
+Horst	NL
+Havanna-lakotelep	HU	Havanna-lakótelep
+Higashiagatsuma	JP
+Hanimciftligi	TR	Hanımçiftliği
+Hopewell	ZA
+Henderson Estate	SG
+Hamasaka	JP
+Huron	US
+Hessisch Lichtenau	DE
+Hillsborough	NZ
+Happy Valley	HK
+Hlucin	CZ	Hlučín
+Hajan	IN	Hājan
+Helensburgh	GB
+Hosbach	DE	Hösbach
+Hantsavichy	BY
+Hpaung Gyi East	MM
+Huntington Hills	CA
+Herbrechtingen	DE
+Holywood	GB
+Hilpoltstein	DE
+Highland West	CA
+Harwich	US
+Herat	IR	Herāt
+Holborn	GB
+Ho Xa	VN	Hồ Xá
+Hulikal	IN
+Heist	BE
+Herrin	US
+Hajduhadhaz	HU	Hajdúhadház
+Heesch	NL
+Hot Springs Village	US
+Herzberg am Harz	DE
+Hamilton Square	US
+Habuna	SA	Ḩabūnā
+Hurstpierpoint	GB
+Hammond	CA
+Hayashima	JP
+Hornsey	GB
+Half Moon Bay	US
+Howick	NZ
+Halensee	DE
+Hvardiyske	UA
+Hobyo	SO
+Haseluenne	DE	Haselünne
+Hukumati Azrah	AF	Ḩukūmatī Azrah
+Hansot	IN
+Hauzenberg	DE
+Hallett Cove	AU
+Hadiaya	IN	Hadiāya
+Hatne	UA
+Highland Creek	CA
+Hartshill	GB
+Harold Wood	GB
+Hakunila	FI
+Humber Summit	CA
+Hersbruck	DE
+Hillingdon	GB
+Heitai	CN
+Heyou	CN
+Huai Mek	TH
+Harsefeld	DE
+Horw	CH
+Harsum	DE
+Ho Man Tin Estate	HK
+Harduaganj	IN	Harduāganj
+Henlow	GB
+Hollinwood	GB
+Heliopolis	BR	Heliópolis
+Hatwans	IN	Hatwāns
+Haro	ES
+Hemsbach	DE
+Hasbrouck Heights	US
+Huangmen	CN
+Hnivan	UA
+Haverstraw	US
+Honiton	GB
+Hoeoer	SE	Höör
+Huixcolotla	MX
+Hipolito Yrigoyen	AR	Hipólito Yrigoyen
+Hoehenberg	DE	Höhenberg
+Hadamar	DE
+Hagenow	DE
+Hodatsushimizu	JP	Hōdatsushimizu
+Haslev	DK
+Hobro	DK
+Habibpur	IN
+Hata	IN	Hātā
+Havixbeck	DE
+Highett	AU
+Holland Drive	SG
+Hammelburg	DE
+High Wycombe	AU
+Holboca	RO
+Huehuetoca	MX
+Holly Hill	US
+Hormigueros	PR
+Hirao	JP
+Halstead	GB
+Huangjia	CN
+Heshun	CN
+Haymana	TR
+Haxby	GB
+Hattian Bala	PK	Hattiān Bāla
+Hattem	NL
+Heule	BE
+Hung Shui Kiu	HK
+Hombruch	DE
+Healdsburg	US
+Hokowhitu	NZ
+Hosakote	IN
+Hoemul-li	KP
+Hamirgarh	IN	Hamīrgarh
+Hildburghausen	DE
+Holzgerlingen	DE
+Helston	GB
+Harrislee	DE
+Hattane	MA
+Home Gardens	US
+Herk-de-Stad	BE
+Hauterive	CA
+Heddesheim	DE
+Holesov	CZ	Holešov
+Hidden Valley	CA
+Handen	SE
+Hobe Sound	US
+Hirschaid	DE
+Horodnia	UA
+Hang Tram	VN	Hàng Trạm
+Hueyuek	TR	Hüyük
+Henley-on-Thames	GB
+Hillcrest	NZ
+Humpolec	CZ
+Hinjawadi	IN
+Hervanta luode	FI
+Hammerfest	NO
+Harding	ZA
+Holyhead	GB
+Happy Valley	AU
+Haddonfield	US
+Hoogkerk	NL
+Hexham	GB
+Harrow Road	GB
+Harji	IN
+Humahuaca	AR
+Hallam	AU
+Highams Park	GB
+Hamilton Hill	AU
+Huetor Vega	ES	Huétor Vega
+Heves	HU
+Harlau	RO	Hârlău
+Hakone	JP
+Hertzogville	ZA
+Heroyiv Mariupolya	UA
+Hua Sai	TH
+Hinchinbrook	AU
+Hamadanak	IR	Hamadānak
+Haysville	US
+Hillarys	AU
+Hasir	IN
+Hope Island	AU
+Hinwil	CH
+Hirson	FR
+Helena-West Helena	US
+Houxi	CN
+Haz-Zebbug	MT
+Hanur	IN	Hanūr
+Hani	TR
+Havran	TR
+Herzberg	DE
+Hasbergen	DE
+Holic	SK	Holíč
+Hatsor HaGlilit	IL	H̱atsor HaGlilit
+Harrai	IN
+Hericourt	FR	Héricourt
+Htantabin	MM
+Highgate	GB
+Huangbai	CN
+Halapitan	PH
+Hateg	RO	Haţeg
+Hajdusamson	HU	Hajdúsámson
+Holland Village	SG
+Highland City	US
+Haigerloch	DE
+Hiranai	JP
+Hanlin	CN
+Hallstahammar	SE
+Huong Khe	VN	Hương Khê
+Halfway	US
+Hawera	NZ
+Huangchen	CN
+Harrow on the Hill	GB
+Hajeb el Aioun	TN	Hajeb el Aïoun
+Halayhay	PH
+Hanumantanpatti	IN
+Hefeng	CN
+Hazelmere	ZA
+Hoogland	NL
+Harrington Park	AU
+Hillsdale	US
+Hrebinka	UA
+Horqueta	PY
+Huautla de Jimenez	MX	Huautla de Jiménez
+Heris	IR	Herīs
+Heath	US
+Hernando	AR
+Haludpukhur	IN
+Hatod	IN	Hātod
+Herxheim am Berg	DE
+Hanbin	CN
+Hongchuan	CN
+Hachirud	IR	Hachīrūd
+Hockaday	CA
+Hedon	GB
+Hirnyk	UA
+Hannie	CI	Hannié
+Haemeenkyroe	FI	Hämeenkyrö
+Hamilton	AU
+Hongfa Centre	CN
+Hyde Park	GB
+Haspra	UA
+Hatoudo	TL
+Hull	US
+Hecelchakan	MX	Hecelchakán
+Hoeilaart	BE
+Hawkesbury	CA
+Hambuhren	DE	Hambühren
+Horbury	GB
+Hampton Wick	GB
+Hatert	NL
+Hanson	US
+Hoechst im Odenwald	DE	Höchst im Odenwald
+Hillcrest	US
+Hilter	DE
+Heubach	DE
+Higashikagura	JP
+Harsova	RO	Hârşova
+Hijuelas	CL
+Hampi	IN
+Hanceville	CA
+Herzliya Pituah	IL
+Huguenot	US
+Harrisonville	US
+Hanko	FI
+Hutland	KY
+Huitan	GT	Huitán
+Heeze	NL
+Haelen	NL
+Heathmont	AU
+Hithadhoo	MV
+Historic Downtown	CA
+Holywell	GB
+Hooglede	BE
+Heumaden	DE
+Hope	US
+Hinton	CA
+Homocea	RO
+Huangxi	CN
+Halsteren	NL
+Hresivskyi	UA
+Havre	US
+Hohenhameln	DE
+Hatch End	GB
+Hindarkh	AZ
+Hoevelaken	NL
+Hoehr-Grenzhausen	DE	Höhr-Grenzhausen
+Henderson	AR
+Hohenmoelsen	DE	Hohenmölsen
+Halwara	IN	Halwāra
+Hacari	CO	Hacarí
+Hamrun	MT	Ħamrun
+Hale Barns	GB
+Hassa	TR
+Hermantown	US
+Haringhata	IN	Haringhāta
+Hombourg-Haut	FR
+Hayes	JM
+Holmen	US
+Hamilton Hills	US
+Herbolzheim	DE
+Hluvukani	ZA
+Huittinen	FI
+Haapsalu	EE
+Haymarket	AU
+Hackettstown	US
+Hamburg	US
+Higuera de Zaragoza	MX
+Hoi Fu Court	HK
+Haolin	CN
+Howell	US
+Hajdudorog	HU	Hajdúdorog
+Hainichen	DE
+Hoon Hay	NZ
+Horodenka	UA
+Hemiksem	BE
+Hlinsko	CZ
+Helmbrechts	DE
+Habibabad	IR	Ḩabībābād
+Harbatpur	IN
+Haire Lao	SN	Haïré Lao
+Hillcrest Park	SG
+Hryhoriopol	MD
+Hastings	AU
+Hiranagar	IN	Hirānagar
+Hlyboka	UA
+Herttoniemenranta	FI
+Halacho	MX	Halachó
+Hoek van Holland	NL
+Huedin	RO
+Hsenwi	MM
+Hani i Elezit	XK
+Haren	NL
+Heilsbronn	DE
+Hochberg	DE	Höchberg
+Haram	NO
+Hunters Hill	AU
+Harahan	US
+Hlobyne	UA
+Halikko	FI
+Hunstanton	GB
+Hajarmachi	IN
+Huaxing	CN
+Heiligenhafen	DE
+Hurmantgoekje	TM	Hurmantgökje
+Hebron	US
+Hampton Village	CA
+Harleysville	US
+Hirske	UA
+Hostivice	CZ
+Hoeselt	BE
+Huron East	CA
+Hakuba	JP
+Hemsworth	GB
+Haiku-Pauwela	US
+Hartland	US
+Hombrechtikon	CH
+Houping	CN
+Holma	NG
+Heber City	US
+Harvard	US
+Huangzhu	CN
+Horr	IR	Ḩorr
+Haarlemmerbuurt	NL
+Huldenberg	BE
+Herculandia	BR	Herculândia
+Hondo	US
+Hawkwood	CA
+Huetor-Tajar	ES	Huétor-Tájar
+Holsbeek	BE
+Haing Ku	MM
+Huepil	CL
+Hammam el Rhezez	TN
+Huichapan	MX
+Herseaux	BE
+Hagondange	FR
+Hunenberg	CH	Hünenberg
+Haddington	GB
+Hamont	BE
+Haraiya	IN
+Haughton Green	GB
+Huizum	NL
+Horana South	LK
+Huasco	CL
+Humlebaek	DK	Humlebæk
+Hibarigaoka	JP
+Houthulst	BE
+Hurzuf	UA
+Hulme	GB
+Huangping	CN
+Hariana	IN	Hariāna
+Harrisdale	AU
+Halcnow	PL	Hałcnów
+Hungduan	PH
+Heerde	NL
+Huntly	NZ
+Hemmoor	DE
+Holzen	DE
+Haraze	TD
+Hornu	BE
+Hornby	NZ
+Hotarele	RO
+Harewood	CA
+Hamren	IN
+Hlevakha	UA
+Hoogkarspel	NL
+Hiv	IR	Hīv
+Hampstead	US
+Huinca Renanco	AR	Huinca Renancó
+Harwood Heights	US
+Hermannsburg	DE
+Hatsudai	JP
+Hinnerup	DK
+Hemau	DE
+Hardegsen	DE
+Helsinge	DK
+Hundested	DK
+Hledan	MM
+Haibach	DE
+Hoechst	AT	Höchst
+Helotes	US
+Hohenbrunn	DE
+Hellenthal	DE
+Havukoski	FI
+Horning	DK	Hørning
+Had Kourt	MA
+Huancabamba	PE
+Halen	BE
+Hadibu	YE
+Haid	AT
+Hikiji	JP
+Holualoa	US	Hōlualoa
+Huntingdale	AU
+Homebush West	AU
+Hrushovo	UA
+Holmwood	CA
+Hammam Righa	DZ
+Hallstadt	DE
+Hoevenen	BE
+Haffouz	TN
+Hunkuyi	NG
+Hamilton Worcester	US
+Haledon	US
+Huotong	CN
+Homoine	MZ	Homoíne
+Horokhiv	UA
+Haemeenkylae	FI	Hämeenkylä
+Hornsea	GB
+Horice	CZ	Hořice
+Harristown	AU
+Hoquiam	US
+Herrenhausen	DE
+Highland Heights	US
+Harrodsburg	US
+Hayrat	TR
+Harmelen	NL
+Halfeli	TR
+Half Moon	US
+Hornell	US
+Half Moon Bay	NZ
+Howrah	AU
+Higashikawa	JP
+Humboldt	US
+Harfleur	FR
+Howth	IE
+Heek	DE
+Hopkinton	US
+Hilzingen	DE
+Hadsten	DK
+Horovice	CZ	Hořovice
+Hope Valley	AU
+Humberston	GB
+Hooper	US
+Hayle	GB
+Haftvan	IR	Haftvān
+Humphrey	CA
+Hochdorf	CH
+Hausham	DE
+Honfleur	FR
+Heiden	DE
+Hallsberg	SE
+Hailey	US
+Houplines	FR
+Hozat	TR
+Hirdepur	IN
+Horsley	AU
+Hillview	US
+Hallbergmoos	DE
+Heikendorf	DE
+Hastings-on-Hudson	US
+Hawkinge	GB
+Hradek nad Nisou	CZ	Hrádek nad Nisou
+Hatava	BY
+Hrajel	LB
+Heeswijk-Dinther	NL
+Holland Park	AU
+Honaz	TR
+Houghton	US
+Hove	BE
+Hyrum	US
+Hawthorn Woods	US
+Hegnau	CH
+Huangying	CN
+Hanspura	IN	Hānspura
+Hausjaervi	FI	Hausjärvi
+Highfields	AU
+Hammarkullen	SE
+Holbeach	GB
+Hisarya	BG
+Hardingstone	GB
+Herveo	CO
+Highworth	GB
+Herencia	ES
+Hillside-Quadra	CA
+Hilvarenbeek	NL
+Hintonburg	CA
+Huangtian	CN
+Hacienda Huancane	PE
+Hartsville	US
+Hinna	NG
+Hohberg	DE
+Harvest Hills	CA
+Hollerich	LU
+Heinersdorf	DE
+Hales Corners	US
+Henttaa	FI
+Hacienda Blanca	MX
+Huehuetan	MX	Huehuetán
+Herrieden	DE
+Hufingen	DE	Hüfingen
+Habo	SE
+Habay-la-Vieille	BE
+Horadiz	AZ
+Hollymead	US
+Hanover	CA
+Harduli	IN
+Haine-Saint-Pierre	BE
+Heidberg	DE
+Herscheid	DE
+Hubbard	US
+Halifax	US
+Hood River	US
+Houdain	FR
+Hitchcock	US
+Heer	NL
+Hollabrunn	AT
+Histon	GB
+Hencha	TN
+Harish	IL	H̱arish
+Hughesdale	AU
+Harrison	AU
+Hinojosa del Duque	ES
+Hengersberg	DE
+Huancane	PE	Huancané
+Heuchelheim	DE
+Houdeng-Aimeries	BE
+Hanjiashu	CN
+Highlands	US
+Herkimer	US
+Haddon Heights	US
+Hardheim	DE
+Hainholz	DE
+Havsa	TR
+Horawala Junction	LK
+Hurbanovo	SK
+Hoerby	SE	Hörby
+Hopefield	ZA
+Hasselager	DK
+Hermoso Campo	AR
+Heroldsberg	DE
+Harqalah	TN
+Hatboro	US
+Hughson	US
+Healesville	AU
+Hammel	DK
+Hedemora	SE
+Huescar	ES	Huéscar
+Honselersdijk	NL
+Hamptons	CA
+Heidelberg	AU
+Hat	IN	Hāt
+Holle	DE
+Hampden	US
+Haboro	JP
+Hilongos	PH
+Haripur	IN
+Hudsonville	US
+Hanga Roa	CL
+Horomui	JP
+Hopelchen	MX	Hopelchén
+Hervanta lounas	FI
+Huanchaquito Alto	PE
+Haine-Saint-Paul	BE
+Haabneeme	EE
+Hinte	DE
+Heritage Park	CA
+Harai	JP
+Hirwaun	GB
+Hoi Lok Court	HK
+Halasztelek	HU	Halásztelek
+Herdorf	DE
+Hartha	DE
+Higashiando	JP
+Hpaung Gyi West	MM
+Hachijo	JP	Hachijō
+Hiawatha	US
+Helegiu	RO
+Hudson Falls	US
+Hnahthial	IN
+Halmeu	RO
+Hiroo	JP
+Hadzici	BA	Hadžići
+Hallein	AT
+Hathwa	IN
+Heber Springs	US
+Heringen	DE
+Harnai	IN
+Haj Kaddour	MA
+Hoyo de Manzanares	ES
+Husiatyn	UA
+Havelberg	DE
+Hakama	JO	Ḩakamā
+Hainault	GB
+High Barnet	GB
+Hrinova	SK	Hriňová
+Huntingdon	US
+Hengstdal	NL
+Hampstead	CA
+Heidesheim	DE
+Homecourt	FR	Homécourt
+HassiChegar	MR	Hassi Chegar
+Haysboro	CA
+Hasselt	NL
+Hariharpur	IN
+Hettange-Grande	FR
+Hickam Field	US
+Homeacre-Lyndora	US
+Haslach im Kinzigtal	DE
+Hurfeish	IL	Ḥurfeish
+Haslach	DE
+Hacibektas	TR	Hacıbektaş
+Hamanose	JP
+Hat Saraiya	IN	Hāt Saraiyā
+Howard Springs	AU
+Higashiemi	JP
+Horstmar	DE
+Hassocks	GB
+Hewlett	US
+Horncastle	GB
+Harekala	IN	Harēkala
+Hornsby Bend	US
+Hezui	CN
+Homebush	AU
+Huafla	CI
+Higashinaka	JP
+Hluti	SZ
+Huicungo	PE
+Holmivskyi	UA
+Hillsdale	CA
+Hung Hom Estate	HK
+Horezu	RO
+Huandacareo	MX
+Harbour Place	HK
+Hoerbranz	AT	Hörbranz
+Harmony Garden	HK
+Heers	BE
+Hope	CA
+Haparanda	SE
+Hamois	BE
+Harbourview	CA
+Hapeville	US
+Hnusta	SK	Hnúšťa
+Horseheads	US
+Hersin-Coupigny	FR
+Harjavalta	FI
+Hechtel	BE
+Hexi	CN
+Hasankeyf	TR
+Hiramandalam	IN
+Huron Park	CA
+Harefield	GB
+Horta	PT
+Huantuo	CN
+Holdorf	DE
+Hermanni	FI
+Hornostayivka	UA
+Heathridge	AU
+Hronov	CZ
+Hrushky	UA
+Haapajaervi	FI	Haapajärvi
+Haberfield	AU
+Heino	NL
+Herne	BE
+Hamlet	US
+Hornslet	DK
+Highland Park	AU
+Highbury	AU
+Hever	BE
+Heythuysen	NL
+Houston	GB
+Heighington	GB
+Hulin	CZ	Hulín
+Half Moon Bay	KY
+Holtville	US
+Hustopece	CZ	Hustopeče
+Hensies	BE
+Huatian	CN
+Huningue	FR
+Hofbieber	DE
+Hudesti	RO	Hudeşti
+Han Chey	KH
+Howland Center	US
+Hpa Yar Gyi	MM
+Hpa Yar Gyi Su	MM
+Haapavesi	FI
+Huntington Woods	US
+Horcajo	ES
+Hellerau	DE
+Heillecourt	FR
+Hasanbeyli	TR
+Hirapur	IN	Hirāpur
+Haoti	CN
+Homeland Park	US
+Hazro	TR
+Heorhiivka	UA
+Hesla	IN
+Hacienda Pucala	PE
+Homedale	NZ
+Holland Park West	AU
+Hirschau	DE
+Hasparren	FR
+Hamlyn Terrace	AU
+Hradyzk	UA
+Hammonds Plains	CA
+Herrera	ES
+Hueyapan	MX	Hueyapán
+Harriman	US
+Hohenlockstedt	DE
+Higham Ferrers	GB
+Hiwasaura	JP
+Harrisville	US
+Helensburgh	AU
+Havre	BE	Havré
+Holice	CZ
+Haag in Oberbayern	DE
+Haworth	GB
+Hornsby Heights	AU
+Hjo	SE
+Herval	BR
+Hillvue	AU
+Hindhead	GB
+Holly	US
+Huelma	ES
+Handewitt	DE
+Hamlyn Heights	AU
+Homun	MX
+Hautes-Terres	CA
+Holmestrand	NO
+Heliodora	BR
+Hampshire	US
+Heingang	IN
+Had Oulad Zbair	MA
+Hofors	SE
+Halych	UA
+Highgate Hill	AU
+Hing Tung Estate	HK
+Hirapur Hamesha	IN	Hīrāpur Hamesha
+Huamuxtitlan	MX	Huamuxtitlán
+Halchiu	RO	Hălchiu
+Helpman	NL
+Huayan	CN
+Hillandale	US
+Huntingburg	US
+Haenigsen	DE	Hänigsen
+Happy Harbour	CN
+Heidelberg Heights	AU
+Hartford City	US
+Hing Man Estate	HK
+Haag	AT
+Hulha Negra	BR
+Homeland	US
+Holmsund	SE
+Hutthurm	DE
+Hablah	PS	Ḩablah
+Huai Khot	TH
+Heathcote	AU
+Half Way Pond	KY
+Hofstade	BE
+Hilton	US
+Hizma	PS	Ḩizmā
+Hazratishoh	UZ
+Heathrow	US
+Harrah	US
+Hormoz	IR
+Hartstown	IE
+Helsa	DE
+Hongor	MN
+Haukilahti	FI
+Hamilton Parish	BM
+Himberg	AT
+Holovanivsk	UA
+Hagley	GB
+Hage	DE
+Henley Beach	AU
+Hosanagara	IN
+High Springs	US
+Halor	IR
+Huayucachi	PE
+Hellertown	US
+Heathcote	US
+Haiterbach	DE
+Halaucesti	RO	Hălăuceşti
+Horni Slavkov	CZ	Horní Slavkov
+Howald	LU
+Hector Caballero	MX	Héctor Caballero
+Hoogerheide	NL
+Hafendorf	AT
+HafenCity	DE
+Hellebaek	DK	Hellebæk
+Hart	AT
+Hollidaysburg	US
+Hocking	AU
+Holsworthy	AU
+Huapinol	MX
+Henryetta	US
+Hasyurt	TR
+Holdenville	US
+Hausach	DE
+Heitersheim	DE
+Harris Park	AU
+Horazgovice	CZ	Horažďovice
+Hutchins	US
+Hashatjin	IR	Hashatjīn
+Hermeskeil	DE
+Hoylake	GB
+Hotolisht	AL
+Ham	FR
+Hommersak	NO	Hommersåk
+Hachenburg	DE
+Hualahuises	MX
+Hluboka nad Vltavou	CZ	Hluboká nad Vltavou
+Huttlingen	DE	Hüttlingen
+Hebersham	AU
+Hingham	US
+Huwwarah	PS	Ḩuwwārah
+Huerta Grande	AR
+Hansaviertel	DE
+Higashi-nihombashi	JP
+Hatillo	PR
+Hrastnik	SI
+Hataitai	NZ
+Holmes Chapel	GB
+Hillcrest	AU
+Henties Bay	NA
+Hualane	CL	Hualañe
+Hadfield	AU
+Horomerice	CZ	Horoměřice
+Hachirougata	JP
+Hayy al Bunayyat	JO	Ḩayy al Bunayyāt
+Hidden Valley Lake	US
+Hart bei Graz	AT
+Huwara	PS
+Hajira INA	IN
+Holdrege	US
+Halesworth	GB
+Horneburg	DE
+Hatim	JO	Ḩātim
+Heron Bay	CA
+Husan	PS	Ḩūsān
+Heiningen	DE
+Hlybokyi Potik	UA
+Helden	NL
+Hemsby	GB
+Herzogenbuchsee	CH
+Hamlin	US
+Hethersett	GB
+Hightstown	US
+Homer	US
+Hultsfred	SE
+Harris Hill	US
+Holbeck	GB
+Huanimaro	MX	Huanímaro
+Heimberg	CH
+High Rock	KY
+High Rock Estates	KY
+Highway 11	CA
+Hagenbach	DE
+Heidelberg West	AU
+Horn	AT
+Hosszupalyi	HU	Hosszúpályi
+Haokou	CN
+Hillhurst	CA
+Hambergen	DE
+Hawkinsville	US
+Hubynykha	UA
+Heinsch	BE
+Hradec nad Moravici	CZ	Hradec nad Moravicí
+Howraghat	IN
+Hallanikro	CI
+Hergiswil	CH
+Hommelvik	NO
+Hillsdale	AU
+Hnidyn	UA
+Higashidate	JP
+Huitel	MX
+Hidden Valley	US
+Huntertown	US
+Htein Hnit Pin	MM
+Harmonia	BR
+Hoo	GB
+Halawah	JO	Ḩalāwah
+Horbourg-Wihr	FR
+Horenka	UA
+Highwood	US
+Hazard	US
+Habartov	CZ
+Hueytamalco	MX
+Hiekkaharju	FI
+Hildegarde	CA
+Hemhofen	DE
+Haong Samnam	KH
+Hohenau	PY
+Hambrucken	DE	Hambrücken
+Hardeeville	US
+Hartsdale	US
+Hoenoe	SE	Hönö
+Haute-Goulaine	FR
+Harpswell Center	US
+Harvest	US
+Healthy Village	HK
+Hirtshals	DK
+Hekelgem	BE
+Hahnbach	DE
+Heerstrasse	DE	Heerstraße
+Horodnytsia	UA
+Heimsheim	DE
+Hukuntsi	BW
+Hoopeston	US
+Huayacocotla	MX
+Hejiabao	CN
+Hibaiyo	PH
+Hollfeld	DE
+Hurdegaryp	NL
+Herbstein	DE
+Hilmar-Irwin	US
+Hollick-Kenyon	CA
+HIgashifushimi	JP
+Horst	DE
+Houyu	CN
+Hesabettu	IN	Hēsabettu
+Hueyotlipan	MX
+Hitzacker	DE
+Hagere Selam	ET	Hāgere Selam
+Helsby	GB
+Heusdenhout	NL
+Huitzila	MX
+Hastiere-Lavaux	BE	Hastière-Lavaux
+Huasahuasi	PE
+Hirmi	IN
+Horodkivka	UA
+Horodnic de Sus	RO
+Hippolytushoef	NL
+Hanak	TR
+Haillicourt	FR
+Hastings	SL
+Hebertshausen	DE
+Hanwell	CA
+Hanjiayuan	CN
+Horodnye	UA
+Hungerford	GB
+Hohenwestedt	DE
+Havarna	RO	Havârna
+Hudson	CA
+Hoshcha	UA
+Holytown	GB
+Hazyview	ZA
+Hammerbrook	DE
+Hampton East	AU
+Hadsund	DK
+Heyi	CN
+Hetu	CN
+Heroldsbach	DE
+Howard Park	US
+Hoge Mors	NL
+Hingene	BE
+Hengoed	GB
+Hartenstein	DE
+Huerriyet	TR	Hürriyet
+Hilgen - Duenweg	DE	Hilgen - Dünweg
+Huatai	CN
+Herrliberg	CH
+Heideck	DE
+Hangha	SL
+Harlan	US
+Houlton	US
+Hailianting	CN
+Hiseti	BA
+Hongtianxin	CN
+Huayu Estate	CN
+Hulhumale	MV
+Hagatna	GU	Hagåtña
+Hamilton	BM

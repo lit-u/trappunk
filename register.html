@@ -41,7 +41,7 @@ small{color:var(--muted);font-size:.82rem;display:block;margin-top:5px}
 @media(max-width:670px){.layout{grid-template-columns:1fr}.panel{padding:18px}}
 @media(max-width:480px){main{padding:16px 14px 36px}header{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo lang" "profile profile";gap:10px}.brand-link{grid-area:logo}.brand-logo{width:190px}#lang{grid-area:lang}.profile-link{grid-area:profile}.check{padding:10px;gap:10px}.two{gap:10px}}
 </style>
-<script src="assets/participant-qr.js" defer></script><script src="register.js" defer></script>
+<script src="assets/participant-qr.js" defer></script><script src="assets/profile-countries.js" defer></script><script src="assets/compete-profile-import.js" defer></script><script src="register.js" defer></script>
 </head>
 <body><main>
 <header><a class="brand-link" href="/index.html"><img class="brand-logo" src="/assets/trapfan-header-logo.webp" width="360" height="92" alt="TrapFan" decoding="async"></a><a class="profile-link" id="profile-link" href="/me?lang=lt" data-t="myProfile">PROFILIAI</a><select id="lang" aria-label="Language"><option value="lt">LT</option><option value="en">EN</option></select></header>
@@ -51,6 +51,7 @@ small{color:var(--muted);font-size:.82rem;display:block;margin-top:5px}
 <div class="layout"><section class="panel">
 <form id="form" class="formgrid">
 <div id="fields" class="formgrid">
+<div id="compete-prefill" class="field-note" hidden role="status"></div>
 <label><span data-t="name">Vardas / slapyvardis</span><input name="name" aria-describedby="letter-hint" maxlength="20" required placeholder="DEMO PLAYER" autocomplete="off"></label>
 <label><span data-t="city">Miestas (nebūtina)</span><input name="city" aria-describedby="letter-hint" maxlength="20" placeholder="VILNIUS" autocomplete="off"></label>
 <small class="field-note" id="letter-hint" data-t="letterHint">Vardas ir miestas išsaugomi be lietuviškų raidžių, didžiosiomis lotyniškomis raidėmis (pvz. Čiūdai → CIUDAI).</small>

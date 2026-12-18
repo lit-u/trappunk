@@ -1,0 +1,213 @@
+Xiamen	CN
+Xining	CN
+Xinyang	CN
+Xiangyang	CN
+Xuchang	CN
+Xuzhou	CN
+Xuhui	CN
+Xinxiang	CN
+Xianyang	CN
+Xinyi	CN
+Xiangtan	CN
+Xiaogan	CN
+Xinyu	CN
+Xingtai	CN
+Xuancheng	CN
+Xinmin	CN
+Xinzhou	CN
+Xianning	CN
+Xichang	CN
+Xochimilco	MX
+Xalapa de Enriquez	MX	Xalapa de Enríquez
+Xico	MX
+Xuanhua	CN
+Xilinhot	CN
+Xingyi	CN
+Xiuying	CN
+Xinyuan	CN
+Xingning	CN
+Xuan Loc	VN	Xuân Lộc
+Xiulin	CN
+Xiantao	CN
+Xiangxiang	CN
+Xintai	CN
+Xilin Hot	CN
+Xizhi	TW
+Xindi	CN
+Xinqiao	CN
+Xai-Xai	MZ
+Xinji	CN
+Xiayang	CN
+Xiazhen	CN
+Xiangcheng	CN
+Xunchang	CN
+Xiva	UZ
+Xigang	CN
+Xuyong	CN
+Xinghua	CN
+Xincheng	CN
+Xinzhai	CN
+Xixiang	CN
+Xinle	CN
+Xingcheng	CN
+Xinshi	CN
+Xishan	CN
+Xinxing	CN
+Xiaoshan	CN
+Xingguo	CN
+Ximeicun	CN
+Xingren	CN
+Xihe	CN
+Xiazhuang	CN
+Xujiang	CN
+Xiannue	CN	Xiannü
+Xucheng	CN
+Xindian	CN
+Xiugu	CN
+Xigaze	CN	Xigazê
+Xiongzhou	CN
+Xinying	TW
+Xianshuigu	CN
+Xinzhi	CN
+Xiuyan	CN
+Xinhe	CN
+Xininglu	CN
+Xuantan	CN
+Xiaoshi	CN
+Xunyang	CN
+Xacmaz	AZ	Xaçmaz
+Xiaolingwei	CN
+Xiangzhou	CN
+Xinye	CN
+Xianju	CN
+Xifeng	CN
+Xiema	CN
+Xiaoweizhai	CN
+Xinglongshan	CN
+Xam Nua	LA
+Xuzhuang	CN
+Xinqing	CN
+Xihu	TW
+Xingqiao	CN
+Xanxere	BR	Xanxerê
+Xinglou	CN
+Xebat	IQ
+Xianfeng	CN
+Xanthi	GR	Xánthi
+Xinguara	BR
+Xique-Xique	BR
+Xonobod	UZ
+Xinglong	CN
+Xunsi	CN
+Xili	CN
+Xicotepec de Juarez	MX	Xicotepec de Juárez
+Xilinji	CN
+Xihu	CN
+Xiluo	TW
+Xianlong	CN
+Xalisco	MX
+Xa Long Hai	VN	Xã Long Hải
+Xangongo	AO
+Xinmiao	CN
+Xintian	CN
+Xiongjia	CN
+Xiasi	CN
+Xom My Xuan	VN	Xóm Mỹ Xuân
+Xaxim	BR
+Xiagezhuang	CN
+Xingang	TW
+Xirivella	ES
+Xichuan	CN
+Xativa	ES	Xàtiva
+Xizhou	TW
+Xinsheng	CN
+Xiaodu	CN
+Xiaomian	CN
+Xialu	CN
+Xenia	US
+Xituo	CN
+Xuan Mai	VN	Xuân Mai
+Xianglong	CN
+Xiyu	CN
+Xingdaohu	CN
+Xingfeng	CN
+Xilembene	MZ
+Xinlin	CN
+Xiaying	CN
+Xiejiawan	CN
+Xanten	DE
+Xoxocotla	MX
+Xinyingpan	CN
+Xonacatlan	MX	Xonacatlán
+Xambabazar	CN
+Xitole	GW
+Xochitepec	MX
+Xapuri	BR
+Xiaochuan	CN
+Xiaba	CN
+Xiulin	TW
+Xiangshui	CN
+Xigaoshan	CN
+Xangri-la	BR	Xangri-lá
+Xiaojia	CN
+Xinhua	CN
+Xiaochangshan	CN
+Xiping	CN
+Xalatlaco	MX
+Xiabao	CN
+Xuelin	CN
+Xiuqi	CN
+Xiannueshan	CN	Xiannüshan
+Xudat	AZ
+Xujia	CN
+Xikhusese	ZA
+Xihai	CN
+Xikou	CN
+Xuddur	SO
+Xhafzotaj	AL
+Xicohtzinco	MX
+Xexeu	BR	Xexéu
+Xinavane	MZ
+Xambioa	BR	Xambioá
+Xuan Trung	VN	Xuân Trùng
+Xumingsi	CN
+Xiaohe	CN
+Xaloztoc	MX
+Xinzo de Limia	ES
+Xuyen Moc	VN	Xuyên Mộc
+Xa Binh Gia	VN	Xã Bình Giả
+Xicotencatl	MX	Xicoténcatl
+Xiaoxi	CN
+Xiaozhou	CN
+Xaltepec	MX
+Xiabaishi	CN
+Xeldem	IN
+Xianyi	CN
+Xinwucun	CN
+Xiaoliang	CN
+Xocotla	MX
+Xihai Town	CN
+Xaltianguis	MX
+Xiaochang	CN
+Xixona	ES
+Xinchengzi	CN
+Xiaolin	CN
+Xiaonanhai	CN
+Xilitla	MX
+Xylofagou	CY	Xylofágou
+Xuan Son	VN	Xuân Sơn
+Xambre	BR	Xambrê
+Xiasha	CN
+Xa An Ngai	VN	Xã An Ngãi
+Xitangtuo	CN
+Xylokastro	GR	Xylókastro
+Xiditou	CN
+X-Can	MX	X-Cán
+Xinzhuang	CN
+Xom Ben Cui	VN	Xóm Bến Củi
+Xiaodian	CN
+Xocotlan	MX	Xocotlán
+Xipo	CN
+Xiahu	CN
+Xibing	CN
+Xeraco	ES

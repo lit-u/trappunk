@@ -1,0 +1,2475 @@
+Guangzhou	CN
+Guiyang	CN
+Giza	EG
+Guayaquil	EC
+Gazipur	BD
+Gujranwala	PK
+Gaziantep	TR
+Ganzhou	CN
+Guilin	CN
+Goiania	BR	Goiânia
+Gwangju	KR
+Guadalajara	MX
+Guankou	CN
+Guarulhos	BR
+Ghaziabad	IN	Ghāziābād
+Guigang	CN
+Goyang-si	KR
+Gwalior	IN
+Gqeberha	ZA
+Guatemala City	GT
+Guli	CN
+Guwahati	IN
+Gurugram	IN
+General Santos	PH
+Gorakhpur	IN
+Guadalupe	MX
+Guntur	IN
+Golfe	AO
+Gold Coast	AU
+Glasgow	GB
+Gothenburg	SE
+Genoa	IT
+Gujrat	PK
+Gombe	NG
+Guangyuan	CN
+Gdansk	PL	Gdańsk
+Gaya	IN
+Gonder	ET
+Guyuan	CN
+Gaza	PS
+Gujangbagh	CN
+Gumi	KR
+Gifu	JP
+Gaomi	CN
+Gauriganj	IN
+Grajau	BR	Grajaú
+GJong GJa	VN	Đống Đa
+Gboko	NG
+Gwangmyeong	KR
+Ganja	AZ
+Guediawaye	SN	Guédiawaye
+Geita	TZ
+Gia Lam	VN	Gia Lâm
+Graz	AT
+Gundupalaiyam	IN	Gundupālaiyam
+Gatineau	CA
+Grozny	RU
+Guaruja	BR	Guarujá
+Greater Noida	IN
+Gandhinagar	IN
+Gaozhou	CN
+Gunpo	KR
+Greensboro	US
+Geelong	AU
+Gebze	TR
+Gagnoa	CI
+Guantanamo	CU	Guantánamo
+Gijon	ES	Gijón
+Gelsenkirchen	DE
+Ghulja	CN
+Gyeongsan-si	KR
+Governador Valadares	BR
+Gent	BE
+Gravatai	BR	Gravataí
+Gunsan	KR
+Gajuwaka	IN
+Gomez Palacio	MX	Gómez Palacio
+Gdynia	PL
+Germiston	ZA
+Godome	BJ	Godomè
+Guarenas	VE
+Gandhidham	IN	Gāndhīdhām
+Gilbert	US
+Gaborone	BW
+Gyeongju	KR
+Gorgan	IR	Gorgān
+Groningen	NL
+Gucun	CN
+Glendale	US
+Golestan	IR	Golestān
+Garland	US
+Georgetown	GY
+Granada	ES
+Geoje	KR
+Guatire	VE
+Gusau	NG
+GJien Ban	VN	Điện Bàn
+Galati	RO	Galaţi
+Gilgit	PK
+Gojra	PK
+Gangneung	KR
+Gandajika	CD
+Gunan	CN
+Gorontalo	ID
+Gongheyong	CN
+Gaoping	CN
+Gimpo-si	KR
+Geneva	CH
+Gyanpur	IN	Gyānpur
+Guacara	VE
+Gliwice	PL
+Gemena	CD
+Guri-si	KR
+Grand Rapids	US
+Garhi Khairo	PK
+Guarapuava	BR
+Guixi	CN
+George	ZA
+Grand Prairie	US
+Getafe	ES
+Guna	IN
+Gongzhuling	CN
+Gulu	UG
+Gijang	KR
+Garden Grove	US
+Gadag-Betageri	IN
+Gadag	IN
+Gisenyi	RW
+Gurue	MZ	Gurúè
+GJong Xoai	VN	Đồng Xoài
+Greater Sudbury	CA
+Goelbasi	TR	Gölbaşı
+Garissa	KE
+GJuc Trong	VN	Đưc Trọng
+Grenoble	FR
+George Town	MY
+Gweru	ZW
+GJuc Pho	VN	Đức Phổ
+Guyong	PH
+Guangshui	CN
+Gwangyang	KR
+Gonbad-e Kavus	IR	Gonbad-e Kāvūs
+Garanhuns	BR
+Girga	EG
+Gloucester	CA
+Gimcheon	KR
+Gia Rai	VN	Giá Rai
+Gainesville	US
+Guelph	CA
+Godhra	IN
+Ghardaia	DZ	Ghardaïa
+Ghazni	AF
+Gbongan	NG
+Gama	BR
+Gingoog	PH
+Gunungsitoli	ID
+Guarapari	BR
+Gejiu	CN
+GJong Hoi	VN	Đồng Hới
+Gonda City	IN	Gondā City
+Gao	ML
+Gondia	IN	Gondiā
+Gloucester	GB
+Garut	ID
+Gapan	PH
+Gyor	HU	Győr
+Guelmim	MA
+Gaojing	CN
+Guntakal	IN
+Gashua	NG
+Guara	BR	Guará
+Giresun	TR
+Goettingen	DE	Göttingen
+Gokalpur	IN
+Gracia	ES	Gràcia
+Gangapur	IN	Gangāpur
+Guelma	DZ
+Gereida	SD
+Ghotki	PK
+Guiguinto	PH
+Gudivada	IN	Gudivāda
+Guaratingueta	BR	Guaratinguetá
+Gabela	AO
+Gulin	CN
+Gyumri	AM
+Gangavati	IN
+Gorzow Wielkopolski	PL	Gorzów Wielkopolski
+Giridih	IN
+Guadalajara de Buga	CO
+Guanabacoa	CU
+Guanare	VE
+Gravesend	US
+Gondal	IN
+Go Vap	VN	Gò Vấp
+Gresham	US
+Gulshan	BD
+Geylang	SG
+Gabes	TN	Gabès
+Guaianases	BR
+Greeley	US
+Giron	CO	Girón
+Girardot City	CO
+Green Bay	US
+Gera	DE
+Gardez	AF
+Gangu Chengguanzhen	CN
+Ghazipur	IN	Ghazīpur
+Gillingham	GB
+Glazov	RU
+Grogol	ID
+Gangtok	IN
+Girona	ES
+Ginowan	JP
+Guercif	MA
+Guaiba	BR	Guaíba
+Go Cong	VN	Gò Công
+Guanhu	CN
+Gambela	ET	Gambēla
+Grand-Bassam	CI
+Gongguan	CN
+Guetersloh	DE	Gütersloh
+General Trias	PH
+Gafsa	TN
+Gjakove	XK	Gjakovë
+Gudiyatham	IN
+Gambat	PK
+Gesundbrunnen	DE
+Garcia	MX	García
+Guadalajara	ES
+Galle	LK
+Grudziadz	PL	Grudziądz
+Gharroli	IN
+Gravata	BR	Gravatá
+Grahamstown	ZA
+Ga-Rankuwa	ZA
+Gaoyou	CN
+Greenville	US
+Guliston	UZ
+Gatchina	RU
+Grays	GB
+Granada	NI
+Giessen	DE	Gießen
+Guidonia Montecelio	IT
+Gantang	CN
+Gengqing	CN
+Gusong	CN
+Gitarama	RW
+Gurupi	BR
+Glyfada	GR	Glyfáda
+Gubkin	RU
+Greenburgh	US
+Gbawe	GH
+Gotemba	JP
+Germantown	US
+Gyoda	JP	Gyōda
+Grimsby	GB
+Gbarnga	LR
+Galway	IE
+GJinh Cong	VN	Định Công
+Guozhen	CN
+Goiana	BR
+Gia Nghia	VN	Gia Nghĩa
+Gonaives	HT	Gonaïves
+Guanambi	BR
+Gamboru	NG
+Gununo	ET
+GJong Ngac	VN	Đông Ngạc
+Galesong	ID
+Gobindgarh	IN
+Gosport	GB
+Guider	CM
+Guaynabo	PR
+Gandakha	PK
+Getxo	ES
+Gueiguee	VE	Güigüe
+Gamagori	JP	Gamagōri
+Genteng	ID
+Gedangan	ID
+Gueckedou	GN
+Gokak	IN
+Goodyear	US
+Gualeguaychu	AR	Gualeguaychú
+Goma	CD
+Gurdaspur	IN
+Gateshead	GB
+Gebiley	SO
+Gary	US
+Giang Vo	VN	Giảng Võ
+Gare	FR
+Gladbeck	DE
+Gela	IT
+Gaevle	SE	Gävle
+Gudur	IN	Gūdūr
+Gobernador Galvez	AR	Gobernador Gálvez
+Gastonia	US
+Gbadolite	CD
+Gandia	ES
+Goianesia	BR	Goianésia
+Genhe	CN
+Gresik	ID
+General Roca	AR
+Gaspar	BR
+Georgiyevsk	RU
+Guamuchil	MX	Guamúchil
+Gongju	KR
+Guanajuato	MX
+Gouda	NL
+Guildford	GB
+Gulfport	US
+Guasave	MX
+Grazhdanka	RU
+Guiping	CN
+Gemlik	TR
+Gwadar	PK
+Gongchangling	CN
+Grande Prairie	CA
+Gniezno	PL
+Goya	AR
+Gueira de Melena	CU	Güira de Melena
+Gujar Khan	PK
+Gueines	CU	Güines
+Granada	CO
+Gion	JP
+Guiglo	CI
+Gode	ET
+Glen Burnie	US
+Gaithersburg	US
+Gaoliu	CN
+Gopalganj	IN	Gopālganj
+General Pico	AR
+Goba	ET
+Goyerkata	IN	Goyerkāta
+Granby	CA
+Gama	AO
+Gamping Lor	ID
+Gukovo	RU
+Gwa	MM
+Ganshui	CN
+Gohana	IN	Gohāna
+Glogow	PL	Głogów
+Gangarampur	IN	Gangārāmpur
+Gushikawa	JP
+Ganda	AO
+Guildford	CA
+Gitega	BI
+Grevenbroich	DE
+Guasdualito	VE
+Gelang Patah	MY
+Gimbi	ET
+Georgetown	US
+Genk	BE
+Guanyin	CN
+Ganta	LR
+Great Yarmouth	GB
+Garbsen	DE
+Githunguri	KE
+Gorno-Altaysk	RU
+Gadwal	IN	Gadwāl
+Godean	ID
+Graaff Reinet	ZA
+Grao de Murviedro	ES
+Gaya	NE
+Gaalkacyo	SO
+Gubat	PH
+Granollers	ES
+Grosseto	IT
+Gilgil	KE
+Givatayim	IL
+Gardena	US
+Grand Junction	US
+Gushu	CN
+Gucheng	CN
+Gamonal	ES
+Great Falls	US
+Gobichettipalayam	IN
+Gangoh	IN
+Galatsi	GR	Galátsi
+Gannan	CN
+Gola Gokarannath	IN	Gola Gokarannāth
+Goz Beida	TD
+Gohad	IN
+Golpayegan	IR	Golpāyegān
+Glogovac	XK
+Guerara	DZ
+Goeppingen	DE	Göppingen
+Goerlitz	DE	Görlitz
+Guarabira	BR
+Guiren	CN
+Garoowe	SO
+Grand Forks	US
+Gaogou	CN
+Goelcuek	TR	Gölcük
+Gongyi	CN
+Gelan	CN
+Greenwood	US
+Gapyeong	KR
+Granja	BR
+Ghatal	IN	Ghātāl
+Giurgiu	RO
+Guapimirim	BR
+Gravesend	GB
+Garhchiroli	IN
+Gaddi Annaram	IN
+Goshogawara	JP
+Goalpara	IN	Goālpāra
+Gilroy	US
+Gummersbach	DE
+Gulariya	NP	Gulariyā
+Guaxupe	BR	Guaxupé
+Glendora	US
+Gjilan	XK
+Grand Island	US
+GJo Son	VN	Đố Sơn
+Grapevine	US
+Gopalganj	BD	Gopālganj
+Gumla	IN	Gumlā
+Gangshang	CN
+Guanshan	CN
+Gostivar	MK
+Gombong	ID
+Gurlan	UZ
+Guanzhuang	CN
+Gelendzhik	RU
+Gronau	DE
+Gallarate	IT
+Gajraula	IN
+Galveston	US
+Ghazieh	LB
+Guengoeren Merter	TR	Güngören Merter
+Gangakher	IN	Gangākher
+Gudalur	IN
+Guangshun	CN
+Gabu	GW	Gabú
+Gaoliang	CN
+Grangwav	HT
+Gampengrejo	ID
+Gatak	ID
+Gupi	CN
+Garmsar	IR	Garmsār
+Gooty	IN
+Gyzylarbat	TM
+Godda	IN
+Gosen	JP
+Guemar	DZ
+Genet	ET
+Gumia	IN
+Gabrovo	BG
+Greve	DK
+Gadarwara	IN	Gādarwāra
+Grasse	FR
+Glenview	US
+Gryazi	RU
+Gongqingcheng	CN
+Gwynn Oak	US
+Gulaothi	IN	Gulāothi
+Garoua Boulai	CM	Garoua Boulaï
+Gotha	DE
+Guajara Mirim	BR	Guajará Mirim
+Ganj Dundwara	IN	Ganj Dundwāra
+Garhwa	IN
+Gava	ES	Gavà
+Gohlis	DE
+Guaramirim	BR
+Gudong	CN
+Giddarbaha	IN	Giddarbāha
+Goianira	BR
+Gaoua	BF
+Gladstone	AU
+Gogrial	SS
+Grantham	GB
+Guxian	CN
+Guduvancheri	IN	Gūduvāncheri
+Georgetown	CA
+Gaojia	CN
+Gobardanga	IN	Gobārdānga
+Great Sankey	GB
+Gebog	ID
+Gereshk	AF
+Goslar	DE
+Gonabad	IR	Gonābād
+Gaozuo	CN
+General Pacheco	AR
+Gifhorn	DE
+Guandu	CN
+Gumel	NG
+Gap	FR
+Glen Waverley	AU
+Goeycay	AZ	Göyçay
+Guangtong	CN
+Gennevilliers	FR
+Gravina in Puglia	IT
+Garca	BR	Garça
+Guaraciaba do Norte	BR
+Gallus	DE
+Gutao	CN
+Golaghat	IN	Golāghāt
+Guindalera	ES
+Gori	GE
+Gujo	JP	Gujō
+Guaduas	CO
+Gay	RU
+Guye	CN
+Geidam	NG
+Greenock	GB
+Gage Park	US
+Gebre Guracha	ET
+Goianesia do Para	BR	Goianésia do Pará
+Gjorce Petro	MK	Gjorče Petro
+Germering	DE
+Gerona	PH
+Gremda	TN
+Goenen	TR	Gönen
+Goose Creek	US
+Ghatsila	IN	Ghātsīla
+Guimaraes	PT	Guimarães
+Gaurnadi	BD
+Ghatampur	IN	Ghātampur
+Garango	BF
+Gursahaiganj	IN	Gursahāiganj
+Gourcy	BF
+Gramado	BR
+Guarda	PT
+Geiro	TZ
+Gueiria	VE	Güiria
+Gangtou	CN
+Granadilla de Abona	ES
+GJan Phuong	VN	Đan Phượng
+Garges-les-Gonesse	FR	Garges-lès-Gonesse
+Gorod Shebekino	RU
+Grove City	US
+Guaimaro	CU	Guáimaro
+Gondola	MZ
+Guaira	BR	Guaíra
+Guemueshane	TR	Gümüşhane
+Ghosi	IN	Ghosī
+Gongping	CN
+Gummi	NG
+Geraldton	AU
+Glenrothes	GB
+Gagny	FR
+Gisborne	NZ
+General Gueemes	AR	General Güemes
+Greenford	GB
+Gauribidanur	IN
+Guayacanes	DO
+Gharaunda	IN
+Gogri Jamalpur	IN	Gogri Jamālpur
+Gropiusstadt	DE
+Guariba	BR
+Grabouw	ZA
+Greenfield	US
+Gecheng	CN
+Guanarito	VE
+Grants Pass	US
+Garhmuktesar	IN
+Giyani	ZA
+Guojia	CN
+Grimbergen	BE
+Goes	NL
+Grand-Lahou	CI
+Golbahar	IR	Golbahār
+Great Malvern	GB
+Grugliasco	IT
+Gharyan	LY
+Girau do Ponciano	BR
+Gadsden	US
+Gigante	CO
+Guayaramerin	BO	Guayaramerín
+Goeruekle	TR	Görükle
+Goldsboro	US
+Gariadhar	IN
+General Alvear	AR
+Ganaur	IN
+Ghinnir	ET
+Gidole	ET	Gīdolē
+Garibaldi	BR
+Goya	CI
+Giddalur	IN	Giddalūr
+Greven	DE
+Goryachevodskiy	RU
+Gero	JP
+Garoua	CM
+Gorinchem	NL
+Greenpoint	US
+Geel	BE
+Guxi	CN
+Gahanna	US
+Gerash	IR	Gerāsh
+Gorizia	IT
+Goto	JP	Gotō
+Gojo	JP	Gojō
+Gallatin	US
+Goeksun	TR	Göksun
+Glendale Heights	US
+Goiatuba	BR
+Gelemso	ET
+Gafargaon	BD
+GJong Phu	VN	Đông Phú
+Guaratuba	BR
+Geldern	DE
+Guledagudda	IN
+Guskhara	IN
+Gurupa	BR	Gurupá
+Goch	DE
+Gevrai	IN
+Goekdepe	TM	Gökdepe
+Gerisek	MY
+Golden Glades	US
+Gualeguay	AR
+Gokwe	ZW
+Goshen	US
+Greenacres City	US
+Gyongyos	HU	Gyöngyös
+General Tinio	PH
+Guofu	CN
+Gorna Oryahovitsa	BG
+Geleen	NL
+Gdyel	DZ
+Gudermes	RU
+Garhakota	IN	Garhākota
+Gevelsberg	DE
+Ghugus	IN
+Gillette	US
+Gallaratese	IT
+Granadero Baigorria	AR
+Gligbeuadji	CI
+Godollo	HU	Gödöllő
+Gajendragarh	IN
+Guimba	PH
+Gyula	HU
+Guanhaes	BR	Guanhães
+Gandu	BR
+Guyancourt	FR
+Guolemude	CN	Guōlèmùdé
+Glastonbury	US
+Galapagar	ES
+Garfield	US
+Gorodets	RU
+Ganh Hao	VN	Gành Hào
+Gomoh	IN
+Gedera	IL
+Guaranta do Norte	BR	Guarantã do Norte
+Grand-Zattry	CI
+Grottaglie	IT
+Galesburg	US
+Georgsmarienhuette	DE	Georgsmarienhütte
+Guararema	BR
+Guestrow	DE	Güstrow
+Giambellino	IT
+Ganderkesee	DE
+Gurnee	US
+Guararapes	BR
+Goleta	US
+Gore	TD	Goré
+Gumdag	TM
+Ganning	CN
+Gerik	MY
+Geraardsbergen	BE
+Guder	ET
+Greenwich	GB
+Guamo	CO
+Granger	US
+Goerele	TR	Görele
+Gloria do Goita	BR	Glória do Goitá
+Goussainville	FR
+Ghormach	AF
+Gizycko	PL	Giżycko
+Gerakas	GR	Gérakas
+Gadhada	IN
+Gihombo	RW
+Gloucester	US
+Gemas	MY
+Ghauspur	PK
+Gounou Gaya	TD
+Gaggenau	DE
+Geesthacht	DE
+Goya	ES
+Garzon	CO	Garzón
+Guerpinar	TR	Gürpınar
+George Town	KY
+Gries	AT
+Guacui	BR	Guaçuí
+Glenville	US
+Galdakao	ES
+Grandview-Woodlands	CA
+Garh Maharaja	PK
+Gorai	IN
+Gragnano	IT
+Granite City	US
+Germi	IR	Germī
+Grzegorzki	PL	Grzegórzki
+Gil	IN
+Gagarin	RU
+Gunupur	IN
+Garupa	AR	Garupá
+Gbapleu	CI
+Gobernador Virasora	AR
+Gusev	RU
+Gorlice	PL
+Gangxia	CN
+Gerede	TR
+Grarem	DZ
+Goioere	BR	Goioerê
+Ghazaouet	DZ
+Greer	US
+Gierloz	PL	Gierłoż
+Geilenkirchen	DE
+Gutin	ET
+Ganderbal	IN
+Glen Ellyn	US
+Groot IJsselmonde	NL
+Gundlupet	IN	Gundlupēt
+Garfield Heights	US
+Goryachiy Klyuch	RU
+Gotegaon	IN
+Garner	US
+Gramercy Park	US
+Guasipati	VE
+Geldrop	NL
+Giannitsa	GR	Giannitsá
+Guangcun	CN
+Gasuba	ET
+Gondomar	PT
+Gibara	CU
+Guerou	MR
+Gabriel Leyva Solano	MX
+Grimma	DE
+Glen Cove	US
+Gaur	NP
+Grimsby	CA
+Grombalia	TN
+Gulabpura	IN	Gulābpura
+Gadhinglaj	IN
+Gobindpur	IN
+Gingee	IN
+Garden City	US
+Genda	BD
+Gladstone	US
+Goerogly	TM	Görogly
+Gonesse	FR
+Goianinha	BR
+Gamboma	CG
+Goseong	KR
+Gwanda	ZW
+Grodzisk Mazowiecki	PL
+Guabo	EC
+Gubakha	RU
+Gibraltar	GI
+Gravina di Catania	IT
+Gose	JP
+Gurbete	ET	Gurbetē
+Gao	BF
+Guaiuba	BR	Guaiúba
+Gediz	TR
+Glen Iris	AU
+Garrafao do Norte	BR	Garrafão do Norte
+Guepaouo	CI	Guépaouo
+Guadalupe	CR
+Garbagnate Milanese	IT
+Gressier	HT
+Giussano	IT
+Green	US
+Ginan	JP
+Gokarna	IN
+Ganguwa	IN
+Gueroymak	TR	Güroymak
+Gueznaia	MA
+Geldermalsen	NL
+Guarai	BR	Guaraí
+Ganghwa-gun	KR
+Ganei Tikva	IL
+Guadalupe	PE
+Gadkhol	IN
+Guamal	CO
+Galt	US
+Griesheim	DE
+Guapore	BR	Guaporé
+Guanajay	CU
+Grandview	US
+Goldasht	IR
+Gros Islet	LC
+Gursarai	IN	Gursarāi
+Gelibolu	TR
+Gan Yavne	IL
+Gauripur	IN
+Gonsenheim	DE
+Gajwel	IN
+Grigny	FR
+Gar	CN
+Ganshoren	BE
+Gitesi	RW
+Gagarin Shahri	UZ
+Ghoti Budrukh	IN
+Gonate	CI	Gonaté
+Guastatoya	GT
+Gimja Bet Maryam	ET	Gimja Bēt Maryam
+Ginja Bet	ET
+Gohyakkoku	JP
+Geidorf	AT
+Goure	NE	Gouré
+Gorantla	IN
+Guama	VE
+Goulburn	AU
+Guidiguis	CM
+Guabiruba	BR
+Guersu	TR	Gürsu
+Gaz-e Borkhar	IR
+Gradignan	FR
+Greenacre	AU
+Gampola	LK
+Greenbelt	US
+Glan	PH
+Gotvand	IR
+Galdar	ES	Gáldar
+Gioia del Colle	IT
+Greiz	DE
+Giarre	IT
+Grootfontein	NA
+Gusinoozyorsk	RU
+Golborne	GB
+Grimstad	NO
+Gotsucho	JP	Gōtsuchō
+Gedeb	ET
+Gornji Milanovac	RS
+Gosforth	GB
+Golden Gate	US
+Guanba	CN
+Glenroy	AU
+Gherla	RO
+Gonubie	ZA
+Guidan Roumdji	NE
+Gaigeturi	KR
+Gross-Gerau	DE	Groß-Gerau
+Gaoqiao	CN
+Garopaba	BR
+Gif-sur-Yvette	FR
+Greystanes	AU
+Graham	US
+Gobo	JP	Gobō
+Gjirokaster	AL	Gjirokastër
+Galikesh	IR	Gālīkesh
+Guiberoua	CI	Guibéroua
+Geretsried	DE
+Guelendeng	TD
+Graneros	CL
+Gedo	ET	Gēdo
+Gallup	US
+Grande-Synthe	FR
+Griffin	US
+Gobesa	ET	Gobēsa
+Greytown	ZA
+Glostrup	DK
+Gongmen	CN
+Guanlong	CN
+Gaztambide	ES
+Gopavaram	IN
+Guihulngan	PH	Guihulñgan
+Gimbicho	ET	Gīmbīcho
+Glenmore Park	AU
+Grajewo	PL
+Gunjur	GM
+Ghubaysh	SD
+Garmdarreh	IR
+Godalming	GB
+Goirle	NL
+Gobabis	NA
+Gabiadji	CI
+Gambiran Satu	ID
+Godoli	IN
+Goleniow	PL	Goleniów
+Gorelovo	RU
+Guilford	US
+Gumaca	PH
+Genc	TR	Genç
+General Villegas	AR
+Gongdanglegi Kulon	ID
+Gympie	AU
+Goias	BR	Goiás
+Grand Boulevard	US
+Gilan-e Gharb	IR	Gīlān-e Gharb
+Gulu	CN
+Gualaco	HN
+Gulebage	CN
+Guaranda	EC
+Greater Northdale	US
+Greystones	IE
+Great Kills	US
+Guiset East	PH
+Gyal	HU	Gyál
+Gelnhausen	DE
+Gnatroa	CI
+Ghulewadi	IN
+Gohouo	CI
+Geneva	US
+Goaso	GH
+Gorongosa	MZ
+Gajowice	PL
+Guapiacu	BR	Guapiaçu
+Gembloux	BE
+Guben	DE
+Gorbitz	DE
+Guayama	PR
+Glauchau	DE
+Guruvayur	IN	Guruvāyūr
+Garston	GB
+Green Valley	US
+Galugah	IR	Galūgāh
+Guocun	CN
+Ghatanji	IN	Ghātanji
+Greenvale	AU
+Golden Valley	US
+Gordon Head	CA
+Gryfino	PL
+Ghayl Ba Wazir	YE	Ghayl Bā Wazīr
+Galebre	CI	Galébré
+Gross-Umstadt	DE	Groß-Umstadt
+Glenferrie	AU
+Gosnells	AU
+Garko	NG
+Gardanne	FR
+Greensborough	AU
+Goodlands	MU
+Grivegnee	BE	Grivegnée
+Gazojak	TM
+Gikongoro	RW
+Glencoe	ZA
+Guiseley	GB
+Gunnaur	IN
+Germersheim	DE
+Gaya	NG
+Guidonia	IT
+Geertruidenberg	NL
+Goa	PH
+Grayslake	US
+Gardner	US
+Gormi	IN
+Goole	GB
+Gazakh	AZ
+Gustavsberg	SE
+Gostyn	PL	Gostyń
+Gaofeng	CN
+Ghorabandha	IN
+Gevgelija	MK
+Gerrards Cross	GB
+Gurmatkal	IN	Gurmatkāl
+Geseke	DE
+Genzano di Roma	IT
+Gorseinon	GB
+Griffith	AU
+Gainsborough	GB
+Guia de Isora	ES	Guía de Isora
+Gotse Delchev	BG
+Giulianova	IT
+Gubkinskiy	RU
+Granite Bay	US
+Guinguineo	SN	Guinguinéo
+Golden	US
+Gersthofen	DE
+Galeras	CO
+Giengen an der Brenz	DE
+Geyve	TR
+Glen Avon	US
+Greenville	LR
+Guezon	CI	Guézon
+Govardhan	IN
+Gilly	BE
+Glazoue	BJ	Glazoué
+Gabane	BW
+Gawler	AU
+Ganvie	BJ	Ganvié
+Golwayn	ET
+Golungo Alto	AO
+Gaeta	IT
+Gembu	NG
+Gazaoua	NE
+General Mosconi	AR
+Goygol	AZ
+Gheorgheni	RO
+Ghatkesar	IN
+Guenzburg	DE	Günzburg
+Galapa	CO
+Gua Musang	MY
+Guacari	CO	Guacarí
+Gombi	NG
+Ghardimaou	TN
+Galatina	IT
+Gharo	PK
+Gorodishche	RU
+Gulou	CN
+Gannavaram	IN
+Goundam	ML
+Gnago	CI
+Godo	JP	Gōdo
+Gualan	GT	Gualán
+Green Haven	US
+Grafton	AU
+Gauting	DE
+Glassboro	US
+Goderich	SL
+Gombe	AO
+Great Wyrley	GB
+Gomishan	IR	Gomīshān
+Giovinazzo	IT
+Gujan-Mestras	FR
+Gallipoli	IT
+Guaranesia	BR	Guaranésia
+Gaj	PL
+Grobenzell	DE	Gröbenzell
+Guapiles	CR	Guápiles
+Gangjia	CN
+General Belgrano	AR
+Gerlingen	DE
+Guaratinga	BR
+Ghanzi	BW
+Gorgonzola	IT
+Gostynin	PL
+Garches	FR
+Gavar	AM
+Gummidipundi	IN
+Guazacapan	GT	Guazacapán
+Golders Green	GB
+Gadhra	IN
+Guergentepe	TR	Gürgentepe
+Gioia Tauro	IT
+Groesbeek	NL
+Guadix	ES
+Glugor	MY
+Galich	RU
+Gautier	US
+Goodings Grove	US
+Garuva	BR
+Galappo	TZ
+Goroka	PG
+Gubbi	IN
+Guisa	CU
+Galvez	AR	Gálvez
+Gazipasa	TR	Gazipaşa
+Guchang	CN
+Ghogardiha	IN	Ghogardīha
+Gandiaye	SN
+Goudomp	SN
+Galaat el Andeless	TN
+Givors	FR
+Gairtganj	IN
+Grossenhain	DE	Großenhain
+Gaolou	CN
+Gaurela	IN
+Gaemi	TM	Gämi
+Grottaferrata	IT
+Gatumba	BI
+Groot-Brakrivier	ZA
+Guangpu	CN
+Gamla Uppsala	SE
+Guessabo	CI	Guéssabo
+Goulmima	MA
+Gretna	US
+Grumo Nevano	IT
+Glossop	GB
+Godfrey	US
+Gartenstadt	DE
+Gotan	IN
+Gbabam	CI
+Golden Triangle	US
+Guimar	ES	Güimar
+Garching	DE
+Gorazde	BA	Goražde
+Gobu	AZ
+Gjovik	NO	Gjøvik
+Goris	AM
+Gameleira	BR
+Gadani	PK
+Gwadabawa	NG
+Garba Tula	KE
+Gelligaer	GB
+Gavrilov-Yam	RU
+Germasogeia	CY	Germasógeia
+Glassmanor	US
+Glanerbrug	NL
+Gongtan	CN
+Gribanovskiy	RU
+Guru Har Sahai	IN	Guru Har Sahāi
+Glen Parva	GB
+Gualaceo	EC
+Gubadag	TM
+Gescher	DE
+Guapiara	BR
+Grand Gosier	HT
+Gossau	CH
+Goodlettsville	US
+Guisborough	GB
+Garhshankar	IN
+Guajara	BR	Guajará
+Gothara	IN
+Gemerek	TR
+Glace Bay	CA
+Glenvar Heights	US
+Ga-Malakhe	ZA
+GJakovo	HR	Đakovo
+Gilching	DE
+Gandevi	IN
+Goth Radhan	PK
+Greenfield Park	CA
+Gryfice	PL
+Granville	AU
+Gennep	NL
+Gubin	PL
+Gadouan	CI
+Getulio Vargas	BR	Getúlio Vargas
+Gombe	UG
+Grafton	US
+Guane	CU
+Guerande	FR	Guérande
+Guadalupe Victoria	MX
+Gunzenhausen	DE
+Goraya	IN	Gorāya
+Gargzdai	LT	Gargždai
+Gokavaram	IN
+Griffith	US
+Ghedi	IT
+Grossostheim	DE	Großostheim
+Guardamar del Segura	ES
+Gbolouville	CI
+Gwarzo	NG
+Gernika-Lumo	ES
+GJai Loc	VN	Đại Lộc
+Glinde	DE
+Ginosa	IT
+Gryazovets	RU
+Grangemouth	GB
+Golitsyno	RU
+Ginsheim-Gustavsburg	DE
+Glenwood	AU
+GJinh Van	VN	Đinh Văn
+Greco	IT
+Grefrath	DE
+Girua	BR	Giruá
+Gemert	NL
+Gien	FR
+Gurun	MY
+Gansbaai	ZA
+Grandville	US
+Gentilly	FR
+Grenchen	CH
+Guadalupe	CO
+Garwolin	PL
+Gagny	CI
+Greater Napanee	CA
+Gentbrugge	BE
+God	HU	Göd
+Gueret	FR	Guéret
+Gnepasso	CI	Gnépasso
+Gwaram	NG
+Gaoulou	CI
+Grosse Pointe Woods	US
+Gracanica	BA	Gračanica
+Groves	US
+General Pinedo	AR
+Gura Humorului	RO
+Gatesville	US
+Great Bend	US
+Galliate	IT
+Gornyak	RU
+Greenwood Village	US
+Gradacac	BA	Gradačac
+Gossas Village	SN
+Govlar	AZ
+Gulgam	IN
+Gaogu	CN
+Gomboussougou	BF
+Guamare	BR	Guamaré
+Galanta	SK
+Guochuan	CN
+Graniteville	US
+Gloria	BR	Glória
+Goniana Mandi	IN	Goniāna Mandi
+Gangolli	IN
+Gyomaendrod	HU	Gyomaendrőd
+Ganye	NG
+Gwoza	NG
+Gayeri	BF	Gayéri
+Ghantapada	IN
+Giaginskaya	RU
+Gorji-ye Sofla	IR	Gorjī-ye Soflá
+Gates-North Gates	US
+Garot	IN
+Glucholazy	PL	Głuchołazy
+Glowno	PL	Głowno
+General Acha	AR
+Greeneville	US
+Gueyo	CI	Guéyo
+Gaesti	RO	Găeşti
+Gloversville	US
+Guarei	BR	Guareí
+Gammel Virum	DK
+Guayos	CU
+Guajiquiro	HN
+Gehrden	DE
+Grimari	CF
+Ghitorni	IN
+Grojec	PL	Grójec
+Guiljungan	PH
+Grovedale	AU
+Gafanha	PT
+Garforth	GB
+Grays Ferry	US
+Guitry	CI
+Gaspe	CA	Gaspé
+Garhiyasin	PK
+Guadarrama	ES
+Glen Allen	US
+Guanyang	CN
+Guemueshacikoey	TR	Gümüşhacıköy
+Gernsbach	DE
+Ghat	LY
+Gurh	IN
+Groveton	US
+Gautampura	IN
+Gamdi	IN
+Gandhigram	IN
+Grottammare	IT
+Greece	US
+Guachochi	MX
+Gussago	IT
+Gadabay	AZ
+Greensburg	US
+Glasgow	US
+Garacharma	IN
+Greenwood-Coxwell	CA
+Gorbea	CL
+Gubbio	IT
+Goascoran	HN	Goascorán
+Greendale	US
+Gassol	NG
+Glens Falls	US
+Granville	FR
+Guarne	CO
+Genappe	BE
+Gogounou	BJ
+Gorokhovets	RU
+Gibsonton	US
+Gruenberg	DE	Grünberg
+Gantt	US
+Gadzhiyevo	RU
+Guapo	BR	Guapó
+Grenaa	DK
+Gruenstadt	DE	Grünstadt
+Gyomro	HU	Gyömrő
+Galatone	IT
+Greenway-Chaplin	CA
+Gurinhem	BR	Gurinhém
+Guia	ES
+Ghiror	IN
+Gramoteino	RU
+Gaosheng	CN
+Graca	PT	Graça
+Grafing bei Muenchen	DE	Grafing bei München
+Gandi	NG
+Goshaingaon	IN
+Grao Mogol	BR	Grão Mogol
+Gross-Zimmern	DE	Groß-Zimmern
+Grand Falls-Windsor	CA
+Guapi	CO	Guapí
+Gondomar	ES
+Graca	BR	Graça
+Guar Chempedak	MY
+Grenzach-Wyhlen	DE
+Guape	BR	Guapé
+Goldap	PL	Gołdap
+Guipavas	FR
+Golsar	IR	Golsār
+Greenlawn	US
+Gipsy Hill	GB
+Gardendale	US
+Grossenkneten	DE	Großenkneten
+Glubczyce	PL	Głubczyce
+General Carneiro	BR
+Gutierrez Zamora	MX	Gutiérrez Zamora
+Garhi	IN
+Gaotian	CN
+Grover Beach	US
+Gopamau	IN	Gopāmau
+Gamawa	NG
+Glenmont	US
+Gbliglo	CI
+Gines	ES
+Glenn Dale	US
+Galehdar	IR	Galehdār
+Golyshmanovo	RU
+Genthin	DE
+Garhi Pukhta	IN	Garhi Pūkhta
+Grain Valley	US
+Gambissar	GM
+Gidi	IN
+Goonellabah	AU
+Gradiska	BA	Gradiška
+Geytepe	AZ
+Ghaura	IN
+Gandai	IN
+Gonzalez	US
+Goyty	RU
+Godella	ES
+Glenpool	US
+Goshainganj	IN	Goshāinganj
+Ghim Moh	SG
+Gorrakunta	IN
+Galpadar	IN
+Gmunden	AT
+Gravelines	FR
+Gomeneberi	CI	Goménébéri
+Grossauheim	DE	Großauheim
+Guansheng	CN
+Goiatins	BR
+Grovetown	US
+Gvardeysk	RU
+Goodmayes	GB
+Graulhet	FR
+Guerrero Negro	MX
+Gore	NZ
+Gamboula	CF
+Ga-Kgapane	ZA
+Grave	NL
+Grafelfing	DE	Gräfelfing
+Glen Carbon	US
+Grass Valley	US
+Greenwich	US
+Golub-Dobrzyn	PL	Golub-Dobrzyń
+Guayape	HN
+Grenada	US
+Guaimaca	HN
+Genas	FR
+Goelmarmara	TR	Gölmarmara
+Grammichele	IT
+Gnato	CI
+Gornozavodsk	RU
+Gomon	CI
+Ghanpur	IN
+Goelhisar	TR	Gölhisar
+Gueruen	TR	Gürün
+Gore	ET	Gorē
+Granadilla	CR
+Gora	PL	Góra
+Guano	EC
+Garbahaarrey	SO
+Grumo Appula	IT
+Gnouboyo	CI
+Gazi	GR	Gázi
+Gaillac	FR
+Galaosiyo Shahri	UZ
+Guohe	CN
+Gaildorf	DE
+Gaffney	US
+Gamba	GA
+Gua	IN
+Guebwiller	FR
+Gohitafla	CI
+Gladenbach	DE
+Green Valley	AU
+Gorgoram	NG
+Galvarino	CL
+Guihing Proper	PH
+Green River	US
+Gbon	CI
+Grand Terrace	US
+Guanglu	CN
+Gamarra	CO
+Gravatal	BR
+Goetzis	AT	Götzis
+Glarus	CH
+Guelnar	TR	Gülnar
+Grez-Doiceau	BE
+Gardabani	GE
+Gisors	FR
+Gaenserndorf	AT	Gänserndorf
+Goudi	CI
+Gravenhurst	CA
+Gandorhun	SL
+Giannouli	GR	Giánnouli
+Garrel	DE
+Gibraleon	ES	Gibraleón
+Gohpur	IN
+Guaraniacu	BR	Guaraniaçu
+Ghogha	IN
+Goh	CI
+Gemencheh	MY
+Grand Baie	MU
+Glueckstadt	DE	Glückstadt
+Grand Berebi	CI
+Ghadames	LY
+Gremyachinsk	RU
+Gerstetten	DE
+Giffnock	GB
+Glenn Heights	US
+Goldenrod	US
+Gracemere	AU
+Gangavalli	IN
+Glen Rock	US
+Guimaraes	BR	Guimarães
+Gueifaes	PT	Gueifães
+Geisenheim	DE
+Goele	TR	Göle
+Ganguvarpatti	IN	Ganguvārpatti
+Guymon	US
+Gavere	BE
+Gander	CA
+Grey Lynn	NZ
+Gevas	TR	Gevaş
+Gardelegen	DE
+Gobindapur	IN
+Glen Cairn	CA
+Gbetogo	CI	Gbétogo
+Gagra	GE
+Givat Zeev	PS
+Glenharvie	ZA
+Gartringen	DE	Gärtringen
+Ganjam	IN	Ganjām
+Gugan	IR	Gūgān
+GJuc Tho	VN	Đức Thọ
+Guspini	IT
+Graben-Neudorf	DE
+Guastalla	IT
+Gladesville	AU
+Goniri	NG
+Gzira	MT	Gżira
+Guttenberg	US
+Gaillard	FR
+Gaoyan	CN
+Ganxi	CN
+Grabo	CI
+Grunewald	DE
+Gararu	BR
+Gokunda	IN
+Goedereede	NL
+Gumare	BW
+Gualcince	HN
+Gundelfingen	DE
+Gramsh	AL
+Grigiskes	LT	Grigiškės
+Govindgarh	IN
+Giaveno	IT
+Greatwood	US
+Gladeview	US
+Groveland	US
+Glebe	AU
+Grossraeschen	DE	Großräschen
+Gangelt	DE
+Great Harwood	GB
+Goor	NL
+Gagarawa	NG
+Goulds	US
+Guezon-Tahouake	CI	Guézon-Tahouaké
+Glenwood	CA
+Gardabaer	IS	Garðabær
+Gamboa	BR
+Gjellerup	DK
+Guoliang	CN
+Gemuenden am Main	DE	Gemünden am Main
+Great Bookham	GB
+Gakulnagar	IN
+Greentree	US
+Guilherand-Granges	FR
+Grosse Ile	US
+Gare	LU
+Gujba	NG
+Gouveia	BR
+Gloucester City	US
+Gorodok	BY
+Gardnerville Ranchos	US
+Geeste	DE
+Gawane	ET	Gawanē
+Guthrie	US
+Gerze	TR
+Gentio do Ouro	BR
+Girard Estate	US
+Goesting	AT	Gösting
+Gachancipa	CO	Gachancipá
+Ganki Un	MR
+Guaicara	BR	Guaiçara
+Gengenbach	DE
+Graefenhainichen	DE	Gräfenhainichen
+Glubokiy	RU
+Goianapolis	BR	Goianápolis
+Guangxing	CN
+Grosse Pointe Park	US
+Germencik	TR
+Gonzalez	MX	González
+Glubokoye	KZ
+Guntupalle	IN
+Goerdes	TR	Gördes
+Gilbues	BR	Gilbués
+Galena Park	US
+Grabiszynek	PL
+Gbletia	CI	Gblétia
+Gemona	IT
+Gulf Shores	US
+Guadalupe	PH
+Guillena	ES
+Garagoa	CO
+Gebeit	SD
+Gistel	BE
+Gross Flottbek	DE	Groß Flottbek
+Grand Haven	US
+Ghogaon	IN
+Guiuan	PH
+Gosselies	BE
+Gerimari Chapori	IN
+Gaitania	CO
+Guazapa	SV
+Gongoni	KE
+Giffoni Valle Piana	IT
+Grevesmuehlen	DE	Grevesmühlen
+Gola Bazar	IN	Gola Bāzār
+Gulf Gate Estates	US
+Groairas	BR	Groaíras
+Grijo	PT	Grijó
+Gudlavalleru	IN
+Gutlong Gaon	IN
+Gol Tappeh Kabir	IR	Gol Tappeh Kabīr
+Gaimersheim	DE
+Grunwald	DE	Grünwald
+Grebouo	CI	Grébouo
+GJai Nghia	VN	Đại Nghĩa
+Guaraciaba	BR
+Gangaikondan	IN	Gangaikondān
+Gora Kalwaria	PL	Góra Kalwaria
+Grace-Berleur	BE	Grâce-Berleur
+Grandola	PT	Grândola
+Grobbendonk	BE
+Gorodoviki	RU
+Gopalasamudram	IN	Gopālasamudram
+Gernsheim	DE
+Gonzales	US
+Grimes	US
+Grimmen	DE
+GJai Quang	VN	Đại Quang
+Gulpilhares	PT
+GJai GJong	VN	Đại Đồng
+Garden Acres	US
+Glenorchy	AU
+Gland	CH
+Gardere	US
+Goundi	TD
+Gemeinde Friedland	DE
+Grevena	GR	Grevená
+Gricignano di Aversa	IT
+Garawol	GM
+Guiratinga	BR
+Gariaband	IN	Gariāband
+Goronyo	NG
+Gottmadingen	DE
+Gbabo	CI
+Goodna	AU
+Grange Hill	JM
+Greencastle	US
+Gaellivare	SE	Gällivare
+General Cabrera	AR
+Guaraci	BR
+Green Model Town	BD
+General Salgado	BR
+Galmurti	IR	Galmūrtī
+Gafour	TN
+Gubacsipuszta	HU
+Getulina	BR
+Governador Archer	BR
+Gourock	GB
+Gasperich	LU
+Gages Lake	US
+Gastown	CA
+Godofredo Viana	BR
+Gislaved	SE
+Gotheye	NE	Gothèye
+Ghagga	IN
+Gabarin	NG
+Gold Camp	US
+Gold Canyon	US
+Glodeni	MD
+Great Neck	US
+Galion	US
+Gnititoigui	CI
+Gardone Val Trompia	IT
+Gobustan	AZ
+Garden Village	CA
+Gerardmer	FR	Gérardmer
+Guanting	CN
+Galashiels	GB
+Grajales	MX
+Goldbach	DE
+Gambettola	IT
+Gigant	RU
+Gavaravaram	IN
+Gourane	CI	Gourané
+Grantsville	US
+Gwandu	NG
+Golden Grove	AU
+Gahkuch	PK
+Garadag	SO
+Glenfield	GB
+Golovinskiy	RU
+Groenlo	NL
+Gudauri	GE
+Gajsinghpur	IN
+Ganj Muradabad	IN	Ganj Murādābād
+Guia Lopes da Laguna	BR
+Gasparillo	TT
+Grossos	BR
+Guildwood	CA
+Giesen	DE
+Glenwood Springs	US
+Golshahr	IR
+General Zuazua	MX
+Grootebroek	NL
+Garliava	LT
+Geylegphug	BT
+Grand-Popo	BJ
+Grado	ES
+Gerenzano	IT
+Greasby	GB
+Gorey	IE
+Golaghatia Basti	IN
+Gorodovikovsk	RU
+Gornyy	RU
+Guidel-Plage	FR
+Glendale	ZW
+Gandhi Nagar	IN	Gāndhī Nagar
+Geisenfeld	DE
+Gunnedah	AU
+Gorom-Gorom	BF
+Grindsted	DK
+Gualdo Tadino	IT
+Ghoradongri	IN
+Guelsehir	TR	Gülşehir
+Glen Innes	NZ
+Gekhi	RU
+Genemuiden	NL
+Gorgab	IR	Gorgāb
+Grand-Santi	GF
+Geri	CY	Géri
+Grand River South	CA
+Gross Borstel	DE	Groß Borstel
+Greenfields	AU
+Guangming	CN
+Girard	US
+Gifford	US
+Guerin-Kouka	TG	Guérin-Kouka
+Grand-Couronne	FR
+Ghomrassen	TN
+Glenfield	AU
+Garstang	GB
+Gouvieux	FR
+Guagua	PH
+Gnarrenburg	DE
+Garautha	IN
+Garneau	CA
+Gunningsville	CA
+Gharghoda	IN
+Gerasdorf bei Wien	AT
+Gudibanda	IN
+Guntramsdorf	AT
+Greymouth	NZ
+Gloucester Point	US
+General La Madrid	AR
+Gufeng	CN
+Granbury	US
+Gerzat	FR
+Grappenhall	GB
+Ganquan	CN
+Gampaha	LK
+Greenwood	AU
+Guitrozon	CI
+Greenhill	GB
+Grigoropolisskaya	RU
+Gornyatskiy	RU
+Germenchuk	RU
+Gnagboya	CI
+Grosszschocher	DE	Großzschocher
+Gunbarrel	US
+Gamo	JP	Gamō
+Grants	US
+Grosse Pointe Farms	US
+Guifoes	PT	Guifões
+Guanica	PR	Guánica
+Groton	US
+Gaoxin	CN
+Grossrosseln	DE	Großrosseln
+Gavirate	IT
+Golbaf	IR	Golbāf
+Goranboy	AZ
+Gstaad	CH
+Gunong	MY
+Greenslopes	AU
+Ganeshpur	IN
+Good Hope	US
+Gaucha do Norte	BR	Gaúcha do Norte
+General Luna	PH
+Gex	FR
+Gold tai	CN
+Goekdepe obasy	TM	Gökdepe obasy
+Gondizalves	PT
+Gignac-la-Nerthe	FR
+Glienicke	DE
+Grinnell	US
+Gamay	PH
+Goldenstedt	DE
+Goldach	CH
+Guarambare	PY	Guarambaré
+Guoye	CN
+Glendowie	NZ
+Greely	CA
+Goekcebey	TR	Gökçebey
+Gudensberg	DE
+Guingamp	FR
+Garadepe	TM
+Gojonome	JP	Gojōnome
+Grosshansdorf	DE	Großhansdorf
+Georges Hall	AU
+Galagany	UA
+Gostagayevskaya	RU
+Glenwood	US
+Glenshaw	US
+Gurabo	PR
+Gooik	BE
+Glencoe	US
+Glastonbury	GB
+Glanmire	IE
+Garango	CI
+Gullegem	BE
+Grafenau	DE
+Garrison	US
+Greenhithe	NZ
+Garching an der Alz	DE
+Gueinope	HN	Güinope
+Grossenluder	DE	Großenlüder
+Greenwith	AU
+Galela	ID
+Gig Harbor	US
+Gudauta	GE
+Gogunda	IN	Gogūnda
+Gleize	FR	Gleizé
+Gawan	IN	Gawān
+Gisborne	AU
+Golden Square	AU
+Garassyzlyk	TM	Garaşsyzlyk
+Girrawheen	AU
+Gupo	CN
+Golden Hills	US
+Grodkow	PL	Grodków
+Gokul Shirgaon	IN
+Golbey	FR
+General Ramirez	AR	General Ramírez
+Gundardehi	IN
+Garlasco	IT
+Gercues	TR	Gercüş
+Gonzaga	IT
+Ghaghra	IN	Ghāghrā
+Gourbeyre	GP
+Guarita	HN
+Gueugnon	FR
+Ghlin	BE
+Guimarania	BR	Guimarânia
+Gharavuti	TJ	Gharavŭtí
+Gond Pipri	IN	Gond Pīpri
+Gangsha	CN
+Gross Kreutz	DE	Groß Kreutz
+Glens Falls North	US
+GJai Cuong	VN	Đại Cường
+Guatambu	BR	Guatambú
+Gloplou	CI
+Guanqing	CN
+Gessate	IT
+Gateway	US
+Gomaringen	DE
+Gulubovo	BG	Gŭlŭbovo
+Gregbeu	CI	Grégbeu
+Guntersville	US
+Glenside	US
+Golmakan	IR	Golmakān
+Geroskipou	CY
+Glendene	NZ
+Garni	AM
+Grove	GB
+Gering	US
+Gonie-Tahouake	CI	Gonié-Tahouaké
+Grigny-sur-Rhone	FR	Grigny-sur-Rhône
+GJuong Lam	VN	Đường Lâm
+Gorla Minore	IT
+Gavardo-Sopraponte	IT
+Gonikoppal	IN
+Goezyeri	TR	Gözyeri
+Grossbottwar	DE	Großbottwar
+Gairaut	FR
+Gladstone Park	AU
+Garuhape	AR	Garuhapé
+Genval	BE
+Gadamabad	IR	Gadamābād
+Golakganj	IN
+Gomez Plata	CO	Gómez Plata
+Gupitan	PH
+Gassino Torinese	IT
+Gorokan	AU
+Gado Bravo	BR
+Godelilie	CI	Godélilié
+Geneseo	US
+Greenbriar	US
+Guanshan	TW
+Groot-Bijgaarden	BE
+Gemsbokspruit	ZA
+Gleno	TL
+Glover Park	US
+Gastouni	GR	Gastoúni
+Gardony	HU	Gárdony
+Gazli	UZ
+Gokak Falls	IN
+Guajeru	BR
+Gardsten	SE	Gårdsten
+Gorzyce	PL
+Gueoul	SN	Guéoul
+Gataia	RO	Gătaia
+Gattinara	IT
+Gubden	RU
+Grand Blanc	US
+Gamharia	IN
+Guezelcamli	TR	Güzelçamlı
+Gbeya	CI
+Gatundu	KE
+Galmaarden	BE
+Gambolo	IT	Gambolò
+Giriftu	KE
+Garhi Dupatta	PK
+Gingelom	BE
+Guardo	ES
+Gahini	RW
+Gold River	US
+Gracias	HN
+Groslay	FR
+Ghumarwin	IN	Ghumārwīn
+Gelves	ES
+Garhi Harsaru	IN	Garhi Harsāru
+Gedern	DE
+Garabogaz	TM
+Goth Phulji	PK
+Goeynuek	TR	Göynük
+Gangadharpur	IN
+Guamiranga	BR
+Gilford	US
+Gromitz	DE	Grömitz
+Gretz-Armainvilliers	FR
+Georgenthal	DE
+Gokceada	TR	Gökçeada
+Goudouko	CI
+Garden City Park	US
+Grand Bois	MU
+Glusk	BY
+Gonzalillo	PA
+Grand Ledge	US
+Guiricema	BR
+Glen	US
+Grand Morie	CI	Grand Morié
+General Toshevo	BG
+Giubiasco	CH
+Great Dunmow	GB
+Gilau	RO	Gilău
+Guinkin	CI
+Guarani	BR
+Groenewoud	NL
+Grand Gaube	MU
+General Daniel Cerri	AR
+Grasberg	DE
+Galliano	US
+Gerolstein	DE
+Glen Ridge	US
+Glorinha	BR
+Gorelki	RU
+Gilberts	US
+Goderich	CA
+General Camara	BR	General Câmara
+Gettysburg	US
+Gogapur	IN	Gogāpur
+Groitzsch	DE
+Grange Hill	GB
+Gruenheide	DE	Grünheide
+Garhdiwala	IN	Garhdiwāla
+Goekcaege	TM	Gökçäge
+Gordon	AU
+Gorbunki	RU
+Greenbank	AU
+Gundelsheim	DE
+Gorredijk	NL
+Gogipeth	IN
+Garnet	US
+Greifenstein	DE
+Garbsen-Mitte	DE
+Gizilhajili	AZ
+Ghorawal	IN	Ghorāwal
+Gymea	AU
+Gyardulo	HU	Gyárdűlő
+Grinon	ES	Griñón
+Gnipi	CI
+Gaoual	GN
+Gali	GE
+Guinticgan	PH
+Givet	FR
+Guaracai	BR	Guaraçaí
+Gidam	IN	Gīdam
+Gresham Park	US
+Guaraquecaba	BR	Guaraqueçaba
+Glusburn	GB
+Gidrotorf	RU
+Gotamara	IN
+Guarani das Missoes	BR	Guarani das Missões
+Gornyi	RU
+Geispolsheim	FR
+Guenange	FR	Guénange
+Goelpazari	TR	Gölpazarı
+Gray	FR
+Girov	RO
+Globe	US
+Grossalmerode	DE	Großalmerode
+Guissona	ES
+Glastonbury Center	US
+Gatab	IR	Gatāb
+Gorbella	FR
+Ganjia	CN
+Grandview Heights	US
+Guilers	FR
+Guatapara	BR	Guatapará
+Guadalupe	US
+George Town	BS
+Grossroehrsdorf	DE	Großröhrsdorf
+Grabovo	RU
+Guyom	IR	Gūyom
+Gaoguan	CN
+Gros Morne	HT
+Gohand	IN	Gohānd
+Gbehigbly	CI	Gbéhigbly
+Green Cove Springs	US
+Gayduk	RU
+Glenmarie Estate	MY
+Gersheim	DE
+Gwasoro	NG
+Gabaldon	PH
+Grand Centre	CA
+Glenbrook	CA
+Greding	DE
+Guimbal	PH
+Gonzaga	PH
+Glina	RO
+Great Missenden	GB
+Gniewkowo	PL
+Gopalpur	IN	Gopālpur
+Guhua	CN
+Gruenau	DE	Grünau
+Gurjaani	GE
+Granito	BR
+Gellerthegy	HU	Gellérthegy
+Grosskrotzenburg	DE	Großkrotzenburg
+Gbalebouo	CI	Gbalébouo
+Gruiu	RO
+Glenmore	ZA
+Gandhisagar Colony	IN	Gandhīsāgar Colony
+Gizo	SB
+Garsen	KE
+Glenolden	US
+Great Barrington	US
+Gross-Enzersdorf	AT	Groß-Enzersdorf
+Goregaon	IN
+Gae	SN	Gaé
+Gulf Hills	US
+Guichen	FR
+Genova	CO	Génova
+Guidoval	BR
+Guanmian	CN
+Ghansor	IN
+Givi	IR	Gīvī
+Grosuplje	SI
+Gwio Kura	NG
+Grembergen	BE
+Gravellona Toce	IT
+Guateque	CO
+Guirim	IN
+Gadow Maly	PL	Gądów Mały
+Grivita	RO	Griviţa
+Gorndorf	DE
+Galeana	MX
+Guacimo	CR	Guácimo
+Gornji Vakuf	BA
+Guarena	ES	Guareña
+Gatton	AU
+Gio Linh	VN
+Goddelau	DE
+Golem	AL
+Ghanaur	IN
+Guanzhou	CN
+Guillermo Zuniga	MX	Guillermo Zúñiga
+Gargenville	FR
+Gavrilov Posad	RU
+Ghafsai	MA	Ghafsaï
+Gordonvale	AU
+Gudari	IN	Gudāri
+Galashki	RU
+Gambetta	FR
+Great Neck Plaza	US
+Gypsum	US
+Garrucha	ES
+Gibong	PH
+Galax	US
+Galiakot	IN	Galiākot
+Gluszyca	PL	Głuszyca
+Gryfow Slaski	PL	Gryfów Śląski
+Ghoh	IN
+Gorham	US
+Gheora	IN
+Greenhills	IE
+Geiselhoring	DE	Geiselhöring
+Glandorf	DE
+Goudiry	SN
+Grosskarolinenfeld	DE	Großkarolinenfeld
+Gargalianoi	GR	Gargaliánoi
+Goth Garelo	PK
+Gaggiano	IT
+Gunghasa	IN
+Ganjiangtou	CN
+Grossbeeren	DE	Großbeeren
+Gleisdorf	AT
+Gibsons	CA
+Gaillon	FR
+Gedling	GB
+Gedzhukh	RU
+Gratkorn	AT
+Gangbapleu	CI
+Giardini-Naxos	IT
+Groby	GB
+Gammertingen	DE
+Grafenwohr	DE	Grafenwöhr
+Groesbeck	US
+Genadendal	ZA
+Gerolzhofen	DE
+Goumere	CI	Gouméré
+Golfito	CR
+Geelong West	AU
+Gibsonville	US
+Grado	IT
+Gualtar	PT
+Gribouo	CI
+Gniew	PL
+Gorshechnoye	RU
+Geluwe	BE
+Grove	US
+Guiembe	CI	Guiembé
+Greenbrier	US
+Gueltat Zemmour	MA
+General Sampaio	BR
+Galliera Veneta	IT
+Gymea Bay	AU
+Gulbene	LV
+Gulma	NG
+Grand Alepe	CI	Grand Alépé
+Gaouroubre	CI	Gaouroubré
+Girey	RU
+Gallneukirchen	AT
+Griffin	AU
+Gueenes	ES	Güeñes
+Gan	CI
+Gouloure	BF	Goulouré
+Garden Home-Whitford	US
+Gloriett-telep	HU
+Glazunovka	RU
+Glen Oaks	US
+Girvan	GB
+Gangkofen	DE
+Green Hill	US
+Grand View Garden	HK
+Gleneagle	US
+Got	IN
+Gilleleje	DK
+Guereda	TD	Guéréda
+Guairaca	BR	Guairaçá
+Georgensgmund	DE	Georgensgmünd
+Gridley	US
+Glanie	CI	Glanié
+Goondiwindi	AU
+Glamorgan	CA
+Grossschonau	DE	Großschönau
+Gritsovskiy	RU
+Greenhithe	GB
+Goioxim	BR
+Guadalupe	PA
+Graenichen	CH	Gränichen
+Gau-Algesheim	DE
+Gotokuji	JP	Gōtokuji
+Gransee	DE
+Guarda-Mor	BR
+Guilmaro	BJ
+Gaspar Hernandez	DO	Gaspar Hernández
+Gloleu	CI
+Godmanchester	GB
+Grachtengordel West	NL
+Guehiebli	CI	Guéhiébli
+Givrag	AZ
+Gochsheim	DE
+Grenay	FR
+Grootvlei	ZA
+Grenade	FR
+Gun Bay	KY
+Gugesti	RO	Gugeşti
+Gelinkaya	TR
+Geithain	DE
+Gromiljak	BA
+Gournay-en-Bray	FR
+Gheraesti	RO	Gherăeşti
+Gulong	CN
+Gorle	IT
+General Conesa	AR
+Gladewater	US
+Gangi	IT
+Guaranta	BR	Guarantã
+Gonnosfanadiga	IT
+Green Point	AU
+Glenhaven	AU
+Guzeltepe	TR
+Gouesnou	FR
+Grabs	CH
+Galia	BR	Gália
+Golere	SN	Goléré
+Geisenhausen	DE
+Gundelen	RU
+Gospic	HR	Gospić
+Gersfeld	DE
+Goereme	TR	Göreme
+Garrett	US
+Guhala	IN	Guhāla
+Goi	VN	Gôi
+Grand-Case	MF
+Gorebridge	GB
+Glenarden	US
+Grassau	DE
+Gulf Breeze	US
+Goczalkowice Zdroj	PL	Goczałkowice Zdrój
+Gouriniani	CI
+Gobernador Roca	AR
+Guer	FR
+Garayeri	AZ
+Gilze	NL
+Gieres	FR	Gières
+Gettorf	DE
+Garimellapadu	IN
+Ghidigeni	RO
+Gandoman	IR	Gandomān
+Godide	ZA
+Goudoumaria	NE
+Guaitarilla	CO
+Grao-Para	BR	Grão-Pará
+Gurghiu	RO
+Grabow	DE
+Gahru	IR	Gahrū
+Gunglo Zia	CI
+Gotongouine	CI	Gotongouiné
+Glenvale	AU
+Grebenstein	DE
+Grumello del Monte	IT
+Guaymate	DO
+Galileia	BR	Galiléia
+Gluecksburg	DE	Glücksburg
+Gond-Pontouvre	FR
+Grayvoron	RU
+Galanesti	RO	Gălăneşti
+Graefenhausen	DE	Gräfenhausen
+Green Knoll	US
+Guglingen	DE	Güglingen
+Gorur	IN	Gorūr
+Grand-Fort-Philippe	FR
+Guessiguie Un	CI	Guéssiguié Un
+Garswood	GB
+Grossschirma	DE	Großschirma
+Gujan	IR	Gūjān
+Goddard	US
+Glenelg North	AU
+Gohouo-Zarabaon	CI
+Goulikao	CI
+Gedangsa	MY
+Gesves	BE
+Gerbrunn	DE
+Giudecca	IT
+Gloria	PH
+Gorji Mahalleh	IR	Gorjī Maḩalleh
+Gourrama	MA
+Gnanke	CI	Gnanké
+Grabels	FR
+Gandipuram	IN
+Gannat	FR
+Gungahlin	AU
+Glen Innes	AU
+Golden Beach	AU
+Ginebra	CO
+Gmund am Tegernsee	DE
+Gogolin	PL
+GJong Loc	VN	Đồng Lộc
+Gunnison	US
+Gura Vaii	RO	Gura Văii
+Gournay-sur-Marne	FR
+Greenwood Terrace	HK
+Geisingen	DE
+Glenrosa	CA
+Gandra	PT
+Guise	FR
+Guitiriz	ES
+Gadebusch	DE
+Galvan	DO	Galván
+Geghhovit	AM
+Grabo	SE	Gråbo
+Guged	IR	Gūged
+Ghatal Mahaniawas	IN
+Ganges	CA
+Garachico	ES
+Gossops Green	GB
+Grybow	PL	Grybów
+Gommern	DE
+Glastonbury	CA
+Gustavia	BL
+Gun Barrel City	US
+Glenham-Belhar	US
+Gueneysu	TR	Güneysu
+Gas City	US
+Godiputamatiapara	IN
+Galaxia	HK
+Gobroko	CI
+Geislingen	DE
+Gura Vitioarei	RO	Gura Viţioarei
+Gueduel	TR	Güdül
+Grassobbio	IT
+Geoagiu	RO
+Golzar	IR	Golzār
+Garden City	CA
+Gorleston-on-Sea	GB
+GJai Tan	VN	Đại Tân
+Geelong city centre	AU
+Ghanteshvar	IN
+Girifalco	IT
+Gerbole	IT
+Gora	NG
+Grand-Bourg	GP
+Gakem	NG
+Garibaldi Repubblica	IT
+Greenwich	AU
+Great Gonerby	GB
+Gioiosa Ionica	IT
+GJurgevac	HR	Đurđevac
+Gracho Cardoso	BR
+Ginoza	JP
+Gelnica	SK
+Gia Hanh	VN
+Grudki	PL
+Godarbil	BD	Godārbīl
+Guadalupe y Calvo	MX
+Geetbets	BE
+Gugark	AM
+Gerena	ES
+Gostovici	BA	Gostovići
+Gazi	TR
+Guendogmus	TR	Gündoğmuş
+Guantou	CN
+Gornesti	RO	Gorneşti
+Ghisalba	IT
+Gloubli	CI
+Gfangen	AT
+Gnesta	SE
+Gorne Przedmiescie	PL	Górne Przedmieście
+Gulod	PH
+Grange	AU
+Gustine	US
+Glogowek	PL	Głogówek
+Gaiman	AR
+Gelida	ES
+Granville	US
+Glad	PH
+Guisguis	PH
+Grand Yapo	CI
+Grasbrunn	DE
+Groveport	US
+Genzano di Lucania	IT
+Grayson Valley	US
+Goyali	IN
+Gemenos	FR	Gémenos
+Grand Lake	CA
+Gavmishabad	IR	Gāvmīshābād
+Gulf Park Estates	US
+Gadeland	DE
+Great Torrington	GB
+Gelterkinden	CH
+Gouriela	CI
+Gajapatinagaram	IN
+Galaxia la Noria	MX
+Gauchy	FR
+Good Hope	BW
+Gaurama	BR
+Gardnerville	US
+Goa Velha	IN
+Grou	NL
+Guaramiranga	BR
+Gogobro	CI
+Grandes Rios	BR
+Gonzalez	CO	González
+Gouabafla	CI
+Glushkovo	RU
+Georgiyevskaya	RU
+Grossposna	DE	Großpösna
+Guede	SN	Guédé
+Gardiner	US
+Grotte	IT
+Gendt	NL
+Gray	US
+Gaanderen	NL
+Guadassuar	ES
+Greenacres	US
+Githiga A	KE
+Gongba	CN
+Godoua	CI
+Goy-Chu	RU
+Gongogi	BR
+Guerbuez	TR	Gürbüz
+Guanzate	IT
+Gweta	BW
+Gamu	PH
+Generalenbuurt	NL
+Guinteguela	CI	Guintéguéla
+Gandino	IT
+Goito	IT
+Guanaja	HN
+Girraween	AU
+Garra	IN	Garrā
+Geva Binyamin	PS
+Gdov	RU
+Glessen	DE
+Gaboua	CI
+Guaimbe	BR	Guaimbê
+Gratiesti	MD	Grătieşti
+Gofitskoye	RU
+General Levalle	AR
+Geltendorf	DE
+Glendive	US
+Gueoule	CI	Guéoulé
+Gorgota	RO
+Gananoque	CA
+Gaiseni	RO	Găiseni
+Gbimanan	CI
+Genlis	FR
+Glogow Malopolski	PL	Głogów Małopolski
+Geminiano	BR
+Guxhagen	DE
+Glasgow Village	US
+Gbeugrehoa	CI	Gbeugréhoa
+Glyn-neath	GB
+Grafenwald	DE
+Golkhera	IN
+Galegos	PT
+Great Wakering	GB
+Guatape	CO	Guatapé
+Grumazesti	RO	Grumăzeşti
+Greci	RO
+Glashutten	DE	Glashütten
+Grazzanise	IT
+Gharqabad	IR	Gharqābād
+Grasrijk	NL
+Gan	FR
+Ginneken	NL
+Greenwood	CA
+Grassano	IT
+Giarmata	RO
+Golovchino	RU
+Grottaminarda	IT
+Gura Sutii	RO	Gura Şuţii
+Grand-Charmont	FR
+Gargeswari	IN
+Gobernador Gregores	AR
+Gourdon	FR
+Guines	FR	Guînes
+Guayabal	CO
+Gaoussoukro	CI
+Gogosu	RO	Gogoşu
+Gawler East	AU
+Galoya Toucouleur	SN
+Goldau	CH
+Gemunde	PT
+Gata de Gorgos	ES
+Goscicino	PL	Gościcino
+Guatajiagua	SV
+Guatrache	AR	Guatraché
+Gareoult	FR	Garéoult
+Gabcikovo	SK	Gabčíkovo
+Graneros	AR
+Gruiten	DE
+Garla-Mare	RO	Gârla-Mare
+Giporlos	PH
+Gahai	CN
+Gopinathpur	IN	Gopināthpur
+Ghimes-Faget	RO	Ghimeş-Făget
+Gravenwiesbach	DE	Grävenwiesbach
+Grove Hall	US
+Ghidighici	MD
+Giessendam	NL
+GaSekhaolelo	ZA
+Gradistea	RO	Grădiştea
+Grosse Pointe	US
+Gonzaga	BR
+Gumrak	RU
+Gazi	KE
+Guijuelo	ES
+Grand Falls	CA
+Give	DK
+Guayanilla	PR
+Gundorovskiy	RU
+Grambling	US
+Grivenskaya	RU
+Grebenhain	DE
+Grandwood Park	US
+Genoa	US
+Gablitz	AT
+Gurinhata	BR	Gurinhatã
+Gilmer	US
+Glengowrie	AU
+Gunpuram	IN
+Gbily	CI
+Ganfeng	CN
+Gelendost	TR
+Gantiadi	GE
+Grand Bay-Westfield	CA
+Groenswaard	NL
+Goumenissa	GR	Gouménissa
+Goazra	CI
+Godech	BG
+Gornyye Klyuchi	RU
+Glendenning	AU
+Gremyachevo	RU
+Grossheubach	DE	Großheubach
+Geringswalde	DE
+Glenfield Park	AU
+Goueda	CI	Gouéda
+Gazahio	CI
+Gaonan	CN
+Gbonkaha	CI
+Grevenmacher	LU
+Gschwend	DE
+Guanabo	CU
+Glennville	US
+Groguida	CI
+Greenfield Park	AU
+Greenisland	GB
+Granite Shoals	US
+Glabbeek	BE
+Grebenskaya	RU
+Giddings	US
+Guaraciama	BR
+Guichon	UY	Guichón
+Gornopravdinsk	RU
+Gloggnitz	AT
+Gorla Maggiore	IT
+Gagliano del Capo	IT
+Grums	SE
+Greifensee	CH
+Gansing	PH
+Green Bay	NZ
+Goetene	SE	Götene
+Gignac	FR
+Gojar	ES	Gójar
+Georgetown	SH
+Glen Willow	US
+Gresford	GB
+Greikro	CI	Gréikro
+Gourin	FR
+Goth Shams Pir	PK
+Godown	TH
+Gongle Gongye	CN
+Gorodnya	RU
+Goth Faridabad	PK
+Gelgaudiskis	LT	Gelgaudiškis
+Grinkiskis	LT	Grinkiškis
+Grytviken	GS

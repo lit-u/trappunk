@@ -1,0 +1,3812 @@
+Puxi	CN
+Pudong	CN
+Peshawar	PK
+Puyang	CN
+Pyongyang	KP
+Pune	IN
+Perth	AU
+Paris	FR
+Port Harcourt	NG
+Pretoria	ZA
+Puning	CN
+Palembang	ID
+Pimpri-Chinchwad	IN
+Puebla	MX
+Patna	IN
+Phoenix	US
+Philadelphia	US
+Phnom Penh	KH
+Putian	CN
+Porto Alegre	BR
+Pimpri	IN
+Putuo	CN
+Port-au-Prince	HT
+Pikine	SN
+Pekanbaru	ID
+Panjin	CN
+Prague	CZ
+Prayagraj	IN
+Pointe-Noire	CG
+Pest	HU
+Perm	RU
+Pingdingshan	CN
+Padang	ID
+Pingxiang	CN
+Pasig City	PH
+Pietermaritzburg	ZA
+Petaling Jaya	MY
+Panzhihua	CN
+Port Said	EG
+Paranaque City	PH
+Pontianak	ID
+Puducherry	IN
+Portland	US
+Palermo	IT
+Piura	PE
+Panshan	CN
+Pokhara	NP
+Pallabi	BD
+Pelentong	MY
+Puente Alto	CL
+Pristina	XK
+Porto Velho	BR
+Pingdu	CN
+Poznan	PL	Poznań
+Pasir Gudang	MY
+Penza	RU
+Pingliang	CN
+Pindi Bhattian	PK
+Pohang	KR
+Port Sudan	SD
+Pereira	CO
+Paju	KR
+Patiala	IN	Patiāla
+Piracicaba	BR
+Palma	ES
+Petrolina	BR
+Pasay	PH
+Panama City	PA
+Pasto	CO
+Palu	ID
+Panihati	IN	Pānihāti
+Petionville	HT	Pétionville
+Puchong	MY
+Pingyin	CN
+Puerto La Cruz	VE
+Praia Grande	BR
+Pyeongtaek	KR
+Petare	VE
+Pengze	CN
+Punasa	IN	Punāsa
+Pizhou	CN
+Paulista	BR
+Pelotas	BR
+Plovdiv	BG
+Pavlodar	KZ
+Pucallpa	PE
+Pekalongan	ID
+Portoviejo	EC
+Palangkaraya	ID
+Popayan	CO	Popayán
+Preston	GB
+Palmira	CO
+Percut	ID
+Parbhani	IN
+Palmas	BR
+Port-de-Paix	HT
+Posadas	AR
+Parauapebas	BR
+Pittsburgh	US
+Patan	NP	Pātan
+Panipat	IN
+Petropolis	BR	Petrópolis
+Phu Quoc	VN
+Ponta Grossa	BR
+Phu My	VN	Phú Mỹ
+Port Moresby	PG
+Plano	US
+Purnia	IN
+Poltava	UA
+Pematangsiantar	ID
+Petrozavodsk	RU
+Polokwane	ZA
+Parnamirim	BR
+Petah Tiqva	IL	Petaẖ Tiqva
+Porto-Novo	BJ
+Pasarkemis	ID
+Plymouth	GB
+Pachuca de Soto	MX
+Parakou	BJ
+Porto	PT
+Palermo	AR
+Parana	AR	Paraná
+Puerto Montt	CL
+Puente de Vallecas	ES
+Padangsidempuan	ID
+Probolinggo	ID
+Penalolen	CL	Peñalolén
+Pathein	MM
+Paarl	ZA
+Podgorica	ME
+Pakdasht	IR	Pākdasht
+Presidente Prudente	BR
+Pallavaram	IN	Pallāvaram
+Pemba	MZ
+Pho Yen	VN	Phổ Yên
+Pasir Mas	MY
+Purwokerto	ID
+Pali	IN	Pāli
+Paris 15 Vaugirard	FR
+Phan Thiet	VN	Phan Thiết
+Paya Terubong	MY
+Pangkalpinang	ID
+Puerto Vallarta	MX
+Paramaribo	SR
+Paradise	US
+Puerto Princesa	PH
+Palhoca	BR	Palhoça
+Porlamar	VE
+Passo Fundo	BR
+Pasuruan	ID
+Panchkula	IN
+Panabo	PH
+Pskov	RU
+Pamplona	ES
+Portsmouth	GB
+Phan Rang-Thap Cham	VN	Phan Rang-Tháp Chàm
+Pagadian	PH
+Punggol	SG
+Padua	IT
+Petropavl	KZ
+Puri	IN
+Plano Piloto	BR
+Parma	IT
+Phra Pradaeng	TH
+Panvel	IN
+Peicheng	CN
+Prato	IT
+Padalarang	ID
+Par Naogaon	BD	Pār Naogaon
+Peoria	US
+Providence	US
+Pak Kret	TH
+Planaltina	BR
+Panalanoy	PH
+Pilsen	CZ
+Pinar del Rio	CU	Pinar del Río
+Pabna	BD	Pābna
+Phusro	IN
+Poza Rica de Hidalgo	MX
+Palopo	ID
+Potsdam	DE
+Paltan	BD
+Pemalang	ID
+Porto Seguro	BR
+Paris 13 Gobelins	FR
+Ploiesti	RO	Ploieşti
+Phuc Yen	VN	Phúc Yên
+Pingwu County	CN
+Praga Poludnie	PL	Praga Południe
+Pirituba	BR
+Podolsk	RU
+Purwakarta	ID
+Potchefstroom	ZA
+Proddatur	IN	Proddatūr
+Pamulang	ID
+Pathankot	IN	Pathānkot
+Puerto Cabello	VE
+Pindamonhangaba	BR
+Pocos de Caldas	BR	Poços de Caldas
+Prizren	XK
+Parnaiba	BR	Parnaíba
+Piranshahr	IR
+Patra	GR	Pátra
+Plumbon	ID
+Pembroke Pines	US
+Port Saint Lucie	US
+Port-Gentil	GA
+Piraeus	GR
+Pedreira	BR
+Peterborough	GB
+Piedecuesta	CO
+Pandi	PH
+Pouso Alegre	BR
+Parepare	ID
+Puthia	BD
+Paris 16 Passy	FR
+Patos de Minas	BR
+Palmdale	US
+Panguila	AO	Panguíla
+Perbaungan	ID
+Paco do Lumiar	BR	Paço do Lumiar
+Port Louis	MU
+Pasadena	US
+Parelheiros	BR
+Pomona	US
+Porbandar	IN
+Pengpu	CN
+Poole	GB
+Piedras Negras	MX
+Paranagua	BR	Paranaguá
+Playa del Carmen	MX
+Paterson	US
+Puerto Plata	DO
+Pecs	HU	Pécs
+Pinetown	ZA
+Pyatigorsk	RU
+Puerto Cortez	HN
+Paderborn	DE
+Punto Fijo	VE
+Palanpur	IN	Pālanpur
+Pitesti	RO	Piteşti
+Potosi	BO	Potosí
+Peristeri	GR	Peristéri
+Payakumbuh	ID
+Purwodadi	ID
+Paris 11 Popincourt	FR
+Paris 12 Reuilly	FR
+Praia	CV
+Ponce	PR
+Pasir Puteh	MY
+Phu Ly	VN	Phủ Lý
+Pitalito	CO
+Petapa	GT
+Pyay	MM
+Patan	IN	Pātan
+Pervouralsk	RU
+Puqi	CN
+Palakkad	IN
+Palwal	IN
+Pilibhit	IN	Pīlibhīt
+Petrogradka	RU
+Parung	ID
+Palo Negro	VE
+Puno	PE
+Plock	PL	Płock
+Pakokku	MM
+Pulong Santa Cruz	PH
+Pakpattan	PK
+Pithampur	IN
+Paseh	ID
+Puerto Ayacucho	VE
+Poblacion	PH
+Pinsk	BY
+Puruliya	IN
+Phasi Charoen	TH
+Presnenskiy	RU
+Plaridel	PH
+Perugia	IT
+Palm Bay	US
+Pescara	IT
+Paulo Afonso	BR
+Pforzheim	DE
+Port Dickson	MY
+Piraquara	BR
+Pita Kotte	LK
+Pudukkottai	IN
+Punta Arenas	CL
+Pyin Oo Lwin	MM
+Pinhais	BR
+Passos	BR
+Pattaya	TH
+Parla	ES
+Provo	US
+Phong GJien	VN	Phong Điền
+Phool Nagar	PK
+Pamanukan	ID
+Pardis	IR	Pardīs
+Pleiku	VN
+Punta Cardon	VE	Punta Cardón
+Pattoki	PK
+Pingshan	CN
+Porz am Rhein	DE
+Petrzalka	SK	Petržalka
+Port Blair	IN
+Pulilan	PH
+Perpignan	FR
+Paulinia	BR	Paulínia
+Pisa	IT
+Pelabuhanratu	ID
+Phalaborwa	ZA
+Pueblo	US
+Pearland	US
+Pangkalanbuun	ID
+Pompano Beach	US
+Pati	ID
+Pindiga	NG
+Paniqui	PH
+Pare	ID
+Paragominas	BR
+Ponnani	IN	Ponnāni
+Puyang Chengguanzhen	CN
+Pozniaky	UA
+Pailou	CN
+Pulandian	CN
+Poa	BR	Poá
+Piacenza	IT
+Prabumulih	ID
+Parsabad	IR	Pārsābād
+Portmore	JM
+Palma Soriano	CU
+Pushkino	RU
+Pasrur	PK
+Pano Aqil	PK
+Piatra Neamt	RO	Piatra Neamţ
+Perdizes	BR
+Putatan	PH
+Por do Sol	BR	Pôr do Sol
+Parintins	BR
+Pavlohrad	UA
+Perling	MY
+Pechersk	UA
+Puerto Barrios	GT
+Phagwara	IN	Phagwāra
+Punta Cana	DO
+Portsmouth Heights	US
+Paoy Paet	KH
+Pandharpur	IN
+Ponta Pora	BR	Ponta Porã
+Penzing	AT
+Parand	IR
+Pyinmana	MM
+Para de Minas	BR	Pará de Minas
+Pouytenga	BF
+Portsmouth	US
+Puth Kalan	IN	Pūth Kalān
+Psie Pole	PL
+Paramagudi	IN
+Paranavai	BR	Paranavaí
+Pagoh	MY
+Parli Vaijnath	IN	Parli Vaijnāth
+Pendang	MY
+Paracatu	BR
+Polatli	TR	Polatlı
+Praga Polnoc	PL	Praga Północ
+Pushkin	RU
+Palimanan	ID
+Patos	BR
+Plantation	US
+Pamekasan	ID
+Pandeglang	ID
+Pariaman	ID
+Pickering	CA
+Phu Tho	VN	Phú Thọ
+Porto Amboim	AO
+Patrocinio	BR	Patrocínio
+Pergamino	AR
+Palmerston North	NZ
+Phra Khanong	TH
+Pleven	BG
+Pollachi	IN
+Prosperidad	PH
+Ponte Rasa	BR
+Point Pedro	LK
+Polangui	PH
+Pardubice	CZ
+Perus	BR
+Paralakhemundi	IN
+Podilskyi	UA
+Paraiso	MX
+Puli	TW
+Potiskum	NG
+Poitiers	FR
+Panevezys	LT	Panevėžys
+Paradip Garh	IN	Parādīp Garh
+Peterborough	CA
+Penaflor	CL	Peñaflor
+Puerto Maldonado	PE
+Pato Branco	BR
+Piet Retief	ZA
+Phuthaditjhaba	ZA
+Paris 10 Entrepot	FR	Paris 10 Entrepôt
+Pinheiro	BR
+Pori	FI
+Picos	BR
+Presov	SK	Prešov
+Palm Coast	US
+Pontevedra	ES
+Pau	FR
+Pernik	BG
+Pozuelo de Alarcon	ES	Pozuelo de Alarcón
+Parit Sulung	MY
+Pagbilao	PH
+Phulwari Sharif	IN
+Paysandu	UY	Paysandú
+Pacatuba	BR
+Pozzuoli	IT
+Palakollu	IN
+Pilar	AR
+Panshi	CN
+Palwancha	IN
+Piotrkow Trybunalski	PL	Piotrków Trybunalski
+Purmerend	NL
+Parma	US
+Paco	PH
+Pleasanton	US
+Phuket	TH
+Polotsk	BY
+Ponorogo	ID
+Prince George	CA
+Palencia	ES
+Putatan	MY
+Pingyi	CN
+Pakse	LA
+Paisley	GB
+Pesaro	IT
+Putney	GB
+Pok Fu Lam	HK
+Pirassununga	BR
+Puerto Padre	CU
+Pancevo	RS	Pančevo
+Pharr	US
+Paharpur	PK
+Plymouth	US
+Pammal	IN
+Pila	PL	Piła
+Paloncha	IN	Pāloncha
+Pedro Juan Caballero	PY
+Perris	US
+Parque Do Carmo	BR
+Pilkhua	IN
+Pistoia	IT
+Prilep	MK
+Peterhof	RU
+Pierrefonds-Roxboro	CA
+Pacajus	BR
+Pattukkottai	IN
+Pusad	IN
+Padre Las Casas	CL
+Paine	CL
+Port Area	PH
+Palghar	IN	Pālghar
+Payyanur	IN
+Purley	GB
+Panzos	GT
+Pawtucket	US
+Peckham	GB
+Parys	ZA
+Passaic	US
+Prymorskyi	UA
+Panjim	IN
+Poyang	CN
+Pala	TD
+Pabianice	PL
+Palani	IN
+Pagar Alam	ID
+Phaya Thai	TH
+Planeta Rica	CO
+Pul Pehlad	IN
+Pasco	US
+Pittsburg	US
+Palatine	US
+Ponferrada	ES
+Pengcheng	CN
+Peruibe	BR	Peruíbe
+Palang	BD	Pālang
+Paignton	GB
+Pingzhuang	CN
+Przemysl	PL	Przemyśl
+Palo Alto	US
+Phuc Loi	VN	Phúc Lợi
+Point Cook	AU
+Parnas	RU
+Plauen	DE
+Puliyankudi	IN
+Parkchester	US
+Palin	GT	Palín
+Palasa	IN	Palāsa
+Polewali	ID
+Polevskoy	RU
+Pavia	IT
+Pulivendla	IN
+Pankow	DE
+Perai	MY
+Pinheiros	BR
+Park Slope	US
+Patuakhali	BD
+Pampatar	VE
+Portage Park	US
+Picheng	CN
+Puerto Madryn	AR
+Palitana	IN	Pālitāna
+Preaek Prasab	KH
+Punta Alta	AR
+Pico Rivera	US
+Paterna	ES
+Palaio Faliro	GR	Palaió Fáliro
+Polomolok	PH
+Paranoa	BR	Paranoá
+Pateros	PH
+Pindi Gheb	PK
+Piripiri	BR
+Pittwater	AU
+Pavlovo	RU
+Padre Hurtado	CL
+Pohja-Tallinn	EE	Põhja-Tallinn
+Piduguralla	IN	Pidugurālla
+Pubal	KR
+Portel	BR
+Pueblo Nuevo	ES
+Pesqueira	BR
+Puerto Penasco	MX	Puerto Peñasco
+Phitsanulok	TH
+Pedro Leopoldo	BR
+Pingnan	CN
+Phalia	PK
+Pervomaysk	UA
+Petrodvorets	RU
+Picpus	FR
+Pisco	PE
+Penapolis	BR	Penápolis
+Porirua	NZ
+Punta de Mata	VE
+Pecangaan	ID
+Parit	MY
+Prokhladnyy	RU
+Poonamalle	IN
+Petaluma	US
+Panruti	IN
+Parkent	UZ
+Penedo	BR
+Pokrovsk	UA
+Pine Hills	US
+Pavlovskiy Posad	RU
+Putra Heights	MY
+Pontiac	US
+Ponnur	IN
+Port Orange	US
+Pucheng	CN
+Piekary Slaskie	PL	Piekary Śląskie
+Prachantakham	TH
+Pampan	VE	Pampán
+Pachora	IN	Pāchora
+Pierrefonds	CA
+Panna	IN
+Petroupolis	GR	Petroúpolis
+Pestlorinc	HU	Pestlőrinc
+Padangpanjang	ID
+Paombong	PH
+Patzun	GT	Patzún
+Petauke	ZM
+Port Coquitlam	CA
+Pessac	FR
+Patnos	TR
+Pianura	IT
+Ponte Nova	BR
+Palm Harbor	US
+Paris 09 Opera	FR	Paris 09 Opéra
+Ponnuru	IN	Ponnūru
+Pflugerville	US
+Phra Phutthabat	TH
+Purbalingga	ID
+Paudalho	BR
+Pirapora	BR
+Porto Ferreira	BR
+Palmares	BR
+Potenza	IT
+Pul-e Khumri	AF	Pul-e Khumrī
+Paita	PE
+Porterville	US
+Piscataway	US
+Pandak	ID
+Papatoetoe	NZ
+Piedade	BR
+Paramount	US
+Placetas	CU
+Pruszkow	PL	Pruszków
+Port Arthur	US
+Petlad	IN	Petlād
+Patzcuaro	MX	Pátzcuaro
+Periya Semur	IN	Periya Semūr
+Paris 05 Pantheon	FR	Paris 05 Panthéon
+Pazardzhik	BG
+Pingjin	CN
+Pithapuram	IN	Pithāpuram
+Pozzo Strada	IT
+Punganuru	IN	Punganūru
+Pocatello	US
+Pasir Ris New Town	SG
+Pirojpur	BD
+Port Charlotte	US
+Presidente Franco	PY
+Pir Jo Goth	PK
+Pemangkat	ID
+Pakenham	AU
+Puttur	IN	Puttūr
+Palmaner	IN
+Pandamaran	MY
+Phong Thanh	VN	Phong Thạnh
+Pallichal	IN
+Pishva	IR	Pīshvā
+Parvatipuram	IN	Pārvatipuram
+Portici	IT
+Pulheim	DE
+Pensacola	US
+Pamplona	CO
+Papantla de Olarte	MX
+Porto Feliz	BR
+Porto Nacional	BR
+Pathum Wan	TH
+Phaltan	IN
+Poinciana	US
+Palm Beach Gardens	US
+Pantin	FR
+Patuto	PH
+Port Shepstone	ZA
+Pabbi	PK
+Perth Amboy	US
+Palapye	BW
+Puji	CN
+Pryluky	UA
+Peabody	US
+Placentia	US
+Pir Mahal	PK
+Pursat	KH
+Paraiso do Tocantins	BR	Paraíso do Tocantins
+Plottier	AR
+Ponticelli	IT
+Pula	HR
+Parobe	BR	Parobé
+Pinar del Rey	ES
+Port Macquarie	AU
+Palm Desert	US
+Porvoo	FI
+Puertollano	ES
+Pedregal	PA
+Pinellas Park	US
+Patiya	BD
+Peranampattu	IN	Peranāmpattu
+Phra Nakhon	TH
+Plainfield	US
+Panlong	CN
+Parsippany	US
+Puerto Berrio	CO	Puerto Berrío
+Pom Prap Sattru Phai	TH
+Padang Serai	MY
+Phetchabun	TH
+Passau	DE
+Pelengana	ML	Pèlèngana
+Poway	US
+Pijijiapan	MX
+Polanco	MX
+Putrajaya	MY
+Peine	DE
+Phalodi	IN
+Pordenone	IT
+Pulawy	PL	Puławy
+Perintalmanna	IN
+Perambalur	IN
+Parker	US
+Peddapuram	IN	Peddāpuram
+Prudentopolis	BR	Prudentópolis
+Pobe	BJ	Pobé
+Paghman	AF	Paghmān
+Poprad	SK
+Port of Spain	TT
+Pajok	SS
+Pak Chong	TH
+Peje	XK	Pejë
+Puryong-up	KP	Puryŏng-ŭp
+Piparia	IN	Pipariā
+Plato	CO
+Panchagarh	BD
+Pacaja	BR	Pacajá
+Pameungpeuk	ID
+Palpala	AR	Palpalá
+Portage	US
+Palmira	VE
+Parbatipur	BD
+Phu Khuong	VN	Phú Khương
+Paoua	CF
+Pearl City	US
+Pithoragarh	IN	Pithorāgarh
+Poso	ID
+Palm Springs	US
+Perth	GB
+Pran Buri	TH
+Punalur	IN	Punalūr
+Padrauna	IN
+Pyapon	MM
+Pallikal	IN
+Pocoes	BR	Poções
+Patancheru	IN
+Parella	IT
+Porur	IN
+Padra	IN
+Pardes Hanna Karkur	IL	Pardés H̱anna Karkur
+Phetchaburi	TH
+Panauti	NP
+Paderno Dugnano	IT
+Puerto Tejada	CO
+Pechora	RU
+Penco	CL
+Pogradec	AL
+Paterno	IT	Paternò
+Paotana Hat	BD
+Paranhos	PT
+Pakur	IN
+Portugalete	ES
+Pontes e Lacerda	BR
+Pottuvil	LK
+Puttalam	LK
+Porangatu	BR
+Pilar	ES
+Pingli	CN
+Pandhurna	IN	Pāndhurnā
+Ping Shan	HK
+Pathardih	IN	Pāthardih
+Presidente Dutra	BR
+Pascani	RO	Paşcani
+Pivnichna Saltivka	UA
+Potomac	US
+Parang	PH
+Port Loko	SL
+Pasaje	EC
+Pederneiras	BR
+Pine Bluff	US
+Pontefract	GB
+Ponte de Lima	PT
+Pradera	CO
+Penn Hills	US
+Paraiba do Sul	BR	Paraíba do Sul
+Phumi Youl Toung	KH	Phumĭ Yoŭl Toŭng
+Pena Grande	ES	Peña Grande
+Phumi Veal Sre	KH	Phumĭ Véal Srê
+Petrosani	RO	Petroşani
+Panambi	BR
+Piendamo	CO
+Paso de los Libres	AR
+Piritu	VE	Píritu
+Polavaram	IN
+Pattani	TH
+Paracambi	BR
+Prievidza	SK
+Pashkovskiy	RU
+Picsi	PE
+Panachikkad	IN
+Pirmasens	DE
+Phatthalung	TH
+Pinamalayan	PH
+Purisima de Bustos	MX	Purísima de Bustos
+Pinto	ES
+Pasni	PK
+Pallikaranai	IN
+Pedra Branca	BR
+Pittsfield	US
+Puerta del Angel	ES
+Prostejov	CZ	Prostějov
+Palomeras Sureste	ES
+Perungudi	IN
+Periyakulam	IN
+Palenque	MX
+Panipat Taraf Ansar	IN
+Perumbaikad	IN
+Passi	PH
+Panji	ID
+Parasia	IN	Parāsia
+Paidha	UG
+Partizansk	RU
+Pallisa	UG
+Paranaiba	BR	Paranaíba
+Palladam	IN
+Prescott Valley	US
+Poldasht	IR
+Pratapgarh	IN	Pratāpgarh
+Prescott	US
+Porto de Moz	BR
+Paicandu	BR	Paiçandu
+Pozarevac	RS	Požarevac
+Paithan	IN
+Pyt-Yakh	RU
+Pileru	IN	Pīleru
+Pugachev	RU	Pugachëv
+Pirayiri	IN	Pirāyiri
+Point Douglas	CA
+Poti	GE
+Peddapalli	IN
+Paraguacu Paulista	BR	Paraguaçu Paulista
+Peachtree Corners	US
+Patti	IN
+Pocito	AR
+Poble Sec	ES
+Prescot	GB
+Panuco	MX	Pánuco
+Pariaguan	VE	Pariaguán
+Pazundaung	MM
+Patulul	GT
+Pirot	RS
+Puteaux	FR
+Pontian Besar	MY
+Pinneberg	DE
+Prerov	CZ	Přerov
+Palomeras Bajas	ES
+Paris 06 Luxembourg	FR
+Pyu	MM
+Pat Heung	HK
+Pirna	DE
+Peringathur	IN
+Paernu	EE	Pärnu
+Puerto Real	ES
+Plasencia	ES
+Pallipalayam	IN
+Penjamo	MX	Pénjamo
+Pekan Bahapal	ID
+Puranpur	IN	Pūranpur
+Pojuca	BR
+Paraiso	CR	Paraíso
+Porsa	IN
+Puyallup	US
+Presidente Epitacio	BR	Presidente Epitácio
+Pivnichni Osokorky	UA
+Placilla	CL
+Phu Thuong	VN	Phú Thương
+Princeton	US
+Pantubig	PH
+Pacifica	US
+Podilsk	UA
+Pinamar	AR
+Pehowa	IN
+Paracuru	BR
+Paravur Tekkumbhagam	IN	Paravūr Tekkumbhāgam
+Polichni	GR	Políchni
+Pirmam	IQ	Pīrmām
+Papaya	PH
+Pivdennoukrainsk	UA
+Palia Kalan	IN	Paliā Kalān
+Phrae	TH
+Portimao	PT	Portimão
+Pweto	CD
+Padang Rengas	MY
+Panama City	US
+Pathanamthitta	IN	Pathanāmthitta
+Phola	ZA
+Plettenberg Bay	ZA
+Pleasant Grove	US
+Phultala	BD
+Pedro II	BR
+Pen	IN
+Pentecoste	BR
+Patia	CO	Patía
+Park Ridge	US
+Puerto Piritu	VE	Puerto Píritu
+Papakura	NZ
+Parola	IN
+Pathri	IN	Pāthri
+Pontal	BR
+Phenix City	US
+Puerto Varas	CL
+Perote	MX
+Payande	CO	Payandé
+Pokrov	UA
+Povazska Bystrica	SK	Považská Bystrica
+Paracho de Verduzco	MX
+Porteirinha	BR
+Posse	BR
+Padova	IT
+Plant City	US
+Phulbani	IN	Phulbāni
+Progreso	MX
+Perunkalattu	IN
+Protvino	RU
+Pandan	PH
+Pilibangan	IN
+Pehonko	BJ	Péhonko
+Pedreiras	BR
+Pujali	IN
+Parque Lefevre	PA
+Paungde	MM
+Pimenta Bueno	BR
+Pylaia	GR	Pylaía
+Pipar	IN	Pīpār
+Puerta Bonita	ES
+Peringottupulam	IN
+Patamundai	IN	Patāmundai
+Pehuajo	AR	Pehuajó
+Priorka	UA
+Pahrump	US
+Purna	IN	Pūrna
+Poissy	FR
+Porta Westfalica	DE
+Prijedor	BA
+Pennsauken	US
+Piaseczno	PL
+Parappur	IN
+Photharam	TH
+Plaisir	FR
+Petrolandia	BR	Petrolândia
+Piumhi	BR
+Pesterzsebet	HU	Pesterzsébet
+Prosperidad	ES
+Paphos	CY
+Pinjaur	IN
+Port-Vila	VU
+Partur	IN	Partūr
+Pampanito	VE
+Petagas	MY
+Parkland	US
+Phichit	TH
+Pasing	DE
+Pontypool	GB
+Puerto del Rosario	ES
+Puntarenas	CR
+Prestea	GH
+Porto Uniao	BR	Porto União
+Perumanna	IN
+Pleebo City	LR
+Prattville	US
+Ponte Vedra Beach	US
+Pilar	BR
+Pilao Arcado	BR	Pilão Arcado
+Paris 08 Elysee	FR	Paris 08 Élysée
+Peachtree City	US
+Pulgaon	IN
+Puzhathi	IN
+Presidente Venceslau	BR
+Praya	ID
+Perunad	IN	Perunād
+Puqiakeqi	CN
+Pappinissheri	IN	Pāppinisshēri
+Promissao	BR	Promissão
+Poco Redondo	BR	Poço Redondo
+Prince Albert	CA
+Panjakent	TJ
+Parnarama	BR
+Prado	BR
+Podaturpet	IN
+Podujeva	XK
+Padre Bernardo	BR
+Peruvallur	IN
+Piskent	UZ
+Pleasant Hill	US
+Parkwoods-Donalda	CA
+Pontault-Combault	FR
+Perigueux	FR	Périgueux
+Pirgaaj	BD	Pīrgaaj
+Paz de Ariporo	CO
+Pradl	AT
+Paxtaobod	UZ
+Pila	PH
+Porsgrunn	NO
+Police	PL
+Pangururan	ID
+Pioltello	IT
+Pandaan	ID
+Papenburg	DE
+Palmeira	BR
+Parassala	IN	Pārassāla
+Portao	BR	Portão
+Piombino	IT
+Pomerode	BR
+Peng Siang	SG
+Parras de la Fuente	MX
+Parc-Extension	CA
+Preston	AU
+Piro	IN
+Puerto Rico	CO
+Penticton	CA
+Panadura	LK
+Puebloviejo	CO
+Palmerston	AU
+Pitangueiras	BR
+Penha	BR
+Puerto Cabezas	NI
+Petrovsk	RU
+Pitoa	CM
+Peixoto de Azevedo	BR
+Prachuap Khiri Khan	TH
+Pontevedra	AR
+Pundri	IN	Pūndri
+Puthenvelikara	IN
+Pocone	BR	Poconé
+Pekin	US
+Palmeira das Missoes	BR	Palmeira das Missões
+Primorsko-Akhtarsk	RU
+Prey Veng	KH
+Pasilaiciai	LT	Pašilaičiai
+Pivijay	CO
+Pacifico	ES	Pacífico
+Pasichna	UA
+Papa	HU	Pápa
+Portadown	GB
+Patratu	IN	Patrātu
+Pagani	IT
+Pullman	US
+Pilar	PY
+Pombal	BR
+Pribram	CZ	Příbram
+Panatina	SB
+Pivdenne	UA
+Prachin Buri	TH
+Pirzadaguda	IN	Pīrzādagūda
+Pinhao	BR	Pinhão
+Panguipulli	CL
+Penalva	BR
+Petersburg	US
+Pires do Rio	BR
+Puerto de la Cruz	ES
+Paraipaba	BR
+Pyawbwe	MM
+Paris 03 Temple	FR
+Palotina	BR
+Pavugada	IN	Pāvugada
+Puerto Iguazu	AR	Puerto Iguazú
+Palaiseau	FR
+Punta de Piedras	VE
+Podil	UA
+Palmeiras de Goias	BR	Palmeiras de Goiás
+Privolzhskiy	RU
+Pekan	MY
+Puerto Wilches	CO
+Puzhal	IN
+Placas	BR
+Puerto Cumarebo	VE
+Papendrecht	NL
+Ponta de Pedras	BR
+Pankshin	NG
+Parur	IN	Parūr
+Prestwich	GB
+Parambu	BR
+Pindare-Mirim	BR	Pindaré-Mirim
+Pontypridd	GB
+Podili	IN
+Pavlovskaya	RU
+Pandharkawada	IN	Pāndharkawada
+Pagalungan	PH	Pagaluñgan
+Pompeu	BR	Pompéu
+Ponneri	IN
+Pisek	CZ	Písek
+Parkersburg	US
+Port Alfred	ZA
+Pingkai	CN
+Pasan	IN	Pasān
+Pamban	IN	Pāmban
+Puthuppariyaram	IN	Puthuppariyāram
+Posorja	EC
+Pinerolo	IT
+Puraini	IN	Purāini
+Pingtan	CN
+Pikesville	US
+Panarukan	ID
+Parkville	US
+Petrich	BG
+Pedana	IN
+Pallappatti	IN
+Puruandiro	MX	Puruándiro
+Playas	EC
+Paraiso	PH
+Pau dos Ferros	BR
+Post Falls	US
+Pontal do Parana	BR	Pontal do Paraná
+Pililla	PH
+Poughkeepsie	US
+Pihani	IN	Pihānī
+Pontoise	FR
+Puente-Genil	ES
+Pakisaji	ID
+Parramatta	AU
+Pointe-Claire	CA
+Postmasburg	ZA
+Ptolemaida	GR	Ptolemaḯda
+Purral	CR
+Petrovskaya	RU
+Pinar de Chamartin	ES	Pinar de Chamartín
+Puerto del Carmen	ES
+Pitanga	BR
+Pind Dadan Khan	PK
+Puerto Escondido	MX
+Paraparaumu	NZ
+Panakkudi	IN	Pānakkudi
+Pulakkod	IN	Pūlakkōd
+Prainha	BR
+Pauk Kone	MM
+Pasargad	IR	Pāsārgād
+Puerto Asis	CO	Puerto Asís
+Pilani	IN	Pilāni
+Pedras de Fogo	BR
+Pueblo West	US
+Puthuppally	IN
+Port Chester	US
+Paty do Alferes	BR
+Pumwani	KE
+Psie Pole Zawidawie	PL
+Pinotepa Nacional	MX
+Pakridayal	IN
+Purificacion	CO	Purificación
+Puttankulam	IN
+Piraju	BR
+Paung	MM
+Palkonda	IN	Pālkonda
+Port Huron	US
+Pitou	TW
+Piton Saint-Leu	RE
+Paratinga	BR
+Pacasmayo	PE
+Ponmana	IN
+Paripiranga	BR
+Pirai	BR	Piraí
+Povoa de Varzim	PT	Póvoa de Varzim
+Pallanza-Intra-Suna	IT
+Povoa de Santa Iria	PT	Póvoa de Santa Iria
+Piracuruca	BR
+Portazgo	ES
+Peliyagoda	LK
+Pilon	CU	Pilón
+Pomasqui	EC
+Partinico	IT
+Pakwach	UG
+Porto da Folha	BR
+Partille	SE
+Pabellon de Arteaga	MX	Pabellón de Arteaga
+Pattambi	IN	Pattāmbi
+Pandacaqui	PH
+Pardi	IN	Pārdi
+Perry Hall	US
+Prata	BR
+Passira	BR
+Pokhvistnevo	RU
+Patigi	NG
+Pallipuram	IN
+Piravam	IN
+Plettenberg	DE
+Pandua	IN
+Popondetta	PG
+Punch	IN	Pūnch
+Polur	IN	Polūr
+Perumbavoor	IN
+Poykovskiy	RU
+Po	BF	Pô
+Polysayevo	RU
+Pichanal	AR
+Pop	UZ
+Patran	IN
+Panagar	IN	Panāgar
+Paragould	US
+Pallikunnu	IN
+Porto Belo	BR
+Prokuplje	RS
+Phuntsholing	BT
+Plaque	GW
+Paramonga	PE
+Pilar do Sul	BR
+Puvatuparamba	IN	Pūvātūparamba
+Port Richmond	US
+Pombos	BR
+Piscinola	IT
+Port Moody	CA
+Plum	US
+Penaranda	PH	Peñaranda
+Pathirappally	IN
+Premia de Mar	ES	Premià de Mar
+Pachor	IN
+Pulupandan	PH
+Parit Buntar	MY
+Payathonzu	MM
+Puerto Boyaca	CO	Puerto Boyacá
+Pathardi	IN	Pāthardi
+Permatang Kuching	MY
+Piecki-Migowo	PL
+Paso Robles	US
+Panglong	MM
+Perumpavur	IN	Perumpāvūr
+Palmar de Varela	CO
+Petershagen	DE
+Paciran	ID
+Puchuan	CN
+Payakaraopeta	IN
+Paramus	US
+Potrerillos	HN
+Pucon	CL	Pucón
+Parral	CL
+Prairieville	US
+Pirthipur	IN	Pirthīpur
+Piestany	SK	Piešťany
+Paete	PH
+Palavakkam	IN
+Pedro Betancourt	CU
+Pitangui	BR
+Praktiseer	ZA
+Pineda de Mar	ES
+Propria	BR	Propriá
+Pavlovsk	RU
+Pauri	IN
+Pallippatti	IN
+Pearl	US
+Planalto	BR
+Parabiago	IT
+Papeete	PF
+Portishead	GB
+Poldokhtar	IR
+Pereiaslav	UA
+Piri	AO
+Puerto Colombia	CO
+Plainview	US
+Phulera	IN
+Piracaia	BR
+Pennsport	US
+Paco de Arcos	PT	Paço de Arcos
+Ponmundam	IN
+Pleasure Ridge Park	US
+Paveh	IR	Pāveh
+Punaauia	PF
+Pawayan	IN	Pawāyan
+Pirai do Sul	BR	Piraí do Sul
+Pasighat	IN	Pāsighāt
+Poranki	IN
+Pangkalan Brandan	ID
+Parangipettai	IN
+Panorama Hills	CA
+Prince Edward	CA
+Pfungstadt	DE
+Pudsey	GB
+Perama	GR	Pérama
+Pita	GN
+Pirapozinho	BR
+Pangil	PH
+Panjim	CN
+Pszczyna	PL
+Prior Lake	US
+Phu Quy	VN	Phú Quý
+Petrila	RO
+Pico Truncado	AR
+Paonta Sahib	IN	Pāonta Sāhib
+Piranhas	BR
+Phumi Veal Tonsay	KH	Phumĭ Véal Tônsay
+Prachin Buri Town	TH
+Phuoc An	VN	Phước An
+Palos de Moguer	ES
+Pinheiral	BR
+Pirenopolis	BR	Pirenópolis
+Pak Phanang	TH
+Paramathi Velur	IN
+Padam	IN
+Pitsea	GB
+Petit-Bourg	GP
+Piritiba	BR
+Perundurai	IN
+Piracanjuba	BR
+Puyo	EC
+Paducah	US
+Perevalsk	UA
+Paris	US
+Payshamba Shahri	UZ
+Pepa	CD
+Ponca City	US
+Punahana	IN	Pūnāhāna
+Phillaur	IN
+Pakala	IN	Pākāla
+Phomolong	ZA
+Porta	ES
+Poxoreu	BR	Poxoréu
+Pianjiao	CN
+Pasinler	TR
+Pathum Thani	TH
+Pantheeramkavu	IN
+Porto Calvo	BR
+Pindwara	IN	Pindwāra
+Pezinok	SK
+Palmetto Bay	US
+Perez	AR	Pérez
+Pedra Azul	BR
+Przymorze Wielkie	PL
+Pao de Acucar	BR	Pão de Açúcar
+Pio	PH
+Pedro do Rosario	BR	Pedro do Rosário
+Pishin	PK
+Prigen	ID
+PoukhamUn	SN	Poukham Un
+Poppenbuettel	DE	Poppenbüttel
+Paraopeba	BR
+Plymstock	GB
+Pereira Barreto	BR
+Porto Franco	BR
+Pundong	ID
+Perico	CU
+Pacode	IN
+Pando	UY
+Peekskill	US
+Pappakurichchi	IN	Pāppākurichchi
+Pawgan	MM
+Patarra	CR	Patarrá
+Pompei	IT
+Puerto San Jose	GT	Puerto San José
+Poco Verde	BR	Poço Verde
+Pazarcik	TR	Pazarcık
+Padiyanallur	IN	Pādiyanallūr
+Providenciales	TC
+Palayan City	PH
+Pout	SN
+Purepero de Echaiz	MX	Purépero de Echáiz
+Pipri	IN
+Putignano	IT
+Penugonda	IN
+Poggioreale	IT
+Porto de Mos	PT	Porto de Mós
+Painkulam	IN
+Pruszcz Gdanski	PL	Pruszcz Gdański
+Prantij	IN	Prāntij
+Pokaran	IN
+Princesa Isabel	BR
+Panchla	IN	Pānchla
+Paiporta	ES
+Pinhal Novo	PT
+Pisochyn	UA
+Palacio	ES
+Pethapur	IN	Pethāpur
+Portlaoise	IE
+Podunajske Biskupice	SK	Podunajské Biskupice
+Pattiyurgramam	IN	Pattiyūrgrāmam
+Pawni	IN
+Penarth	GB
+Pissila	BF
+Ponedera	CO
+Pugalur	IN	Pugalūr
+Pindoretama	BR
+Pedro Carbo	EC
+Pinillos	CO
+Prudnik	PL
+Panelas	BR
+Pekan Nenas	MY
+Piastow	PL	Piastów
+Peringat	MY
+Pontinha	PT
+Pallandri	PK
+Pontbuiten	SR
+Ponteareas	ES
+Putten	NL
+Pooler	US
+Pacific Palisades	US
+Palm City	US
+Polasara	IN
+Palmira	CU
+Palwal Rural	IN
+Pinamungahan	PH
+Pallikonda	IN
+Pitea	SE	Piteå
+Papalotla	MX
+Pehladpur Bangar	IN	Pehlādpur Bāngar
+Paradise	CA
+Phulpur	IN
+Pelham	US
+Paranatinga	BR
+Posillipo	IT
+Para	CI
+Pedra	BR
+Pariyapuram	IN	Pariyāpuram
+Pulue	CN	Pulü
+Patos Fshat	AL
+Ponda	IN
+Pottstown	US
+Palma di Montechiaro	IT
+Potters Bar	GB
+Priego de Cordoba	ES	Priego de Córdoba
+Pedro Meoqui	MX
+Pukhrayan	IN	Pukhrāyān
+Primer Ensanche	ES
+Porto Grande	BR
+Pirajui	BR	Pirajuí
+Port Hueneme	US
+Pyrgos	GR	Pýrgos
+Parque das Nacoes	PT	Parque das Nações
+Puthencruz	IN
+Portalegre	PT
+Palafrugell	ES
+Pachgaon	IN
+Prichard	US
+Pomezia	IT
+Panniyannur	IN	Panniyannūr
+Panghai	CN
+Piuma	BR	Piúma
+Park Way	BR
+Purwa	IN	Purwā
+Plonsk	PL	Płońsk
+Palavansathu	IN
+Posto da Mata	BR
+Pascagoula	US
+Peravurani	IN
+Pikalevo	RU	Pikalëvo
+Palai	IN
+Pitrufquen	CL	Pitrufquén
+Pinhalzinho	BR
+Pakxan	LA
+Park Forest	US
+Pushun	CN
+Phanat Nikhom	TH
+Paosha	CN
+Polichalur	IN
+Playas del Rosario	MX
+Pio XII	BR
+Prairie Village	US
+Palmas de Monte Alto	BR
+Patur	IN	Pātūr
+Phumi Tnaot	KH	Phumĭ Tnaôt
+Paraguacu	BR	Paraguaçu
+Pampierstad	ZA
+Paramirim	BR
+Poggibonsi	IT
+Pampur	IN	Pāmpur
+Porac	PH
+Petatlan	MX	Petatlán
+Porto Torres	IT
+Pushkar	IN
+Polkowice	PL
+Planadas	CO
+Pedro Canario	BR	Pedro Canário
+Punakha	BT	Punākha
+Parelhas	BR
+Patterson	US
+Pukekohe East	NZ
+Perrysburg	US
+Pilar de la Horadada	ES
+Paxtakor Shahri	UZ
+Perdoes	BR	Perdões
+Penja	CM
+Pefki	GR	Péfki
+Padmanabhapuram	IN	Padmanābhapuram
+Paippad	IN
+Patzicia	GT	Patzicía
+Plaine du Var	FR
+Pirkkala	FI
+Pleasant Plains	US
+Palma del Rio	ES	Palma del Río
+Porte Saint-Martin	FR
+Pudupattanam	IN
+Paijan	PE	Paiján
+Puente de Ixtla	MX
+Porto Real	BR
+Phayao	TH
+Puettlingen	DE	Püttlingen
+Paka	MY
+Patharia	IN
+Palm River-Clair Mel	US
+Patnagarh	IN	Patnāgarh
+Perinjanam	IN
+Palakkodu	IN	Pālakkodu
+Puerto Carreno	CO	Puerto Carreño
+Pad Idan	PK
+Prenzlau	DE
+Priyutovo	RU
+Pajara	ES	Pájara
+Piqua	US
+Polonne	UA
+Pleasantville	US
+Palisades Park	US
+Partizanske	SK	Partizánske
+Pleasant Prairie	US
+Port Alberni	CA
+Pimlico	GB
+Purranque	CL
+Palo del Colle	IT
+Ploemeur	FR
+Paks	HU
+Patuvilayi	IN	Patuvilāyi
+Paulistana	BR
+Pachino	IT
+Peritoro	BR	Peritoró
+Purba Narsinghapur	BD
+Paraisopolis	BR	Paraisópolis
+Pataudi	IN
+Pariyaram	IN	Pariyāram
+Potim	BR
+Paulo Ramos	BR
+Pilaite	LT	Pilaitė
+Pontarlier	FR
+Peterlee	GB
+Parma Heights	US
+Protaras	CY
+Penukonda	IN
+Pompeia	BR	Pompéia
+Punchbowl	AU
+Puliyankannu	IN
+Pattyam	IN	Pāttyam
+Pudussery West	IN
+Pindobacu	BR	Pindobaçu
+Pushchino	RU
+Pulwama	IN
+Ponta Delgada	PT
+Puerto Leguizamo	CO	Puerto Leguízamo
+Paravai	IN
+Pace	US
+Palm Valley	US
+Presidente Getulio	BR	Presidente Getúlio
+Pamuru	IN	Pāmūru
+Pelabuhan Klang	MY
+Portslade	GB
+Powai	IN
+Pionki	PL
+Pertuis	FR
+Poulton-le-Fylde	GB
+Phibun Mangsahan	TH
+Penzance	GB
+Paris 02 Bourse	FR
+Pacol	PH
+Paredes	PT
+Peto	MX
+Paikeqi	CN
+Plattsburgh	US
+Picassent	ES
+Palmeirandia	BR	Palmeirândia
+Painesville	US
+Palabana	ZM
+Pickerington	US
+Pokok Sena	MY
+Palmital	BR
+Payson	US
+Pattan	IN
+Poperinge	BE
+Pauini	BR
+Pontedera	IT
+Pinahat	IN	Pināhat
+Papillion	US
+Pennadam	IN	Pennādam
+Proletarsk	RU
+Pljevlja	ME
+Piedade	PT
+Polonuevo	CO
+Pinecrest	US
+Poggiomarino	IT
+Port Angeles	US
+Paranapanema	BR
+Panagyurishte	BG
+Punnayur	IN	Punnayūr
+Phak Hai	TH
+Pueblo Nuevo	MX
+Puchheim	DE
+Presidente Medici	BR	Presidente Médici
+Perdriel	AR
+Padua	CO
+Pacaraima	BR
+Papar	MY
+Pinole	US
+Pariquera-Acu	BR	Pariquera-Açu
+Pisz	PL
+Popasna	UA
+Parchim	DE
+Pinner	GB
+Papanduva	BR
+Pidhorodnye	UA
+Pirane	AR	Pirané
+Pulai	MY
+Paillaco	CL
+Prestatyn	GB
+Puerto El Triunfo	SV
+Peterhead	GB
+Point Fortin	TT
+Pultusk	PL	Pułtusk
+Pucol	ES	Puçol
+Pyskowice	PL
+Porta Palazzo	IT
+Pruzhany	BY
+Parichhatgarh	IN	Parīchhatgarh
+Petworth	US
+Punjai Puliyampatti	IN
+Pedroso	PT
+Plunge	LT
+Pietrasanta	IT
+Pancas	BR
+Pahasu	IN	Pahāsu
+Porto Acre	BR
+Pastos Bons	BR
+Park View	US
+Presidente Olegario	BR	Presidente Olegário
+Paranda	IN
+Pedra Preta	BR
+Picui	BR	Picuí
+Phan Thong	TH
+Pocinhos	BR
+Palda	IN	Pālda
+Pijnacker	NL
+Peshtera	BG
+Palappallam	IN
+Peacehaven	GB
+Palaiyampatti	IN	Pālaiyampatti
+Palencia	GT
+Pitt Meadows	CA
+Pizarro	CO
+Palmi	IT
+Phalauda	IN
+Pueblo Nuevo	VE
+Point Pleasant	US
+Puerto Natales	CL
+Plaisance-du-Touch	FR
+Potirendaba	BR
+Pottanur	IN	Pottanūr
+Padampur	IN
+Pastavy	BY
+Peraia	GR	Peraía
+Pirita	EE
+Port Colborne	CA
+Punta Gorda Isles	US
+Priozersk	RU	Priozërsk
+Palestine	US
+Pelezi	CI	Pélézi
+Palugal	IN
+Paraibano	BR
+Pfullingen	DE
+Palmer	US
+Palanga	LT
+Pasthal	IN
+Pushkino	AZ
+Pampa	US
+Pascoe Vale	AU
+Pozzallo	IT
+Punta Gorda	US
+Palayad	IN
+Pyatykhatky	UA
+Puzi	CN
+Pichor	IN
+Polohy	UA
+Parsian	IR	Pārsiān
+Pitaejaenmaeki	FI	Pitäjänmäki
+Patiriyat	IN
+Povorino	RU
+Ptuj	SI
+Primero de Enero	CU
+Palamos	ES	Palamós
+Pudunagaram	IN
+Pagano	IT
+Pradolongo	ES
+Pelahiivka	UA
+Piranvadi	IN	Piranvādi
+Privolzhsk	RU
+Pontalina	BR
+Pailin	KH
+Porciuncula	BR	Porciúncula
+Pilar	PH
+Piazza Armerina	IT
+Patdi	IN
+Pirapemas	BR
+Pozoblanco	ES
+Paraibuna	BR
+Pleszew	PL
+Port Melbourne	AU
+Parets del Valles	ES	Parets del Vallès
+Padmapur	IN
+Pipili	IN
+Pio IX	BR
+Paipu	CN
+Palos Hills	US
+Prunedale	US
+Papanasam	IN
+Pangtara	MM
+Palo	PH
+Presidente Sarney	BR
+Piratini	BR
+Palera	IN
+Puerto Rico	AR
+Progreso de Obregon	MX	Progreso de Obregón
+Pennagaram	IN	Pennāgaram
+Porrino	ES	Porriño
+Portogruaro	IT
+Pecanha	BR	Peçanha
+Panorama	GR	Panórama
+Parit Raja	MY
+Panoor	IN
+Puthur	IN	Puthūr
+Padegan-e Manjil	IR	Pādegān-e Manjīl
+Pari	BR
+Periyakottai	IN
+Pombal	PT
+Phirangipuram	IN
+Padre Paraiso	BR	Padre Paraíso
+Polyarnyy	RU
+Paolo VI	IT
+Plainville	US
+Poptun	GT	Poptún
+Preveza	GR	Préveza
+Poplar Bluff	US
+Pollenca	ES	Pollença
+Palangarai	IN
+Pieksaemaeki	FI	Pieksämäki
+Pudur	IN	Pudūr
+Puerto Triunfo	CO
+Passagem Franca	BR
+Promyshlennaya	RU
+Palmarito Tochapan	MX
+Parede	PT
+Petawawa	CA
+Pebane	MZ
+Pocao de Pedras	BR	Poção de Pedras
+Primrose Place	GB
+Playa del Ingles	ES
+Pallasovka	RU
+Pouso Redondo	BR
+Phu Khiao	TH
+Puma	TZ
+Piquet Carneiro	BR
+Pokachi	RU
+Pradopolis	BR	Pradópolis
+Paulino Neves	BR
+Plast	RU
+Porteiras	BR
+Piranga	BR
+Poio	ES
+Parvomay	BG
+Pamiers	FR
+Puchov	SK	Púchov
+Piata	BR	Piatã
+Polo Nord	IT
+Pinas	EC	Piñas
+Point Breeze	US
+Palau	MX	Palaú
+Puerto Aysen	CL	Puerto Aysén
+Palmela	PT
+Paya Lebar	SG
+Piossasco	IT
+Pridonskoy	RU
+Pendleton	US
+Pozo Almonte	CL
+Parkside	US
+Parafield Gardens	AU
+Pozega	HR	Požega
+Prosek	CZ
+Pendino	IT
+Pak Tin Estate	HK
+Peralassery	IN
+Pinarayi	IN	Pinarāyi
+Pailitas	CO
+Pachchal	IN	Pāchchal
+Parkwood Manor	US
+Porathissery	IN
+Plavsk	RU
+Pontivy	FR
+Pitimbu	BR
+Puerto Deseado	AR
+Porta Romana	IT
+Plumstead	GB
+Przasnysz	PL
+Penrith	GB
+Pacho	CO
+Piriyapatna	IN	Piriyāpatna
+Puerto Lopez	CO	Puerto López
+Poronaysk	RU
+Phaphund	IN	Phaphūnd
+Phoenixville	US
+Peruwelz	BE	Péruwelz
+Pudusseri	IN
+Pattamadai	IN
+Pathalgaon	IN
+Pacific Pines	AU
+Peqin	AL
+Porto Empedocle	IT
+Pelileo	EC
+Popovo	BG
+Placido de Castro	BR	Plácido de Castro
+Paralowie	AU
+Pinewood	US
+Phum Anlung Vil	KH	Phum Ânlŭng Vĭl
+Petitgoa I	CI
+Pianco	BR	Piancó
+Proletar	TJ
+Pupiales	CO
+Petersberg	DE
+Poco Fundo	BR	Poço Fundo
+Prospect Heights	US
+Pantai Remis	MY
+Pindai	BR	Pindaí
+Puerto Santander	CO
+Puchi	CN
+Pully	CH
+Penonome	PA	Penonomé
+Progreso	UY
+Padang Besar	MY
+Pelhrimov	CZ	Pelhřimov
+Palagonia	IT
+Pantelimon	RO
+Piacabucu	BR	Piaçabuçu
+Pujili	EC	Pujilí
+Pandaria	IN
+Penicuik	GB
+Phumi Ampil Leu	KH	Phumĭ Âmpĭl Leu
+Pango Aluquem	AO	Pango Aluquém
+Penzberg	DE
+Phu Kradueng	TH
+Paropo	ID
+Phanom Sarakham	TH
+Petit Grabo	CI
+Pohjois-Hervanta	FI
+Petershausen-West	DE
+Pishin	IR	Pīshīn
+Patos	AL
+Pasaia	ES
+Puspokladany	HU	Püspökladány
+Phu GJo	VN	Phú Đô
+Prosper	US
+Pecan Grove	US
+Puurs	BE
+Pangkham	MM
+Port-de-Bouc	FR
+Perere	BJ	Pèrèrè
+Parole	US
+Pestovo	RU
+Pont-a-Celles	BE	Pont-à-Celles
+Piguee	AR	Pigüé
+Pearl River	US
+Pokrov	RU
+Petushki	RU
+Pipraich	IN
+Port Washington	US
+Pleasant View	CA
+Pok Hong	HK
+Przeworsk	PL
+Preetz	DE
+Pinehurst	US
+Persianovka	RU
+Periyapatti	IN
+Pacific Grove	US
+Porthcawl	GB
+Ponders End	GB
+Peniche	PT
+Panangad	IN
+Palmitos	BR
+Perry Vale	GB
+Pa Sang	TH
+Puerto Esperanza	AR
+Prakhon Chai	TH
+Porto San Giorgio	IT
+Pimentel	PE
+Peer	BE
+Pedregulho	BR
+Passa Quatro	BR
+Pengerang	MY
+Prince Edward	HK
+Pakan	MY
+Perry	US
+Periban de Ramos	MX	Peribán de Ramos
+Primeira Cruz	BR
+Phuoc Hoa	VN	Phước Hòa
+Pont-a-Mousson	FR	Pont-à-Mousson
+Parvatsar	IN
+Paso de Carrasco	UY
+Palagiano	IT
+Purushottampur	IN
+Piera	ES
+Putaendo	CL
+Penha de Franca	IN	Penha de França
+Palaiyam	IN	Pālaiyam
+Pappinivattom	IN
+Pekon	MM	Pèkon
+Prestons	AU
+Port Hedland	AU
+Popesti-Leordeni	RO	Popeşti-Leordeni
+Putte	BE
+Pereiro	BR
+Patapo	PE	Pátapo
+Pataskala	US
+Podebrady	CZ	Poděbrady
+Phon Charoen	TH
+Palm Beach	AU
+Punata	BO
+Pointe-a-Pitre	GP	Pointe-à-Pitre
+Petlawad	IN	Petlāwad
+Pa	BF
+Palmers Green	GB
+Parlier	US
+Pupri	IN
+Paraty	BR
+Phek	IN
+Paris 01 Louvre	FR
+Piratininga	BR
+Pokola	CG
+Pochep	RU
+Phu Loc	VN	Phú Lộc
+Polyarnyye Zori	RU
+Panth Piplia	IN	Panth Pīplia
+Paradise	TT
+Porte Saint-Denis	FR
+Pachperwa	IN
+Piovera	ES
+Puerto Salgar	CO
+Pantai Cenang	MY
+Peresvet	RU
+Pergamos	CY	Pérgamos
+Pudu	MY
+Pikit	PH
+Pyryatyn	UA
+Puerto Lumbreras	ES
+Petersfield	GB
+Pucioasa	RO
+Perole	IN
+Panorama	BR
+Pandavarmangalam	IN
+Pingqiao	CN
+Palestrina	IT
+Pomaz	HU	Pomáz
+Przymorze Male	PL	Przymorze Małe
+Perchtoldsdorf	AT
+Panchgani	IN	Pānchgani
+Putyvl	UA
+Pamukova	TR
+Prestwick	GB
+Palanisettipatti	IN
+Pacaembu	BR
+Pratteln	CH
+Piketberg	ZA
+Punta Gorda	VE
+Petrov Val	RU
+Pelawal	IN	Pelāwāl
+Portswood	GB
+Powder Springs	US
+Ponto Novo	BR
+Pervomaysk	RU
+Pallini	GR	Pallíni
+Pefine	GW	Pefiné
+Pader	UG
+Patong	TH
+Prydniprovsk	UA
+Panisagar	IN
+Pedro Afonso	BR
+Peshkopi	AL
+Prince Rupert	CA
+Punta Umbria	ES	Punta Umbría
+Parkway	US
+Palese	IT
+Pocking	DE
+Prati	IT
+Plochingen	DE
+Phon	TH
+Paiania	GR	Paianía
+Palmeirais	BR
+Prospect	AU
+Pindorama	BR
+Padang Endau	MY
+Phillipsburg	US
+Patrocinio Paulista	BR	Patrocínio Paulista
+Presidente Bernardes	BR
+Pirae	PF
+Pawai	IN
+Plumtree	ZW
+Prenton	GB
+Pueblo Rico	CO
+Pineville	US
+Port Antonio	JM
+Pong	TH
+Pinxton	GB
+Poynton	GB
+Pallikere	IN
+Phelan	US
+Pegnitz	DE
+Puxinana	BR	Puxinanã
+Pilisvoeroesvar	HU	Pilisvörösvár
+Pusa	MY
+Palmira	MX
+Pueblo Yaqui	MX
+Pichucalco	MX
+Port Glasgow	GB
+Pont-Viau	CA
+Paripueira	BR
+Pirangut	IN
+Pukchin-rodongjagu	KP
+Piraera	HN
+Pendra	IN
+Pakhi Khanauri	IN
+Pierre	US
+Passo de Camaragibe	BR
+Pazhanji	IN
+Puerto Santa	PE
+Pedappai	IN
+Pipa	CN
+Pszow	PL	Pszów
+Pyin Ma Pin	MM
+Paraiso do Norte	BR	Paraíso do Norte
+Peabiru	BR
+Pengkalan Chepa	MY
+Papagou	GR	Papágou
+Prinzenpark	DE
+Pedro Alexandre	BR
+Prasadampadu	IN
+Paradise Valley	US
+Papagaios	BR
+Petrovaradin	RS
+Pichilemu	CL
+Polonnaruwa	LK
+Port Pirie	AU
+Pattensen	DE
+Pembroke	CA
+Porto Salvo	PT
+Pemagatshel	BT
+Plerin	FR	Plérin
+Papampeta	IN	Pāpampeta
+Primavera	BR
+Paradera	AW
+Princeton Meadows	US
+Phumi Anhchaeum	KH	Phumĭ Ânhchaeum
+Pedro Velho	BR
+Port Lincoln	AU
+Pottsville	US
+Provadia	BG
+Parkton	CA
+Pont-Sainte-Maxence	FR
+Pointe-Saint-Charles	CA
+Pennathur	IN	Pennāthur
+Pomorie	BG
+Pyle	GB
+Presidente Kennedy	BR
+Pandhana	IN	Pandhāna
+Ponsacco	IT
+Palos Verdes Estates	US
+Plougastel-Daoulas	FR
+Perth city centre	AU
+Pote	BR	Poté
+Pell City	US
+Porto Viro	IT
+Pa Daet	TH
+Podoli	CZ	Podolí
+Port Orchard	US
+Pospelikha	RU
+Pativilca	PE
+Poncitlan	MX	Poncitlán
+Pama	BF
+Parau	BR	Paraú
+Pagsangahan	PH	Pagsañgahan
+Palestina	CO
+Paipa	CO
+Pyrmont	AU
+Pudu	IN
+Patiali	IN	Patiāli
+Pinos Puente	ES
+Piazza	IT
+Phongsali	LA	Phôngsali
+Palmetto Estates	US
+Pritzwalk	DE
+Panjab	AF	Panjāb
+Pir Bakran	IR	Pīr Bakrān
+Pulangudi	IN	Pūlāngudi
+Priozersk	KZ
+Preussisch Oldendorf	DE	Preußisch Oldendorf
+Pasteur	FR
+Palmacia	BR	Palmácia
+Pefka	GR	Péfka
+Pirallahi	AZ	Pirallahı
+Palmarejo	CV
+Paso del Macho	MX
+Pilas	ES
+Poortje	ZA
+Polignano a Mare	IT
+Penrith	AU
+Portage la Prairie	CA
+Pilcomayo	PE
+Piney Green	US
+Peramangalam	IN
+Pfullendorf	DE
+Palmetto	US
+Pio Duran	PH
+Pechory	RU
+Pe de Serra	BR	Pé de Serra
+Pianezza	IT
+Port Kennedy	AU
+Padstow	AU
+Pacora	CO	Pácora
+Phuljhuri	BD
+Pervomayskiy	RU
+Pecel	HU	Pécel
+Plac Grunwaldzki	PL
+Powell River	CA
+Peissenberg	DE	Peißenberg
+Prince Albert	ZA
+Paulpietersburg	ZA
+Plouzane	FR	Plouzané
+Payocpoc Sur	PH
+Perleberg	DE
+Pitkyaranta	RU
+Phai Sali	TH
+Phimai	TH
+Puttalam	IN
+Ploen	DE	Plön
+Parmonangan	ID
+Pellaro	IT
+Porcia	IT
+Paso de los Toros	UY
+Polazna	RU
+Pochampalli	IN
+Powell	US
+Petrinja	HR
+Pyoksong-up	KP	Pyŏksŏng-ŭp
+Paranhos	BR
+Pasila	FI
+Passo de Torres	BR
+Perier	FR	Périer
+Pornic	FR
+Pyrzyce	PL
+Pien	BR	Piên
+Porto Murtinho	BR
+Puluvappatti	IN	Pūluvappatti
+Presidente Juscelino	BR
+Picarra	BR	Piçarra
+Pratapsasan	IN
+Pirawa	IN	Pirāwa
+Pecica	RO
+Port Augusta	AU
+Port Neches	US
+Peddaboddepalle	IN
+Paranatama	BR
+Puliyur	IN	Puliyūr
+Portland	GB
+Probishtip	MK
+Puerto Ayora	EC
+Pierrelatte	FR
+Palma Campania	IT
+Paddington	AU
+Provins	FR
+Perehinske	UA
+Paloh	MY
+Ponnamaravati	IN	Ponnamarāvati
+Penshurst	AU
+Pedley	US
+Perya	IN
+Phup Kalan	IN	Phūp Kalān
+Pullur	IN
+Paola	IT
+Petrovo-Krasnosillya	UA
+Ponduru	IN	Pondūru
+Poiana Mare	RO
+Panama City Beach	US
+Pastores	GT
+Palolo	US
+Paita	NC	Païta
+Petite-Ile	RE	Petite-Île
+Pola de Siero	ES
+Puthukkad	IN
+Pingawan	IN	Pingawān
+Project 6	PH
+Port Hope	CA
+Puente Nacional	CO
+Pokrovskoye	RU
+Platteville	US
+Passy	SN
+Pedroucos	PT	Pedrouços
+Puerto Suarez	BO	Puerto Suárez
+Palos Heights	US
+Perafita	PT
+Puente Tocinos	ES
+Poco das Trincheiras	BR	Poço das Trincheiras
+Piquete	BR
+Pueblo Nuevo	PE
+Phanom Thuan	TH
+Patchogue	US
+Paschall	US
+Progresso	IT
+Port Lavaca	US
+Plattling	DE
+Poco Branco	BR	Poço Branco
+Panania	AU
+Puerto Escondido	PA
+Petukhovo	RU
+Philippsburg	DE
+Payariq Shahri	UZ
+Palej	IN
+Pinarbasi	TR	Pınarbaşı
+Periyakoduveri	IN
+Plover	US
+Piano di Sorrento	IT
+Paris	CA
+Parkdale	AU
+Pocri	PA	Pocrí
+Pavaratti	IN	Pāvaratti
+Parnera	IN
+Pataili	IN
+Penal	TT	Peñal
+Pendencias	BR	Pendências
+Plaza Huincul	AR
+Phayuha Khiri	TH
+Perdigao	BR	Perdigão
+Polaia Kalan	IN	Polāia Kalān
+Paslek	PL	Pasłęk
+Port Saint John	US
+Patacamaya	BO
+Paramoti	BR
+Pital	CO
+Porto Walter	BR
+Prahran	AU
+Pho Thong	TH
+Port Victoria	KE
+Ponte San Nicolo	IT	Ponte San Nicolò
+Papparapatti	IN
+Potts Point	AU
+Ponnampatti	IN
+Pansemal	IN	Pānsemāl
+Ponthierry	FR
+Pinhou	CI
+Pimenteiras	BR
+Petoa	HN
+Port Royal	US
+Pasewalk	DE
+Peiting	DE
+Pedara	IT
+Palompon	PH
+Paea	PF
+Prudhoe	GB
+Peragam	IN	Pēragam
+Poranga	BR
+Pachmarhi	IN
+Poquoson	US
+Porto	BR
+Proton City	MY
+Pak Shek Kok	HK
+Parksville	CA
+Phu Tuc	VN	Phú Túc
+Principe	ES
+Portales	US
+Paranaita	BR	Paranaíta
+Paramati	IN
+Pargas	FI
+Pargolovo	RU
+Pakhar	IN	Pākhar
+Poessneck	DE	Pößneck
+Paal	BE
+Pfaeffikon	CH	Pfäffikon
+Pogranichnyy	RU
+Pallappalaiyam	IN	Pallappālaiyam
+Pfarrkirchen	DE
+Parappukkara	IN
+Pennsville	US
+Porkhov	RU
+Pendrecht	NL
+Pollena Trocchia	IT
+Pulau Sebang	MY
+Pionerskiy	RU
+Paralimni	CY	Paralímni
+Partabpur	IN	Partābpur
+Porto-Vecchio	FR
+Promontory	CA
+Puren	CL	Purén
+Policoro	IT
+Persembe	TR	Perşembe
+Pinczow	PL	Pińczów
+Pedralbes	ES
+Pymble	AU
+Pamplona	PH
+Pacsirtatelep	HU
+Pivnichne	UA
+Pescantina	IT
+Puerto Armuelles	PA
+Pochinki	RU
+Priolo Gargallo	IT
+Pankhedi	IN
+Platnirovskaya	RU
+Puente de Hierro	AR
+Pieve Emanuele	IT
+Plan de Ayala	MX
+Panamaram	IN
+Porecatu	BR
+Padiyam	IN
+Passy	FR
+Pirauba	BR	Piraúba
+Podor	SN
+Parthenay	FR
+Poing	DE
+Pampa del Indio	AR
+Ploufragan	FR
+Pescia	IT
+Penwood	JM
+Pengkalan Batu	BN
+Pergine Valsugana	IT
+Panapakkam	IN	Panapākkam
+Patrasaer	IN	Pātrasāer
+Potreddipalli	IN
+Puduppatti	IN
+Pago Pago	AS
+Phung Nghia	VN	Phụng Nghia
+Pribrezhnyy	RU
+Phrai Bueng	TH
+Portachuelo	BO
+Palestina	BR
+Prudente de Morais	BR
+Prairie Ridge	US
+Paro	BT
+Pamandzi	YT
+Padada	PH
+Pigcawayan	PH
+Praskoveya	RU
+Puck	PL
+Profondeville	BE
+Pudupalayam	IN
+Piedmont	US
+Pelsall	GB
+Peschanokopskoye	RU
+Padiham	GB
+Palmares do Sul	BR
+Pedersoere	FI	Pedersöre
+Perola	BR	Pérola
+Poll	DE
+Pelaya	CO
+Plaenterwald	DE	Plänterwald
+Progreso Industrial	MX
+Pechea	RO
+Puduvayal	IN
+Pedro de Toledo	BR
+Palu	TR
+Presidente Vargas	BR
+Ponte San Pietro	IT
+Pathsala	IN
+Pogar	RU
+Paimio	FI
+Prieska	ZA
+Piedimonte Matese	IT
+Pike Creek Valley	US
+Pinheiro Machado	BR
+Pontecagnano	IT
+Pompton Lakes	US
+Pincourt	CA
+Pacoti	BR
+Pillanallur	IN	Pillānallūr
+Pinarhisar	TR	Pınarhisar
+Pembroke Parish	BM
+Prymorsk	UA
+Pader Palwo	UG
+Pavlikeni	BG
+Planura	BR
+Panajachel	GT
+Poomangalam	IN
+Porto Novo	CV
+Palleja	ES	Pallejà
+Phumi Angkor Borei	KH	Phumĭ Ângkôr Borei
+Pego	ES
+Palmerstown	IE
+Primeiro de Maio	BR
+Perur	IN
+Plan-de-Cuques	FR
+Pedro Luro	AR
+Palos de la Frontera	ES
+Peri Mirim	BR
+Pilis	HU
+Pola de Lena	ES
+Pirapetinga	BR
+Pedernales	DO
+Pijino del Carmen	CO	Pijiño del Carmen
+Ponte de Sor	PT	Ponte de Sôr
+Peru	US
+Picanya	ES
+Princess-Rosethorn	CA
+Prachatice	CZ
+Panghyon-dong	KP	Panghyŏn-dong
+Pandan Valley	SG
+Patu	BR
+Pires Ferreira	BR
+Pandatarai	IN	Pāndātarai
+Puerto Rico	ES
+Parete	IT
+Parauna	BR	Paraúna
+Perrelos	PH
+Parrilla II	MX
+Penistone	GB
+Prien am Chiemsee	DE
+Peligros	ES
+Pangody	RU
+Passa e Fica	BR
+Pirangi	BR
+Ponto dos Volantes	BR
+President Roxas	PH
+Paullo	IT
+Plesetsk	RU
+Pernes-les-Fontaines	FR
+Pomoca	MX
+Paliyad	IN	Pāliyād
+Pratap Singhwala	IN	Pratāp Singhwāla
+Pambujan	PH
+Pine Castle	US
+Pariconha	BR
+Plaine Magnien	MU
+Pulo	PH
+Parga	GR	Párga
+Parklands	NZ
+Pedralva	BR
+Partapur	IN	Partāpur
+Platon Sanchez	MX	Platón Sánchez
+Putina	PE
+Pulambadi	IN	Pulāmbādi
+Pakila	FI
+Pelmo Park-Humberlea	CA
+Prinsenbeek	NL
+Panyam	NG
+Parkinson	AU
+Petal	US
+Psebay	RU
+Pakil	PH
+Parshadepur	IN	Parshādepur
+Piplya Kumar	IN	Pīplya Kumar
+Picayune	US
+Pinto	CL
+Porto Tolle	IT
+Pichari	PE
+Puranattukara	IN
+patamda	IN
+Puth Khurd	IN	Pūth Khurd
+Placerville	US
+Ponte Serrada	BR
+Pailles	MU
+Pokrovka	RU
+Pudozh	RU
+Peixing	CN
+Pornichet	FR
+Parapua	BR	Parapuã
+Pestujhely	HU	Pestújhely
+Porto Firme	BR
+Penig	DE
+Paddhari	IN
+Plan-les-Ouates	CH
+Pasacao	PH
+Panacan	PH
+Pavuluru	IN
+Prilly	CH
+Pozanti	TR	Pozantı
+Pine Hill	US
+Planegg	DE
+Pocao	BR	Poção
+Palamedu	IN	Pālamedu
+Puquio	PE
+Poyya	IN
+Pianbai	CN
+Padaivedu	IN
+Porangaba	BR
+Peakhurst	AU
+Placer	PH
+Preston Centre	CA
+Parana	BR	Paranã
+Premia de Dalt	ES	Premià de Dalt
+Punitaqui	CL
+Pedro	KY
+Peraiyur	IN
+Pintadas	BR
+Puerto Quijarro	BO
+Palatka	US
+Pravdinskiy	RU
+Pfutsero	IN
+Pyi Taw Thar	MM
+Pella	US
+Papao	PF
+Patola	FI
+Prozor	BA
+Pingba	CN
+Piribebuy	PY
+Petegem-aan-de-Leie	BE
+Porto Recanati	IT
+Prothrapur	IN
+Pullambadi	IN	Pullambādi
+Petrikov	BY
+Parczew	PL
+Ponzano	IT
+Procida	IT
+Pantano Grande	BR
+Phayakkhaphum Phisai	TH
+Pakhanjur	IN	Pākhanjur
+Partanna	IT
+Pototan	PH
+Prelouc	CZ	Přelouč
+Pescaria Brava	BR
+Potosi	CO	Potosí
+Porto Esperidiao	BR	Porto Esperidião
+Pakkala	FI
+Penaga	MY
+Prokhorovka	RU
+Ponteland	GB
+Prevost	CA	Prévost
+Paszto	HU	Pásztó
+Palsud	IN
+Pasil	PH
+Petrusburg	ZA
+Premnitz	DE
+Parnagua	BR	Parnaguá
+Pyshma	RU
+Port Salerno	US
+Parsons	US
+Paraguari	PY	Paraguarí
+Penetanguishene	CA
+Pogo	CI
+Poniatowa	PL
+Panazol	FR
+Paseos de San Juan	MX
+Poulsbo	US
+Pakuranga	NZ
+Pedra Badejo	CV
+Pirai do Norte	BR	Piraí do Norte
+Pajacuaran	MX	Pajacuarán
+Priverno	IT
+Pont-Saint-Esprit	FR
+Padang Mat Sirat	MY
+Pamukkale	TR
+Pangkor	MY
+Parapat	ID
+Parit Jawa	MY
+Petite-Bourgogne	CA
+Playa Blanca	ES
+Polygyros	GR	Polýgyros
+Princes Town	TT
+Putao	MM
+Pinghe	CN
+Pearsall	US
+Pierre-Benite	FR	Pierre-Bénite
+Pokotylivka	UA
+Piraziz	TR
+Pedro Escobedo	MX
+Payerne	CH
+Pyeongchang	KR
+Porto Xavier	BR
+Pascoe Vale South	AU
+Purkersdorf	AT
+Pakuranga Heights	NZ
+Pawlowice	PL	Pawłowice
+Puthukkadai	IN
+Pennypack	US
+Palermo	CO
+Pontassieve	IT
+Puchezh	RU
+Pokrovske	UA
+Pantu	MY
+Pineridge	CA
+Paray-le-Monial	FR
+Prikro	CI
+Parkes	AU
+Pankovka	RU
+Progress	RU
+Petaquillas	MX
+Portet-sur-Garonne	FR
+Puerto Tirol	AR
+Patha Deosar	IN	Patha Deōsar
+Progress	US
+Pokrovsk	RU
+Podu Iloaiei	RO
+Panthersville	US
+Periyapattinam	IN
+Pereshchepyne	UA
+Portovelo	EC
+Palotanegyed	HU
+Pohjois-Haaga	FI
+Potsdam	US
+Pamplemousses	MU
+Plantagenet	CA
+Phang Nga	TH
+Pilikodu	IN	Pilikōdu
+Polistena	IT
+Palhano	BR
+Preaek Khsay Kha	KH
+Perevolotskiy	RU
+Pont-Audemer	FR
+Parrilla	MX
+Park Forest Village	US
+Pithiviers	FR
+Pingluo	CN
+Principe Real	PT
+Pembroke Dock	GB
+Pipalrawan	IN	Pipalrawān
+Palmares Paulista	BR
+Polesworth	GB
+Pero	IT
+Prados de Santa Rosa	MX
+Pohrebyshche	UA
+Pliezhausen	DE
+Parramos	GT
+Porto do Son	ES
+Postojna	SI
+Plastunovskaya	RU
+Pine Ridge	US
+Plombieres	BE	Plombières
+Parkstone	GB
+Pallattur	IN	Pallattūr
+Petrolina de Goias	BR	Petrolina de Goiás
+Poli	TZ
+Palangue	PH
+Panrra	IN
+Picture Rocks	US
+Pluderhausen	DE	Plüderhausen
+Paranacity	BR
+Puerto Madero	MX
+Petritor - Ost	DE
+Port Perry	CA
+Preili	LV	Preiļi
+Pimentel	DO
+Privas	FR
+Patra	IN
+Pepinster	BE
+Prineville	US
+Psychiko	GR	Psychikó
+Pecos	US
+Pieve di Soligo	IT
+Piedras Blancas	ES
+Porto de Pedras	BR
+Pulpi	ES	Pulpí
+Prestonpans	GB
+Pulampatti	IN	Pūlāmpatti
+Prospect	US
+Pont-du-Chateau	FR	Pont-du-Château
+Pryor Creek	US
+Pajaros	PR	Pájaros
+Par	GB
+Praia Norte	BR
+Pulian	CN
+Peixe	BR
+Pustomyty	UA
+Petit Raffray	MU
+Pieszyce	PL
+Perl	DE
+Pimpama	AU
+Paese	IT
+Paparhahandi	IN	Pāparhāhāndi
+Pyatykhatka	UA
+Portland	AU
+Pau Brasil	BR
+Papireddippatti	IN	Pāpireddippatti
+Panamarattuppatti	IN
+Pukkod	IN	Pūkkōd
+Palestina	EC
+Pureza	BR
+Paceco	IT
+Pirpirituba	BR
+Port Townsend	US
+Pannaipuram	IN
+Patti	IT
+Persan	FR
+Panpuli	IN
+Pochinok	RU
+Pailon	BO	Pailón
+Palauli	WS
+Pica	CL
+Portmarnock	IE
+Pulungmasle	PH
+Punta del Este	UY
+Pleasant View	US
+Pahalgam	IN
+Punavuori	FI
+Perryton	US
+Pamel	BE
+Purcellville	US
+Perevoz	RU
+Plankstadt	DE
+Plumpton	AU
+Pulsano	IT
+Pattanam	IN
+Palidevad	IN
+Paralam	IN
+Pajan	EC	Paján
+Pokoynoye	RU
+Presque Isle	US
+Pardi Kanade	IN
+Pencoed	GB
+Piripa	BR	Piripá
+Puszczykowo	PL
+Payao	PH
+Podstrana	HR
+Paluvai	IN
+Palocabildo	CO
+Piranguinho	BR
+Preobrazheniye	RU
+Pioneer Park	CA
+Pola de Laviana	ES
+Poumbly	CI
+Purpe	RU
+Parakad	IN	Parakād
+Pesthidegkut	HU	Pesthidegkút
+Palenque	EC
+Playa Vicente	MX
+Portola Hills	US
+Praia Bebe	AO
+Pueblo Nuevo	CO
+Pervomayskoye	RU
+Pontarddulais	GB
+Palmeiras	BR
+Pelissanne	FR	Pélissanne
+Paulo Lopes	BR
+Pavullo nel Frignano	IT
+Prados	BR
+Preutesti	RO	Preuteşti
+Padron	ES	Padrón
+Palampas	PH
+Policka	CZ	Polička
+Point Chevalier	NZ
+Peronne	FR	Péronne
+Perondi	AL
+Pontonnyy	RU
+Puttaparthi	IN
+Puente Viru	PE
+Petit Badien	CI
+Paradahan	PH
+Povolzhskiy	RU
+Pallipattu	IN
+Paralia	GR	Paralía
+Pitman	US
+Piara Waters	AU
+Plympton	GB
+Porto Santo Stefano	IT
+Pulaski	US
+Pfedelbach	DE
+Pong Nam Ron	TH
+Preaek Saman	KH
+Puchenii Mari	RO
+Paratdiha	IN
+Puigcerda	ES	Puigcerdà
+Porec	HR	Poreč
+Potengi	BR
+Plainedge	US
+Pavones	ES
+Panciu	RO
+Picnic Point	US
+Phakamisa	ZA
+Phatsima	ZA
+Pribor	CZ	Příbor
+Proletarskiy	RU
+Pendembu	SL
+Petit-Couronne	FR
+Pimienta Vieja	HN
+Parwanoo	IN
+Puerto Pilon	PA	Puerto Pilón
+Perols	FR	Pérols
+Pacanga	PE
+Pomichna	UA
+Parabita	IT
+Pereiras	BR
+Poteau	US
+Pannaikadu	IN
+Pont-Rouge	CA
+Poreba	PL	Poręba
+Potanino	RU
+Phumi Khchau	KH	Phumĭ Khchau
+Pryor	US
+Pine Lake Park	US
+Paola	MT
+Pieve a Nievole	IT
+Pardanjan	IR	Pardanjān
+Pomuch	MX
+Park Hills	US
+Polczyn-Zdroj	PL	Połczyn-Zdrój
+Pobiedziska	PL
+Portes-les-Valence	FR	Portes-lès-Valence
+Pekan Serkat	MY
+Peumo	CL
+Paula Candido	BR	Paula Cândido
+Poste de Flacq	MU
+Parbatipur	IN
+Parkwood	AU
+Ponta de Agua	CV	Ponta de Água
+Poponguine	SN
+Pezenas	FR	Pézenas
+Puntigam	AT
+Pachelma	RU
+Perumpandi	IN	Perumpāndi
+Palm Beach	US
+Prienai	LT
+Port Jervis	US
+Puzhakkal	IN
+Pace	FR	Pacé
+Podjuchy	PL
+Paimpol	FR
+Pipla	IN	Pīpla
+Pullach im Isartal	DE
+Pippara	IN
+Pukinmaeki	FI	Pukinmäki
+Pipirig	RO
+Palari	IN	Palāri
+Pimenta	BR
+Pease Bay	KY
+Puerto Piray	AR
+Petit-Canal	GP
+Pereyaslovskaya	RU
+Princenhage	NL
+Piedra Blanca	DO
+Piedade de Caratinga	BR
+Pessano Con Bornago	IT
+Pokrovka	KG
+Padinska Skela	RS
+Petrie	AU
+Prabuty	PL
+Padre Las Casas	DO
+Pho Chau	VN	Phố Châu
+Pietra Ligure	IT
+Pontchateau	FR	Pontchâteau
+Passa Tempo	BR
+Perkasie	US
+Pervomayske	UA
+Prairie View	CA
+Pauli-Brousse	CI
+Porterville	ZA
+Puerto Vilelas	AR
+Perry Heights	US
+Pareo	IN
+Pajapan	MX
+Passamainty	YT
+Pithora	IN
+Ploermel	FR	Ploërmel
+Pibrac	FR
+Ponte a Ema	IT
+Pratapolis	BR	Pratápolis
+Phamong	LS
+Perryville	US
+Portstewart	GB
+Popesti	RO	Popeşti
+Peebles	GB
+Price	US
+Petone	NZ
+Palazzolo Acreide	IT
+Pfastatt	FR
+Pocrane	BR
+Port Mathurin	MU
+Polgar	HU	Polgár
+Pangani	TZ
+Palapag	PH
+Pocklington	GB
+Pelplin	PL
+Pimpalgaon	IN
+Potoci	BA
+Pemuco	CL
+Puerto Bolivar	EC	Puerto Bolívar
+Paulsstadt	DE
+Potlogi	RO
+Petrovec	MK	Петровец
+Portoferraio	IT
+Piploda	IN
+Pol-e Sefid	IR	Pol-e Sefīd
+Paracale	PH
+Peixe-Boi	BR
+Punadih	IN	Punādih
+Pike Road	US
+Pianoro	IT
+Parfino	RU
+Pleasant Hills	US
+Pasir Panjang	MY
+Penbrooke Meadows	CA
+Peinnegon	MM
+Partibanur	IN	Pārtibanūr
+Princes Risborough	GB
+Pakhtakoron	TJ
+Pewaukee	US
+Portlethen	GB
+Pampa del Infierno	AR
+Pensilvania	CO
+Pingzhai	CN
+Pajapita	GT
+Priol	IN
+Pismo Beach	US
+Prince Alfred Hamlet	ZA
+Polaniec	PL	Połaniec
+Praszka	PL
+Policarpa	CO
+Pains	BR
+Petit Valley	TT
+Pirdop	BG
+Pal	SN
+Pesochnyy	RU
+Park City	US
+Plaine 2	FR
+Paturages	BE	Pâturages
+Prejmer	RO
+Prazeres	PT
+Puerto Concordia	CO
+Paczkow	PL	Paczków
+Piovene Rocchette	IT
+Poplar	GB
+Penafiel	PT
+Perros-Guirec	FR
+Pogliano Milanese	IT
+Pantai Belimbing	MY
+Philippeville	BE
+Pavao	BR	Pavão
+Peddikuppam	IN
+Petersham	AU
+Pagsanghan	PH
+Planaltino	BR
+Panj	TJ
+Pareh Sar	IR
+Pariz	IR	Pārīz
+Peresyp	UA
+Poeytyae	FI	Pöytyä
+Pa Du Mone	MM
+Pontecorvo	IT
+Pitmoaga	BF
+Permet	AL	Përmet
+Paverama	BR
+Platy	GR	Platý
+Pardesiya	IL
+Piriapolis	UY	Piriápolis
+Panguma	SL
+Pangjia	CN
+Pauliceia	BR	Paulicéia
+Padbury	AU
+Poduri	RO
+Prospect Park	KY
+Pujehun	SL
+Plaine des Papayes	MU
+Pencahue	CL
+Pail	IN
+Pizzo	IT
+Periyanegamam	IN
+Pirambu	BR
+Port Maria	JM
+Puvalur	IN	Pūvalūr
+Priargunsk	RU
+Papanui	NZ
+Pike Creek	US
+Purihasa	IN
+Partington	GB
+Pfronten	DE
+Podvirky	UA
+Popcorn House	CA
+Plaistow	US
+Pervomayka	KZ
+Ponte Cingoli	IT
+Pontevedra	PH
+Poggio A Caiano	IT
+Port Elgin	CA
+Puig	ES
+Piatra Soimului	RO	Piatra Şoimului
+Pottor	IN	Pottōr
+Pinoso	ES
+Pidvolochysk	UA
+Port Jefferson	US
+Paddock Wood	GB
+Poddebice	PL	Poddębice
+Palmitinho	BR
+Polessk	RU
+Pardi Sondhpur	IN
+Peng Chau	HK
+Pitogo	PH
+Peretu	RO
+Pereyaslavka	RU
+Perito Moreno	AR
+Prien	US
+Parol	IN
+Plyeshchanitsy	BY
+Paide	EE
+Patterson Lakes	AU
+Penkridge	GB
+Pedro Munoz	ES	Pedro Muñoz
+Portarlington	IE
+Pogoanele	RO
+Pipodara	IN
+Perenchies	FR	Pérenchies
+Pointe-Noire	GP
+Phuc Son	VN	Phúc Sơn
+Pniewy	PL
+Peschiera del Garda	IT
+Panteleymonivka	UA
+Pongro	KH
+Parnell	NZ
+Plopeni	RO
+Pikermi	GR	Pikérmi
+Pragal	PT
+Palod	IN
+Pochayiv	UA
+Pagouda	TG
+Penhalonga	ZW
+Podgornoye	RU
+Puerto Morazan	NI	Puerto Morazán
+Phumi Tnaot Chum	KH	Phumĭ Tnaôt Chŭm
+Pittston	US
+Port Wentworth	US
+Pelarco	CL
+Pershore	GB
+Pavali	IN
+Pebble Creek	US
+Powdersville	US
+Paranaiguara	BR
+Prado	CO
+Palma Sola	BR
+Portalegre	BR
+Periyakkurichchi	IN	Periyākkurichchi
+Puri	AO
+Porto Potenza Picena	IT
+Pacocha	PE
+Plabennec	FR
+Petropavlovka	RU
+Pukalani	US
+Pasadena Hills	US
+Padri	IN
+Paray-Vieille-Poste	FR
+Pointe aux Piments	MU
+Paiyur	IN	Paiyūr
+Pembroke	GB
+Pregassona	CH
+Potsdam West	DE
+Povarovo	RU
+Pont Rouge	CA
+Pythagoreio	GR	Pythagóreio
+Putnok	HU
+Pinkneys Green	GB
+Page	US
+Pedro Osorio	BR	Pedro Osório
+Pleinfeld	DE
+Paso de Ovejas	MX
+Peymeinade	FR
+Pillaro	EC	Píllaro
+Pembroke	US
+Pale	BA
+Palmyra	US
+Peniscola	ES	Peníscola
+Pakouabo	CI
+Portomaggiore	IT
+Pinson	US
+Pimampiro	EC
+Pihlajamaeki	FI	Pihlajamäki
+Paulo de Faria	BR
+Parichha	IN	Pārīchha
+Pedrinhas	BR
+Portico di Caserta	IT
+Palakurthy	IN
+Payette	US
+Pium	BR
+Poshnje	AL	Poshnjë
+Paul Roux	ZA
+Posadas	ES
+Postbauer-Heng	DE
+Panotla	MX
+Perumanallur	IN	Perumānallūr
+Porto Cristo	ES
+Petrvald	CZ	Petřvald
+Phong Chau	VN	Phong Châu
+Pizarra	ES
+Patani	NG
+Penryn	GB
+Pedra Bonita	BR
+Pestretsy	RU
+Pulsnitz	DE
+Pervomaisc	MD
+Pontal do Araguaia	BR
+Panchet	IN
+Pierrelaye	FR
+Peremyshliany	UA
+Pinon Hills	US	Piñon Hills
+Padul	ES
+Patin-ay	PH
+Pandamangalam	IN	Pāndamangalam
+Panitian	PH
+Pandino	IT
+Pianillo	IT
+Petershausen-Ost	DE
+Peralta	DO
+Peris	RO	Periş
+Pudasjaervi	FI	Pudasjärvi
+Putnam	US
+Pyhaeselkae	FI	Pyhäselkä
+Platykampos	GR	Platýkampos
+Perungulam	IN
+Pennant Hills	AU
+Palagianello	IT
+Parai	BR	Paraí
+Perobal	BR
+Petange	LU	Pétange
+Pangobilian	PH	Pañgobilian
+Panino	RU
+Puruaran	MX	Puruarán
+Pacific	US
+Pooraka	AU
+Peque	CO
+Pardinho	BR
+Pettampalaiyam	IN	Pettāmpālaiyam
+Pendle Hill	AU
+Petrove	UA
+Parempuyre	FR
+Pancota	RO	Pâncota
+Parkwood	US
+Poninka	UA
+Palmeiropolis	BR	Palmeirópolis
+Pointe-du-Lac	CA
+Poltavka	RU
+Prnjavor	BA
+Paradas	ES
+Pintopolis	BR	Pintópolis
+Parakar	AM
+Parkville	AU
+Phillip Island	AU
+Ponchatoula	US
+Polykastro	GR	Polýkastro
+Palachaurai	IN	Pālāchaurai
+Potam	MX	Pótam
+Pratola Peligna	IT
+Pal	IN	Pāl
+Ponte	PT
+Palmanova	ES
+Phalombe	MW
+Pfalzgrafenweiler	DE
+Playa de San Juan	ES
+Palmeirina	BR
+Pohjois-Tapiola	FI
+Pikeville	US
+Poyarkovo	RU
+Playa Baracoa	CU
+Puerto Serrano	ES
+Panaikulam	IN
+Petite-Rosselle	FR
+Portage Lakes	US
+Polanica-Zdroj	PL	Polanica-Zdrój
+Psedakh	RU
+Port Wallace	CA
+Porcuna	ES
+Pontcharra	FR
+Petropavlivka	UA
+Puget-sur-Argens	FR
+Palikir	FM
+Presas	MX
+Pedro Gomes	BR
+Pickering	GB
+Pontevico	IT
+Pino Torinese	IT
+Pura	PH
+Palomas	ES
+Paya	DO
+Potiragua	BR	Potiraguá
+Prospect	KY
+Patnanungan	PH
+Pinheiro Manso	PT
+Peresichna	UA
+Piskivka	UA
+Pantelho	MX	Pantelhó
+Peregian Springs	AU
+Parandak	IR
+Palestina do Para	BR	Palestina do Pará
+Psygansu	RU
+Padmabil	IN	Padmabīl
+Port Edward	ZA
+Pelagiada	RU
+Plaquemine	US
+Pollock Pines	US
+Pantao	PH
+Pedra Lavrada	BR
+Pacora	PA
+Panglao	PH
+Puelay	PH
+Pratt	US
+Penuelas	PR	Peñuelas
+Perene	PE	Perené
+Peace River	CA
+Perg	AT
+Psyzh	RU
+Pihuamo	MX
+Panquehue	CL
+Pertek	TR
+Prades	FR
+Paloor	IN
+Piloes	BR	Pilões
+Pearl City	NI
+Porvenir	CL
+Pietraperzia	IT
+Pacos de Ferreira	PT	Paços de Ferreira
+Pusing	MY
+Paunesti	RO	Păuneşti
+Pinarkent	TR	Pınarkent
+Petalcingo	MX
+Parsberg	DE
+Pytalovo	RU
+Panchimalco	SV
+Petrosino	IT
+Popricani	RO
+Peskovka	RU
+Priula-Colfosco	IT
+Praid	RO
+Palmyra	AU
+Pilawa Gorna	PL	Piława Górna
+Pregnana Milanese	IT
+Pedda bhogili	IN
+Porcari	IT
+Pajeczno	PL	Pajęczno
+Pignon	HT
+Pazaryeri	TR
+Puistola	FI
+Petrovka	UA
+Panningen	NL
+Pikku-Huopalahti	FI
+Poiana Lacului	RO
+Pecquencourt	FR
+Piracema	BR
+Paradise	AU
+Petra-Dubrava	RU
+Petrova Dubrava	RU
+Paulo Jacinto	BR
+Picota	PE
+Pottsville	AU
+Parjol	RO	Pârjol
+Paterson	ZA
+Poirino	IT
+Portrush	GB
+Perechyn	UA
+Plessisville	CA
+Phumi Kouk Kong	KH	Phumĭ Koŭk Kóng
+Porrentruy	CH
+Preganziol	IT
+Podzvizd	BA
+Ponciano Arriaga	MX
+Ponoka	CA
+Podgorenskiy	RU
+Pea Ridge	US
+Pingree Grove	US
+Pangoa	PE
+Peelo	NL
+Padghe	IN
+Petropavlovskaya	RU
+Pastor Ortiz	MX
+Port Haney	CA
+Ponot	PH
+Pestravka	RU
+Pondarkanali	IN
+Pan de Azucar	UY	Pan de Azúcar
+Pregradnaya	RU
+Papatowai	NZ
+Polch	DE
+Pittem	BE
+Purne	IN
+Pressbaum	AT
+Pryazovske	UA
+Plopsoru	RO	Plopşoru
+Paringao	PH
+Pinhalao	BR	Pinhalão
+Pouso Alto	BR
+Polgardi	HU	Polgárdi
+Periam	RO
+Pedra Bela	BR
+Pearlgate	CA
+Periquito	BR
+Piikkioe	FI	Piikkiö
+Polonoling	PH
+Pedreguer	ES
+Poletayevo	RU
+Pryvillia	UA
+Paraiso do Sul	BR	Paraíso do Sul
+Port-Cartier	CA
+Pecigrad	BA	Pećigrad
+Punjabi Market	CA
+Pinglin	TW
+Porkolam	IN
+Pereiro	PT
+Prior Velho	PT
+Ponto Belo	BR
+Piechowice	PL
+Puke	AL	Pukë
+Paraiso	DO	Paraíso
+Paradise Point	AU
+Przemkow	PL	Przemków
+Pitseng	LS
+Prospect Park	US
+Prevalle	IT
+Palora	EC
+Praia a Mare	IT
+Para Hills	AU
+Piliscsaba	HU
+Ponteranica	IT
+Perumbakkam	IN	Perumbākkam
+Plattsmouth	US
+Peishi	CN
+Perigny	FR	Périgny
+Phumi Andong Snay	KH	Phumĭ Ândong Snay
+Pithoro	PK
+Pocahontas	US
+Port Arthur	FI
+Poretskoye	RU
+Piebly Un	CI	Piébly Un
+Peronnas	FR	Péronnas
+Pontinia	IT
+Plosca	RO
+Posoltega	NI
+Poisy	FR
+Pointe-Calumet	CA
+Pedrezuela	ES
+Pazarlar	TR
+Padre Marcos	BR
+Pansol	PH
+Phariha	IN	Pharihā
+Pabrade	LT	Pabradė
+Purcell	US
+Pallippadai	IN
+Prairie View	US
+Padina	RS
+Pasvalys	LT
+Puliyoorsalai	IN
+Pauna	CO
+Pusztaszabolcs	HU
+Prestice	CZ	Přeštice
+Peetri	EE
+Paper	AL	Papër
+Pignan	FR
+Pelican Bay	US
+Paulo Frontin	BR
+Pericos	MX
+Punta de Bombon	PE	Punta de Bombón
+Primorsk	RU
+Pembroke Park	US
+Pona-Vahi	CI
+Parry Sound	CA
+Pottmes	DE	Pöttmes
+Piatra Olt	RO
+Parasgaon	IN
+Patensie	ZA
+Podari	RO
+Palmopolis	BR	Palmópolis
+Paredes	AO
+Pedras Rubras	PT
+Plain City	US
+Paraiso	BR	Paraíso
+Poputnaya	RU
+Posusje	BA	Posušje
+Peasedown Saint John	GB
+Perozinho	PT
+Pangu	CN
+Parabada	IN
+Pieve di Cento	IT
+Podborany	CZ	Podbořany
+Pavilly	FR
+Pedro Avelino	BR
+Proshyan	AM
+Pedrao	BR	Pedrão
+Pleyel	FR
+Pittville	US
+Pleidelsheim	DE
+Pelican Waters	AU
+Pellegrini	AR
+Pabean	ID
+Perseverance	SC
+Pirogovskiy	RU
+Pepper Pike	US
+Paelkaene	FI	Pälkäne
+Pilsting	DE
+Partenit	UA
+Przysucha	PL
+Plymouth Meeting	US
+Polinya	ES	Polinyà
+Pacuja	BR	Pacujá
+Pigeon Forge	US
+Polyany	RU
+Pianiga	IT
+Puerto Real	PR
+Pontoglio	IT
+Pauls Valley	US
+Promyshlennovskiy	RU
+Peralam	IN
+Plaine 3	FR
+Pavlogradka	RU
+Proszowice	PL
+Puerto Libertad	AR
+Puerto San Julian	AR	Puerto San Julián
+Pachuquilla	MX
+Pontasserchio	IT
+Pedernales	MX
+Potiretama	BR
+Pembury	GB
+Paredon	MX	Paredón
+Pohorelice	CZ	Pohořelice
+Ponnampet	IN
+Povegliano Veronese	IT
+Popilnia	UA
+Punay	PH
+Paradies	DE
+Pimmit Hills	US
+Pyhaejaervi	FI	Pyhäjärvi
+Parkano	FI
+Peruvila	IN
+Perdekop	ZA
+Plastun	RU
+Peresecina	MD
+Pathar	IN
+Pahokee	US
+Picnic Point	AU
+Pengdong	CN
+Praia da Vitoria	PT	Praia da Vitória
+Ponte Sasso	IT
+Patrapur	IN	Pātrapur
+Palavas-les-Flots	FR
+Pegomas	FR	Pégomas
+Pissekou	CI	Pissékou
+Palombara Sabina	IT
+Pantelleria	IT
+Palle	IN
+Prokudskoye	RU
+Pirangucu	BR	Piranguçu
+Passo do Sobrado	BR
+Potcoava	RO
+Petresti	RO	Petreşti
+Pisticci	IT
+Pioner	RU
+Pingzhou	CN
+Palenstein	NL
+Paracin	RS	Paraćin
+Port el Kantaoui	TN
+Port-La Nouvelle	FR
+Patao	PH
+Punao	PH
+Posen	US
+Poyracik	TR	Poyracık
+Paulsboro	US
+Penne	IT
+Pedernales	EC
+Posta Calnau	RO	Poşta Câlnău
+Peoria Heights	US
+Puerto Aventuras	MX
+Pervari	TR
+Panambi	AR	Panambí
+Parscov	RO	Pârscov
+Petershausen	DE
+Porco	BO
+Piat	PH
+Port Clinton	US
+Pantabangan	PH
+Pavlovka	RU
+Poladpur	IN
+Pontotoc	US
+Pol-e Sharqi	IR	Pol-e Sharqī
+Pavlovskaya Sloboda	RU
+Peka	LS
+Pavia	PH
+Puerto Gaitan	CO	Puerto Gaitán
+Porus	JM
+Progreso	US
+Pushkinskiye Gory	RU
+Pouzauges	FR
+Piton	MU
+Paloheinae	FI	Paloheinä
+Podenzano	IT
+Petritor - Nord	DE
+Port de Pollenca	ES	Port de Pollença
+Post-Volynskyi	UA
+Pobuzke	UA
+Ponan	CI
+Parmelia	AU
+Phulwartanr	IN
+Pimonte	IT
+Palpa	PE
+Plau am See	DE
+Plouguerneau	FR
+Purfleet-on-Thames	GB
+Panet	RO	Pănet
+Pazaryolu	TR
+Pietrosani	RO	Pietroşani
+Prosser	US
+Poggiardo	IT
+Plewiska	PL
+Punxsutawney	US
+Plumas Lake	US
+Prado del Rey	ES
+Perrenjas	AL	Përrenjas
+Perstorp	SE
+Passage West	IE
+Pyrbaum	DE
+Puentes Grandes	CU
+Psachna	GR	Psachná
+Pilerne	IN
+Pedemonte	IT
+Pemex	MX
+Paso de la Patria	AR
+Pantigliate	IT
+Piensk	PL	Pieńsk
+Patnongon	PH
+Pernioe	FI	Perniö
+Punta Santiago	PR
+Peranamallur	IN	Peranamallūr
+Podhum	BA
+Poeldijk	NL
+Pedrengo	IT
+Plaidt	DE
+Pontyclun	GB
+Piwniczna-Zdroj	PL	Piwniczna-Zdrój
+Pauillac	FR
+Pantay Na Matanda	PH
+Parlli Part	IN
+Pignataro Maggiore	IT
+Pishkamar	IR	Pīshkamar
+Pluvigner	FR
+Piratuba	BR
+Poggio Rusco	IT
+Pasuquin	PH
+Pedro Regis	BR	Pedro Régis
+Pakosc	PL	Pakość
+Prairie du Chien	US
+Petrovice	CZ
+Piggs Peak	SZ
+Prebbleton	NZ
+Pal Lahara	IN	Pāl Laharā
+Parres	ES
+Paliano	IT
+Putzbrunn	DE
+Puerto Cisnes	CL
+Pranchita	BR
+Pato Bragado	BR
+Pansoy	PH
+Poli	CM
+Peralta	ES
+Palamas	GR	Palamás
+Petoskey	US
+Peseux	CH
+Palmview	US
+Palma	BR
+Petilia Policastro	IT
+Paget Parish	BM
+Palmeira	PT
+Putylivka	UA
+Pesqueira	MX
+Penn Wynne	US
+Point Vernon	AU
+Princeville	CA
+Pinotepa de Don Luis	MX
+Porto dos Gauchos	BR	Porto dos Gaúchos
+Perugorria	AR	Perugorría
+Pijao	CO
+Paula Freitas	BR
+Pinugay	PH
+Puente Grande	MX
+Polski Trambesh	BG
+Piedras	CO
+Pitche	GW
+Pevely	US
+Piana degli Albanesi	IT
+Pia	FR
+Palm Beach	AW
+Pontoon Beach	US
+Paltinoasa	RO	Păltinoasa
+Petrolia	CA
+Priyutnoye	RU
+Parmain	FR
+Pawcatuck	US
+Palekh	RU
+Predeal	RO
+Potomac Mills	US
+Pinos	MX
+Pana	US
+Perumagalur	IN
+Puebla de la Calzada	ES
+Pedro Ruiz Gallo	PE
+Pelham Manor	US
+Poloni	BR
+Pulung Santol	PH
+Pilczyce	PL
+Peddie	ZA
+Petricani	RO
+Peringandur	IN	Peringandūr
+Patrocinio do Muriae	BR	Patrocínio do Muriaé
+Puderiyur	IN	Puderiyūr
+Palmview South	US
+Palmwoods	AU
+Paoli	US
+Perth	CA
+Ponsonby	NZ
+Panindicuaro	MX	Panindícuaro
+Pfreimd	DE
+Pulau Kelapa	ID
+Pugalur Agraharam	IN	Pugalūr Agrahāram
+Pernem	IN
+Pai Pedro	BR
+Pedro Amaro	MX
+Phuc Trach	VN	Phúc Trạch
+Pledran	FR	Plédran
+Perelyub	RU
+Pinkafeld	AT
+Petrele	AL	Petrelë
+Puerto San Carlos	MX
+Pirajuba	BR
+Perisoru	RO	Perişoru
+Pionerskoye	UA
+Palais de Justice	FR
+Piste	MX
+Paola	US
+Publier	FR
+Pampas	PE
+Podoleni	RO
+Piacatu	BR
+Port-Louis	GP
+Poiares	PT
+Paraiso das Aguas	BR	Paraíso das Águas
+Pataias	PT
+Polillo	PH
+Pottenstein	DE
+Phrao	TH
+Pass Christian	US
+Passirano	IT
+Pentling	DE
+Papayal	PE
+Presicce	IT
+Pont-Eveque	FR	Pont-Évêque
+Palic	RS	Palić
+Paty	HU	Páty
+Preobrazhenskaya	RU
+Pruem	DE	Prüm
+Pesqueria	MX	Pesquería
+Penafiel	ES	Peñafiel
+Pardi Parnera	IN
+Patsoi	IN
+Plana	CZ	Planá
+Pasian di Prato	IT
+Piscu Vechi	RO
+Pereiro de Aguiar	ES
+Puro	PH
+Pordic	FR
+Pyawbwe Gyi	MM
+Piterka	RU
+Pommelsbrunn	DE
+Parkridge	CA
+Pozo del Molle	AR
+Patos do Piaui	BR	Patos do Piauí
+Payallar	TR
+Pentre	GB
+Penuela	MX	Peñuela
+Pozo Alcon	ES	Pozo Alcón
+Paxtonia	US
+Pearston	ZA
+Pitiquito	MX
+Punta Gorda	BZ
+Pivdennyi	UA
+Palo Alto	MX
+Podgornyy	RU
+Popoli	IT
+Progress Village	US
+Puerto Santa Cruz	AR
+Putol	PH
+Puttantura	IN
+Pinckneyville	US
+Pontenure	IT
+Puan	AR	Puán
+Palermo	US
+Playarrica	CO
+Perezville	US
+Peel	IM
+Pir Bazar	IR	Pīr Bāzār
+Purulha	GT	Purulhá
+Preesall	GB
+Pelton	GB
+Puchuncavi	CL	Puchuncaví
+Picada Cafe	BR	Picada Café
+Perushtitsa	BG
+Post	US
+Palmito	CO
+Parndorf	AT
+Point Hill	JM
+Pompey	FR
+Progresso	BR
+Podgornaya	RU
+Puerto Vallemi	PY	Puerto Vallemí
+Petite Riviere	MU	Petite Rivière
+Piloezinhos	BR	Pilõezinhos
+Pengkalan Kundor	MY
+Pueblorrico	CO
+Pucarani	BO
+Palo Santo	AR
+Pumphrey	US
+Palma Sola	AR
+Poland	US
+Pishchanka	UA
+Paterna de Rivera	ES
+Poggio Renatico	IT
+Palmerton	US
+Polna	CZ	Polná
+Panji Poyon	TJ
+Pecan Plantation	US
+Patrodih	IN
+Paros	GR	Páros
+Peal de Becerro	ES
+Padoli	IN
+Penon Blanco	MX	Peñón Blanco
+Pilcaya	MX
+Pangyan	PH
+Plenita	RO	Pleniţa
+Piding	DE
+Pos Chiquito	AW
+Perieni	RO
+Pojo	FI
+Pandasan	PH
+Poiana Campina	RO	Poiana Câmpina
+Palm Springs North	US
+Pustoshka	RU
+Pisogne	IT
+Pocora	CR
+Ploudalmezeau	FR	Ploudalmézeau
+Pechenizhyn	UA
+Prayon	BE
+Proletariy	RU
+Plakhtiyivka	UA
+Palosco	IT
+Panaba	MX	Panabá
+Paulden	US
+Porto do Mangue	BR
+Pichidegua	CL
+Petyonara	CI	Pétyonara
+Potosi	NI	Potosí
+Pozo de Gamboa	MX
+Pine Island Ridge	US
+Preston	US
+Pontremoli	IT
+Pacy-sur-Eure	FR
+Poolesville	US
+Paso del Toro	MX
+Pagnebly	CI	Pagnébly
+Peno	RU
+Prairie Grove	US
+Pantijan No 2	PH
+Polla	IT
+Pampa de Tate	PE
+Peitz	DE
+Poltar	SK	Poltár
+Palmindustrie Tamabo	CI
+Pleasant Hill	CA
+Pocitos	MX
+Plouay	FR
+Ponggae-dong	KR
+Pauoa	US
+Pont-Sainte-Marie	FR
+Pankrushikha	RU
+Priladozhskiy	RU
+Panitan	PH
+Poiana Teiului	RO
+Pulyny	UA
+Poplar Grove	US
+Perez Millan	AR	Pérez Millán
+Peypin	FR
+Poringland	GB
+Prisal	IN
+Port Allen	US
+Puloypuloy	PH
+Pupukea	US
+Pottendorf	AT
+Pratania	BR	Pratânia
+Puerto Rosario	PY
+Pulau Panggang	ID
+Pryamitsyno	RU
+Pravokumskoye	RU
+Petersaurach	DE
+Polva	EE	Põlva
+Pont-Saint-Martin	FR
+Pesca	CO
+Pechenihy	UA
+Pons	FR
+Pazar	TR
+Pound Ridge	US
+Polovinnoye	RU
+Pfalzdorf	DE
+Pineto	IT
+Pingding	CN
+Plagiari	GR	Plagiári
+Podu Turcului	RO
+Puerto Lleras	CO
+Pades	RO	Padeş
+Paulesti	RO	Păuleşti
+Pokeno	NZ
+Padre Carvalho	BR
+Punahou	US
+Pindushi	RU
+Pozzuolo Martesana	IT
+Puiesti	RO	Puieşti
+Pedrera	ES
+Palmeira do Piaui	BR	Palmeira do Piauí
+Peso da Regua	PT	Peso da Régua
+Polmont	GB
+Pequizeiro	BR
+Ploneour-Lanvern	FR	Plonéour-Lanvern
+Paliseul	BE
+Porreres	ES
+Piotrkow Kujawski	PL	Piotrków Kujawski
+Puerto Yuca	CO
+Pervomayskaya	RU
+Prigrevica	RS
+Peralillo	CL
+Pyrford	GB
+Paluru	IN	Pālūru
+Parchal	PT
+Piedade dos Gerais	BR
+Petite-Foret	FR	Petite-Forêt
+Port Isabel	US
+Penn Yan	US
+Pya Tha Taik	MM
+Paseos de Itzincab	MX
+Phumi Andong Pouthi	KH	Phumĭ Ândong Poŭthĭ
+Pokrovo-Prigorodnoye	RU
+Port Kembla	AU
+Primero de Mayo	MX
+Povoa de Lanhoso	PT	Póvoa de Lanhoso
+Peachland	CA
+Poindimie	NC	Poindimié
+Parc Oasis	HK
+Piscu	RO
+Pacos	PT	Paços
+Panzano	IT
+Park Avenue	AU
+Pui O	HK
+Pakxong	LA
+Pereybere	MU	Péreybère
+Pizitou	TW
+Pochayna	UA
+Ponte Felcino	IT
+Pototano	ID
+Pravyi Bereh	UA
+Preston City	US
+Puerto Lempira	HN
+Pakruojis	LT
+Pervalka	LT
+Priekule	LT	Priekulė
+Pagegiai	LT	Pagėgiai
+Philipsburg	SX
+Plateliai	LT
+Papile	LT	Papilė
+Pandelys	LT	Pandėlys
+Paluknys	LT
+Port-aux-Francais	TF	Port-aux-Français
+Plymouth	MS

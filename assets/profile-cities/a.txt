@@ -1,0 +1,3919 @@
+Ahmedabad	IN
+Abidjan	CI
+Alexandria	EG
+Addis Ababa	ET
+Ankara	TR
+Anshan	CN
+Abuja	NG
+Algiers	DZ
+Aleppo	SY
+Al Mawsil al Jadidah	IQ	Al Mawşil al Jadīdah
+Almaty	KZ
+Accra	GH
+Adana	TR
+Abu Dhabi	AE
+Auckland	NZ
+Astana	KZ
+Asuncion	PY	Asunción
+Adelaide	AU
+Agra	IN
+Antananarivo	MG
+Abobo	CI
+Antalya	TR
+Amman	JO
+Arequipa	PE
+Aurangabad	IN
+Aba	NG
+Amritsar	IN
+Anyang	CN
+Aden	YE
+Ashgabat	TM
+Austin	US
+Antipolo	PH
+Abu Ghurayb	IQ	Abū Ghurayb
+Ankang	CN
+Arifwala	PK
+Al Ain City	AE
+Ahvaz	IR
+Anqing	CN
+Anshun	CN
+Aligarh	IN	Alīgarh
+Andijon	UZ
+Amsterdam	NL
+Abeokuta	NG
+Al Hudaydah	YE	Al Ḩudaydah
+Akure	NG
+Alvaro Obregon	MX	Álvaro Obregón
+Aihara	JP
+Aguascalientes	MX
+Agadir	MA
+Adachi	JP
+Agege	NG
+Aracaju	BR
+Athens	GR
+Acapulco de Juarez	MX	Acapulco de Juárez
+Amravati	IN
+Al Ahmadi	KW	Al Aḩmadī
+Ansan-si	KR
+Al Mansurah	EG
+Arusha	TZ
+Anyang-si	KR
+Al Mahallah al Kubra	EG	Al Maḩallah al Kubrá
+Albuquerque	US
+Asmara	ER
+Ajegunle	NG
+Ajmer	IN
+Aqsu	CN
+Ananindeua	BR
+Astrakhan	RU
+Ar Raqqah	SY
+Antwerp	BE
+Assiut	EG
+Aparecida de Goiania	BR	Aparecida de Goiânia
+Al Fayyum	EG
+Atlanta	US
+Asansol	IN	Āsansol
+Arak	IR	Arāk
+Aktobe	KZ
+Ajman	AE
+Al Khusus	EG	Al Khuşūş
+Angeles City	PH
+Ambattur	IN
+Amagasaki	JP
+Al Hillah	IQ
+Ado-Ekiti	NG
+Akola	IN
+Al Kharj	SA
+Al Hasakah	SY	Al Ḩasakah
+Awasa	ET
+Alor Setar	MY
+Azcapotzalco	MX
+Ardabil	IR	Ardabīl
+Antofagasta	CL
+Agartala	IN
+Antakya	TR
+Al Hoceima	MA	Al Hoceïma
+Arlington	US
+Ambato	EC
+Abomey-Calavi	BJ
+Aswan	EG	Aswān
+Avellaneda	AR
+Ahilyanagar	IN
+Anqiu	CN
+Alanya	TR
+Al Qadarif	SD
+Atasehir	TR	Ataşehir
+Aurora	US
+Abu al-Kahsib	IQ	Abū al-Kahṣīb
+Anaheim	US
+Alicante	ES
+Ambon	ID
+Avadi	IN
+Annaba	DZ
+Asahikawa	JP
+Aksaray	TR
+Alwar	IN
+Anapolis	BR	Anápolis
+Al Diwaniyah	IQ
+Al-Kut	IQ
+Akowonjo	NG
+An Nhon	VN	An Nhơn
+Alimosho	NG
+Akita	JP
+Armenia	CO
+Akashi	JP
+Augsburg	DE
+Aomori	JP
+Aizawl	IN
+Al Hufuf	SA	Al Hufūf
+Adiyaman	TR	Adıyaman
+Al Mubarraz	SA
+Atyrau	KZ
+Anchorage	US
+Adapazari	TR	Adapazarı
+Arhus	DK	Århus
+Artux	CN
+Alto Barinas	VE
+Abbottabad	PK
+Ar Rayyan	QA	Ar Rayyān
+Anantapur	IN
+Az-Zuhur	EG	Az-Zuhūr
+Aachen	DE
+Arrah	IN
+Antsirabe	MG
+Al Madinah	IQ	Al Madīnah
+Ambarnath	IN
+Afyonkarahisar	TR
+A Coruna	ES	A Coruña
+Altona	DE
+Americana	BR
+Arapiraca	BR
+Angarsk	RU
+Arica	CL
+Alappuzha	IN
+Almendares	CU
+Amarapura	MM
+Amol	IR	Āmol
+Athlone	ZA
+Al Jubayl	SA
+Abadan	IR
+Atani	NG
+Ashdod	IL
+Aliayabiagba	NG
+Ageo	JP
+Atsugi	JP
+Arakawa	JP
+Archway	GB
+Abha	SA
+Ashuganj City	BD
+Arroyo Naranjo	CU
+Anand	IN
+Aracatuba	BR	Araçatuba
+Atsiaman	GH
+Al Khums	LY
+Arba Minch	ET
+Az Zawiyah	LY	Az Zāwīyah
+Armavir	RU
+Arish	EG	Arīsh
+Amarillo	US
+Aberdeen	GB
+Arnavutkoey	TR	Arnavutköy
+Akron	US
+Almeria	ES	Almería
+Ahmadpur East	PK
+Ambala	IN	Ambāla
+Alcala de Henares	ES	Alcalá de Henares
+Aihui	CN
+Angren	UZ
+Ashaiman	GH
+Al Fallujah	IQ	Al Fallūjah
+Anjo	JP	Anjō
+Acarigua	VE
+Ait Melloul	MA
+Alvorada	BR
+Ad-Damazin	SD
+Adoni	IN
+Al Qamishli	SY	Al Qāmishlī
+Abakan	RU
+Araguaina	BR	Araguaína
+Ash Shatrah	IQ	Ash Shaţrah
+Araure	VE
+Anda	CN
+Alexandra	ZA
+Angra dos Reis	BR
+Amadora	PT
+Al Muharraq	BH
+Almere Stad	NL
+Amroha	IN
+Albacete	ES
+Alcorcon	ES	Alcorcón
+Arad	RO
+Araraquara	BR
+Angers	FR
+Awka	NG
+Ashkelon	IL
+Alandur	IN
+Aydin	TR	Aydın
+Al-Junaynah	SD
+Anbu	CN
+Arnhem	NL
+Araucaria	BR	Araucária
+Al Matariyah	EG	Al Maţarīyah
+Alagoinhas	BR
+Anderlecht	BE
+Ash Sharqat	IQ	Ash Sharqāt
+Alexandria	US
+Ang Mo Kio New Town	SG
+Atibaia	BR
+Abaetetuba	BR
+Admiralteisky	RU
+Aberdeen	HK
+Arif Wala	PK
+Al Miqdadiyah	IQ	Al Miqdādīyah
+Ar Ramtha	JO	Ar Ramthā
+Al Hawamidiyah	EG	Al Ḩawāmidīyah
+Abu Kabir	EG	Abū Kabīr
+Andong	KR
+As Samawah	IQ
+Amsterdam Nieuw-West	NL
+Akhmim	EG	Akhmīm
+Anantnag	IN
+Astoria	US
+Agadez	NE
+Arabi	ET	Ārabī
+Arganzuela	ES
+Ad-Dawahy	EG	Aḍ-Ḍawāḥy
+Arar	SA
+Astanajapura	ID
+As Salimiyah	KW	As Sālimīyah
+Aktau	KZ
+Aix-en-Provence	FR
+Abohar	IN
+Ashikaga	JP
+Acheng	CN
+Amsterdam-Zuid	NL
+Amsterdam-West	NL
+Amiens	FR
+Aalborg	DK
+Alto Hospicio	CL
+Attock City	PK
+Abbotsford	CA
+Asaka	JP
+Ayacucho	PE
+Abeche	TD	Abéché
+Amersfoort	NL
+Al Hindiyah	IQ	Al Hindīyah
+Asela	ET	Āsela
+Anaco	VE
+Altamira	BR
+Araruama	BR
+Antsiranana	MG
+Apeldoorn	NL
+Amsterdam-Oost	NL
+Araras	BR
+Andimeshk	IR	Andīmeshk
+Angono	PH
+Apucarana	BR
+Adiwerna	ID
+Al Qurnah	IQ
+Abakaliki	NG
+Anyama	CI
+Ajdabiya	LY
+Abiko	JP
+Abengourou	CI
+Al Bab	SY	Al Bāb
+Al Ajaylat	LY
+Arcahaie	HT
+Aley	LB
+Aguas Claras	BR	Águas Claras
+Al Manaqil	SD	Al Manāqil
+Alhambra	US
+Al Manzalah	EG
+Athens	US
+Amaigbo	NG
+Al Jadid	LY	Al Jadīd
+Ampang	MY
+Abilene	US
+Az Zulfi	SA	Az Zulfī
+Arapongas	BR
+Agri	TR	Ağrı
+Ashmun	EG	Ashmūn
+As Sinbillawayn	EG	As Sinbillāwayn
+Ajapnyak	AM
+Az Zubayr	IQ
+Al Mahmudiyah	IQ	Al Maḩmūdīyah
+Amherst	US
+Adigrat	ET	Ādīgrat
+Alberton	ZA
+Algeciras	ES
+Ambikapur	IN	Ambikāpur
+Apalit	PH
+Allentown	US
+Almirante Tamandare	BR	Almirante Tamandaré
+Ann	MM
+Ajax	CA
+Amanfrom	GH
+Arabkir	AM
+Araxa	BR	Araxá
+Adilabad	IN	Ādilābād
+Aizu-Wakamatsu	JP
+Amreli	IN
+Abomey	BJ
+Araguari	BR
+Achinsk	RU
+Ann Arbor	US
+Azamgarh	IN
+Al Majaz	AE
+Ain Beida	DZ	Aïn Beïda
+Andisheh	IR	Andīsheh
+Alcobendas	ES
+Anliu	CN
+Arvada	US
+Amasya	TR
+Ambur	IN
+Aryanah	TN
+Akishima	JP
+Al Fashn	EG
+Achalpur	IN
+Apopa	SV
+Atbara	SD
+Abnub	EG	Abnūb
+Al Fqih Ben Calah	MA	Al Fqih Ben Çalah
+Acailandia	BR	Açailândia
+Antioch	US
+Arsuz	TR
+Arzamas	RU
+Abu Gharaq	IQ
+An Nuhud	SD	An Nuhūd
+As Salt	JO	As Salţ
+As Suwayq	OM
+Anning	CN
+Arlit	NE
+Alchevsk	UA
+Arjawinangun	ID
+Azare	NG
+Abu Tij	EG	Abū Tīj
+Ambala Sadar	IN
+Artur Alvim	BR
+Assis	BR
+Al Faw	IQ	Al Fāw
+Angoche	MZ
+Abreu e Lima	BR
+Ad-Damir	SD
+Akademicheskoe	RU
+Amaravati	IN
+Apatzingan	MX	Apatzingán
+Artem	RU	Artëm
+Al Jumayl	LY
+Al-Musayab	IQ
+Argenteuil	FR
+Albany	US
+Arezzo	IT
+Ahar	IR
+Airoli	IN
+Alamar	CU
+Alasia	NG
+al-Yarmuk	SY	al-Yarmūk
+Andria	IT
+Al Jammaliyah	EG	Al Jammālīyah
+Al Qusiyah	EG	Al Qūşīyah
+Acharnes	GR	Acharnés
+Alief	US
+Al Qatif	SA	Al Qaţīf
+Allen	US
+Ain Oussera	DZ	Aïn Oussera
+Arsi Negele	ET
+Asan	KR
+Aguachica	CO
+Amalner	IN
+Ariquemes	BR
+Azimpur	BD
+Ash-Shaykh Zayid	EG	Ash-Shaykh Zāyid
+Amozoc de Mota	MX
+Asheville	US
+Aqaba	JO
+As Salamiyah	SY	As Salamīyah
+Alkmaar	NL
+Aracruz	BR
+Al Qurayn	EG
+Anusawari	TH
+Aksum	ET
+Allinagaram	IN
+Azumino	JP
+Awsim	EG	Awsīm
+Ashiya	JP
+Aflou	DZ
+Al-Qasim	IQ	Al-Qāsim
+Avare	BR	Avaré
+Akot	IN
+Al Harithah	IQ	Al Hārithah
+Arden-Arcade	US
+Alessandria	IT
+Aruja	BR	Arujá
+Al Minshah	EG	Al Minshāh
+Al Badrashayn	EG
+Araripina	BR
+Abu Qurqas	EG	Abū Qurqāş
+Alabel	PH
+Airdrie	CA
+Alvand	IR
+Ancona	IT
+Avignon	FR
+Avaniyapuram	IN	Avaniyāpuram
+Aricanduva	BR
+Ankleshwar	IN
+Aligudarz	IR	Alīgūdarz
+Alaghsas	NE
+Al Bahah	SA
+Arayat	PH
+Al-Tabqa	SY
+Amsterdam-Zuidoost	NL
+Arecibo	PR
+Aruppukkottai	IN
+Anjar	IN	Anjār
+Ad Douiem	SD
+Ad Dawadimi	SA	Ad Dawādimī
+Asnieres-sur-Seine	FR	Asnières-sur-Seine
+Atlixco	MX
+Abu an Numrus	EG	Abū an Numrus
+Al Farwaniyah	KW	Al Farwānīyah
+Anakapalle	IN
+Apartado	CO	Apartadó
+Amsterdam-Centrum	NL
+Anlong	CN
+Ama	JP
+Ar Rumaylah	AE
+Agua Rasa	BR
+Adwa	ET
+Arauca	CO
+Al Marj	LY
+Al-Manakh	EG	Al-Manākh
+Akhisar	TR
+Areka	ET	Āreka
+Akcapinar	TR	Akçapınar
+Ayase	JP
+Ahwatukee Foothills	US
+Al Kharjah	EG	Al Khārjah
+Al-Kharijah	EG	Al-Khārijah
+Amakusa	JP
+Atlantis	ZA
+Aoxi	CN
+An Hai	VN	An Hải
+Algorta	ES
+Anzhero-Sudzhensk	RU
+Arcoverde	BR
+Atambua	ID
+Anguo	CN
+Azov	RU
+Akiruno	JP
+Ashoknagar	IN
+Agboville	CI
+Ar Rass	SA
+Al Khankah	EG	Al Khānkah
+An Khe	VN	An Khê
+Athi River	KE
+Al Hurshah	LY	Al Ḩurshah
+Aveiro	PT
+Avondale	US
+Atakpame	TG	Atakpamé
+Aulnay-sous-Bois	FR
+Ambalantota	LK
+Alahabad	PK
+Amstelveen	NL
+Arakkonam	IN
+Agulu	NG
+Araria	IN	Arāria
+Alfenas	BR
+Aviles	ES	Avilés
+Armant	EG
+Alameda	US
+Arona	ES
+Al Hayy	IQ	Al Ḩayy
+Alafaya	US
+Alekseyevka	RU
+Aalst	BE
+Agua Prieta	MX
+Akihabara	JP
+As Suwayrah	IQ	Aş Şuwayrah
+Auburn	US
+Arraijan	PA	Arraiján
+Antibes	FR
+Aira	JP
+Adzope	CI	Adzopé
+Arlington Heights	US
+Al Karama	AE
+Anhanguera	BR
+Aprilia	IT
+Arnsberg	DE
+Aylesbury	GB
+Alicia	PH
+Am Timan	TD
+Asbest	RU
+Aramoko-Ekiti	NG
+Asti	IT
+Appleton	US
+Ambajogai	IN	Ambājogāi
+Aku	NG
+Al Buraymi	OM	Al Buraymī
+Asaba	NG
+Alegrete	BR
+Almelo	NL
+Arua	UG
+Abancay	PE
+Adelaide Hills	AU
+Ash Shafa	SA	Ash Shafā
+Apple Valley	US
+Al Lith	SA	Al Līth
+Ararangua	BR	Araranguá
+Antalaha	MG
+Afikpo	NG
+Amatitlan	GT	Amatitlán
+Apomu	NG
+Agios Dimitrios	GR
+Anlu	CN
+Aubervilliers	FR
+Al Ghanayim	EG	Al Ghanāyim
+Ain Temouchent	DZ	Aïn Temouchent
+Al Qanayat	EG	Al Qanāyāt
+Antanifotsy	MG
+Altamura	IT
+Auraiya	IN
+Alamata	ET
+Anan	JP
+Alphen aan den Rijn	NL
+Adler	RU
+Alcala de Guadaira	ES	Alcalá de Guadaira
+Ayvalik	TR	Ayvalık
+Aigaleo	GR	Aigáleo
+Abhar	IR
+Asosa	ET	Āsosa
+Ambovombe	MG
+Anseong	KR
+Ad Dilinjat	EG	Ad Dilinjāt
+Assen	NL
+Aschaffenburg	DE
+Al Balyana	EG	Al Balyanā
+Aparri	PH
+Al Fahahil	KW	Al Faḩāḩīl
+Adrar	DZ
+Attili	IN
+Ain Harrouda	MA	Aïn Harrouda
+Artemisa	CU
+Amparo	BR
+Ardesen	TR	Ardeşen
+Angat	PH
+Apac	UG
+Arenella	IT
+Agbor	NG
+Aalen	DE
+Abu al Matamir	EG	Abū al Maţāmīr
+Aleksin	RU
+Aluche	ES
+Aflao	GH
+Algueirao	PT	Algueirão
+Ambilobe	MG
+Atascocita	US
+Al Mansurah	QA	Al Manşūrah
+Afgooye	SO
+Aran Bidgol	IR	Ārān Bīdgol
+Alipur Duar	IN	Alīpur Duār
+Aquiraz	BR
+Ambarawa	ID
+Ames	US
+Azul	AR
+Ahlat	TR
+Asahi	JP
+Afragola	IT
+Afula	IL
+Aksehir	TR	Akşehir
+Alba Iulia	RO
+Ali Mendjeli	DZ
+Aleksandrov	RU
+Amur	IN	Āmūr
+Anaiyur	IN	Ānaiyūr
+Ambanja	MG
+As Safirah	SY	As Safīrah
+Alpharetta	US
+Arni	IN
+Acarau	BR	Acaraú
+Agnibilekrou	CI	Agnibilékrou
+Al Bajur	EG	Al Bājūr
+Auchi	NG
+Ashford	GB
+Acton	GB
+Abepura	ID
+Asaka	UZ
+Asakusa	JP
+Angyalfoeld	HU	Angyalföld
+Asker	NO
+Attur	IN
+Al Shamkhah City	AE
+Alcoy	ES
+As Saff	EG	Aş Şaff
+Aketi	CD
+Abu Hummus	EG	Abū Ḩummuş
+Arrecife	ES
+Apatity	RU
+Anuradhapura	LK
+Aisai	JP
+Arambagh	IN	Arāmbāgh
+Akim Oda	GH
+Al Burj	EG
+Abyek	IR	Ābyek
+Ara Damansara	MY
+Acerra	IT
+Antony	FR
+Agia Paraskevi	GR	Agía Paraskeví
+Altamira	MX
+Azrou	MA
+Aboisso	CI
+Azua	DO
+Abadeh	IR	Ābādeh
+Al Warqaa	AE
+As-Suwayda	SY
+Acara	BR	Acará
+Antu	CN
+Ardakan	IR	Ardakān
+Avan	AM
+Al Hamul	EG	Al Ḩāmūl
+Arcadia	US
+Antsalova	MG
+Arzew	DZ
+Ar Rumaythiyah	KW	Ar Rumaythīyah
+Acambaro	MX	Acámbaro
+Al Wasitah	EG	Al Wāsiţah
+Ash Shamiyah	IQ	Ash Shāmīyah
+Avila	ES	Ávila
+Albu Kamal	SY	Ālbū Kamāl
+Andradas	BR
+Andradina	BR
+Anamur	TR
+Alenquer	BR
+As Sawani	LY	As Sawānī
+Annaka	JP
+Anlong Veaeng	KH
+Ambalangoda	LK
+Ankeny	US
+Aylmer	CA
+Acu	BR	Açu
+Anjangaon	IN
+Ayapel	CO
+Al Badari	EG	Al Badārī
+Arcot	IN
+Ain Touta	DZ	Aïn Touta
+Asadabad	IR	Asadābād
+Abu Road	IN	Ābu Road
+At Tall	SY
+Amuntai	ID
+Aurora	CA
+Anjiang	CN
+Artur Nogueira	BR
+Abington	US
+Anderson	US
+Ahu	CN
+Ahlen	DE
+Ain Defla	DZ	Aïn Defla
+Al Khafji	SA	Al Khafjī
+Asenovgrad	BG
+Al Mayadin	SY	Al Mayādīn
+Acopiara	BR
+Ain El Aouda	MA
+Ajaccio	FR
+Allapattah	US
+As Sahil	EG	As Sāḩil
+Aranjuez	ES
+Al Ibrahimiyah	EG	Al Ibrāhīmīyah
+Assi Bou Nif	DZ
+Arao	JP
+Al Maraghah	EG	Al Marāghah
+Anapa	RU
+Avedore	DK	Avedøre
+Arles	FR
+Ayodhya	IN
+Amalapuram	IN	Amalāpuram
+Arsikere	IN
+Ashta	IN
+Ar Rastan	SY
+Al Sajaah	AE
+Alexandroupoli	GR
+Aversa	IT
+Acre	IL
+Agaro	ET	Āgaro
+Adilcevaz	TR
+Alesund	NO	Ålesund
+Amora	PT
+Albi	FR
+Arandas	MX
+Antratsyt	UA
+Ad Darwa	MA
+Albany Park	US
+Ar Riqqah	KW
+Anwen	CN	Ānwén
+Al Aaroui	MA
+Arwal	IN
+Arganda	ES
+Agustin Codazzi	CO	Agustín Codazzi
+Ain Oulmene	DZ	Aïn Oulmene
+Acayucan	MX
+Az Zulayl	JO	Az̧ Z̧ulayl
+Aspern	AT
+Adenta	GH
+Al Husayniyah	EG	Al Ḩusaynīyah
+Abovyan	AM
+Amahai	ID
+Ambatondrazaka	MG
+Arjona	CO
+Asakura	JP
+Al Khaburah	OM	Al Khābūrah
+Anju	KP
+Aliso Viejo	US
+Aonla	IN
+Ali Sabih	DJ
+Aarsal	LB	Aarsâl
+Akademgorodok	RU
+Al-Hamdaniya	IQ
+Andulo	AO
+Arashiyama	JP
+Azusa	US
+Altrincham	GB
+Apizaco	MX
+Acireale	IT
+Angouleme	FR	Angoulême
+Aloha	US
+An Nabk	SY
+Annecy	FR
+Alytus	LT
+Alto Molocue	MZ
+Ain Fakroun	DZ	Aïn Fakroun
+Aspen Hill	US
+Al Muteena	AE
+Amboasary	MG
+Aquidauana	BR
+Ami	JP
+Asadabad	AF	Asadābād
+Apopka	US
+Al Qusais 1	AE
+Asuncion Mita	GT	Asunción Mita
+Araci	BR
+Alasehir	TR	Alaşehir
+Avellino	IT
+Anakaputhur	IN
+Athani	IN
+Aibak	AF	Aībak
+Azadshahr	IR	Āzādshahr
+Aneho	TG	Aného
+Atrauli	IN	Atraulī
+Alajuela	CR
+Azna	IR	Aznā
+Altos	BR
+Ain Sefra	DZ	Aïn Sefra
+Al Hasaheisa	SD
+Atalaia	BR
+Alangad	IN
+Alengad	IN	Alengād
+Ar Rumaythah	IQ
+Abu Jibeha	SD
+Ambah	IN	Ambāh
+Affery	CI
+Arras	FR
+Aga	EG
+Amursk	RU
+At Tall al Kabir	EG	At Tall al Kabīr
+Albstadt	DE
+Agrinio	GR	Agrínio
+Al Jubayhah	JO
+Augusto Correa	BR	Augusto Corrêa
+Alsdorf	DE
+Ayr	GB
+Atarra	IN
+Agogo	GH
+Asamankese	GH
+Antigua Guatemala	GT
+At Taj	LY	At Tāj
+Auburn Gresham	US
+Aribinda	BF
+As Santah	EG	As Sanţah
+Ambalavao	MG
+Antelope	US
+Apex	US
+Argungu	NG
+As Salahat	EG	Aş Şalāḩāt
+Ain Sukhna	EG
+Afif	SA
+Aru	CD
+Anzio	IT
+Autlan de Navarro	MX	Autlán de Navarro
+Altoona	US
+Achaguas	VE
+Antequera	ES
+Akcaabat	TR	Akçaabat
+Altay	KZ
+Azarshahr	IR	Āz̄arshahr
+Aliaga	TR	Aliağa
+Angol	CL
+Aubagne	FR
+Aksu	KZ
+Amberg	DE
+Azemmour	MA
+Avtovo	RU
+Akhtubinsk	RU
+Ar Rahmaniyah	EG	Ar Raḩmānīyah
+Aliwal North	ZA
+Alcamo	IT
+Alzira	ES
+Angul	IN
+Aracati	BR
+Attleboro	US
+Anekal	IN
+Akkarampalle	IN
+Amadeo	PH
+Alapayevsk	RU
+Arcella	IT
+Ahmadpur	IN
+Artigas	UY
+Amontada	BR
+Aguas Belas	BR	Águas Belas
+Akaiwa	JP
+Ampara	LK
+An Najmah	QA
+Ashton-under-Lyne	GB
+Arcos	BR
+Ashburn	US
+Ambositra	MG
+Augusta	US
+Al Bukayriyah	SA	Al Bukayrīyah
+Adeje	ES
+Adet	ET	Ādēt
+Altamonte Springs	US
+Abu Hammad	EG	Abū Ḩammād
+Asasa	ET	Āsasa
+Arvi	IN	Ārvi
+Altadena	US
+Ap Mot	VN	Ấp Một
+Ait Ourir	MA
+Awaji	JP
+Armacao dos Buzios	BR	Armação dos Búzios
+Ales	FR	Alès
+Aland	IN
+Amagi	JP
+Andover	GB
+Amangarh	PK
+Al Jawf	LY
+Azilal	MA
+Arkalyk	KZ
+Abdu Rahiman Nagar	IN
+Aracataca	CO
+Ascoli Piceno	IT
+Amarante do Maranhao	BR	Amarante do Maranhão
+Alimos	GR	Álimos
+Alsergrund	AT
+Akanda	GA
+Amancio	CU
+Auxerre	FR
+Amami	JP
+Aghjabadi	AZ
+Ahlone	MM
+Alcantarilla	ES
+Al Qusayr	SY	Al Quşayr
+Annandale	US
+As Satwah	AE	As Saţwah
+Anyuan	CN
+Ancud	CL
+Arantangi	IN	Arantāngi
+Annapolis	US
+Athiyannur	IN
+Agano	JP
+Anglet	FR
+Acacias	CO	Acacías
+Ancaster	CA
+Antsohihy	MG
+Apsheronsk	RU
+Ara-dong	KR
+Al Mijlad	SD
+Akividu	IN	Akivīdu
+Apia	WS
+Alexandria	RO
+Alta Gracia	AR
+Almenara	BR
+Aurich	DE
+Autazes	BR
+Anfu	CN
+Arawa	PG
+Ampanihy	MG
+Aldershot	GB
+Asane	NO	Åsane
+Akalkot	IN
+Antakalnis	LT
+Akluj	IN	Aklūj
+Alexeyevka	RU
+Amudalavalasa	IN	Amudālavalasa
+Ambatofinandrahana	MG
+Afsin	TR	Afşin
+Anandpur	IN
+Afua	BR	Afuá
+Araquari	BR
+Aobadai	JP
+Abadan	TM
+Andilamena	MG
+Asaita	ET
+Amambai	BR
+Atlantic City	US
+Aroor	IN
+Astara	IR	Āstārā
+Araioses	BR
+Al Manqaf	KW
+Aksay	RU
+At Tarif	EG	Aţ Ţārif
+Aweil	SS
+Abingdon	GB
+Aourir	MA
+Altenburg	DE
+Alderetes	AR
+Ar Rashidiyah	AE	Ar Rāshidīyah
+Anxiang	CN
+Akbou	DZ
+Al Birah	PS	Al Bīrah
+Ahaus	DE
+Apache Junction	US
+Abu Qir	EG	Abū Qīr
+Agar	IN
+Andkhoy	AF
+Arnold	GB
+Al Bayda	YE
+Avezzano	IT
+Aghdam	AZ
+Agudos	BR
+Aventura	US
+Arrah	CI
+Anie	TG	Anié
+Alianca	BR	Aliança
+Alto De Pinheiros	BR
+Attingal	IN
+Ataq	YE
+Alfortville	FR
+Auburn	AU
+Ain el Bya	DZ	Aïn el Bya
+Assin Foso	GH
+Addison	US
+Andujar	ES	Andújar
+Adjumani	UG
+Akbarpur	IN
+Aracuai	BR	Araçuaí
+Alto Hama	AO
+Andapa	MG
+Arris	DZ
+Amargosa	BR
+Ar Rahad	SD
+Awash	ET	Āwash
+Aminpur	IN	Amīnpur
+Ar Rabiyah	KW	Ar Rābiyah
+Airdrie	GB
+Adis Zemen	ET	Ādīs Zemen
+Arys	KZ
+Arucas	ES
+Aparecida	BR
+Ameca	MX
+Al Qunaytirah	SY	Al Qunayţirah
+An Nusayrat	PS	An Nuşayrāt
+Ausa	IN
+Apodi	BR
+Agua Dulce	MX
+As Sadd	QA
+Acacias	ES
+Akoupe	CI	Akoupé
+Avdiyivka	UA
+Abashiri	JP
+Assiniboine South	CA
+Ambasamudram	IN
+Adamantina	BR
+Abucay	PH
+Aroa	VE
+Abay	KZ
+Ambato Boeny	MG
+Ad Dilam	SA
+Amparafaravola	MG
+Aosta	IT
+Akcakoca	TR	Akçakoca
+Atmakur	IN	Atmakūr
+Aq Qala	IR	Āq Qalā
+Alhaurin de la Torre	ES	Alhaurín de la Torre
+A Yun Pa	VN
+Albany	AU
+Alam Damai	MY
+Arima	TT
+Al Burayj	PS
+Arzano	IT
+Accrington	GB
+Azogues	EC
+Aqsay	KZ
+Atbasar	KZ
+Amnat Charoen	TH
+Aznakayevo	RU
+Aurillac	FR
+Al Waqf	EG
+Awa	JP
+Azuqueca de Henares	ES
+Abinsk	RU
+Al Mahmudiyah	EG	Al Maḩmūdīyah
+Arshyntseve	UA
+Aymanam	IN
+Adrano	IT
+Angamali	IN	Angamāli
+Agen	FR
+Afurada de Baixo	PT
+Alghero	IT
+Aoji-ri	KP
+Atami	JP
+Abiy Adi	ET	Ābīy Ādī
+Ambatolampy	MG
+Ap Long Thanh	VN	Ấp Long Thạnh
+Agioi Anargyroi	GR	Ágioi Anárgyroi
+Aguilas	ES	Águilas
+Ahuachapan	SV	Ahuachapán
+Argyroupoli	GR	Argyroúpoli
+Almeirim	BR
+Anloga	GH
+Aragua de Barcelona	VE
+Aliaga	PH
+Asilah	MA
+Almada	PT
+Aykel	ET	Āykel
+Auderghem	BE
+Ahouanou	CI
+Alankod	IN	Ālankōd
+Akwatia	GH
+Antiguo Cuscatlan	SV	Antiguo Cuscatlán
+Azzaba	DZ
+Americo Brasiliense	BR	Américo Brasiliense
+Arcola East	CA
+Artemovskiy	RU	Artëmovskiy
+Aracoiaba da Serra	BR	Araçoiaba da Serra
+Alipur	PK
+Ain Taya	DZ	Aïn Taya
+Ano Liosia	GR	Áno Liósia
+Acornhoek	ZA
+As Suki	SD	As Sūkī
+Ayagoz	KZ
+Almendralejo	ES
+Amli	IN	Āmli
+Al Mithnab	SA
+Assis Chateaubriand	BR
+Alcabideche	PT
+Anupgarh	IN	Anūpgarh
+Araguatins	BR
+Aranda de Duero	ES
+Adelanto	US
+Anserma	CO
+Aya Nagar	IN
+Ajanur	IN	Ajānūr
+Aral	KZ
+Asha	RU
+Avvocata	IT
+Ambodimanga II	MG
+Al Basaliyah Bahri	EG	Al Başalīyah Baḩrī
+Aguai	BR	Aguaí
+Achim	DE
+Awlad Saqr	EG	Awlād Şaqr
+Arraial do Cabo	BR
+Abbiategrasso	IT
+Asakuchi	JP
+Alabaster	US
+Akersberga	SE	Åkersberga
+Atebubu	GH
+Alindao	CF
+Al Abyar	LY	Al Abyār
+Ain Bessem	DZ	Aïn Bessem
+Agrigento	IT
+Aguilares	AR
+Almora	IN
+Awoshi	GH
+Anta	IN
+Aki-takata	JP
+Aston	GB
+Actopan	MX
+Akatsuka	JP
+Andover	US
+Ahwiaa	GH
+Akcakale	TR	Akçakale
+Antsohimbondrona	MG
+Ain Smara	DZ	Aïn Smara
+Akatsi	GH
+Arfoud	MA
+Amlapura	ID
+Amlapura city	ID
+Ayabe	JP
+Anbyon-up	KP	Anbyŏn-ŭp
+Ansbach	DE
+Alvalade	PT
+Al Qantarah	EG	Al Qanţarah
+Aurora do Para	BR	Aurora do Pará
+Al Qaryatayn	SY
+Allanridge	ZA
+Abrantes	ES
+Amecameca	MX
+Angri	IT
+Ambad	IN
+Anlan	CN
+Aldaia	ES
+Airmadidi	ID
+Alaminos	PH
+Ajka	HU
+Arroyomolinos	ES
+Ahmedgarh	IN
+Al Burayqah	LY
+Ancien-Prozi	CI
+Ar-Rawdah	EG	Ar-Rawḍah
+Athis-Mons	FR
+Allapuram	IN
+Arcos de la Frontera	ES
+Al Mahawil	IQ	Al Maḩāwīl
+Aberdare	GB
+Atar	MR
+Adirampattinam	IN
+Aungban	MM
+Arendal	NO
+Ain Taoujdat	MA	Aïn Taoujdat
+Alencon	FR	Alençon
+Asbe Teferi	ET	Āsbe Teferī
+Alamogordo	US
+Augusta	IT
+Alem Paraiba	BR	Além Paraíba
+Aglipay	PH
+Alcazar de San Juan	ES	Alcázar de San Juan
+Afonso Claudio	BR	Afonso Cláudio
+Al-Faw	SD	Al-Fāw
+Aiken	US
+Ain Kercha	DZ	Aïn Kercha
+Algonquin	US
+Annex	CA
+Amir Kola	IR	Amīr Kolā
+Andernach	DE
+Abomsa	ET
+Arrecifes	AR
+Amlai	IN
+Apostoles	AR	Apóstoles
+Aspropyrgos	GR	Asprópyrgos
+Amla	IN
+Al Hawatah	SD	Al Ḩawātah
+Arrentela	PT
+Ahrensburg	DE
+Akonolinga	CM
+Azhiyur	IN	Azhiyūr
+Albertslund	DK
+Annino	RU
+Ashmont	US
+Atamaria	ES	Atamaría
+Arivonimamo	MG
+Anchieta	BR
+Arari	BR
+Arakli	TR	Araklı
+Anhua	CN
+Ati	TD
+Aringay	PH
+Atascadero	US
+Ariyankuppam	IN	Ariyānkuppam
+Amdjarass	TD
+Arteixo	ES
+Augustow	PL	Augustów
+Akora Khattak	PK
+Anyinam	GH
+Atronie	GH
+Armavir	AM
+Anajas	BR	Anajás
+Austintown	US
+Ajab Shir	IR	Ajab Shīr
+Adur	IN	Adūr
+Ahmed Bel Hadj	DZ
+Altglienicke	DE
+Arangaon	IN	Ārangaon
+Alushta	UA
+Abalak	NE
+Az Zabadani	SY	Az Zabadānī
+Alma	CA
+Arad	IL
+Abqaiq	SA
+Altona-Altstadt	DE
+Arvayheer	MN
+Atimonan	PH
+Alaquas	ES	Alaquàs
+Amballur	IN	Amballūr
+As Sarw	EG
+Atwater	US
+Alegre	BR
+Ariyalur	IN	Ariyalūr
+Agincourt North	CA
+Aldoar	PT
+Alsorakos	HU	Alsórákos
+Asse	BE
+Agoo	PH
+Aguimes	ES	Agüimes
+Airport	US
+Avinashi	IN
+Allston	US
+Agawam	US
+Ain el Hadjel	DZ
+Amphoe Sikhiu	TH
+Avola	IT
+AEnew	TM	Änew
+Alandi	IN
+Anapu	BR
+Ambikapuram	IN	Ambikāpuram
+Alangulam	IN	Ālangulam
+Addanki	IN
+Alirajpur	IN
+Al Khurmah	SA
+Ankazobe	MG
+An Trach	VN	An Trạch
+Ambodifotatra	MG
+Agui	JP
+Aioi	JP
+Aiud	RO
+American Fork	US
+Arapoti	BR
+Annemasse	FR
+Annigeri	IN
+Adrogue	AR	Adrogué
+Alvares Machado	BR	Álvares Machado
+Atholi	IN
+Amirdzhan	AZ
+Ayoun El Atrous	MR
+Aberdeen	US
+Argun	RU
+Ajalpan	MX
+Aleysk	RU
+Aron	IN	Āron
+Aleksandrovskoye	RU
+Apaseo el Alto	MX
+Aoto	JP
+Afzalgarh	IN
+Allen	AR
+Aleshtar	IR
+Almunecar	ES	Almuñécar
+Aguas Santas	PT	Águas Santas
+Aparecida do Taboado	BR
+Ashington	GB
+Aarschot	BE
+Aix-les-Bains	FR
+Az Zahiriyah	PS	Az̧ Z̧āhirīyah
+Agua Azul do Norte	BR	Água Azul do Norte
+Atkarsk	RU
+Ammi Moussa	DZ
+Abarkuh	IR	Abarkūh
+Awara	JP
+Altstadt Sud	DE
+Arai	JP
+Aravaca	ES
+As Sultah al Jadidah	QA	As Sulţah al Jadīdah
+Allen Park	US
+Azhoor	IN
+Abasolo	MX
+Ain Attig	MA	Aïn Attig
+Akesalayi	CN
+Acari	BR
+Amba Giorgis	ET
+Ans	BE
+Andippatti	IN	Āndippatti
+Algemesi	ES	Algemesí
+Arumuganeri	IN
+Adichanallur	IN	Adichānallūr
+Akouda	TN
+Ali	IN
+Ayakudi	IN
+Asandh	IN	Āsandh
+Alfornelos	PT
+Agua Caliente	US
+Afzalpur	IN
+Asino	RU
+Aso	JP
+Alaca	TR
+Alexania	BR	Alexânia
+Alton	US
+Al Hamidiyah	AE	Al Ḩamīdīyah
+Asparuhovo	BG
+Agua Preta	BR	Água Preta
+Ar Rudayyif	TN
+Az Zarqa	EG	Az Zarqā
+Atfih	EG	Aţfīḩ
+Albania	CO
+Aldridge	GB
+Al-Qutaynah	SD	Al-Quṭaynah
+Atotonilco el Alto	MX
+Arida	JP
+Achern	DE
+Alattur	IN	Alattūr
+Ash Shaykh Zuwayd	EG
+Albano Laziale	IT
+Ath	BE
+Aliganj	IN	Alīganj
+Armentieres	FR	Armentières
+Apan	MX
+Al Wajh	SA
+Acocks Green	GB
+Akyurt	TR
+Agia Varvara	GR	Agía Varvára
+Azazga	DZ
+Abbeville	FR
+Avondale	NZ
+Al Wakrah	QA
+Ashton in Makerfield	GB
+Ad Dujayl	IQ
+Aplahoue	BJ	Aplahoué
+Alingsas	SE	Alingsås
+Al Malikiyah	SY	Al Mālikīyah
+Ayancheri	IN	Āyanchēri
+Ayorou	NE
+Anjad	IN
+Ariguani	CO	Ariguaní
+Aklera	IN
+Astorga	BR
+Agua Boa	BR	Água Boa
+Arlon	BE
+Anuppanadi	IN	Anuppānadi
+Altinsehir	TR	Altınşehir
+Apaseo el Grande	MX
+Asheboro	US
+Alagoa Grande	BR
+Al Fulah	SD	Al Fūlah
+Areraj	IN
+Al Furjan	AE
+Arenillas	EC
+Ankazoabo	MG
+Alice Springs	AU
+Aserri	CR	Aserrí
+Allerod	DK	Allerød
+Artvin	TR
+Almassora	ES
+Amizour	DZ
+Acatzingo	MX
+Altona-Nord	DE
+Alvin	US
+Almozara	ES
+Avanigadda	IN
+Almonte	ES
+Anaime	CO
+As Sanamayn	SY	Aş Şanamayn
+Arnstadt	DE
+Aschersleben	DE
+Amandelbult	ZA
+Ad-Dindar	SD
+Aracoiaba	BR
+Anjozorobe	MG
+Andipalayam	IN
+Adampur	IN
+Arame	BR
+Assendelft	NL
+At Tafilah	JO	Aţ Ţafīlah
+Ayutuxtepeque	SV
+Arcos	ES
+Amarpur	IN
+Anajatuba	BR
+Arizona	HN
+Ain Arnat	DZ	Aïn Arnat
+Anupshahr	IN	Anūpshahr
+Abala	ET
+Aimores	BR	Aimorés
+Assemini	IT
+Azhikkod	IN	Azhikkōd
+Ardmore	US
+Ambohidratrimo	MG
+Alamo	MX	Álamo
+Awati	CN
+Ayala Alabang	PH
+Ashkhaneh	IR	Āshkhāneh
+Akune	JP
+Ahraura	IN
+Akyazi	TR	Akyazı
+Ambam	CM
+Ampahana	MG
+Ar Ruways	AE
+Argueelles	ES	Argüelles
+Abu	IN	Ābu
+Alba	IT
+Ahmadpur Sial	PK
+Apiai	BR	Apiaí
+Avilala	IN
+Apolda	DE
+Anklesvar INA	IN
+Attendorn	DE
+Anping	CN
+Alta Vista	CA
+Adiake	CI	Adiaké
+Aci Catena	IT
+Arauco	CL
+Al Qusayr	EG	Al Quşayr
+Andol	IN
+Al Qubbah	LY
+Agrestina	BR
+Almansa	ES
+Angatuba	BR
+Abderafi	ET	Ābderafī
+Auch	FR
+Arriaga	MX
+Armyansk	UA
+Abong Mbang	CM
+Aldan	RU
+Abim	UG
+Adra	ES
+Al Qassasin	EG	Al Qaşşāşīn
+Asagayakita	JP
+Arangelovac	RS	Aranđelovac
+Ajim	TN
+Aleksotas	LT
+Ar Riyad	EG	Ar Riyāḑ
+Alboraya	ES
+Arapiles	ES
+An Nimas	SA
+Amelia Rodrigues	BR	Amélia Rodrigues
+Adjarra	BJ
+Alot	IN
+Anastacio	BR	Anastácio
+Aluva	IN
+As Sulayyil	SA
+Areia Branca	BR
+Andenne	BE
+Abou el Hassan	DZ
+Anaka	UG
+Alotenango	GT
+Arhribs	DZ
+Abdanan	IR	Ābdānān
+Agats	ID
+Al Hirak	SY	Al Ḩirāk
+Altea	ES
+Ashfield	AU
+Al-Barka	PH
+Aurora	BR
+Ammanford	GB
+Alwaye	IN
+Araya	VE
+Arbroath	GB
+Allende	MX
+Aguada de Pasajeros	CU
+Alamaiti	CN
+Al Bayadiyah	EG	Al Bayāḑīyah
+Asia	PH
+Aguie	NE	Aguié
+Agdas	AZ	Ağdaş
+Al Kiswah	SY
+Assare	BR	Assaré
+Avon Lake	US
+Al Ghurayfah	LY
+Alhaurin el Grande	ES	Alhaurín el Grande
+Abu Zabad	SD	Abū Zabad
+Allada	BJ
+Aldeias Altas	BR
+An Nubariyah	EG	An Nūbārīyah
+AEngelholm	SE	Ängelholm
+Ah Lel	MM
+Al Mishkhab	IQ	Al Mishkhāb
+Awgu	NG
+Alvarado	MX
+Arnold	US
+Annaberg-Buchholz	DE
+Al Fintas	KW	Al Finţās
+Asifabad	IN	Asifābād
+Almenara	ES
+Akdagmadeni	TR	Akdağmadeni
+Ancharakandy	IN
+Agde	FR
+Ara Ali	ET
+Arerti	ET
+Azla	MA
+Anak Bukit	SG
+Aradippou	CY	Aradíppou
+Ardahan	TR
+Athlone	IE
+Arcos de Valdevez	PT
+Aramboli	IN
+Almendrales	ES
+Artashat	AM
+Alcala la Real	ES	Alcalá la Real
+Acajutla	SV
+Aripuana	BR	Aripuanã
+Akaltara	IN
+Abaete	BR	Abaeté
+Auburn Hills	US
+An Muileann gCearr	IE
+Areia	BR
+Apas	PH
+Ariyallur	IN
+Alfreton	GB
+Avon	US
+Alcobaca	BR	Alcobaça
+An Nasiriyah	EG	An Nāşirīyah
+Ar Rutbah	IQ	Ar Ruţbah
+Apui	BR	Apuí
+Anniston	US
+Ap Ho Phong	VN	Ấp Hô Phòng
+Aghsu	AZ
+Ath Thumamah Khamsun	QA	Ath Thumāmah Khamsūn
+Ankola	IN
+Ayaviri	PE
+Attimarappatti	IN
+Argos	GR	Árgos
+Al Jumum	SA	Al Jumūm
+Aracariguama	BR	Araçariguama
+Adra	IN
+Al Wasl	AE
+Acworth	US
+Ap Phuoc Tinh	VN	Ấp Phước Tĩnh
+Acreuna	BR	Acreúna
+Alliance	US
+Atherton	GB
+Ad Dana	SY	Ad Dānā
+Adjaouere	BJ	Adjaouèrè
+Arroio do Meio	BR
+Andrychow	PL	Andrychów
+Adre	TD	Adré
+Ashland	US
+Artemida	GR	Artémida
+Arta	GR	Árta
+Alfter	DE
+Adebaye	ET
+Ayana	ET	Āyana
+Aghajari	IR
+Amersham	GB
+Aoulef	DZ
+Anthem	US
+Al Jazeera Aba	SD
+Aquidaba	BR	Aquidabã
+Acheres	FR	Achères
+Al Waheda	AE
+Anage	BR	Anagé
+Aplerbeck	DE
+Ashburton	NZ
+Allison Park	US
+Aglantzia	CY	Aglantziá
+Annecy-le-Vieux	FR
+Aarau	CH
+Ad Darbasiyah	SY	Ad Darbāsīyah
+Albertville	US
+Aguilares	SV
+Ahfir	MA
+Asika	IN	Āsika
+Azambuja	PT
+Atoyac de Alvarez	MX	Atoyac de Álvarez
+Allauch	FR
+Akaike	JP
+At Taraf	SA	Aţ Ţaraf
+Armilla	ES
+Auerbach	DE
+Armidale	AU
+Assab	ER
+Assomada	CV
+Arzignano	IT
+Amposta	ES
+Abdulino	RU
+Areeiro	PT
+Arouca	PT
+Altinho	BR
+Ajnala	IN	Ajnāla
+Al-Fashaqah	SD
+Alto Alegre	BR
+Anthiyur	IN
+Aichach	DE
+Az Zuwaytinah	LY	Az Zuwaytīnah
+Alagoa Nova	BR
+Al Brouj	MA
+Anklav	IN
+Abrama	IN
+Ampasimanolotra	MG
+Anju	CN
+Aytos	BG
+Acajete	MX
+Agoura Hills	US
+Acton	US
+Alapli	TR	Alaplı
+Ayamonte	ES
+Arvin	US
+Altena	DE
+Alfafar	ES
+Akhnur	IN	Akhnūr
+Alibag	IN	Alībāg
+Alipur	IN	Alīpur
+Achampet	IN
+Aguadas	CO
+Ancon	PA	Ancón
+Adrian	US
+An Nasiriyah	LY	An Nāşirīyah
+A Estrada	ES
+Aboisso Comoe	CI	Aboisso Comoé
+Ar Rayna	IL
+Arroyo Seco	AR
+American Canyon	US
+Almoradi	ES	Almoradí
+Ariel	IL
+Agoura	US
+Achhnera	IN
+Attibele	IN
+Arbutus	US
+Andorra la Vella	AD
+Aigio	GR	Aígio
+Albardon	AR	Albardón
+Alloa	GB
+Ahiwara	IN	Ahīwāra
+Abare	BR	Abaré
+Avrankou	BJ
+Affton	US
+Aleksandrow Lodzki	PL	Aleksandrów Łódzki
+Alampalaiyam	IN	Ālampālaiyam
+Alcalde Diaz	PA	Alcalde Díaz
+Aragarcas	BR	Aragarças
+Alcantara	PT	Alcântara
+Anatuya	AR	Añatuya
+Aranyaprathet	TH
+Adlershof	DE
+Azacualpa	HN
+Algete	ES
+Aspe	ES
+Adh Dhayd	AE
+Alor Gajah	MY
+Apam	GH
+Ajiki	JP
+Annur	IN
+Abba	CF
+Ampthill	GB
+Aurora	IT
+Abrisham	IR	Abrīsham
+Abyei	SD
+Andreyevskoye	RU
+Az Zayniyah Qibli	EG	Az Zaynīyah Qiblī
+Anak	KP
+Arewusitang	CN
+Anuppur	IN	Anūppur
+Arun Amarin	TH
+Andira	BR	Andirá
+Alhama de Murcia	ES
+Aurad	IN	Aurād
+Al Murar al Qadim	AE	Al Murar al Qadīm
+Adelaide city centre	AU
+Alcudia	ES	Alcúdia
+Araripe	BR
+Ayla Patakata	BD
+Assebroek	BE
+An-Najaylah	EG
+Alhandra	BR
+Altotonga	MX
+Alameda de Osuna	ES
+Alagir	RU
+Antrim	GB
+Ampere	BR	Ampére
+Achocalla	BO
+Arroyito	AR
+Agua Branca	BR	Água Branca
+Al Qararah	PS	Al Qarārah
+Adwick le Street	GB
+Akhtyrskiy	RU
+Angleton	US
+Aistala	IN
+Alton	GB
+Almagro	ES
+Afranio	BR	Afrânio
+Amarpatan	IN	Amarpātan
+Alice	US
+Ahigbe Koffikro	CI	Ahigbé Koffikro
+Alsip	US
+Acatlan de Osorio	MX	Acatlán de Osorio
+Alges	PT	Algés
+Altamont	US
+Ammainaickanur	IN
+Alamo	US
+Akureyri	IS
+Altus	US
+Asagaya-minami	JP
+Aleg	MR
+Anna	RU
+Aalten	NL
+Acaponeta	MX
+Alfeld	DE
+Arese	IT
+Abadia de Goias	BR	Abadia de Goiás
+Ashkezar	IR	Ashkez̄ar
+Albertville	FR
+Ashibetsu	JP
+Arang	IN
+Amherst Center	US
+Amlagora	IN	Āmlāgora
+Andritz	AT
+Aizu-misato Machi	JP
+Amargadhi	NP	Amargaḍhi̇̄
+Al Ghanim	QA	Al Ghānim
+Aoulouz	MA
+Arita	JP
+Anshing	IN
+Abuko	GM
+Antonina	BR
+Al Khawr	QA
+Al Fuhays	JO	Al Fuḩayş
+Ayacucho	AR
+Ab Pakhsh	IR	Āb Pakhsh
+Azeitao	PT	Azeitão
+Ansonia	US
+Adelfas	ES
+Alliston	CA
+Aalter	BE
+Aberystwyth	GB
+Altonia	BR	Altônia
+Amod	IN
+Aroeiras	BR
+Anderanboukan	ML	Andéranboukan
+Arcelia	MX
+Asni	MA
+Art Khwajah	AF	Ārt Khwājah
+Agryz	RU
+Apengjiang	CN
+Aung San	MM
+Aue	DE
+Anicuns	BR
+Alang	IN
+Altona Meadows	AU
+Avion	FR
+Alcantara	BR	Alcântara
+Aguas Formosas	BR	Águas Formosas
+Astrea	CO
+Along	IN
+Annonay	FR
+Al Hammam	EG	Al Ḩammām
+Aburi	GH
+Aydun	JO	Aydūn
+Ashtabula	US
+Avtury	RU
+Alblasserdam	NL
+Amaraji	BR
+Alangayam	IN	Alangāyam
+Al Qitena	SD	Al Qiţena
+Apatin	RS
+Aguaytia	PE	Aguaytía
+Amesbury	US
+Ardon	RU
+Alpinopolis	BR	Alpinópolis
+Autun	FR
+Aguas de Lindoia	BR	Águas de Lindóia
+Al Hazm	YE	Al Ḩazm
+Alzey	DE
+Argentan	FR
+Abano Terme	IT
+Altepexi	MX
+Afipskiy	RU
+Archena	ES
+Abu Tisht	EG	Abū Ţisht
+Allschwil	CH
+Agourai	MA	Agouraï
+Al Mahbulah	KW	Al Mahbūlah
+Artik	AM
+Alice	ZA
+Andalucia	CO	Andalucía
+Arroyo Grande	US
+Anacortes	US
+AEussere Neustadt	DE	Äußere Neustadt
+Abaza	RU
+Auburn Bay	CA
+Abu Hayl	AE	Abū Hayl
+Amsterdam	US
+Al Jurf	AE
+Amvrosiyivka	UA
+Azaguie	CI	Azaguié
+Aljaraque	ES
+Arukutti	IN
+Arele	CN
+Arix	CN
+Anori	BR
+Aldrich Bay	HK
+Altstadt Nord	DE
+Amos	CA
+Ascot	GB
+Avalepalli	IN	Avalēpalli
+Adiyanuthu	IN
+Arcata	US
+Amorebieta	ES
+Akalkuva	IN
+Anamizu	JP
+Acqui Terme	IT
+Arheilgen	DE
+Apora	BR	Aporá
+Ain Beni Mathar	MA	Aïn Beni Mathar
+Aprelevka	RU
+Arroyo de la Miel	ES
+Arpino	IT
+Ambaji	IN
+Amersham on the Hill	GB
+Arsanjan	IR	Arsanjān
+Abbey Wood	GB
+Akitsu	JP
+Azamino	JP
+Albert Lea	US
+Alto Araguaia	BR
+Atima	HN
+Altai	MN
+AEaenekoski	FI	Äänekoski
+Akasaka	JP
+Ashtarak	AM
+Abejorral	CO
+Ararat	AM
+Aluminio	BR	Alumínio
+Aci Castello	IT
+Ad Dasmah	KW
+Allendale	US
+Arroio Grande	BR
+Achhibal	IN	Achhībal
+Anadia	BR
+Apicum-Acu	BR	Apicum-Açu
+Adriano	IT
+Axochiapan	MX
+Al Mizhar First	AE
+Aginskoye	RU
+Ariccia	IT
+Arbatache	DZ
+Arta	DJ
+Al-Minya al-Jadidah	EG	Al-Minyā al-Jadīdah
+Auhammadpur Majri	IN	Auhammadpur Mājri
+Atuntaqui	EC
+Akhaltsikhe	GE
+Andahuaylas	PE
+Amet	IN
+Aoi	JP
+Abelardo Luz	BR
+Aileu	TL
+Anoka	US
+Al Hilaliyya	SD	Al Hilāliyya
+Agropoli	IT
+Arcueil	FR
+Athagarh	IN	Āthagarh
+Ada	US
+Adam	OM
+Arinos	BR
+Ajara	IN
+Arsk	RU
+Ahmadbayli	AZ	Əhmədbəyli
+Amarante	BR
+Alnavar	IN	Alnāvar
+Anaimalai	IN
+Araruna	BR
+Ashwaubenon	US
+Altinopolis	BR	Altinópolis
+Albaderia	GN	Albadéria
+Adustina	BR
+Albenga	IT
+Ayyalur	IN
+Albolote	ES
+Amroli	IN
+Ardea	IT
+Alfragide	PT
+Avenel	US
+Amboanjo	MG
+Ambohitrolomahitsy	MG
+Ayer Itam	MY
+Artesia	US
+Ahor	IN
+Awendo	KE
+Arkalgud	IN	Arkalgūd
+Arsta	SE	Årsta
+Achkhoy-Martan	RU
+Anjala	FI
+Amaliada	GR	Amaliáda
+Adelfia	IT
+Amta	IN	Āmta
+Agua Clara	BR	Água Clara
+Andada	IN
+Abreus	CU
+Atalaya	PE
+Arcore	IT
+Az Zuwaydah	PS	Az Zuwāydah
+Alvaraes	BR	Alvarães
+Ajaigarh	IN
+Aracagi	BR	Araçagi
+Anahuac	MX	Anáhuac
+Anisoc	GQ	Añisoc
+Aimogasta	AR
+Asind	IN	Āsind
+Al Battaliyah	SA	Al Baţţālīyah
+Alpignano	IT
+Ario de Rosales	MX
+Arfa Moussaia	GN	Arfa Moussaïa
+As Sallum	EG	As Sallūm
+Aconibe	GQ
+Anak Bukit	MY
+Armdale	CA
+Albignasego	IT
+Andes	CO
+Aveiro	BR
+Aabenraa	DK
+Alcaniz	ES	Alcañiz
+Aki	JP
+Abony	HU
+Ande	CI	Andé
+Alto Paraiso	BR	Alto Paraíso
+Atsabe	TL
+Al Munayzilah	SA
+Annamalainagar	IN	Annāmalainagar
+Ambasa	IN	Āmbāsa
+Arumanai	IN
+Ayyampettai	IN	Ayyampettāi
+Ampliacion San Mateo	MX	Ampliación San Mateo
+Arhavi	TR
+Ar Radisiyah Qibli	EG	Ar Radīsīyah Qiblī
+Aurora	PH
+Al Yamun	PS	Al Yāmūn
+Arsin	TR
+Al Qutayfah	SY	Al Quţayfah
+Ambarakaraka	MG
+Ayang-ni	KP
+Aguadilla	PR
+Ardestan	IR	Ardestān
+Alexandra Hills	AU
+Agudo	BR
+Americus	US
+Angk Tasaom	KH	Ângk Tasaôm
+Ahal	TM
+Albemarle	US
+Alarobia	MG
+Ankazondandy	MG
+Australind	AU
+Akwanga	NG
+Ashton	ZA
+Asara	IN	Asāra
+Alsfeld	DE
+Assa	MA
+Atalaia do Norte	BR
+Aldine	US
+Akjoujt	MR
+Albufeira	PT
+Abhayapuri	IN	Abhayāpuri
+Azhatebage	CN
+Arzgir	RU
+Adams Morgan	US
+Apostolove	UA
+Asbury Park	US
+Alcobaca	PT	Alcobaça
+Avon Center	US
+Asmar	AF	Āsmār
+Amizmiz	MA
+Al Safa	AE
+Aguazul	CO
+Al Bawiti	EG	Al Bawīţī
+Abuyog	PH
+Amstetten	AT
+Aboka	CI
+Agaram	IN
+Anadyr	RU
+Audincourt	FR
+Ait Yazza	MA
+Allerton	GB
+Anchau	NG
+Alum Rock	US
+Albany Creek	AU
+Anar	IR	Anār
+Ahualulco de Mercado	MX
+Aleksandrovsk	RU
+Aguelmous	MA
+Askale	TR	Aşkale
+Atwater Village	US
+Angermuende	DE	Angermünde
+Amlash	IR
+Albal	ES
+Ado-Odo	NG
+Apostol Santiago	ES
+Awuliya	CN
+Ala-Buka	KG
+Ajeetgarh	IN
+Agios Ioannis Rentis	GR
+Avocado Heights	US
+Atarfe	ES
+Ayutla de los Libres	MX
+Ap Binh Chau	VN	Ấp Bình Châu
+Arenys de Mar	ES
+Arbutus Ridge	CA
+Alquizar	CU	Alquízar
+Aykhal	RU
+Astraviec	BY
+Aramil	RU
+Asso	JP
+Alborada Jaltenco	MX
+Adliswil	CH
+Alsterdorf	DE
+Alfena	PT
+Ahram	IR
+Ascot Vale	AU
+Athieme	BJ	Athiémé
+Astara	AZ
+Acajutiba	BR
+Ascheberg	DE
+Adjud	RO
+Ad Dindar	SD
+Ajaokuta	NG
+America Dourada	BR	América Dourada
+Al Qawasim	LY	Al Qawāsim
+Ayikudi	IN	Āyikudi
+Alta	NO
+Adelphi	US
+Amingarh	IN	Amīngarh
+Alur	IN	Ālūr
+Alvinopolis	BR	Alvinópolis
+Auburndale	US
+Ar Rayayinah	LY	Ar Rayāyinah
+Andorinha	BR
+Alto Lucero	MX
+Avon	FR
+Ahwa	IN
+ALdinigila wad dhahi	SD
+Abakumova	UA
+Ad Dawhah al Jadidah	QA	Ad Dawḩah al Jadīdah
+AlZwya	IQ
+Amudat	UG
+Armenia	SV
+Abala	NE
+Addlestone	GB
+Ammon	US
+Abide	TR
+Aikou	CN
+Aubange	BE
+Arriana	GR	Arrianá
+Alto Parana	BR	Alto Paraná
+Araputanga	BR
+Al Majaridah	SA	Al Majāridah
+Aboude	CI	Aboudé
+Armagh	GB
+Al Azraq ash Shamali	JO	Al Azraq ash Shamālī
+Akcadag	TR	Akçadağ
+Azpeitia	ES
+Amersfoort	ZA
+Agusan	PH
+Alexander City	US
+Amloh	IN
+Anklam	DE
+Andoain	ES
+Apuiares	BR	Apuiarés
+At-Bashi	KG
+Arbon	CH
+Ankpa	NG
+At Turrah	JO	Aţ Ţurrah
+Ahiri	IN
+Aristobulo del Valle	AR	Aristóbulo del Valle
+Adelaide	ZA
+Aleksinac	RS
+Ammapettai	IN	Ammāpettai
+Agliana	IT
+Alavijeh	IR
+Abu Sinan	IL	Abū Sinān
+Areosa	PT
+Agua Fria	BR	Água Fria
+Agrate Brianza	IT
+Ahrensfelde	DE
+Arnedo	ES
+Anzin	FR
+Abhanpur	IN
+Ascension	BO	Ascensión
+Afourer	MA
+Arkadak	RU
+Alapakam	IN
+Alagoinha	BR
+Anpachi	JP
+Artsyz	UA
+Arcozelo	PT
+Alto Longa	BR	Alto Longá
+Abu Zayyan	LY	Abū Zayyān
+Andalgala	AR	Andalgalá
+Ajuda	PT
+Aliyabad	IN	Aliyābād
+Ambahta	IN
+Alausi	EC	Alausí
+Ambikapur Part-X	IN
+Allegheny West	US
+Alpine	US
+Anonkoua	CI
+Akabira	JP
+Antas	BR
+Al Mayah	LY	Al Māyah
+Aartselaar	BE
+Adigaratti	IN
+Akdepe	TM
+Arroio dos Ratos	BR
+Alto Santo	BR
+Amarwara	IN	Amarwāra
+Astolfo Dutra	BR
+Anguillara Sabazia	IT
+Arverne	US
+Andresito	AR
+Altes Lager	DE
+Akhty	RU
+Ahmad Abad Mostufi	IR	Aḥmad Ābād Mostūfī
+Aiuaba	BR
+Alampur	IN	Ālampur
+Apollo Beach	US
+Aguas Vermelhas	BR	Águas Vermelhas
+Avrig	RO
+Acarape	BR
+Acrelandia	BR	Acrelândia
+Ascope	PE
+Ak-Suu	KG
+Al Qabil	OM	Al Qābil
+Azevedo	PT
+Avinissery	IN
+Anapskaya	RU
+Allouez	US
+Abre Campo	BR
+Amajari	BR
+Arvika	SE
+Admiralty	SG
+Anzegem	BE
+As Suqaylibiyah	SY	As Suqaylibīyah
+Ago-Are	NG
+Alterosa	BR
+Amherstburg	CA
+Al Hayathim	SA	Al Hayāthim
+Acala	MX
+Aguadulce	ES
+Amanganj	IN	Amānganj
+Areado	BR
+Auriflama	BR
+Altayskoye	RU
+Attayampatti	IN
+Alajuelita	CR
+Alfredo Chaves	BR
+Apaxco de Ocampo	MX
+Allahganj	IN	Allāhganj
+Andrews	US
+Anandanagar	IN
+Altinoluk	TR	Altınoluk
+Assai	BR	Assaí
+Anapurus	BR
+Asslar	DE	Aßlar
+Ash Shamiyah	KW	Ash Shāmīyah
+Ain Lechiakh	DZ	Aïn Lechiakh
+Ang Thong	TH
+Ataleia	BR	Ataléia
+Angical	BR
+Aalsmeer	NL
+Avrille	FR	Avrillé
+Arauco	AR
+Alto Garcas	BR	Alto Garças
+Abergavenny	GB
+Amethi	IN	Amethī
+Alexandreia	GR	Alexándreia
+Aldama	MX
+Altyn asyr	TM
+Abrantes	PT
+Alexandria	BR
+Adjamene	CI	Adjaméné
+Ash Shallal	SD	Ash Shallāl
+America	AR	América
+Achanputtur	IN	Achanputtūr
+Arti	RU
+Abalak	RU
+Ara	IN	Arā
+Abadla	DZ
+Anuppankulam	IN
+Aguilar	ES
+Assenede	BE
+Ashtead	GB
+Abongoua	CI
+Alexandra Estate	SG
+Ajmiriganj	BD
+Anandpar	IN
+Ataco	CO
+Altunizade	TR
+Ascension	MX	Ascensión
+Ar Rommani	MA
+Armadale	AU
+Arroio do Tigre	BR
+Arklow	IE
+Acuitlapilco	MX
+Alhos Vedros	PT
+Amondara	TJ
+Aalanden	NL
+Avarua	CK
+Adrasmon	TJ
+Aich Noadda Shahibag	BD
+Alsager	GB
+Amay	BE
+Avenal	US
+Azangaro	PE	Azángaro
+Asuncion Nochixtlan	MX	Asunción Nochixtlán
+Asola	IN
+Albino	IT
+Amberieu-en-Bugey	FR	Ambérieu-en-Bugey
+Ares	BR	Arês
+Alginet	ES
+Almecatla	MX
+Apricena	IT
+Atlantic Beach	US
+Ahmedihani	TR
+Alt-Treptow	DE
+Aubenas	FR
+Andarai	BR	Andaraí
+Amilly	FR
+Asangaon	IN
+Altinekin	TR	Altınekin
+Ashti	IN
+Azor	IL
+Adi Keyh	ER
+Antonio Prado	BR	Antônio Prado
+Aracatu	BR
+Abbey Road	GB
+Albion Park	AU
+Abaran	ES	Abarán
+Agios Athanasios	GR	Ágios Athanásios
+Arrochar	US
+Antsirabe Afovoany	MG
+Ar Rams	AE
+Ashokapuram	IN
+Adria	IT
+Ananguie	CI	Ananguié
+Adolfo Ruiz Cortines	MX
+Ah Twin Pa Dan	MM
+Arona	IT
+Altona North	AU
+Ambares-et-Lagrave	FR	Ambarès-et-Lagrave
+Alora	ES
+Albany	NZ
+Andresy	FR	Andrésy
+Altpinar	TR	Altpınar
+Armthorpe	GB
+Alpen	DE
+Agios Dometios	CY	Ágios Dométios
+Altoetting	DE	Altötting
+Atakent	KZ
+Aratoko	JP	Aratokō
+Asperg	DE
+Agutaya	PH
+Al Qusais Second	AE
+Ahoada	NG
+Avanos	TR
+Avsallar	TR
+Ampil Pram Daeum	KH
+Arachinovo	MK	Арачиново
+Al Hadd	BH	Al Ḩadd
+Alpedrete	ES
+Arnouville	FR
+Antonivka	UA
+Antanandava	MG
+Alzano Lombardo	IT
+Amapala	HN
+Agenebode	NG
+Ashgrove	AU
+Armadale	GB
+Ajasse Ipo	NG
+Aroma	SD
+Amboise	FR
+As	CZ	Aš
+Ashbourne	IE
+Allemansdrif	ZA
+Atabey	TR
+Atuncolla	PE
+Artondale	US
+Assuefri	CI	Assuéfri
+Awantipur	IN
+Amuquhu	CN
+At Tayyibah	JO	Aţ Ţayyibah
+Am Hagenring	DE
+Ak-Dovurak	RU
+Abensberg	DE
+Abak	NG
+Azalea Park	US
+Akoda	IN
+Ammur	IN	Ammūr
+Aziz	DZ
+Alto do Rodrigues	BR
+Askim	NO
+Albert Park	CA
+Arumbavur	IN	Arumbāvūr
+Anna Regina	GY
+Aberdeen	CA
+Altenstadt	DE
+Arrigorriaga	ES
+Abbeville	US
+Albion	CA
+Aravakkurichchi	IN
+Avondale Heights	AU
+Asfarvarin	IR	Asfarvarīn
+Ashby-de-la-Zouch	GB
+Alangudi	IN	Ālangudi
+Appingedam	NL
+Aldergrove	CA
+Amungan	PH	Amuñgan
+Agate Beach	US
+Atco	US
+Ansermanuevo	CO
+Alanganallur	IN	Alangānallūr
+Arcachon	FR
+Azzano Decimo	IT
+Almolonga	GT
+Athmallik	IN
+Acarlar	TR
+Ambohimahasoa	MG
+Aleksandrow Kujawski	PL	Aleksandrów Kujawski
+Auray	FR
+Azenha	PT
+Arendonk	BE
+Al Khawaneej 1	AE
+Areal	BR
+Affoltern am Albis	CH
+Amper	NG
+Arara	BR
+Adygeysk	RU
+Anolaima	CO
+Aghstafa	AZ
+Axixa	BR	Axixá
+Aldeia de Paio Pires	PT
+Ayyampalaiyam	IN	Ayyampālaiyam
+Amaga	CO	Amagá
+Alaverdi	AM
+Appouessou	CI
+Altstadt	DE
+As Sars	TN
+Acatenango	GT
+Arkansas City	US
+Ashkasham	AF	Ashkāsham
+Anatoli	GR	Anatolí
+Al Twar First	AE
+Anzi	CN
+Ap Phu Hoa	VN	Ấp Phú Hòa
+Aniassue	CI	Aniassué
+Alexandria	ZA
+Astorga	ES
+Arco	IT
+Ayolas	PY
+Alderwood	CA
+Arouca	TT
+Angra do Heroismo	PT	Angra do Heroísmo
+Agua Doce do Norte	BR	Água Doce do Norte
+Arachchalur	IN	Arachchalūr
+Al Qurayn	SA
+Abdul Khel	PK
+Ainaro	TL
+Aspley	AU
+Ambleside	CA
+Arkavaz	IR
+Al Mizhar Second	AE
+Ap Lei Chau Estate	HK
+Adalaj	IN
+Allonnes	FR
+Avesta	SE
+Antigua	ES
+Alijo	PT	Alijó
+Agueda	PT	Águeda
+Aubergenville	FR
+Ayaou-Sokpa	CI
+Andrelandia	BR	Andrelândia
+Ad Duraykish	SY	Ad Duraykīsh
+Athner	IN
+Ashmore	AU
+Acatic	MX
+Aguaray	AR
+Albertirsa	HU
+Aydarken	KG
+Atraulia	IN
+Albertfalva	HU
+Adahidoukou	CI
+Abrera	ES
+Arwani	IN
+Ahero	KE
+Anacostia	US
+Avalpundurai	IN	Avalpūndurai
+Ascencion	MX	Ascención
+Ayancik	TR	Ayancık
+Abu Dis	PS	Abū Dīs
+Albatera	ES
+Agaie	NG
+Alepe	CI	Alépé
+Ayotlan	MX	Ayotlán
+Armero-Guyabal	CO
+Aduthurai	IN
+Azle	US
+Ambicapur Pt VIII	IN
+Andratx	ES
+Aguisan	PH
+Agdz	MA
+Akodia	IN
+Anka	NG
+Ambriz	AO
+Argentona	ES
+Angicos	BR
+Ad Dabbah	SD
+As Satwah Sharq	AE	As Saţwah Sharq
+Akseki	TR
+Alard	IR	Ālārd
+Arcadas	BR
+Atlit	IL
+Apt	FR
+Anderlues	BE
+Arganil	PT
+Aoyama-hane	JP
+Avintes	PT
+Alto Taquari	BR
+Archdale	US
+Almeirim	PT
+Aracas	BR	Araçás
+Atescatempa	GT
+Ayodhyapattanam	IN	Ayodhyāpattanam
+Agareb	TN
+Arasur	IN	Arasūr
+Alvorada do Sul	BR
+Altona	AU
+Alppiharju	FI
+Astanababa	TM
+Anna	US
+Al Awjam	SA	Al Awjām
+Ajijic	MX
+Avanhandava	BR
+Arzl	AT
+Agios Nikolaos	GR	Ágios Nikólaos
+Aperibe	BR	Aperibé
+Auchel	FR
+Amatura	BR	Amaturá
+Alby	SE
+Azhagiapandipuram	IN	Azhagiapāndipuram
+Asyqata	KZ
+Ahmetli	TR
+Attard	MT
+Annabichl	AT
+Alcantaras	BR	Alcântaras
+Ajuterique	HN
+Altdorf	DE
+Amriswil	CH
+Ahome	MX
+Anguera	BR
+Almancil	PT
+Abergele	GB
+Az Zabyah	SA	Az̧ Z̧abyah
+Allipur	IN
+Al Markhiyah	QA	Al Markhīyah
+Altensteig	DE
+Azkoitia	ES
+Aykol	CN
+Atherstone	GB
+Antarjal	IN
+Ash Shajarah	JO
+Amaji	JP
+Anenecuilco	MX
+Arenzano	IT
+Antonio Carlos	BR	Antônio Carlos
+Aratuba	BR
+Aregua	PY	Areguá
+Anandnagar	IN
+Anastasiyevskaya	RU
+Amelekia	CI	Amélékia
+Andrott	IN
+Al Twar 3	AE
+Araguana	BR	Araguanã
+Armstrong	AR
+Aurelino Leal	BR
+Albox	ES
+Alberic	ES
+Arvand Kenar	IR	Arvand Kenār
+Ahlem	DE
+Alba Adriatica	IT
+Annerley	AU
+Archaia Olympia	GR	Archaía Olympía
+Aylestone	GB
+Ayame	CI	Ayamé
+Antonio Cardoso	BR	Antônio Cardoso
+Atru	IN
+Alcaudete	ES
+Annal Agraharam	IN	Annāl Agrahāram
+Araban	TR
+Alto Parnaiba	BR	Alto Parnaíba
+Akropong	GH
+Andacollo	CL
+Atrobou	CI
+Almis du Guigou	MA
+Arroio do Sal	BR
+Ain Cheggag	MA	Aïn Cheggag
+Aubiere	FR	Aubière
+Attippattu	IN
+Aoshi	CN
+Al Lagowa	SD
+Amatitan	MX	Amatitán
+Akabane	JP
+Antakotako	MG
+Apen	DE
+Agrolandia	BR	Agrolândia
+Anjugramam	IN
+Amgaon	IN
+Acanceh	MX
+Atlautla	MX
+Ararenda	BR	Ararendá
+Anta	PT
+Al Ghayzah	YE	Al Ghayz̧ah
+Abertillery	GB
+Alken	BE
+Acipayam	TR	Acıpayam
+Aiseau	BE
+Atamanovka	RU
+Al-Muwaffaqiyah	IQ	Al-Mūwaffaqiyah
+Alto Rio Doce	BR
+Atencingo	MX
+Alcala del Rio	ES	Alcalá del Río
+Avelino Lopes	BR
+Antonio Goncalves	BR	Antônio Gonçalves
+Anjur	IN	Anjūr
+Adda-Doueni	KM	Adda-Douéni
+Assie koumassi	CI	Assié koumassi
+Acushnet	US
+Anroechte	DE	Anröchte
+Achada Santo Antonio	CV
+Arboga	SE
+Afonso Bezerra	BR
+Abrego	CO
+Avdotyine	UA
+Artena	IT
+Aberfoyle Park	AU
+Ajjampur	IN
+Algeciras	CO
+Ayer Molek	MY
+Arochukwu	NG
+Allapalli	IN	Allāpalli
+Aerzen	DE
+Ammavarikuppam	IN
+Abou Deia	TD	Abou Déïa
+Aral Moreira	BR
+Arenapolis	BR	Arenápolis
+Arkadelphia	US
+Agua de Dios	CO
+Alovera	ES
+Alavus	FI
+Asalem	IR	Asālem
+Ah Pyin Pa Dan	MM
+Astorga	PH
+Atchison	US
+An Hoa	VN	An Hòa
+Axixa do Tocantins	BR	Axixá do Tocantins
+Ananas	BR	Ananás
+Ab Sard	IR	Āb Sard
+Angleur	BE
+Aywaille	BE
+Alassio	IT
+Ayutinskiy	RU
+Appukkudal	IN	Āppukkudal
+Abdel Begrou	ML
+Al Mahwit	YE	Al Maḩwīt
+Angelim	BR
+Albert	FR
+Aklim	MA
+Anyksciai	LT	Anykščiai
+Altstatten	CH	Altstätten
+Accokeek	US
+Arshakunti	IN
+Acoyapa	NI
+Attleborough	GB
+Atilio Vivacqua	BR
+Arteaga	MX
+Almafuerte	AR
+Arraias	BR
+Annoeullin	FR
+Arncliffe	AU
+Andoung Khmaer	KH
+Agnita	RO
+Aver-o-Mar	PT
+Aksu	TR
+Ardrossan	GB
+Aragoiania	BR	Aragoiânia
+Ala	IN
+Alfredo Wagner	BR
+Arizona City	US
+Abbots Langley	GB
+Al Musayfirah	SY
+Acatlan de Juarez	MX	Acatlán de Juárez
+Ayntap	AM
+Arkhara	RU
+Ajuda	GW
+Andovoranto	MG
+Arvorezinha	BR
+Annfield Plain	GB
+Aire-sur-la-Lys	FR
+Amha	IN
+Agbaou	CI
+Avzikent	TJ
+Acharapakkam	IN	Acharapākkam
+Amanpur	IN	Amānpur
+Arluno	IT
+Analalava	MG
+Aldinga Beach	AU
+Atarrabia	ES
+Arbour Lake	CA
+Arateh	IR	Araţeh
+Anama	BR	Anamã
+AElajaervi	FI	Älajärvi
+Alatri	IT
+Aliade	NG
+Agrahara Samakkulam	IN	Agrahāra Sāmakkulam
+Amurrio	ES
+Aleksandriyskaya	RU
+Assinovskaya	RU
+Angus	CA
+Alesd	RO	Aleşd
+Areiopolis	BR	Areiópolis
+Alleroy	RU
+Avonhead	NZ
+Andernos-les-Bains	FR
+Akbez	TR
+Algarrobo	CL
+Abbaspur	IN
+Akkus	TR	Akkuş
+Arataca	BR
+Akil	MX
+Alpena	US
+Amady Ounare	SN	Amady Ounaré
+Alkhan-Kala	RU
+Al Kawa	SD
+Ahirkheri	IN	Ahīrkheri
+Amneville	FR	Amnéville
+Aesch	CH
+Aigle	CH
+Altavilla Vicentina	IT
+Abercarn	GB
+Amesbury	GB
+Ardal	IR
+Aniche	FR
+Argayash	RU
+Aradas	PT
+Avon Park	US
+Arundel	AU
+Aberkenfig	GB
+Abram	GB
+Aulendorf	DE
+Apatou	GF
+Atmore	US
+Alwarkurichchi	IN	Ālwārkurichchi
+Argeles	FR
+Algarrobo	CO
+Anuling	PH
+Abaiara	BR
+Ainring	DE
+Alotau	PG
+Anar Darah	AF	Anār Darah
+Arapgir	TR
+Al Wafrah	KW
+Aajaltoun	LB	Aajaltoûn
+Akademmistechko	UA
+Akim Swedru	GH
+Ambodivoara	MG
+Antyfiyivka	UA
+Ap Binh Chanh	VN	Ấp Bình Chánh
+Arambol	IN
+Ayer Hangat	MY
+Ar-Rahaibat	LY	Ar-Raḥaībāt
+Aktyubinskiy	RU
+Aveley	AU
+Arden Hills	US
+Altusried	DE
+Arauquita	CO
+Antri	IN
+Araua	BR	Arauá
+Abdurahmoni Jomi	TJ	Abdurahmoni Jomí
+Allipura	IN
+Aleksandrov Gay	RU
+Alakak	CN
+Acadia	CA
+Al Barakat	LY	Al Barakāt
+Alcasser	ES	Alcàsser
+Al Matlin	TN	Al Matlīn
+Agios Stefanos	GR	Ágios Stéfanos
+Ambagarh Chauki	IN	Ambāgarh Chauki
+Augustdorf	DE
+Aktas	KZ
+Auriol	FR
+Amlame	TG	Amlamé
+Avadattur	IN	Āvadattūr
+Adendorf	DE
+Acri	IT
+Aranzazu	CO
+Angkor Sar	KH
+Arth	CH
+Achchippatti	IN
+Alholm	DK
+Ahus	SE	Åhus
+Alfonsine	IT
+Aramari	BR
+Attanur	IN	Attanūr
+Anthicad	IN
+Argostolion	GR	Argostólion
+Alamosa	US
+Apiuna	BR	Apiúna
+Aguilar	PH
+Altenberge	DE
+Alleur	BE
+Ameal	PT
+Alachua	US
+Arpajon	FR
+Alekseyevskoye	RU
+Altenholz	DE
+Amalfi	CO
+Alto Piquiri	BR
+Agastiswaram	IN	Agastīswaram
+Aguia Branca	BR	Águia Branca
+Aqadyr	KZ
+Akom II	CM
+Alcochete	PT
+Andriyivka	UA
+Athy	IE
+Awu	CN
+Aban	RU
+Aine Draham	TN	Aïne Draham
+Anjuna	IN
+Albisola Superiore	IT
+Ad Dawhah	PS	Ad Dawḩah
+Ao Luek	TH
+Alagappapuram	IN
+Alenquer	PT
+Akhuryan	AM
+Aydar	UA
+Ajigasawa	JP
+Asyr Kakabayew	TM	Aşyr Kakabaýew
+Amagunze	NG
+Attinguie	CI	Attinguié
+Alapa	NG
+Arsande	IN
+Alfaro	ES
+Aradeo	IT
+Arques	FR
+Asten	NL
+Anandapur	BD	Ānandapur
+As Sanad	TN
+Almoloya del Rio	MX	Almoloya del Río
+AElmhult	SE	Älmhult
+Amityville	US
+Apolinario Saravia	AR
+Atiquizaya	SV
+Agudos do Sul	BR
+Arue	PF
+Andrezieux-Boutheon	FR	Andrézieux-Bouthéon
+Anlong Thnaot	KH
+Alfonso	PH
+A Pobra do Caraminal	ES	A Pobra do Caramiñal
+Aspen Woods	CA
+Abra Pampa	AR
+Anaconda	US
+Altopascio	IT
+Al Ghantu	SY	Al Ghanţū
+Anisio de Abreu	BR	Anísio de Abreu
+Alappakkam	IN	Ālappākkam
+Amherst	CA
+Alcanar	ES
+Altdorf	CH
+Artarmon	AU
+Alberobello	IT
+Al Karamah	JO	Al Karāmah
+Al Mazar al Janubi	JO	Al Mazār al Janūbī
+Acton	CA
+Al Masallamiyya	SD
+Amal	SE	Åmål
+Anjos	PT
+Alamos	MX	Álamos
+Abraveses	PT
+Alcoa	US
+Antonio Joao	BR	Antônio João
+Arlesheim	CH
+Alsbach-Hahnlein	DE	Alsbach-Hähnlein
+Avranches	FR
+Anthony	US
+Alwa Tirunagari	IN
+Aidlingen	DE
+Alta	SE	Älta
+Atauro	TL
+Alauca	HN
+Aricagua	VE
+Annandale	AU
+Alberti	AR
+Aulnoye-Aymeries	FR
+Aken	DE
+An Ros	IE
+Al Mindak	SA
+Astorp	SE	Åstorp
+Askarovo	RU
+Anagni	IT
+Amoriakro	CI
+Altamirano	MX
+Araujos	BR	Araújos
+Alcacer do Sal	PT	Alcácer do Sal
+Aliquippa	US
+Alma	US
+Abdi	TD
+Assaie-kouassikro	CI
+Arceburgo	BR
+Anantabati	IN
+Ardooie	BE
+Al Artawiyah	SA	Al Arţāwīyah
+Al Bardiyah	LY	Al Bardīyah
+Ally Land	KY
+Alcala	CO	Alcalá
+Antonio Dias	BR	Antônio Dias
+Amatlan de los Reyes	MX	Amatlán de los Reyes
+Ap Xuan Son	VN	Ấp Xuân Sơn
+Amaxac de Guerrero	MX
+Al Qbab	MA
+Arloev	SE	Arlöv
+Aguas Verdes	PE
+Al Qarah	SA	Al Qārah
+Avelgem	BE
+Aliabad	AZ
+Avigliana	IT
+Andergrove	AU
+Andop	PH
+Az Zallaq	BH	Az Zallāq
+Ascencion	PE
+Aerodrom	UA
+Alsbach	DE
+Aksubayevo	RU
+Ambulong	PH
+Aojingchong	CN
+Atoka	US
+Andalusia	US
+Akera	IN	Ākera
+Awapuni	NZ
+Alfredton	AU
+Al Khadir	PS	Al Khaḑir
+Anle Garden	CN
+Athelstone	AU
+Atripalda	IT
+Amian	CI
+Amkhera	IN
+Alikherva	IN
+Arimalam	IN
+Aibonito	PR
+Atzacan	MX
+Acucena	BR	Açucena
+Atwell	AU
+Ap Tan My	VN	Ấp Tân Mỹ
+Akkeshi	JP
+Amantea	IT
+Afanyangan	TG
+Attnang-Puchheim	AT
+Annavasal	IN	Annavāsal
+Airmont	US
+Adaikkakuzhi	IN
+Ap Tan Ngai	VN	Ấp Tân Ngãi
+Asingan	PH
+Alcala	PH
+At Tarfah	QA	Aţ Ţarfah
+Alkhan-Yurt	RU
+Ayakod	IN
+Alella	ES
+Amingaon	IN
+Asseln	DE
+Abu Ghaush	IL	Abū Ghaush
+Anna Paulowna	NL
+Arenys de Munt	ES
+Armazem	BR	Armazém
+Asagi Hisar	TR	Aşağı Hisar
+Ayazli	TR	Ayazlı
+Ayr	AU
+Altlandsberg	DE
+Aguililla	MX
+As Susah	SY	As Sūsah
+Alvarado	CO
+Arnprior	CA
+Alajaervi	FI	Alajärvi
+Arcen	NL
+Aboso	GH
+Azara	IN
+Aragona	IT
+Adolfo Lopez Mateos	MX	Adolfo López Mateos
+Aricestii-Rahtivani	RO	Ariceştii-Rahtivani
+Ashtian	IR	Āshtīān
+Annan	GB
+Agva	TR	Ağva
+Almirante	PA
+Anderson Mill	US
+Andro	IN
+Argoncilhe	PT
+Avallon	FR
+Audubon	US
+Al Jafr	SA
+Arbora	PK
+Ardatov	RU
+Asbury Lake	US
+Ajuy	PH
+Apiacas	BR	Apiacás
+Anina	RO
+Anmenkou	CN
+Aratuipe	BR	Aratuípe
+Ansheng	CN
+Alaior	ES
+Andirin	TR	Andırın
+Apahida	RO
+Al Madam	AE
+Aldrich Garden	HK
+Angola	US
+Ahrensbok	DE	Ahrensbök
+Angkoul	KH
+Alvesta	SE
+Anjarti	OM	Anjartī
+Awans	BE
+Agbabu	NG
+Alicante	PH
+Alondra Park	US
+Antunez	MX	Antúnez
+Afere	CI	Aféré
+Auna	NG
+Aberdeen	ZA
+Affalikro	CI
+Ayas	TR	Ayaş
+Arkalochori	GR	Arkalochóri
+Alfonso Castaneda	PH	Alfonso Castañeda
+Aransas Pass	US
+Alashankou	CN
+Ararica	BR	Araricá
+Aves	PT
+Archidona	ES
+Albro Lake	CA
+Affienou	CI	Affiénou
+Aguadulce	PA
+Ararat	AU
+Adeta	TG	Adéta
+Amguri	IN
+Aqqan	CN
+Akkistau	KZ
+Alpendurada	PT
+Arapora	BR	Araporã
+Aars	DK
+Acayuca	MX
+Ario de Rayon	MX	Ario de Rayón
+Andrushivka	UA
+Auvelais	BE
+Achacachi	BO
+Alvorada do Norte	BR
+Alderwood Manor	US
+Achi	CO	Achí
+Alnwick	GB
+Attani	IN	Attāni
+Ananbin	MM
+Awang	PH
+Amarkantak	IN
+Arnstein	DE
+Alto Jequitiba	BR	Alto Jequitibá
+Andreyevka	RU
+August	US
+Al Hitmi	QA	Al Hitmī
+Aydincik	TR	Aydıncık
+Attippatti	IN
+Arboletes	CO
+Ash Shihaniyah	QA	Ash Shīḩānīyah
+Ashbourne	GB
+Aberdeen Centre	HK
+Alagapuram	IN	Alagāpuram
+Aytre	FR	Aytré
+Algester	AU
+Alpuyeca	MX
+Abira	JP
+Ascurra	BR
+Absecon	US
+Antu	IN
+Atouguia da Baleia	PT
+Aruana	BR	Aruanã
+Arab	US
+Ana Khatun	IR	Ānā Khātūn
+Ararat village	AM
+Anita Garibaldi	BR
+Algermissen	DE
+Arealva	BR
+Al Abraq	LY
+Akridou	CI
+Araguacu	BR	Araguaçu
+Almargem	PT
+Athol	US
+Akaa	FI
+Anenii Noi	MD
+Argudan	RU
+Adilpur	PK
+An Ha	VN	An Hà
+Azuaga	ES
+Akieni	GA	Akiéni
+Assangbadji	CI
+Albion	US
+Aviano	IT
+Aiquile	BO
+Ar Riqqah	AE
+Adoru	NG
+Althengstett	DE
+Abatskoye	RU
+Atakent	TR
+Arkhipo-Osipovka	RU
+Aktanysh	RU
+Atotonilco de Tula	MX
+Akalla	SE
+Ash Shuyukh	PS	Ash Shuyūkh
+Axel	NL
+Aq Qayeh	IR	Āq Qāyeh
+Abiramam	IN	Abirāmam
+Aspach	DE
+Amiret Hajjaj	TN
+Anle	CN
+Abingdon	US
+Azhikkal	IN
+Assis Brasil	BR
+Alangalang	PH
+Abbar	IR	Ābbar
+Abbotsford	AU
+Alupka	UA
+Aizpute	LV
+Aguelhok	ML
+Alejal	PH
+Alexandria	AU
+Allersberg	DE
+Araponga	BR
+Alamo Heights	US
+Aurinkolahti	FI
+Athus	BE
+Asavleh	IR	Āsāvleh
+Al Jubaylah	SA
+Andarak	KG
+Arjyapalli Marine	IN
+Alfei Menasheh	PS
+Athhmuqam	PK
+Adamovka	RU
+Arkhonskaya	RU
+Aveley	GB
+Aintree	AU
+Albergaria-a-Velha	PT
+Ambicapur Pt VI	IN
+Aritao	PH
+Adlington	GB
+Aipe	CO
+Aniva	RU
+As	NO	Ås
+Aydintepe	TR	Aydıntepe
+Amherstview	CA
+Auxonne	FR
+Andrews Farm	AU
+Almyros	GR	Almyrós
+Ashburton	AU
+Alpiarca	PT	Alpiarça
+Amapa	BR	Amapá
+Atlatlahucan	MX
+Altar	MX
+Acate	IT
+Alvear	AR
+Assago	IT
+Alabat	PH
+Ambert	FR
+Alamelumangapuram	IN
+Ashaghi Guzdak	AZ
+Adaou	CI
+Al Ritchie	CA
+Andorra	ES
+Avanur	IN	Āvānūr
+Asikkala	FI
+Antigo	US
+Alta Habana	CU
+Aureilhan	FR
+Anderten	DE
+Amini	IN
+Alexander Heights	AU
+Ancenis	FR
+Angelslo	NL
+Auby	FR
+Agou	CI
+Alawalpur	IN	Alāwalpur
+Altrip	DE
+Ananyiv	UA
+Archangelos	GR	Archángelos
+Adancata	RO	Adâncata
+Asturias	PH
+Ain Aicha	MA
+Alosso-II	CI
+At Tubi	SA	At Tūbī
+Ammanur	IN	Ammanūr
+Abaamang	GQ
+Am Dam	TD
+Alguazas	ES
+Angelandia	BR	Angelândia
+Alto Paraguai	BR
+Argo	SD
+Axtla de Terrazas	MX
+Agatti	IN
+Al Hudaiba	AE
+Amealco de Bonfil	MX
+Aktoprak	TR
+Arevalo	ES	Arévalo
+Achicourt	FR
+Akalgarh	IN	Akālgarh
+Asakusabashi	JP
+Alkhan-Churt	RU
+Acton Vale	CA
+Akgedik	TR
+Anaurilandia	BR	Anaurilândia
+Ariranha	BR
+Ametista do Sul	BR
+Aterazawa	JP
+Arcisate	IT
+Albertina	ZA
+Alik Ghund	PK
+Agira	IT
+Arinj	AM
+Assaoufoue	CI	Assaoufoué
+Anoumaba	CI
+Appouasso	CI
+Aadorf	CH
+Ateli Mandi	IN
+Atca	TR	Atça
+Ali-Yurt	RU
+Anno	CI
+Agua Blanca Sur	HN
+Aldingen	DE
+Ahmadabad Cantonment	IN
+Atherton	AU
+Amara	RO
+Acirli	TR	Acırlı
+Ampov Prey	KH
+Assouba	CI
+Arroyo	PR
+Acacoyagua	MX
+Antoing	BE
+Allen	PH
+Akka	MA
+Agbossou	CI
+Almodovar del Rio	ES	Almodóvar del Río
+Addo	ZA
+Argos Orestiko	GR
+Aguas da Prata	BR	Águas da Prata
+Almussafes	ES
+Airport West	AU
+Assuncao do Piaui	BR	Assunção do Piauí
+Almodovar	PT	Almodôvar
+Agua Ize	ST	Água Izé
+Asau	RO	Asău
+Akhalkalaki	GE
+Alto Rio Novo	BR
+Acacia Ridge	AU
+Arneiroz	BR
+Alamadi	IN	Alamādi
+Airavadanallur	IN	Airāvadanallūr
+Akranes	IS
+Andijk	NL
+Altsasu	ES
+Agupit	PH
+Al Jaradiyah	SA	Al Jarādīyah
+Areaks Tnaot	KH
+Ant	IN
+Abtsgmund	DE	Abtsgmünd
+Abadeh Tashk	IR	Ābādeh Ţashk
+Absam	AT
+Al Quwayrah	JO
+Albbruck	DE
+Avella	IT
+Auterive	FR
+Aghbala	MA
+Al Muwayh	SA
+Aldenhoven	DE
+Achadinha	CV
+Asudubi	IN
+Aracena	ES
+Atatuerk	TR	Atatürk
+Agerola	IT
+Amargarh	IN
+Assinie-Mafia	CI
+Adalar	TR
+Ambarvale	AU
+Annweiler am Trifels	DE
+Aougrout	DZ
+Archidona	EC
+Aussillon	FR
+Airola	IT
+Alimodian	PH
+Abaira	BR	Abaíra
+Apulia e Fao	PT	Apúlia e Fão
+Ayenoua	CI	Ayénoua
+Altadore	CA
+Arpacbahsis	TR	Arpaçbahşiş
+Aspendale	AU
+Aguilar de Campoo	ES
+Arabianranta	FI
+Altomunster	DE	Altomünster
+Alor Merah	MY
+Adbhar	IN	Adbhār
+Am Mellensee	DE
+Atotonilco el Grande	MX
+Asahigaoka	JP
+Ampelona	GR	Ampelóna
+Ariyur	IN
+As	BE
+Atotonilquillo	MX
+Adelsdorf	DE
+Ajacuba	MX
+Antonina do Norte	BR
+Ayutla	MX
+Al Qatrun	LY	Al Qaţrūn
+Armasesti	RO	Armăşeşti
+Atizapan	MX	Atizapán
+Abatia	BR	Abatiá
+Alhandra	PT
+Apiaca	BR	Apiacá
+Alandurai	IN	Ālāndurai
+Asuncion Ixtaltepec	MX	Asunción Ixtaltepec
+Akradio	CI
+Alfdorf	DE
+Ankum	DE
+Apelacao	PT	Apelação
+Acs	HU	Ács
+Anse a Galets	HT	Anse à Galets
+Arges	ES	Argés
+Aramecina	HN
+Amapa do Maranhao	BR	Amapá do Maranhão
+Aktsyabrski	BY
+Atherton	US
+Astaneh	IR	Āstāneh
+Applewood	US
+Altach	AT
+Ashwood	AU
+Araguapaz	BR
+Ashoro	JP
+Augusto Pestana	BR
+Aghlal	DZ
+Actipan de Morelos	MX
+Aksakovo	BG
+Azzano San Paolo	IT
+Areial	BR
+Abradine	CI
+Anhee	BE	Anhée
+Alpestre	BR
+Akaira	IN
+Angkor Meas	KH
+Austell	US
+Apprompron	CI
+Altofonte	IT
+Ambaliyasan	IN
+Al Qatranah	JO	Al Qaţrānah
+Amory	US
+Andrimont	BE
+Argenta	IT
+Abadiania	BR	Abadiânia
+Asbach	DE
+Alzamay	RU
+Allensbach	DE
+Arandu	BR
+Auf der Horst	DE
+Alta Sierra	US
+Achikulak	RU
+Acultzingo	MX
+Adyar	IN	Adyār
+Aya	JP
+Auki	SB
+Antonio Olinto	BR	Antônio Olinto
+As Saffaniyah	SA	As Saffānīyah
+Atenas	CR
+Atvidaberg	SE	Åtvidaberg
+Alpirsbach	DE
+Anbar Alum	IR	Anbār Ālūm
+Akankpa	NG
+Ayyanur Teppakkuttai	IN	Ayyānūr Teppakkuttai
+Ampelakia	GR	Ampelákia
+Arrifes	PT
+Auvers-sur-Oise	FR
+Amassoma	NG
+Archbald	US
+Asola	IT
+Amani	CI
+Angar	IN	Angār
+Adri	IN	Ādri
+Abraka	NG
+Alexandria	GB
+Apia	CO	Apía
+Alcester	GB
+Antaliya	IN
+Alfredo Vasconcelos	BR
+Arias	AR
+Askiz	RU
+Arrifana	PT
+Appiano Gentile	IT
+Abcoude	NL
+Aby	SE	Åby
+Apuarema	BR
+Alpercata	BR
+Argamasilla de Alba	ES
+Almodovar del Campo	ES	Almodóvar del Campo
+Anantapuram	IN
+Ask	NO
+Al Yasiniyah	EG	Al Yāsīnīyah
+Al Hada	SA	Al Hadā
+Aspen	US
+Azitan	CN
+Ayvacik	TR	Ayvacık
+Asgharabad	IR	Aşgharābād
+Atayurt	TR
+Achada Eugenio Lima	CV	Achada Eugénio Lima
+Asan Khurd	IN	Āsan Khurd
+Aegina	GR
+Askino	RU
+Ambo	PE
+Ambridge	US
+Amfissa	GR	Ámfissa
+Agios Pavlos	GR	Ágios Pávlos
+Anton	PA	Antón
+Allard	CA
+Allambie Heights	AU
+Ajdovscina	SI	Ajdovščina
+Anwaram	IN
+Abronambue	CI	Abronambué
+Andoung Thma	KH
+Atlantic	US
+Applewood Park	CA
+Aarburg	CH
+Abdan	IR	Ābdān
+Angical do Piaui	BR	Angical do Piauí
+Avia Terai	AR
+Alagoinha do Piaui	BR	Alagoinha do Piauí
+Allieres-et-Risset	FR	Allières-et-Risset
+Albion Park Rail	AU
+Acolla	PE
+Arcos	PT
+Abocho	NG
+Aaitanit	LB	Aaïtanît
+Avetrana	IT
+Al Qurayya	SY	Al Qurayyā
+Allenton	NZ
+Altaneira	BR
+Amarante	PT
+Atkinson	US
+Antagarh	IN	Antāgarh
+Akhand	IR
+Andora	IT
+Andreotta	IT
+Arilje	RS
+Andzhiyevskiy	RU
+Ahuacatlan	MX	Ahuacatlán
+Akdas	TM	Akdaş
+Acigoel	TR	Acıgöl
+Ayer Hitam	MY
+Aguas Mornas	BR	Águas Mornas
+Alter do Chao	BR	Alter do Chão
+Al Khabaisi	AE
+Arbore	RO
+Adazi	LV	Ādaži
+Acuitzio del Canje	MX
+Aquia Harbour	US
+Alohungari	GM
+Aran	AZ
+Ajuricaba	BR
+Anadarko	US
+Anwari	IN	Anwāri
+Arenal	MX
+Afumati	RO	Afumaţi
+Aksuat	KZ
+Aizkraukle	LV
+Ambalema	CO
+Adebem	CI	Adébem
+Air Force Academy	US
+Applecross	AU
+Au	CH
+Arana Hills	AU
+Arroyo de la Luz	ES
+Aveleda	PT
+Ancient Oaks	US
+Alba Posse	AR
+Ammapattinam	IN	Ammāpattinam
+Asau	WS
+Airway Heights	US
+Akaren	JP
+Agas	RO	Agăş
+Awancang	CN
+Alcala de Xivert	ES	Alcalà de Xivert
+Ashida	JP
+Aldona	IN
+Aamadi	IN
+Arzua	ES	Arzúa
+A dos Cunhados	PT
+Anoixi	GR
+Auguste Raynaud	FR
+Auras	IN	Aurās
+Aalburg	NL
+Alberta Avenue	CA
+Aragatsavan	AM
+Albesti	RO	Albeşti
+Antonio Martins	BR	Antônio Martins
+Arnstorf	DE
+Amalia	ZA
+Auen	AT
+Anjira	IN
+Aridaia	GR	Aridaía
+Alifaki	TR	Alifakı
+Asvestochori	GR	Asvestochóri
+Ayn Ibn Fuhayd	SA
+Agabar	SO
+Almas	BR
+Adelebsen	DE
+Avanca	PT
+Arenas de San Pedro	ES
+Ake-Eze	NG
+Amby	NL
+Ayios Konstandinos	GR	Áyios Konstandínos
+Aizenay	FR
+Aschheim	DE
+Abagur	RU
+Anstey	GB
+Aigues-Mortes	FR
+Aish Maqam	IN	Aish Maqām
+Abi Beyglu	IR	Ābī Beyglū
+Assie Akpesse	CI	Assié Akpessé
+Aquem	IN
+Abanilla	ES
+Agua Doce	BR	Água Doce
+Ambler	US
+Abertridwr	GB
+Ahizabre	CI	Ahizabré
+Atequiza	MX
+Andres Bonifacio	PH
+Altentreptow	DE
+Aratiba	BR
+Arconate	IT
+Adegem	BE
+Al Markaz	SA
+Artern	DE
+Astrakhanka	KZ
+Atempan	MX
+Al Mughraqah	PS	Al Mughrāqah
+Altamira do Maranhao	BR	Altamira do Maranhão
+Adelia Maria	AR	Adelia María
+Aspendale Gardens	AU
+Altbach	DE
+Acaua	BR	Acauã
+Amoriki	CI
+Ar Rujban	LY	Ar Rujbān
+Angora	US
+Agastinuagan	IN
+Anacapri	IT
+Azabu-juban	JP	Azabu-jūban
+Altenkirchen	DE
+Algrange	FR
+Atulayan	PH
+Agapovka	RU
+Ayapango	MX
+Ardud	RO
+Ahmet Taner Kislali	TR	Ahmet Taner Kışlalı
+Aslan Duz	IR	Aşlān Dūz
+Afis	SY
+Aual	GQ
+Alambari	BR
+Asarganj	IN
+Aderbissinat	NE	Adérbissinat
+Atitalaquia	MX
+Akdoni Khurd	IN
+Aretxabaleta	ES
+Abybro	DK	Åbybro
+Asakawa	JP
+Arenas	VE
+Ashukino	RU
+Abie	CI	Abié
+Anelo	AR	Añelo
+Almus	TR
+Alevur	IN	Alevūr
+Agassiz	CA
+Alakurtti	RU
+Arta	ES	Artà
+Ambara	IN
+Asmanabad	IR	Āsmānābād
+Assesse	BE
+Abadia dos Dourados	BR
+Arbuzynka	UA
+Amiret Touazra	TN
+Amqui	CA
+Apra	IN
+Albaida	ES
+Adrianopolis	BR	Adrianópolis
+Aradan	IR	Ārādān
+Assoumoukro	CI
+Ave Maria	US
+Aiuruoca	BR
+Artova	TR
+Alpicat	ES
+Aptos	US
+Amas	PH
+Aitoliko	GR	Aitolikó
+An Nasr	PS	An Naşr
+Alnashi	RU
+Aucamville	FR
+Arzachena	IT
+Attadale	AU
+Auchenflower	AU
+Acapetahua	MX
+Aluksne	LV	Alūksne
+Ampfing	DE
+Angagui	CI
+Arpadfoeld	HU	Árpádföld
+Aszod	HU	Aszód
+Aubin Grove	AU
+Anavyssos	GR	Anávyssos
+Amasra	TR
+Akpessekro	CI	Akpessékro
+Arruda dos Vinhos	PT
+Aparan	AM
+Anantpur	IN
+Adani	NG
+Albiate	IT
+Ara Nova	IT
+Albunol	ES	Albuñol
+Atoyatempan	MX
+Amga	RU
+Arumbanur	IN	Arumbanūr
+Arak	IN
+Aztec	US
+Aljubarrota	PT
+Afonso Cunha	BR
+Alagon	ES	Alagón
+Amboli	IN
+Abel Figueiredo	BR
+Anasco	PR	Añasco
+Alkimos	AU
+Akko	NG
+Arandis	NA
+Alecrim	BR
+Abrud	RO
+Argao	PH
+Az Zaytuniyah	PS	Az Zaytūnīyah
+Argyle Park	CA
+Allangbakro	CI
+Aldana	CO
+Amarynthos	GR	Amárynthos
+Asa	SE	Åsa
+Alhama de Granada	ES
+Anxi	CN
+Arzberg	DE
+Alto Horizonte	BR
+Ash Shuqayri	SA	Ash Shuqayrī
+Anse La Raye	MU
+Agronomica	BR	Agronômica
+Assens	DK
+Avra Valley	US
+Alsozsolca	HU	Alsózsolca
+Araguacema	BR
+Aguas de Chapeco	BR	Águas de Chapecó
+Albert Park	AU
+Amble	GB
+Aylsham	GB
+Arcman	TM	Arçman
+Anton Lizardo	MX	Antón Lizardo
+Armacao de Pera	PT	Armação de Pêra
+Ait Ouaoumana	MA	Aït Ouaoumana
+Ambohitseheno	MG
+Anjepy	MG
+Artist Village	IN
+Atliaca	MX
+Arnage	FR
+Amanalco de Becerra	MX
+Aubigny-sur-Nere	FR	Aubigny-sur-Nère
+Abercynon	GB
+Alpu	TR
+Americo de Campos	BR	Américo de Campos
+Ajima	JP
+Al Mutayrifi	SA	Al Muţayrifī
+Akarp	SE	Åkarp
+Anta Gorda	BR
+Alsemberg	BE
+Arcola	IT
+Albavilla	IT
+Akoudzin	CI
+Atyashevo	RU
+Audun-le-Tiche	FR
+Ageyevo	RU
+Abbeydale	CA
+Alderley	AU
+Andoung Trabaek	KH
+Aninoasa	RO
+Ablon-sur-Seine	FR
+Arazede	PT
+Adamus	RO	Adămuş
+Adamstown	AU
+Attalla	US
+Arbus	IT
+Alegria	PH
+Alt-Sanitz	DE
+Aljezur	PT
+Alto Boa Vista	BR
+Amardad	IN
+Amarastii de Jos	RO	Amărăştii de Jos
+Anta	PE
+Arsodiya	IN
+Atri	IT
+Adikokoi	CI
+Ancuya	CO
+Akathiyur	IN	Akathiyūr
+Alacranes	CU
+Auchterarder	GB
+Aznalcollar	ES	Aznalcóllar
+Appen	DE
+Aousserd	MA
+Alexandra	NZ
+Al Manamah	AE	Al Manāmah
+Agacoeren	TR	Ağaçören
+Akbarabad	IR	Akbarābād
+Albestii Pamanteni	RO	Albeştii Pământeni
+Aralik	TR	Aralık
+Adorf	DE
+Aachar Leak	KH
+Ajdir	MA
+Alto Caparao	BR	Alto Caparaó
+Apastepeque	SV
+Avigliano	IT
+Almazan	ES	Almazán
+Angahuan	MX
+Ascot	AU
+Amazcala	MX
+Anhembi	BR
+Alsgarde	DK	Ålsgårde
+Aglayan	PH
+Axminster	GB
+Az Zawr	KW
+Acigne	FR	Acigné
+Arpajon-sur-Cere	FR	Arpajon-sur-Cère
+Adatt	IN	Adātt
+Allendorf	DE
+Astakos	GR	Astakós
+Aquitania	CO
+Arakandanallur	IN	Arakandanallūr
+Alphington	AU
+Alness	GB
+Albesti-Paleologu	RO	Albeşti-Paleologu
+Ash Vale	GB
+Algar	ES
+Asuka	JP
+Aheoua	CI	Ahéoua
+Angovia	CI
+Ala-Malmi	FI
+Altinyayla	TR	Altınyayla
+Algodonales	ES
+Annezin	FR
+Akhmeta	GE
+AlSayid Tribe	IL
+Alstonville	AU
+Aixe-sur-Vienne	FR
+Arbaa Laaounate	MA
+Alme	IT	Almè
+Anonang	PH
+Azatan	AM
+Ansalta	RU
+Appenzell	CH
+Annepe	CI	Annépé
+Artes	ES	Artés
+Allawah	AU
+Arjona	ES
+Asubulak	KZ
+Ashburnham	US
+Ayapa	MX
+Audley	GB
+Ashchysay	KZ
+Amras	AT
+Akati	CI
+Amaroo	AU
+Ashton-Sandy Spring	US
+Al Kittah	JO
+Almacelles	ES
+Airali	IT
+Alburquerque	ES
+Altenkunstadt	DE
+Amangbo	CI
+Avsar	AZ	Avşar
+Arac	TR	Araç
+Avalon	NZ
+Arlesey	GB
+Ala Moana	US
+Alcantil	BR
+Altud	RU
+Adligenswil	CH
+Aromashevo	RU
+Aguacatan	GT	Aguacatán
+Askern	GB
+Ashmuji Khalsa	IN
+Altkirch	FR
+Afantou	GR	Afántou
+Atlantida	UY	Atlántida
+Alkmaar	SR
+Aigburth	GB
+Ak-Dzhar	KG
+Alubaren	HN	Alubarén
+Avanhard	UA
+Arapoema	BR
+Akyar	RU
+Aitape	PG
+Anjani Budruk	IN
+Apron-Pronou	CI
+Amelia	IT
+Adelsheim	DE
+Adro	IT
+Aqabad	IR	Āqābād
+Aramina	BR
+Asola	FI
+Audenge	FR
+Agria	GR	Agriá
+Angles	ES	Anglès
+Ascoli Satriano	IT
+Altinkum	TR	Altınkum
+Adams	US
+Amourj	MR
+Ayora	ES
+Abu Homeyzeh	IR	Abū Ḩomeyz̧eh
+Annotto Bay	JM
+Avrameni	RO	Avrămeni
+Abenberg	DE
+Ajuchitlan	MX	Ajuchitlán
+Aguiar da Beira	PT
+Algona	US
+Anamosa	US
+Aviano-Castello	IT
+Al Fukhkhari	PS	Al Fukhkhārī
+Agaete	ES
+Albanvale	AU
+Atemajac de Brizuela	MX
+Abegondo	ES
+Alkhazurovo	RU
+Adiekro	CI	Adiékro
+Akarsu	TR
+Academy Garden	US
+Albert Falls	ZA
+Ardanuc	TR	Ardanuç
+Aiyetoro	NG
+Au in der Hallertau	DE
+Adduru	IN	Addūru
+Ain Leuh	MA	Aïn Leuh
+Atsipopoulo	GR	Atsipópoulo
+Aznav	IR	Aznāv
+Aschau im Chiemgau	DE
+Aceuchal	ES
+Agigea	RO
+Alezio	IT
+Allariz	ES
+Amoeneburg	DE	Amöneburg
+Ayr	CA
+Ahouakro	CI
+Ad Darb	SA
+Akgonur	TM	Akgoňur
+Arafo	ES
+Ain Karma	MA
+Aroazes	BR
+Amacuzac	MX
+Agba-Mbayassou	CI
+Achel	BE
+Aragominas	BR
+Aussenkehr	NA
+Angelina	BR
+Amuri	FI
+Agramunt	ES
+Allmannsdorf	DE
+Addington	NZ
+Arenal	CO
+Ares	ES
+Akersloot	NL
+Argenton-sur-Creuse	FR
+Aljustrel	PT
+Arienzo	IT
+Ala	IT
+Artane	IE
+Albury	AU
+Alcala del Valle	ES	Alcalá del Valle
+Armstrong	CA
+Alvorada do Gurgueia	BR	Alvorada do Gurguéia
+Anhchanh Rung	KH
+Andi	RU
+Adel	US
+Albissola Marina	IT
+Azovo	RU
+Amaral Ferrador	BR
+Assafarge	PT
+Aberglasslyn	AU
+Acamixtla	MX
+Aviamistechko	UA
+Austevoll	NO
+Asbury	US
+Altlussheim	DE	Altlußheim
+Amayuca	MX
+Altendorf	CH
+Axams	AT
+Alvor	PT
+Appley Bridge	GB
+Ayabaca	PE
+Antonio Escobedo	MX
+Asekeyevo	RU
+Above Rocks	JM
+Amplepuis	FR
+Americano do Brasil	BR
+Amiret El Fhoul	TN
+Arbelaez	CO	Arbeláez
+Albizzate	IT
+Australia	CU
+Aluni	IR	Ālūnī
+Algyo	HU	Algyő
+Aquin	HT
+Alameda	ES
+Auden Park	CA
+Al Khinzirah	JO	Al Khinzīrah
+Arbor Creek	CA
+Aurec-sur-Loire	FR
+Apotgan	GU
+Alianca do Tocantins	BR	Aliança do Tocantins
+Ambleve	BE	Amblève
+Amirabad	IR	Amīrābād
+Altos del Rosario	CO
+Aga	PH
+Almadina	BR
+Alpnach	CH
+Adamstown Heights	AU
+Amurzet	RU
+Arradon	FR
+Al Fuwayliq	SA
+Andreyevo	RU
+Athienou	CY	Athíenou
+Augustusburg	DE
+Anlong Reab	KH
+Arvore	PT	Árvore
+Akina	NZ
+Alpatovo	RU
+Arbolada los Sauces	MX
+Atoluca	MX
+Afaahiti	PF
+Aliveri	GR	Alivéri
+Albertson	US
+AEhtaeri	FI	Ähtäri
+Alva	US
+Amaragui	CI
+Aruvankad	IN
+Affing	DE
+Aricak	TR	Arıcak
+Altenberg	DE
+Alnif	MA
+Altavilla Milicia	IT
+Agoue	BJ	Agoué
+Avsyunino	RU
+Antipino	RU
+Al Wukayr	QA
+Alto Vista	AW
+Anse-Bertrand	GP
+Ayask	IR	Āyask
+Altenbeken	DE
+Alcarras	ES	Alcarràs
+Aousja	TN
+Aarle-Rixtel	NL
+Awjilah	LY
+Avsuyu	TR
+Alae	PH
+Ars-sur-Moselle	FR
+Abeanou	CI	Abéanou
+Antanhol	PT
+Anse	FR
+Aras-asan	PH
+Ard	IR
+Ali-Berdukovskiy	RU
+Al Machouar - Stinia	MA
+Angkor Angk	KH
+Atkaracalar	TR
+Angostura	MX
+Amerongen	NL
+Ascona	CH
+Ares	FR	Arès
+Atameken	KZ
+Adjuntas	PR
+Aouabo	CI
+Alessano	IT
+Arkula	IN
+Asini	GR	Asíni
+Anderstorp	SE
+Anover de Tajo	ES	Añover de Tajo
+Arnemuiden	NL
+Algarrobo	ES
+Arempudi	IN
+Allegan	US
+AL Twar Second	AE
+Adh Dhibiyah	SA
+Ainslie	AU
+Ahlerstedt	DE
+Ambar	TR
+Abercanaid	GB
+Ayden	US
+Atoyac	MX
+Awasi	KE
+Atany	HU	Átány
+Ardaq	IR	Ardāq
+Almonte	CA
+Achit	RU
+Ambepur	IN
+Alto del Carmen	CL
+Angeiras	PT
+Admiralty	HK
+Assikoun	CI
+Agalatovo	RU
+Arteche	PH
+Alcanede	PT
+A Luoi	VN	A Lưới
+Akrehamn	NO	Åkrehamn
+Agneaux	FR
+Alto Salaverry	PE
+Almese-Rivera	IT
+Altinsu	TR	Altınsu
+Am Altamir	IR	Ām Ālṭamīr
+Ambazac	FR
+Aguiar	BR
+Antigonish	CA
+Azinhaga	PT
+Abu Simbel	EG
+Aci Trezza	IT
+Acitrezza	IT
+Al Madakisha	YE
+Alcoceber	ES	Alcocéber
+Ambatolaona	MG
+Atlasovo	RU
+Au Long	MY
+Avanoor	IN
+Ariogala	LT
+Akmene	LT	Akmenė
+Aukstadvaris	LT
+Alofi	NU
+Aukstelkai	LT	Aukštelkai
+Alksniupiai	LT
+Adamstown	PN

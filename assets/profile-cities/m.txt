@@ -1,0 +1,4907 @@
+Mumbai	IN
+Mexico City	MX
+Moscow	RU
+Melbourne	AU
+Madrid	ES
+Minhang	CN
+Mogadishu	SO
+Medan	ID
+Mashhad	IR
+Manaus	BR
+Multan	PK
+Mbuji-Mayi	CD
+Medellin	CO	Medellín
+Montreal	CA	Montréal
+Maracaibo	VE
+Minsk	BY
+Mosul	IQ
+Manila	PH
+Makkah	SA
+Mianyang	CN
+Monrovia	LR
+Munich	DE
+Manhattan	US
+Makassar	ID
+Madurai	IN
+Milan	IT
+Maoming	CN
+Madinah	SA
+Montevideo	UY
+Maputo	MZ
+Meerut	IN
+Mombasa	KE
+Mandalay	MM
+Merida	MX	Mérida
+Matola	MZ
+Monterrey	MX
+Malingao	PH
+Maiduguri	NG
+Meishan	CN
+Mwanza	TZ
+Mexicali	MX
+Maceio	BR	Maceió
+Marrakesh	MA
+Meizhou	CN
+Managua	NI
+Mysuru	IN
+Malang	ID
+Mulenvos	AO
+Marseille	FR
+Muscat	OM
+Malatya	TR
+Morelia	MX
+Maianga	AO
+Muzaffarabad	PK	Muzaffarābād
+Moradabad	IN	Morādābād
+Mississauga	CA
+Madinat an Nasr	EG	Madīnat an Naşr
+Mudanjiang	CN
+Macau	MO
+Maturin	VE	Maturín
+Mingguang	CN
+Memphis	US
+Makhachkala	RU
+Mengzi	CN
+Mukalla	YE
+Mar del Plata	AR
+Malaga	ES	Málaga
+Malacca	MY
+Manchester	GB
+Meknes	MA
+Milwaukee	US
+Muntinlupa	PH
+Mirpur Model Thana	BD
+Mbeya	TZ
+Mersin	TR
+Mohammadpur	BD
+Mazar-e Sharif	AF	Mazār-e Sharīf
+Macapa	BR	Macapá
+Matsuyama	JP
+Makati City	PH
+Mukim Pulai	MY
+Maipu	CL	Maipú
+Mangaluru	IN
+Matsudo	JP
+Monteria	CO	Montería
+Miami	US
+Masina	CD
+Malegaon	IN
+Modinagar	IN	Modīnagar
+Murcia	ES
+Mesa	US
+Morogoro	TZ
+Marikina City	PH
+Mykolayiv	UA
+Mandaluyong City	PH
+Mixco	GT
+Maracay	VE
+Manado	ID
+Mbandaka	CD
+Malanje	AO
+Mansilingan	PH
+Muratpasa	TR	Muratpaşa
+Maheshtala	IN
+Mataram	ID
+Mawlamyine	MM
+Montes Claros	BR
+Macheng	CN
+Manizales	CO
+Masan	KR
+Machida	JP
+Maltepe	TR
+Matadi	CD
+Mandaluyong	PH
+Minna	NG
+Maua	BR	Mauá
+Magnitogorsk	RU
+Minneapolis	US
+Maringa	BR	Maringá
+Miyazaki	JP
+Makurdi	NG
+Mazatlan	MX	Mazatlán
+Minato	JP
+Miguel Hidalgo	MX
+Malabon	PH
+Malmoe	SE	Malmö
+Manukau City	NZ
+Maradi	NE
+Mingora	PK
+Maseru	LS
+Misratah	LY
+Muzaffarpur	IN
+Mahiliou	BY	Mahilioŭ
+Muzaffarnagar	IN
+Makiyivka	UA
+Markham	CA
+Maebashi	JP
+Mandaue City	PH
+Mathura	IN
+Mogi das Cruzes	BR
+Marne La Vallee	FR	Marne La Vallée
+Muar	MY
+Maroua	CM
+Muenster	DE	Münster
+Mannheim	DE
+Miri	MY
+Mardan	PK
+Malir Cantonment	PK
+Merida	VE	Mérida
+Mulugu	IN
+Mwene	CD
+Murmansk	RU
+Morioka	JP
+Machala	EC
+Meads	US
+Meguro	JP
+Marienthal	DE
+Mbour	SN
+Minya	EG
+Maraba	BR	Marabá
+Merkezefendi	TR
+Madison	US
+My Tho	VN	Mỹ Tho
+Mito	JP
+Malolos	PH
+Merlo	AR
+Mokpo	KR
+Mirpur Khas	PK
+Mantampay	PH
+Mossoro	BR	Mossoró
+Macae	BR	Macaé
+Manta	EC
+Maragheh	IR	Marāgheh
+Moenchengladbach	DE	Mönchengladbach
+Mahajanga	MG
+Minato City	JP
+Marawi City	PH
+Milton Keynes	GB
+Mossamedes	AO
+Mueang Nonthaburi	TH
+Muridke	PK
+Maracanau	BR	Maracanaú
+Menongue	AO
+Mzuzu	MW
+Montpellier	FR
+Mau	IN
+Magdeburg	DE
+Mage	BR	Magé
+Manisa	TR
+Musaffah	AE
+Man	CI
+Matsumoto	JP
+Magdalena Contreras	MX
+Marilia	BR	Marília
+Muzaffargarh	PK
+Magugpo Poblacion	PH
+Marka	SO
+Mariupol	UA
+Meycauayan	PH
+Mohammedia	MA
+Mubi	NG
+Mymensingh	BD
+Mutare	ZW
+Minamirinkan	JP
+Mango	IN
+Mainz	DE
+Murwara	IN	Murwāra
+Moshi	TZ
+Mbarara	UG
+Mirzapur	IN	Mirzāpur
+Messina	IT
+Mokotow	PL	Mokotów
+Monclova	MX
+Ma On Shan	HK
+Marcory	CI
+Munger	IN
+Mallawi	EG	Mallawī
+Marica	BR	Maricá
+Modesto	US
+Morvi	IN
+Maryvale	US
+Mostoles	ES	Móstoles
+Mantilla	CU
+Mdantsane	ZA
+Mpanda	TZ
+Moreno Valley	US
+Matsue	JP
+Madiun	ID
+Motijheel	BD
+Morena	IN
+Mushin	NG
+Mentougou	CN
+Middelburg	ZA
+Moundou	TD
+Mocuba	MZ
+Maharagama	LK
+Montgomery	US
+Maneah	GN	Manéah
+Matuga	KE
+Machilipatnam	IN	Machilīpatnam
+Mukono	UG
+Mahesana	IN	Mahesāna
+Mahbubnagar	IN	Mahbūbnagar
+Mwene-Ditu	CD
+Mabalacat City	PH
+Miraflores	PE
+Mopti	ML
+Modena	IT
+Mobile	US
+Metro	ID
+Monywa	MM
+Mwala	KE
+Madanapalle	IN
+Meiktila	MM
+Marsa Matruh	EG	Marsá Maţrūḩ
+Myeik	MM
+Muelheim	DE	Mülheim
+Mansfield	GB
+Mansa	ZM
+Malayer	IR	Malāyer
+Malda	IN
+Mufulira	ZM
+Mahabad	IR	Mahābād
+Moratuwa	LK
+Miass	RU
+Mary	TM
+Mohali	IN
+Maicao	CO
+Murfreesboro	US
+Mu-se	MM
+Mthatha	ZA
+Musoma	TZ
+Moga	IN
+McKinney	US
+Mostaganem	DZ
+Miyakonojo	JP	Miyakonojō
+Madhyamgram	IN
+Malakal	SS
+Mytishchi	RU
+Mogi Guacu	BR	Mogi Guaçu
+Mejicanos	SV
+Manzanillo	MX
+Matsusaka	JP
+Marbella	ES
+Mariveles	PH
+Malabo	GQ
+Miskolc	HU
+Mit Ghamr	EG	Mīt Ghamr
+Musanze	RW
+Medinipur	IN	Medinīpur
+Malatia-Sebastia	AM
+Musashino	JP
+Malkajgiri	IN
+Madrid Centro	ES
+Marvdasht	IR
+Melitopol	UA
+Moreno	AR
+Mbanza Kongo	AO
+Mestre	IT
+Manama	BH
+Matanzas	CU
+Medea	DZ	Médéa
+Mesquite	US
+Moriguchi	JP
+Mbanza-Ngungu	CD
+Middlesbrough	GB
+Moro	PK
+Metairie Terrace	US
+Maykop	RU
+Mojokerto	ID
+Masai	MY
+Myingyan	MM
+Mandsaur	IN
+Mtwara	TZ
+Manjhand	PK
+Motherwell	ZA
+McAllen	US
+Mpumalanga	ZA
+Mian Channun	PK
+Metairie	US
+Mandya	IN
+Madhurampur Dehri	IN
+Miramar	US
+Minoh	JP
+Marivan	IR	Marīvān
+Mlolongo	KE
+Mingaladon	MM
+Maler Kotla	IN	Māler Kotla
+Madrid	CO
+Miandoab	IR	Mīāndoāb
+Marianao	CU
+Madinat Hamad	BH	Madīnat Ḩamad
+Milagro	EC
+Milton	CA
+Machiques	VE
+Midland	US
+Mingala Tangnyunt	MM
+Manokwari	ID
+Maijdi	BD
+Muricay	PH
+Majie	CN
+Martapura	ID
+Matsubara	JP
+Masaya	NI
+Mardin	TR
+Mandi Bahauddin	PK
+Mianwali	PK
+Malambo	CO
+Moanda	CD
+Magelang	ID
+Manzanillo	CU
+Mosquera	CO
+Mustafabad	IN	Mustafābād
+Mataro	ES	Mataró
+Murom	RU
+Maxixe	MZ
+Mothihari	IN	Mothīhāri
+Munuf	EG	Munūf
+Mailsi	PK
+Monza	IT
+Marand	IR
+Magangue	CO	Magangué
+Metz	FR
+Manas	KG
+Maastricht	NL
+Mubende	UG
+Mandoli	IN
+Madhyapur Thimi	NP
+Malindi	KE
+Modakeke	NG
+Marituba	BR
+Mohammad Shahr	IR	Moḩammad Shahr
+Madhavaram	IN
+Mandimba	MZ
+Miramar	MX
+Malita	PH
+Maghaghah	EG	Maghāghah
+Manolo Fortich	PH
+Manfalut	EG	Manfalūţ
+Midsayap	PH
+Moeng Yang	MM	Möng Yang
+Merauke	ID
+Muktsar	IN
+Masaka	UG
+Moncloa-Aravaca	ES
+Makumbako	TZ
+Mariara	VE
+My Hao	VN	Mỹ Hào
+Mendoza	AR
+Mingshui	CN
+Mandera	KE
+Maba	CN
+Miami Gardens	US
+Mengmao	CN
+Minatitlan	MX	Minatitlán
+Manacapuru	BR
+Marzahn	DE
+Mongu	ZM
+Mulhouse	FR
+Mbale	UG
+Montreuil	FR
+Maran	MY
+Mabopane	ZA
+Manzini	SZ
+Masindi	UG
+Matsuto	JP	Matsutō
+Manchester	US
+Mbombela	ZA
+Mendip	GB
+Maramag	PH
+Murrieta	US
+Marugame	JP
+Matagalpa	NI
+Mascara	DZ
+Maranguape	BR
+Mong Cai	VN	Móng Cái
+Muriae	BR	Muriaé
+Mishima	JP
+Mandurah	AU
+Maidstone	GB
+Mangalagiri	IN
+Mitrovice	XK	Mitrovicë
+Mianeh	IR	Mīāneh
+Mingachevir	AZ
+Mati	PH
+Mityana	UG
+Moratalaz	ES
+Miryalaguda	IN
+Mostar	BA
+Mazyr	BY
+Mazabuka	ZM
+Male	MV
+Mandaqui	BR
+Moers	DE
+Mormugao	IN
+Mitte	DE
+Maldonado	UY
+Mairipora	BR	Mairiporã
+Mbake	SN	Mbaké
+Mustafakemalpasa	TR	Mustafakemalpaşa
+Malappuram	IN
+Medina Estates	GH
+Mokopane	ZA
+Mezhdurechensk	RU
+Masjed Soleyman	IR	Masjed Soleymān
+Model Town	PK
+Menghuan	CN
+Myonggan-dong	KP	Myŏnggan-dong
+Manbij	SY
+Meihekou	CN
+Mafinga	TZ
+Minya al Qamh	EG	Minyā al Qamḩ
+Manavgat	TR
+Moron	AR	Morón
+Mahuva	IN
+Minab	IR	Mīnāb
+Meidling	AT
+Mission Viejo	US
+Manjeri	IN
+Munakata	JP
+Messaad	DZ
+Molenbeek-Saint-Jean	BE
+Magway	MM
+Monkayo	PH
+Maribor	SI
+Muroran	JP
+Mons	BE
+Mainpuri	IN
+Makrana	IN	Makrāna
+Mogi Mirim	BR
+Michurinsk	RU
+Monastir	TN
+Moa	CU
+Malacatan	GT	Malacatán
+Magadan	RU
+Maizuru	JP
+Mugla	TR	Muğla
+Miami Beach	US
+Muan	KR
+Manhuacu	BR	Manhuaçu
+Molarband	IN	Molārband
+Marl	DE
+Macon	US
+Meshgin Shahr	IR	Meshgīn Shahr
+Myitkyina	MM
+Meridian	US
+Mtwapa	KE
+Mihara	JP
+Mohammadiyeh	IR	Moḩammadīyeh
+Montelibano	CO	Montelíbano
+Masvingo	ZW
+Marudi	MY
+Mancherial	IN
+Mogok	MM
+Msaken	TN
+Masasi	TZ
+Modiin Ilit	IL
+Miaohang	CN
+Maitland	AU
+Muradnagar	IN	Murādnagar
+Mulongo	CD
+Marseille 13	FR
+Miragoane	HT	Miragoâne
+Mahoba	IN	Mahobā
+Micheng	CN
+Mudon	MM
+Mangaldan	PH
+Montero	BO
+Montepuez	MZ
+Mobara	JP
+Mogoditshane	BW
+Maumere	ID
+Maco	PH
+Madgaon	IN
+Midrand	ZA
+Maghnia	DZ
+Maladziecna	BY	Maladziečna
+Mishan	CN
+Menifee	US
+Menglang	CN
+Montreal-Nord	CA	Montréal-Nord
+Mayiladuthurai	IN
+Miaoli	TW
+Maduravoyal	IN
+Moncton	CA
+Melilla	ES
+Makoko	NG
+Mukachevo	UA
+Moriyama	JP
+Maun	BW
+Mehestan	IR
+Makeni	SL
+Munoz	PH	Muñoz
+Monte Chingolo	AR
+Madaripur	BD
+Melbourne	US
+Mackay	AU
+Mission	US
+Marilao	PH
+Moju	BR
+Margahayukencana	ID
+Mar del Tuyu	AR	Mar del Tuyú
+Mid-City	US
+Mansa	IN	Mānsa
+Minden	DE
+Montego Bay	JM
+Muhanga	RW
+Marj Al Hamam	JO
+Malapatan	PH
+Mus	TR	Muş
+Manono	CD
+Merced	US
+Minyat an Nasr	EG	Minyat an Naşr
+Mbalmayo	CM
+Madaba	JO	Mādabā
+Matay	EG	Maţāy
+Maple Ridge	CA
+Moldavanka	UA
+Moema	BR
+Maraimalainagar	IN
+Macaiba	BR	Macaíba
+Mhow	IN
+Muntilan	ID
+Malout	IN
+Mount Pleasant	US
+Mweka	CD
+Moabit	DE
+Mooca	BR
+Madido	ZM
+Mijas	ES
+Mountain View	US
+Meru	KE
+Manmad	IN	Manmād
+Miabi	CD
+Medford	US
+Mamou	GN
+Matao	BR	Matão
+Mossel Bay	ZA
+Marburg an der Lahn	DE
+Marseille 08	FR
+Mooka	JP
+Medininagar	IN
+Matala	AO
+Marsala	IT
+Marseille 15	FR
+Milpitas	US
+Mechelen	BE
+Mazatenango	GT
+Mandela	GH
+Matehuala	MX
+Mungyeong	KR
+Mafikeng	ZA
+Mawana	IN	Mawāna
+Marseille 09	FR
+Mmabatho	ZA
+Melong	CM
+Mineralnye Vody	RU
+Midyat	TR
+Matara	LK
+Manresa	ES
+Mbabane	SZ
+Maymana	AF
+Mashtul as Suq	EG	Mashtūl as Sūq
+Madhubani	IN
+Miki	JP
+Manteca	US
+Maozhou	CN
+Molepolole	BW
+Moroni	KM
+Mirpur Mathelo	PK
+Meagui	CI	Méagui
+Missouri City	US
+Msalatah	LY	Msalātah
+Majene	ID
+Mayagueez	PR	Mayagüez
+Majalengka	ID
+Minusinsk	RU
+Miyang	CN
+Marousi	GR	Maroúsi
+Myslowice	PL	Mysłowice
+Mariano Roque Alonso	PY
+Mbouda	CM
+Manikganj	BD	Mānikganj
+Migori	KE
+Minami-Alps	JP
+Madinat as Sadat	EG	Madīnat as Sādāt
+Medenine	TN
+Moanda	GA
+Markapur	IN	Mārkāpur
+Missoula	US
+Musashimurayama	JP
+Malumfashi	NG
+Mariano	PH
+Mykytivskyi	UA
+Maidenhead	GB
+Maebaru-chuo	JP	Maebaru-chūō
+Martil	MA
+Mauban	PH
+Muncie	US
+Mineiros	BR
+Mira Mesa	US
+Moquegua	PE
+Mertoyudan	ID
+Mithepur	IN	Mīthepur
+Merignac	FR	Mérignac
+Mangrol	IN	Māngrol
+Minamiarupusu	JP
+Mobarakeh	IR	Mobārakeh
+Mettupalayam	IN
+Mindelo	CV
+Magalang	PH
+Moriya	JP
+Mount Vernon	US
+Maple Grove	US
+Majadahonda	ES
+Moron	VE	Morón
+Macenta	GN
+Munnar	IN
+Mustamaee	EE	Mustamäe
+Minggang	CN
+Malkapur	IN	Malkāpur
+Mococa	BR
+Modasa	IN	Modāsa
+Montemorelos	MX
+Minchinabad	PK
+Melati	ID
+Mannargudi	IN
+Marysville	US
+Mansehra	PK
+Marondera	ZW
+Mandamarri	IN
+Muling	CN
+Moron	CU	Morón
+Mengyin	CN
+Mitoyo	JP
+Middletown	US
+Meleuz	RU
+Manhica	MZ	Manhiça
+Mecheria	DZ
+Maues	BR	Maués
+Massa	IT
+Meulaboh	ID
+Malanville	BJ
+Muncar	ID
+Montenegro	BR
+Maison Blanche	FR
+Mansfield	US
+Madera	US
+Molina de Segura	ES
+Mutengene	CM
+Montebello	US
+Machakos	KE
+Magong	TW
+Mpika	ZM
+Mangai	CD
+Mabai	CN
+Most	CZ
+Mitcham	GB
+Margate	GB
+Mercedes	AR
+Mila	DZ
+Medicine Hat	CA
+Melipilla	CL
+Mong Kok	HK
+Mahdasht	IR	Māhdāsht
+Moknine	TN
+Miaojie	CN
+Mohammadia	DZ
+Marechal Deodoro	BR
+Millcreek	US
+Minglanilla	PH
+Meshkin Dasht	IR	Meshkīn Dasht
+Mizan Teferi	ET	Mīzan Teferī
+Miyoshi	JP
+Marseille 14	FR
+Maputsoe	LS
+Mudu	CN
+Moca	DO
+Morada Nova	BR
+Malaybalay	PH
+Mora	CM
+Monterey Park	US
+Mdiq	MA
+Mariana	BR
+Mushie	CD
+Mojo	ET
+Mizusawa	JP
+Mateare	NI
+Malden	US
+Mbinga	TZ
+Monte Mor	BR
+Mokameh	IN
+Mujiayingzi	CN
+Motril	ES
+Mene Grande	VE
+Moramanga	MG
+Moore	US
+Matera	IT
+Midelt	MA
+Mangochi	MW
+Mirassol	BR
+Mirdif	AE
+Monze	ZM
+Martinez de la Torre	MX	Martínez de la Torre
+Mbale	KE
+Meriden	US
+Maqin County	CN
+Merida	ES	Mérida
+Masaurhi Buzurg	IN
+Metu	ET
+Mandideep	IN
+Molfetta	IT
+Mielec	PL
+Moelndal	SE	Mölndal
+Meiganga	CM	Meïganga
+Mikhaylovsk	RU
+Manaoag	PH
+Marietta	US
+Minami-Soma	JP	Minami-Sōma
+Mbera	MR
+Mpanda	BI
+Mikhaylovka	RU
+Menzel Bourguiba	TN
+Marseille 12	FR
+Mnihla	TN
+Mpondwe	UG
+Murakami	JP
+Myaungmya	MM
+Monte Alegre	BR
+Magsaysay	PH
+Moreno	BR
+Maocun	CN
+Mongagua	BR	Mongaguá
+Maulavi Bazar	BD	Maulavi Bāzār
+Manicore	BR	Manicoré
+Marinilla	CO
+Myaydo	MM
+Morley	GB
+Minbu	MM
+Macherla	IN	Mācherla
+Mulbagal	IN	Mulbāgal
+Midwest City	US
+Margate	US
+Mukandpur	IN
+Mafraq	JO
+Minokamo	JP
+Manfredonia	IT
+Muko	JP	Mukō
+Marseille 11	FR
+Malard	IR	Malārd
+Mettur	IN
+Morondava	MG
+Masinloc	PH
+Mafra	BR
+Mocoa	CO
+Mizuho	JP
+Mon Repos	TT
+Mendaha	ID
+Mutsu	JP
+Moncalieri	IT
+Mandapeta	IN
+Melo	UY
+Morningside Heights	US
+Mozambique	MZ
+My Drarga	MA
+Moonniyur	IN
+Mangina	CD
+Mpulungu	ZM
+Minamiuonuma	JP
+Madhupur	IN
+Mandla	IN	Mandlā
+Mawlai-Mawiong	IN	Mawlai-Mawïong
+Miyakojima	JP
+Mamoudzou	YT
+Meerbusch	DE
+Manzhouli	CN
+Mount Prospect	US
+Mundka	IN	Mūndka
+Meikle Earnock	GB
+Madhepura	IN
+Modica	IT
+Mahasamund	IN	Mahāsamund
+Margareten	AT
+Macclesfield	GB
+Maisons-Alfort	FR
+Mingcun	CN
+Mondlo	ZA
+Meaux	FR
+Mongo	TD
+Markala	ML
+Mercedes	PH
+Menemen	TR
+Montesilvano	IT
+Mubarakpur	IN
+Miryang	KR
+Medias	RO	Mediaş
+Mandi Dabwali	IN	Mandi Dabwāli
+Milford	US
+Muadamiyat al-Sham	SY
+Mariendorf	DE
+Malingshan	CN
+Maiquetia	VE	Maiquetía
+Mollet del Valles	ES	Mollet del Vallès
+Menden	DE
+Montauban	FR
+Mithi	PK
+Metrotown	CA
+Mansoura	DZ	Mansoûra
+Malungun	PH	Maluñgun
+Matamoros	MX
+Matilda Estate	SG
+Mudhol	IN
+Mouscron	BE
+Methuen	US
+Mokolo	CM
+Meybod	IR
+Mahdia	TN
+Mampong	GH
+Morumbi	BR
+Minnetonka	US
+Mikkeli	FI
+Morecambe	GB
+Maha Sarakham	TH
+Mazara del Vallo	IT
+Miura	JP
+Mott Haven	US
+Mandvi	IN	Māndvi
+Morrinhos	BR
+Marseille 10	FR
+Miyako	JP
+Martin	SK
+Musina	ZA
+Mannarakkat	IN	Mannārakkāt
+Metpalle	IN
+Monte Alto	BR
+Mao	TD
+Manaung	MM
+Merzifon	TR
+Matli	PK
+Mochudi	BW
+Modimolle	ZA
+Midori	JP
+Mui Ne	VN
+Mellit	SD
+Macaubas	BR	Macaúbas
+Monapo	MZ
+Minnetonka Mills	US
+Moyobamba	PE
+Masumbwe	TZ
+Merelani	TZ
+Merter Keresteciler	TR
+Metrogorodok	RU
+Monsanto	PT
+Marano di Napoli	IT
+Monchegorsk	RU
+Mbuguni	TZ
+Moss	NO
+Monroe	US
+Morong	PH
+Mihe	CN
+Maizhokunggar	CN
+Mpigi	UG
+Mankweng	ZA
+Mumbwa	ZM
+Majalgaon	IN
+Minot	US
+Mut	TR
+Murray	US
+Megion	RU
+Martaban	MM
+Maricopa	US
+Morar	IN	Morār
+Mahalapye	BW
+Molo	KE
+Maspeth	US
+Mao	DO
+Mahnar Bazar	IN
+Mishawaka	US
+Morden	GB
+Mit Salsil	EG	Mīt Salsīl
+McLean	US
+Maracaju	BR
+Mlada Boleslav	CZ	Mladá Boleslav
+Moyale	KE
+Monte Santo	BR
+Monte Carmelo	BR
+Merouana	DZ
+Mtsensk	RU
+Masbate	PH
+Montana	BG
+Mairinque	BR
+Matsulu	ZA
+Mozhga	RU
+Mission District	US
+Marseille 04	FR
+Marine Parade	SG
+Mata de Sao Joao	BR	Mata de São João
+Mandeville	JM
+Mattanur	IN
+Mentor	US
+Medak	IN
+Manakara	MG
+Mrirt	MA
+Muara Teweh	ID
+Maku	IR
+Medianeira	BR
+Middelburg	NL
+Manvi	IN	Mānvi
+Melle	DE
+Manglaur	IN
+Mangshi	CN
+Mislata	ES
+Myrnohrad	UA
+Merta	IN
+Mei Foo	HK
+Mkushi	ZM
+Mahmudabad	IN	Mahmudābād
+Mairena del Aljarafe	ES
+Milavittan	IN
+Mustafabad	PK
+Marromeu	MZ
+Masi-Manimba	CD
+Martigues	FR
+Middleton	GB
+Mauriti	BR
+Misterbianco	IT
+Minamiawaji	JP
+Mumias	KE
+Marseille 03	FR
+Mbulu	TZ
+Meddappakkam	IN
+Masagua	GT
+Mangbwalu	CD
+Mocimboa da Praia	MZ	Mocímboa da Praia
+Meiderich	DE
+Mafeteng	LS
+Mehkar	IN
+Mangaratiba	BR
+Moatize	MZ
+Mamanguape	BR
+Maroantsetra	MG
+Masuda	JP
+Monte Rosello	IT
+Mwandege	TZ
+Myawaddy	MM
+Marhanets	UA
+Montlucon	FR	Montluçon
+Marau	BR
+Maragogipe	BR
+May Pen	JM
+Maradu	IN
+Meudon	FR
+Marseille 05	FR
+Mae Sot	TH
+Mach	PK
+Mawlaik	MM
+Magdanly	TM
+Madinat Khalifah	QA	Madīnat Khalīfah
+Memari	IN	Memāri
+Merksem	BE
+Mantes-la-Jolie	FR
+Memmingen	DE
+Mbanga	CM
+Marino	IT
+Myski	RU
+Mieres	ES
+Malemba	CD
+Molodizhne	UA
+Morowa	JP
+Mutubas	EG	Muţūbas
+Merthyr Tydfil	GB
+Melmadai	IN
+Malvern	CA
+Muyuka	CM
+Mexico	PH
+Masalani	KE
+Mercedes	UY
+Maruobara	JP
+Malgobek	RU
+Miliana	DZ
+Marseille 06	FR
+Mouila	GA
+Miranda	CO
+Medgidia	RO
+Morshansk	RU
+Mahallat	IR	Maḩallāt
+Munsan	KR
+Moroleon	MX	Moroleón
+Milas	TR
+Mitsuke	JP
+Mariinsk	RU
+Monheim am Rhein	DE
+Malmesbury	ZA
+Moeng La	MM	Möng La
+Mkhuhlu	ZA
+Morgan Hill	US
+Mahbubabad	IN	Mahbūbābād
+Misawa	JP
+Maniwa	JP
+Moline	US
+Manacor	ES
+Machali	CL	Machalí
+Maubin	MM
+Mbala	ZM
+Minamishimabara	JP
+Mali	CN
+Myanaung	MM
+Mucuri	BR
+Malianzhuang	CN
+Mentakab	MY
+Moorhead	US
+Maquela do Zombo	AO
+Montenegro	CO
+Maragondon	PH
+Manica	MZ
+Mount Laurel	US
+Mahe	IN	Mahē
+Manassas	US
+Manjo	CM
+Misserete	BJ	Missérété
+Marovoay	MG
+Mankesim	GH
+Manicaragua	CU
+Mission	CA
+Mirafiori Nord	IT
+Massiogo	ML
+Marana	US
+Masantol	PH
+Mankhul	AE	Mankhūl
+Mitsukaido	JP	Mitsukaidō
+Mirzapur	BD	Mirzāpur
+Malilipot	PH
+Merano	IT
+Mankato	US
+Morris Heights	US
+Marseille 01	FR
+Muana	BR	Muaná
+Meftah	DZ
+Minamiashigara	JP
+Mozdok	RU
+Manurewa	NZ
+Mboro	SN
+Mehana	NE	Méhana
+Maplewood	US
+Mai Dich	VN	Mai Dịch
+Manapparai	IN
+Mukdahan	TH
+Mutang	CN
+Molina	CL
+Mirny	RU
+Murtajapur	IN	Murtajāpur
+Mamatid	PH
+Marcianise	IT
+Maihar	IN
+Marlboro	US
+Mapusa	IN
+Maerkisches Viertel	DE	Märkisches Viertel
+Mastaga	AZ	Maştağa
+Maner	IN
+Malur	IN	Mālūr
+Mayyanad	IN	Mayyanād
+Mappilaiurani	IN
+Mahanoro	MG
+Melur	IN
+Mapinga	TZ
+Mlowo	TZ
+Massakory	TD
+Mingshan	CN
+Minawa	JP
+Marlborough	US
+Montclair	US
+Morohongo	JP	Morohongō
+Maarssen	NL
+Mangalia	RO
+Metlili Chaamba	DZ
+Myrhorod	UA
+Murshidabad	IN	Murshidābād
+Mettmann	DE
+Manakunnam	IN
+Mibu	JP
+Mehendiganj	BD
+Moeroen	MN	Mörön
+Mentiri	BN
+Mangbang	CN
+Miranda de Ebro	ES
+Mantua	IT
+Mukondapalli	IN	Mūkondapalli
+Muravlenko	RU
+Manggar	ID
+Moeng Yawng	MM	Möng Yawng
+Metlaoui	TN
+Maintal	DE
+Minakuchicho-matoba	JP	Minakuchichō-matoba
+Melun	FR
+Menzel Temime	TN
+Majenang	ID
+Marataizes	BR
+Missira	GW
+Mikolow	PL	Mikołów
+Massy	FR
+Montrouge	FR
+Minas	UY
+Marcq-en-Baroeul	FR	Marcq-en-Barœul
+Melchor Ocampo	MX
+Millerovo	RU
+Manhattan Valley	US
+Muskogee	US
+Mirriah	NE
+Miyoshidai	JP
+Muskegon	US
+Murata	JP
+Maibara	JP
+Miaozi	CN
+Martinez	US
+Malavalli	IN
+Muehlhausen	DE	Mühlhausen
+Mabote	LS
+Masamba	ID
+Madaoua	NE
+Maudaha	IN
+Mateus Leme	BR
+Mango	TG
+Monopoli	IT
+Mombaca	BR	Mombaça
+Mizunami	JP
+Massape	BR	Massapê
+Martina Franca	IT
+Machado	BR
+Mae Chan	TH
+Matozinhos	BR
+Milton	US
+Mandeni	ZA
+Muang Phonsavan	LA	Muang Phônsavan
+Monrovia	US
+Matamey	NE
+Malayinkeezhu	IN
+Morsi	IN
+Marion	US
+Mei Foo Sun Chuen	HK
+Monterotondo	IT
+Mananara	MG
+Mableton	US
+Minsk Mazowiecki	PL	Mińsk Mazowiecki
+Melito di Napoli	IT
+Muizenberg	ZA
+Missao Velha	BR	Missão Velha
+Marratxi	ES	Marratxí
+Malbork	PL
+Mudong	CN
+Medina Gounas	SN	Médina Gounas
+Mendez-Nunez	PH	Mendez-Nuñez
+Mission Bend	US
+Matale	LK
+Mungeli	IN
+Masohi	ID
+Mangotsfield	GB
+Maia	PT
+Modugno	IT
+Mellunkylae	FI	Mellunkylä
+Mechanicsville	US
+Mersa	ET
+Mattapan	US
+Marsabit	KE
+Maasmechelen	BE
+Mim	GH
+Mont-de-Marsan	FR
+Mrauk U	MM
+Menomonee Falls	US
+Moorpark	US
+Maspalomas	ES
+Mahalingpur	IN	Mahālingpur
+Malpura	IN	Mālpura
+Mooresville	US
+Marseille 07	FR
+Mokokchung	IN	Mokokchūng
+Madayi	IN	Mādāyi
+Mulia	ID
+Michalovce	SK
+Marignane	FR
+Miyama	JP
+Minamiboso	JP	Minamibōsō
+Manhattan Beach	US
+Mannar	LK
+Marialva	BR
+Madipakkam	IN
+Mirasierra	ES
+Montelimar	FR	Montélimar
+Medchal	IN
+Misungwi	TZ
+Macon	FR	Mâcon
+Marvila	PT
+Mahemdavad	IN	Mahemdāvād
+Mapo	CN
+Mount Waverley	AU
+Manali	IN
+Merrillville	US
+Mazarron	ES	Mazarrón
+Matinhos	BR
+Milange	MZ
+Moussoro	TD
+Magaria	NE
+Marancheri	IN	Māranchēri
+Magu	TZ
+Malakwal City	PK
+Marijampole	LT	Marijampolė
+Mlimba	TZ
+Miaoyu	CN
+Merseburg	DE
+Mokambo	CD
+Merritt Island	US
+Mascouche	CA
+Mirabel	CA
+Malakwal	PK
+Mildura	AU
+Maddaloni	IT
+Makouda	DZ
+Mandaguari	BR
+Miercurea-Ciuc	RO
+Minas de Matahambre	CU
+Margate	ZA
+Macuelizo	HN
+Mechraa Bel Ksiri	MA
+Maravatio de Ocampo	MX	Maravatío de Ocampo
+Miramar	AR
+Manipal	IN
+Mehidpur	IN
+Mae do Rio	BR	Mãe do Rio
+Manapla	PH
+Matuail	BD	Mātuail
+Mahriz	IR	Mahrīz
+Mugnano di Napoli	IT
+Muddebihal	IN	Muddebihāl
+Meppen	DE
+Malajkhand	IN
+Miyashiro	JP
+Mawlamyinegyunn	MM
+Mimico	CA
+Matoes	BR	Matões
+McMinnville	US
+Moose Jaw	CA
+Miguel Alves	BR
+Madruga	CU
+Marmaris	TR
+Mie	JP
+Maubeuge	FR
+Mirafiori Sud	IT
+Mount Hagen	PG
+Maromandia	MG
+Morro do Chapeu	BR	Morro do Chapéu
+Modrany	CZ	Modřany
+Maruoka	JP
+Mussende	AO
+Mlonggo	ID
+Madikeri	IN
+Mulleriyawa	LK
+Mukah	MY
+Mawang	CN
+Montcada i Reixac	ES
+Menlo Park	US
+Monteiro	BR
+Macuba	RW
+Mohnyin	MM
+Myszkow	PL	Myszków
+Maragogi	BR
+Manghit	UZ
+Muhammadabad	IN	Muhammadābād
+Mtubatuba	ZA
+Marrero	US
+Minamikyushu	JP
+Manendragarh	IN
+Manitowoc	US
+Minskyi Masyv	UA
+Mount Pleasant	CA
+Monaco	MC
+Mt Pleasant	CA
+Marks	RU
+Motosu	JP
+Mutuali	MZ	Mutuáli
+Miranda	VE
+Moninnpebougou	ML	Moninnpébougou
+Minamisatsuma	JP
+Mira Taglio	IT
+Motherwell	GB
+Maassluis	NL
+Mushabani	IN	Mushābani
+Moerfelden-Walldorf	DE	Mörfelden-Walldorf
+Mount Lebanon	US
+Mamun	IN
+Maloyaroslavets	RU
+Mason	US
+Mol	BE
+Midvale	US
+Manuguru	IN
+Muttayyapuram	IN	Muttayyāpuram
+Mateur	TN
+Manwath	IN
+Mazeikiai	LT
+Mixia	CN
+Mawu	CN
+Madhapar	IN
+Macia	MZ
+Marienfelde	DE
+Masyaf	SY	Maşyāf
+Manamadurai	IN
+Massillon	US
+Macuspana	MX
+Meschede	DE
+Mascalucia	IT
+Mannanchori	IN	Mannanchōri
+Macau	BR
+Montgomery Village	US
+Meerpet	IN
+Manouba	TN
+Midoun	TN
+Makhdumpur	IN
+Medicilandia	BR	Medicilândia
+Mahallat Damanah	EG	Maḩallat Damanah
+Menen	BE
+Mamu Kanjan	PK
+Maur	IN
+Mahmudabad	IR	Maḩmūdābād
+Milazzo	IT
+Momostenango	GT
+Mariakani	KE
+Megarine	DZ
+Morrelgonj	BD
+Mchinji	MW
+Mundelein	US
+Mozhaysk	RU
+Mount Juliet	US
+Michigan City	US
+Mandaguacu	BR	Mandaguaçu
+Marapong	ZA
+Mariahilf	AT
+Maluso	PH
+Mangistau	KZ
+Maralal	KE
+Mvomero	TZ
+Mehdya	MA
+Merzig	DE
+Mankachar	IN	Mankāchar
+Myrtle Beach	US
+Malakanagiri	IN
+Mimarsinan	TR
+Mangrul Pir	IN	Mangrūl Pīr
+Miami Lakes	US
+Motala	SE
+Magba	CM
+Minase	JP
+Mamporal	VE
+Massafra	IT
+Mompos	CO	Mompós
+Manavadar	IN	Mānāvadar
+Macerata	IT
+Mpophomeni	ZA
+Madurantakam	IN	Madurāntakam
+Morgantown	US
+Meppel	NL
+Matthews	US
+Mednogorsk	RU
+Mont Kiara	MY
+Mudbidri	IN	Mūdbidri
+Mohyliv-Podilskyy	UA
+Maharaganj	IN	Mahārāganj
+Masaki-cho	JP	Masaki-chō
+Mairo Inya	KE
+Manises	ES
+Murzuk	LY
+Mizque	BO
+Mehar	PK
+Mambali	TZ
+Muvattupuzha	IN
+Manawar	IN	Manāwar
+Myoko	JP
+Mporokoso	ZM
+Mosonmagyarovar	HU	Mosonmagyaróvár
+Madukkarai	IN
+Mengla	CN
+Mampikony	MG
+Motomiya	JP
+Maroubra	AU
+Musiri	IN
+Madison Heights	US
+Mugala	CN
+Muborak	UZ
+Minudasht	IR	Mīnūdasht
+Meskiana	DZ
+Montijo	PT
+Maros	ID
+Masany	UA
+Matveyevskoye	RU
+Mikhalkovo	RU
+Mount Hampden	ZW
+Mpwapwa	TZ
+Multai	IN
+Marhaura	IN
+Marigliano	IT
+Metamorfosi	GR	Metamórfosi
+Malvar	PH
+Mitu	CO	Mitú
+Mukerian	IN	Mukeriān
+Mandali	IQ	Mandalī
+Mavoor	IN
+Mookgophong	ZA
+Mathba	BD
+Mahlsdorf	DE
+Morales	CO
+Minad	IN	Mīnād
+Micolene	MZ
+Meijiang	CN
+Muvattupula	IN	Mūvattupula
+Mount Pleasant West	CA
+Menton	FR
+Miranpur Katra	IN	Mīrānpur Katra
+Mekla	DZ
+Merrylands	AU
+Middle Village	US
+Morristown	US
+Mharal Bk	IN
+Mainaguri	IN	Maināguri
+Montalban	VE	Montalbán
+Mzimba	MW
+Minamata	JP
+Malakoff	FR
+Muritiba	BR
+Mlawa	PL	Mława
+Mlandizi	TZ
+Marfil	MX
+Morozovsk	RU
+Mbandjok	CM
+Machiya	JP
+Majorna	SE
+Mapun	PH
+Mehoni	ET
+Morigaon	IN
+Madhugiri	IN
+Makak	CM
+Mahendragarh	IN
+Mudalgi	IN
+Mao	ES	Maó
+Monterusciello	IT
+Muikamachi	JP
+Mendi	ET	Mendī
+Mastung	PK
+Mioveni	RO
+Milford Mill	US
+Maki	JP
+Manhala	PK
+Mugumu	TZ
+Mariel	CU
+Mullaittivu	LK
+Mollendo	PE
+Meyzieu	FR
+Manoharpur	IN
+Marinha Grande	PT
+Masterton	NZ
+Montbeliard	FR	Montbéliard
+Manyama	ZM
+Minacu	BR	Minaçu
+Matsubushi	JP
+Maddur	IN	Maddūr
+Moriki	NG
+Makuhari	JP
+Maiurno	SD
+Mill Park	AU
+Murliganj	IN	Murlīganj
+Mondragone	IT
+Mukher	IN
+Marghera	IT
+Manga	BF
+Motipur	IN
+Mouzaia	DZ	Mouzaïa
+Mangere East	NZ
+Muehlheim am Main	DE	Mühlheim am Main
+Milak	IN
+Majayjay	PH
+Meissen	DE
+Makutano	KE
+Maryville	US
+Marapanim	BR
+Mananwala	PK
+Miracema	BR
+Massaguet	TD
+Mehlville	US
+Monterey	US
+Minjur	IN	Mīnjūr
+Mytilene	GR
+Mavelikara	IN	Māvelikara
+Maisi	CU	Maisí
+McCully - Moiliili	US
+Millville	US
+Miranda	BR
+Mandi	IN
+Metepec	MX
+Monroeville	US
+Miguel Pereira	BR
+Miyaodai	JP
+Massama	PT	Massamá
+Machagai	AR
+Matosinhos	PT
+Mima	JP
+Mkuranga	TZ
+Mranggen	ID
+Mirnyy	RU
+Melrose	US
+Muswell Hill	GB
+Mirandopolis	BR	Mirandópolis
+Missour	MA
+Morro Agudo	BR
+Mocimboa	MZ	Mocímboa
+Maywood	US
+Melgaco	BR	Melgaço
+Martorell	ES
+Moron de la Frontera	ES	Morón de la Frontera
+Mosman	AU
+Marpole	CA
+Muchun	TJ
+Margasari	ID
+Moncao	BR	Monção
+Melton Mowbray	GB
+Mahna	IN
+Matam	SN
+Menuma	JP
+Mponela	MW
+Mathur	IN
+Mantena	BR
+Mutum	BR
+Mililani Town	US
+Marshalltown	US
+Magadi	IN	Māgadi
+Mertule Maryam	ET
+Mekhe	SN	Mékhé
+Mulchen	CL	Mulchén
+Mechernich	DE
+Mahad	IN	Mahād
+Mae Sai	TH
+Maryborough	AU
+Maevatanana	MG
+Moothakunnam	IN
+Malekan	IR	Malekān
+Malkara	TR
+Madang	PG
+Manduria	IT
+Muhorro	UG
+Miranpur	IN	Mīrānpur
+Maryland Heights	US
+Mazhan	CN
+Mason City	US
+Malarguee	AR	Malargüe
+Mandirituba	BR
+May Cadera	ET
+Mueda	MZ
+Minami-oi	JP	Minami-ōi
+Mocajuba	BR
+Moyotzingo	MX
+Manari	BR
+Malinyi	TZ
+Maersta	SE	Märsta
+Miandrarivo	MG
+Maghull	GB
+Mapalo	ZM
+Mundo Novo	BR
+Margherita	IN
+MacPherson	SG
+Muniz	AR	Muñiz
+Misantla	MX
+Mut	EG	Mūţ
+Muehlacker	DE	Mühlacker
+Mahina	ML
+Merrimack	US
+Mtinko	TZ
+Mananjary	MG
+Muntok	ID
+Monfalcone	IT
+Marabella	TT
+Mamidalapadu	IN	Māmidālapādu
+Montebelluna	IT
+McHenry	US
+Manihari	IN	Manihāri
+Makubetsu	JP
+Magdalena de Kino	MX
+Moscardo	ES	Moscardó
+Mukai-awagasaki	JP
+Milliken	CA
+Manasa	IN	Manāsa
+Mevasseret Tsiyyon	IL
+Mutukula	TZ
+Maramba	TZ
+Magna	US
+Mesagne	IT
+Mansfield City	US
+Mauganj	IN
+Marneuli	GE
+Mitha Tiwana	PK
+Montigny-les-Metz	FR	Montigny-lès-Metz
+Metallostroy	RU
+Matoury	GF
+Murugampalaiyam	IN	Murugampālaiyam
+Medina	US
+Mon	IN
+Moutsamoudou	KM
+Miyawaka	JP
+Mendi	PG
+Mirganj	IN
+Mungaoli	IN
+Matsubase	JP
+Marolambo	MG
+Maatkas	DZ	Maâtkas
+Marrickville	AU
+Magugu	TZ
+Marroquina	ES
+Maravilha	BR
+Misburg	DE
+Malazgirt	TR
+Mahates	CO
+Matundasi	TZ
+Mashiko	JP
+Muttanampalaiyam	IN	Muttanampālaiyam
+Mercedes Norte	CR
+Mehsi	IN
+Mangaldai	IN
+Montreux	CH
+Melgar	CO
+Maracana	BR	Maracanã
+Marin	ES	Marín
+Murici	BR
+Mannachanallur	IN
+Milagres	BR
+Miguel Calmon	BR
+Megrine	TN	Mégrine
+Muhamma	IN
+Mulamthuruthy	IN
+Maao	PH
+Maksenyit	ET
+Marco	BR
+Marseille 02	FR
+Mornington	AU
+Mussoorie	IN
+Machachi	EC
+Monsefu	PE	Monsefú
+Melouza	DZ
+Mogtedo	BF	Mogtédo
+Maple Valley	US
+Mechcheri	IN
+Mufumbwe	ZM
+Marcavelica	PE
+Mint Hill	US
+Metemma	ET
+Malinau	ID
+Mochibaru	JP
+Mount Gambier	AU
+Meadow Woods	US
+Mar de Ajo	AR	Mar de Ajó
+Meckenheim	DE
+Mehndawal	IN	Mehndāwal
+Mmopone	BW
+Mul	IN	Mūl
+Moskhaton	GR	Moskháton
+Motatan	VE	Motatán
+Malemba-Nkulu	CD
+Mwinilunga	ZM
+Majuro	MH
+Mpongwe	ZM
+Melrose Park	US
+Markkleeberg	DE
+Machhlishahr	IN	Machhlīshahr
+Mata Grande	BR
+Maaseik	BE
+Middle River	US
+Mostovskoy	RU
+Murree	PK
+Malyn	UA
+Mako	HU	Makó
+Mauldin	US
+Mugalivakkam	IN
+Mosbach	DE
+Moscow	US
+Mercer Island	US
+Mogaung	MM
+Manyoni	TZ
+Marayur	IN
+Marina di Carrara	IT
+Mhalamba	TZ
+Mian Sahib	PK
+Midstream	ZA
+Mostytskyi Masyv	UA
+Muang Xay	LA
+Marutharod	IN	Marutharōd
+Mundargi	IN
+Machhiwara	IN	Māchhīwāra
+Mehal Meda	ET	Mehal Mēda
+Martinopolis	BR	Martinópolis
+Muthutala	IN
+Mahwa	IN
+Makokou	GA
+Manikchari	BD
+Market Harborough	GB
+Muskego	US
+Minning	CN
+Muktagacha	BD	Muktāgācha
+Mola di Bari	IT
+Mont-Dore	NC
+Monte Caseros	AR
+Martos	ES
+Marcovia	HN
+Manibaug Pasig	PH
+Mortsel	BE
+Mediouna	MA
+Maga	CM
+Materi	BJ	Matéri
+Mimoso do Sul	BR
+Maheshwar	IN
+Minas Novas	BR
+Midland	CA
+Meenambakkam	IN
+Matriz de Camaragibe	BR
+Muret	FR
+Massinga	MZ
+Maharajgani	IN	Mahārājgani
+Moulay Ali Cherif	MA
+Mayang Imphal	IN	Mayāng Imphāl
+Madaya	MM
+Mahmutlar	TR
+Marcos Juarez	AR	Marcos Juárez
+Miramas	FR
+Margaret Drive	SG
+Mhaswad	IN
+Mambuk	ET
+Medjez el Bab	TN
+Monte Siao	BR	Monte Sião
+Moribabougou	ML
+Mossuril	MZ
+Morrumbala	MZ
+Matai	TZ
+Morfou	CY	Mórfou
+Molins de Rei	ES
+Mahwah	US
+Morinda	IN
+Morphett Vale	AU
+Moinesti	RO	Moineşti
+My Khe	VN	Mỹ Khê
+My Lai	VN	Mỹ Lại
+Mile End	CA
+Muscatine	US
+Morombe	MG
+Mayabandar	IN	Māyābandar
+Miano	IT
+Mamburao	PH
+Macaparana	BR
+Miranda do Norte	BR
+Makronia	IN
+Mosopa	BW
+Montfermeil	FR
+Marshall	US
+Morrisville	US
+Makongolosi	TZ
+Monteros	AR
+Mkoani	TZ
+Mgandu	TZ
+Muluppilagadu	IN
+Marcinelle	BE
+Macas	EC
+Mariani	IN	Mariāni
+Musselburgh	GB
+Maintirano	MG
+Min Ga Lar Don Zay	MM
+Matsuura	JP
+Mairwa	IN
+Malema	MZ
+Mojoagung	ID
+Mudkhed	IN
+Mojui dos Campos	BR	Mojuí dos Campos
+Muang Sing	LA
+Manjakandriana	MG
+Malpe	IN
+Maghar	IL	Maghār
+Mosta	MT
+Mikuni	JP
+Mandal	IN	Māndal
+Megara	GR	Mégara
+Manesar	IN	Mānesar
+Morton Grove	US
+McDonough	US
+Manglai	CN
+Metahara	ET	Metahāra
+Maria la Baja	CO	María la Baja
+Marikana	ZA
+Maldon	GB
+Monte Estoril	PT
+Mernda	AU
+Misburg-Nord	DE
+Monoharpur	IN
+Manoa	US
+Mandawa	IN	Mandāwa
+Maharajpur	IN	Mahārājpur
+Mangere	NZ
+Millau	FR
+Mwadui	TZ
+Marampilly	IN
+Mine	JP
+Motul	MX
+Macomia	MZ
+Mabehiri	CI	Mabéhiri
+Muggio	IT	Muggiò
+Marki	PL
+Mudanya	TR
+Masis	AM
+Mequon	US
+Mattigiri	IN
+Morrisania	US
+Middleborough	US
+Massawa	ER
+Moulins	FR
+Mont-Saint-Aignan	FR
+Mooroolbark	AU
+Montecalvario	IT
+Mansalay	PH
+maalot Tarshiha	IL	maalot Tarshīhā
+Montilla	ES
+Mons-en-Baroeul	FR	Mons-en-Barœul
+Munster	US
+Mombetsu	JP
+Motomachi	JP
+Mendeleyevsk	RU
+Machesney Park	US
+Morgan Park	US
+Montgeron	FR
+Millbrae	US
+Maisons-Laffitte	FR
+Manuel Ojinaga	MX
+Melissia	GR	Melíssia
+Mudgal	IN
+Madhira	IN
+Medeiros Neto	BR
+Matinkylae	FI	Matinkylä
+Mingda	CN
+Meda	IT
+Mariano Comense	IT
+Matabhanga	IN	Mātābhānga
+Maple Heights	US
+Moche	PE
+Magenta	IT
+Medvedevo	RU
+Morley	AU
+Murayama	JP
+Mutxamel	ES
+Mejorada del Campo	ES
+Moscavide e Portela	PT
+Mount Pearl	CA
+Massarosa	IT
+Molde	NO
+Mazouna	DZ
+Manjai Kunda	GM
+Motru	RO
+Midlothian	US
+Malvern East	AU
+Mutuipe	BR	Mutuípe
+Monte Aprazivel	BR	Monte Aprazível
+Mariahu	IN	Mariāhu
+Menzel Jemil	TN
+Montecarlo	AR
+Massey	NZ
+Massey East	NZ
+Manage	BE
+Mayahi	NE
+Maua	KE
+Mansourah	DZ
+Metzingen	DE
+Mena	ET
+Moskovskiy	TJ
+Merrick	US
+Maldegem	BE
+Moses Lake	US
+Moloto South	ZA
+Mazagao	BR	Mazagão
+Marakkanam	IN
+Matinha	BR
+Maguan	CN
+Maswa	TZ
+Mersing	MY
+Maliana	TL
+Marsiling	SG
+Mogliano Veneto	IT
+Mahmudabad Nemuneh	IR	Maḩmūdābād Nemūneh
+Meinerzhagen	DE
+Menderes	TR
+Mragowo	PL	Mrągowo
+Monreale	IT
+Makurazaki	JP
+Marsberg	DE
+Malanday	PH
+Moncada	ES
+Muzambinho	BR
+Mondovi	IT	Mondovì
+Mbaiki	CF	Mbaïki
+Mulavukad	IN
+Mangalvedha	IN
+Maniyur	IN	Māniyūr
+Mamuniyeh	IR	Māmūnīyeh
+Mossaka	CG
+Musan-up	KP	Musan-ŭp
+Mooi River	ZA
+Muthupet	IN
+Monor	HU
+Mile	ET	Mīlē
+Mogan	ES	Mogán
+Massapequa	US
+Maamba	ZM
+Munderi	IN
+Mwanhuzi	TZ
+Mungo	AO
+Miandrivazo	MG
+Macarani	BR
+Maracacume	BR	Maracaçumé
+Meiningen	DE
+Mandalgarh	IN	Māndalgarh
+Mount Barker	AU
+Mhango	TZ
+Medina del Campo	ES
+Mari	BR
+Muradabad Pahari	IN	Murādābād Pahāri
+Mahadula	IN	Mahādula
+Masatepe	NI
+Madre de Deus	BR
+Moulares	TN	Moularès
+Matupa	BR	Matupá
+Marang	MY
+Michle	CZ
+Mandan	US
+Madonna di Campagna	IT
+Manosque	FR
+Mandawar	IN	Mandāwar
+Mahgawan	IN	Mahgawān
+Marquette	US
+Maro	TD
+Muara Bungo	ID
+Marina	US
+Mukilteo	US
+Morayfield	AU
+Merefa	UA
+Moussadougou	CI
+Montmorency	FR
+Mokwa	NG
+Molave	PH
+Mililani Mauka	US
+Muxaluando	AO
+March	GB
+Mirador	BR
+Maesteg	GB
+Mahdishahr	IR
+Mountlake Terrace	US
+Mindouli	CG
+Maentsaelae	FI	Mäntsälä
+Marthandam	IN
+Monte Santo de Minas	BR
+Minas	CU
+Moniquira	CO	Moniquirá
+Milwaukie	US
+Maai Mahiu	KE
+Mai	KE
+Maracena	ES
+Malaba	UG
+Mayuge	UG
+Mino	JP
+Muthukulam	IN
+Mountain Brook	US
+Makueni Boma	KE
+Moedling	AT	Mödling
+Metouia	TN	Métouia
+Manlleu	ES
+Madattukkulam	IN
+Manhumirim	BR
+Murphy	US
+Moreni	RO
+Morteros	AR
+Makoua	CG
+Michelena	VE
+Mazinde	TZ
+Mairena del Alcor	ES
+Moss Park	CA
+Mehdiabad	AZ
+Maham	IN
+Mit Abu Ghalib	EG	Mīt Abū Ghālib
+Maniar	IN
+Muong Lay	VN	Mường Lay
+Miyata	JP
+Maracas	BR	Maracás
+Mafemani	ZA
+Mamfe	CM
+Mahajeran	IR	Mahājerān
+Mwanza	MW
+Mundra	IN
+Manay	PH
+Monte Azul	BR
+Melnik	CZ	Mělník
+Maradong	MY
+Monguno	NG
+Malangawa	NP	Malaṅgawā
+Mahd adh Dhahab	SA
+Meylan	FR
+Muriti	TZ
+Matui	TZ
+Mustang	US
+Montceau-les-Mines	FR
+Monserrato	IT
+Ma Tau Wai	HK
+Montville Center	US
+Mers el Kebir	DZ
+Morwa	IN
+Medina	BR
+Millburn	US
+Murrysville	US
+Mau Aimma	IN
+Mabare	UG
+Maksi	IN
+Mezcales	MX
+Mahembe	RW
+Mill Creek	US
+Miamisburg	US
+Mossingen	DE	Mössingen
+Makuyuni	TZ
+Matongo	TZ
+Mikumi	TZ
+Montecanal	ES
+Muheza	TZ
+Mantes-la-Ville	FR
+Mokena	US
+Morsang-sur-Orge	FR
+Mariners Harbor	US
+Moirang	IN	Moirāng
+Mulgrave	AU
+Malaga	CO	Málaga
+Matyasfoeld	HU	Mátyásföld
+Madalena	BR
+Monino	RU
+Mount Martha	AU
+Marblehead	US
+Minamishibetsucho	JP	Minamishibetsuchō
+Massy	KG
+Meyrin	CH
+Marchena	ES
+Moncao	PT	Monção
+Muramatsu	JP
+Mokeri	IN	Mokēri
+Maywood	CA
+Miracatu	BR
+Mishohirajo	JP	Mishōhirajō
+Mankono	CI
+Moguer	ES
+Monforte de Lemos	ES
+Madisonville	US
+Mulakumud	IN	Mulakumūd
+Murrupula	MZ
+Magamaga	UG
+Maposeni	TZ
+Malabanban Norte	PH
+McKeesport	US
+Miguelopolis	BR	Miguelópolis
+Mahan	IR	Māhān
+Methukummal	IN
+Mayen	DE
+Mamaroneck	US
+Mandelia	TD
+Magumeri	NG
+Melksham	GB
+Maholi	IN
+Mahapleu	CI
+Mangalam	IN
+Manyinga	ZM
+Marechal Thaumaturgo	BR
+Mancio Lima	BR	Mâncio Lima
+Makabe	JP
+Mandelieu-la-Napoule	FR
+Manati	CO	Manatí
+Maduraivayal	IN
+Matteson	US
+Manzanares	ES
+Manshiyat al Qanatir	EG	Manshīyat al Qanāţir
+Mene de Mauroa	VE
+Misilmeri	IT
+Mezotur	HU	Mezőtúr
+Metapan	SV	Metapán
+Mineola	US
+Mandiana	GN
+Mossendjo	CG
+Mir Pur Turk	IN
+Marupe	LV	Mārupe
+Marina di Massa	IT
+Magomeni	TZ
+Menzel Abderhaman	TN
+Maple Shade	US
+Marmande	FR
+Montrose	US
+Mtwango	TZ
+Marion Oaks	US
+Monte Llano	DO
+Mukamira	RW
+Moana	ES	Moaña
+Maurepas	FR
+Maatmeur	TN
+Morales	GT
+Melville	US
+Middleton	US
+Mougins	FR
+Mengman	CN
+Mont-Royal	CA
+Milledgeville	US
+Matiari	PK
+Mulgund	IN
+Montanha	BR
+Marturu	IN	Martūru
+Manismata	ID
+Manga	BR
+Manchar	IN
+Marahra	IN	Mārahra
+Mo i Rana	NO
+Mundgod	IN
+Malvan	IN	Mālvan
+Mangnai Zhen	CN
+Maliuzui	CN
+Mayfield Heights	US
+Maithon	IN
+Matiri	TZ
+Mallasamudram	IN
+Manturovo	RU
+Malacky	SK
+Mirfield	GB
+Moyo	UG
+Mount Greenwood	US
+Maqanshy	KZ
+Magole	TZ
+Marechal Floriano	BR
+Mount Eliza	AU
+Murbad	IN	Murbād
+Mission Hill	US
+Mateszalka	HU	Mátészalka
+Mohacs	HU	Mohács
+Monselice	IT
+Montevarchi	IT
+Miedzyrzecz	PL	Międzyrzecz
+Mamsapuram	IN
+Merlimau	MY
+Mangattidam	IN
+Marshfield	US
+Myenigon	MM
+Mairi	BR
+Mugina	RW
+Marquard	ZA
+Mitry-Mory	FR
+Morros	BR
+Matipo	BR	Matipó
+Mennzel Bou Zelfa	TN
+Macomb	US
+Morro da Fumaca	BR	Morro da Fumaça
+Mead Valley	US
+Marktoberdorf	DE
+Meise	BE
+Myo Thit Ka	MM
+Mirangaba	BR
+Malgrat de Mar	ES
+Moelln	DE	Mölln
+Mukandgarh	IN
+Mandapam	IN
+Monsey	US
+Mechouar-Kasba	MA	Méchouar-Kasba
+Malakhovka	RU
+Myyrmaeki	FI	Myyrmäki
+Minakami	JP
+Moram	IN
+Mitake	JP
+Montecristi	EC
+Majhiaon Kalan	IN	Majhiāon Kalān
+Maroochydore	AU
+Mansfield Woodhouse	GB
+Mouyondzi	CG
+Mauguio	FR
+Mount Isa	AU
+Maasin	PH
+Meadowbrook	US
+McAlester	US
+Mori	JP
+Martigny-Ville	CH
+Milpa Alta	MX
+Maraa	BR	Maraã
+Marlow	GB
+Makakilo	US
+Mitras Poniente	MX
+Morlanwelz-Mariemont	BE
+Marktredwitz	DE
+Montagu	ZA
+Mignoure	CI	Mignouré
+Muniz Freire	BR
+Monte Azul Paulista	BR
+Moonak	IN
+Mattoon	US
+Matelandia	BR	Matelândia
+Mullheim	DE	Müllheim
+Mucajai	BR	Mucajaí
+Madavan	IR	Mādavān
+Machai	IN	Māchai
+Mendes	BR
+Memuro-minami	JP
+Melzo	IT
+Madizini	TZ
+Mahishadal	IN	Mahīshādal
+Montecatini-Terme	IT
+Murudeshwara	IN
+Mapastepec	MX
+Maumelle	US
+Masal	IR	Māsāl
+Maganja	MZ
+Msowero	TZ
+Major Isidoro	BR
+Moita	PT
+Middelkerke	BE
+Mendefera	ER
+Maine Soroa	NE	Maïné Soroa
+Monthey	CH
+Manalur	IN
+Markova	RU
+Mahis	JO	Māḩiş
+Mto wa Mbu	TZ
+Munster	DE
+Mahudha	IN
+Makinsk	KZ
+Mezokovesd	HU	Mezőkövesd
+Martinsburg	US
+Marco Island	US
+Myslenice	PL	Myślenice
+Moreton	GB
+Marseille 16	FR
+Muehldorf	DE	Mühldorf
+Muroto-misakicho	JP
+Moelnlycke	SE	Mölnlycke
+Maharda	SY
+Menasha	US
+Middelharnis	NL
+Miramichi	CA
+Mazargues	FR
+Malacacheta	BR
+Morlaix	FR
+Maltby	GB
+Madhuban	IN
+McKenzie Towne	CA
+Montemurlo	IT
+Miharu	JP
+Mundwa	IN	Mūndwa
+Maitland	US
+Montargis	FR
+Morningside	CA
+Maliu	CN
+Murcia	PH
+Matoes do Norte	BR	Matões do Norte
+Marly-le-Roi	FR
+Maganoy	PH
+Mareth	TN
+Mirandola	IT
+Moosburg	DE
+Mers El Kheir	MA
+Mehtar Lam	AF	Mehtar Lām
+Munkkiniemi	FI
+Meerane	DE
+Media Legua	ES
+Mae Ramat	TH
+Mountsorrel	GB
+Moissala	TD	Moïssala
+Michelstadt	DE
+Mulki	IN	Mūlki
+Mannarai	IN
+Mala	PE
+Maynooth	IE
+Moraga	US
+Munder Buiten	SR
+Massapequa Park	US
+Mendarda	IN
+Massaranduba	BR
+Miedzyrzec Podlaski	PL	Międzyrzec Podlaski
+Moroceli	HN	Morocelí
+Monsenhor Tabosa	BR
+Mahayag	PH
+Mboursou Lere	TD	Mboursou Léré
+Mata Roma	BR
+Meppadam	IN	Mēppādam
+Minaminagareyama	JP
+Mariakerke	BE
+Memot	KH	Mémót
+Madambakkam	IN
+Mahiari	IN
+Mentana	IT
+Mahebourg	MU	Mahébourg
+Monzon	ES	Monzón
+Mwingi	KE
+Maghar	IN
+Manaquiri	BR
+Mafere	CI	Maféré
+Miyazu	JP
+Mabubas	AO
+Mostyska	UA
+Medvedovskaya	RU
+Mula	ES
+Manjhanpur	IN
+Mihona	IN
+Muttenz	CH
+Makum	IN	Mākum
+Malampaka	TZ
+Merta Road	IN
+Mifune	JP
+Monkey Bay	MW
+Malhada	BR
+Menzelinsk	RU
+Marche-en-Famenne	BE
+Moreh	IN
+Malafede	IT
+Macatuba	BR
+Mwandiga	TZ
+Mitcham	AU
+Mocha	YE
+Mount Pleasant East	CA
+Mizdah	LY
+Moussadou	GN
+Marienberg	DE
+Mungaa	TZ
+Media Luna	CU
+Melegnano	IT
+Montivilliers	FR
+Morganton	US
+Merelbeke	BE
+Mount Druitt	AU
+Mulanje	MW
+Mercedes	US
+Malihabad	IN	Malīhābād
+Mangueirinha	BR
+Maardu	EE
+Mittweida	DE
+Minamichita	JP
+Muhe	CN
+Malahide	IE
+Madarounfa	NE
+Manzanares	CO
+Mucur	TR
+Maranhaozinho	BR	Maranhãozinho
+Merenwijk	NL
+Morretes	BR
+Midar	MA
+Mount Clemens	US
+Matsushima	JP
+Mullanpur	IN	Mūllānpur
+Mazkeret Batya	IL
+Morton	US
+Menomonie	US
+Maubara	TL
+Moroto	UG
+Middelfart	DK
+Madukkur	IN	Madukkūr
+Mangla	PK
+Momil	CO
+Moissy-Cramayel	FR
+Mazeras	KE
+Minturno	IT
+Montijo	ES
+Moonee Ponds	AU
+Magdalena	MX
+Mungia	ES
+Mullanwala	IN	Mullānwāla
+Mujia	CN
+Manly	AU
+Medina	MX
+Montbrison	FR
+Maaspoort	NL
+Mariestad	SE
+Maying	CN
+Midway	US
+Maryland City	US
+Manati	PR	Manatí
+Mwansabombwe	ZM
+Matsuzaki	JP
+Mount Davis	HK
+Monte-Carlo	MC
+Monte Negro	BR
+Manafwa	UG
+Muswellbrook	AU
+Makwassie	ZA
+Mascot	AU
+Maliya	IN	Māliya
+Machipanda	MZ
+Mangalme	TD	Mangalmé
+Merke	KZ
+Messica	MZ
+Melenki	RU
+Mario Campos	BR	Mário Campos
+Mankayan	PH
+Mtsapere	YT	Mtsapéré
+Mahires	TN
+Mozarlandia	BR	Mozarlândia
+Myrtle Grove	US
+Maillardville	CA
+Marattakara	IN
+Makkasan	TH
+Minamiminowa	JP
+Molakalumuru	IN	Molakālumuru
+Milanowek	PL	Milanówek
+Mennanyam	IN	Mennānyam
+Manassas Park	US
+Mont-Saint-Hilaire	CA
+Maruim	BR
+Mill Creek East	US
+Marte	NG
+Morges	CH
+Middleburg Heights	US
+Mukingo	RW
+Mitchell	US
+Manaveli	IN
+Manthani	IN
+Malamulele	ZA
+Mount Eden	NZ
+Mvurwi	ZW
+Manujan	IR	Manūjān
+Manjil	IR	Manjīl
+Maval	IN
+McKinley Park	US
+Marbach am Neckar	DE
+Mayenne	FR
+Malaba	KE
+Maullin	CL	Maullín
+Mlalo	TZ
+Miyota	JP
+Malango	SB
+Magog	CA
+Montalvo	EC
+Mizil	RO
+Monte Plata	DO
+Montornes del Valles	ES	Montornès del Vallès
+Morteza Gerd	IR	Morteẕá Gerd
+Mile 91	SL
+Mani Majra	IN	Mani Mājra
+Maale Iron	IL
+Mastic	US
+Minas de Marcona	PE
+Martha Lake	US
+Malnate	IT
+Mid Levels	HK
+Marsella	CO
+Madera	MX
+Mamafubedu	ZA
+Moskovskiy	RU
+Majd el Kurum	IL	Majd el Kurūm
+Mayma	RU
+Moorreesburg	ZA
+Messias	BR
+Magtymguly	TM
+Makakilo City	US
+Mechelen-aan-de-Maas	BE
+Mikuriya	JP
+Morampudi	IN
+Magdalena	AR
+Mabama	TZ
+Manor Park	GB
+Miguelturra	ES
+Millbrook	US
+Malekabad	IR	Malekābād
+Mardakan	AZ
+Montesson	FR
+Moritake	JP
+Much	DE
+Mijdrecht	NL
+Mulanur	IN	Mūlanūr
+Muhoroni	KE
+Merrifield	US
+Massamagrell	ES
+Magarao	PH
+Mangilao Village	GU
+McKinleyville	US
+Minami-aoyama	JP
+Mahabalipuram	IN
+Mlangali	TZ
+Meruoca	BR
+Marchienne-au-Pont	BE
+Mirano	IT
+Miranda	AU
+Mexborough	GB
+Mani	BF
+Masirah	OM	Maşīrah
+Makindu	KE
+Montichiari	IT
+Mahanje	TZ
+Misrikh	IN
+Mamuju	ID
+Masdar City	AE
+Mermoz Boabab	SN
+Muadzam Shah	MY
+Muang Khong	LA	Muang Không
+Mukkudal	IN	Mukkūdal
+Matlock	GB
+Msambweni	KE
+Mendrisio	CH
+Moamba	MZ
+Mohiuddinnagar	IN
+Matatiele	ZA
+Mauranwan	IN	Maurānwān
+Mbita	KE
+Magburaka	SL
+Mehnagar	IN
+Meadow Heights	AU
+Marco	US
+Muyinga	BI
+Mastic Beach	US
+Mende	FR
+Metangula	MZ
+Mashpee	US
+Monterrey	CO
+Marahui	CI
+Masonboro	US
+Mercaderes	CO
+Murgap	TM
+Matane	CA
+Madeji	PK
+Mosgiel	NZ
+Mariental	NA
+Mudukulathur	IN
+Meethari Marwar	IN
+Mineral Wells	US
+Morag	PL	Morąg
+Madugula	IN	Mādugula
+Mississippi Mills	CA
+Mrkonjic Grad	BA	Mrkonjić Grad
+Mohan	IN	Mohān
+Montmagny	FR
+Mor	HU	Mór
+Mendahigashi	JP
+Manantheri	IN	Mānantheri
+Merchtem	BE
+Makhu	IN
+Mos	ES
+Marhamat	UZ
+Mennecy	FR
+Myoden	JP	Myōden
+Milovice	CZ
+Mauda	IN
+Margosatubig	PH
+Mirandiba	BR
+Matsushige	JP
+Martindale	CA
+Makamba	BI
+Magadi	KE
+Majitha	IN	Majītha
+Murray Bridge	AU
+Miami Springs	US
+Munsingen	DE	Münsingen
+Mokhotlong	LS
+Mizunashi	JP
+Manikpur	IN	Mānikpur
+Markgroningen	DE	Markgröningen
+Ma Wan	HK
+Mezciems	LV	Mežciems
+Morpeth	GB
+Ma Tau Kok	HK
+Maglie	IT
+Mill Valley	US
+Marmeleiro	BR
+Mineros	BO
+Manjathala	IN
+Mildenhall	GB
+Moultrie	US
+Mahina	PF
+Mairang	IN
+Morris	US
+Matveyev Kurgan	RU
+Murrhardt	DE
+Mollerussa	ES
+Mohanur	IN	Mohanūr
+Manorville	US
+Murak	SY	Mūrak
+Menemeni	GR	Meneméni
+Maximo Paz	AR	Máximo Paz
+Maria da Fe	BR	Maria da Fé
+Malsch	DE
+Manoel Ribas	BR
+Mosty	BY
+Maeda	JP
+Maridi	SS
+Moorestown-Lenola	US
+Murraysville	US
+Mailani	IN	Mailāni
+Mykolaivka	UA
+Meilen	CH
+Mankera	PK
+Mejiro	JP
+Mount Holly	US
+Misasi	TZ
+Marlborough	CA
+Mapoteng	LS
+Mirabad	AF	Mīrābād
+Madayikonam	IN
+Murmashi	RU
+Mamadysh	RU
+Mukasi Pidariyur	IN	Mukāsi Pidāriyūr
+Mabamba	TZ
+Milha	BR	Milhã
+Mindelheim	DE
+Matias Barbosa	BR
+Mengka	CN
+Menaka	ML	Ménaka
+Mejillones	CL
+Maqat	KZ
+Moth	IN
+Montalvania	BR	Montalvânia
+Mount Washington	US
+Muhammad Pur	PK
+Melsungen	DE
+Martinho Campos	BR
+Montfavet	FR
+Martinlaakso	FI
+Mortara	IT
+McFarland	US
+Mumford	GH
+Mirinzal	BR
+Metkovic	HR	Metković
+Mainburg	DE
+Misau	NG
+Monte Patria	CL
+Maumee	US
+Middlesex	US
+Mora	IN
+Meppayyur	IN	Meppāyyūr
+Marianske Lazne	CZ	Mariánské Lázně
+Moberly	US
+Marsden	AU
+Miahuatlan	MX	Miahuatlán
+Maghama	MR
+Miraima	BR	Miraíma
+Metuchen	US
+Muong Cha	VN	Mường Chà
+Miarinarivo	MG
+Marghita	RO
+Mahogany	CA
+Mixin	CN
+Molteno	ZA
+Malaya Vishera	RU
+Makilala	PH
+Mahlow	DE
+Manggahan	PH
+Manilva	ES
+Magalhaes de Almeida	BR	Magalhães de Almeida
+Mavisehir	TR	Mavişehir
+Messadine	TN
+Marienheide	DE
+Muqui	BR
+Mansidao	BR	Mansidão
+Mountain Home	US
+Morungaba	BR
+Malsisar	IN	Malsīsar
+Mascote	BR
+Mosfellsbaer	IS	Mosfellsbær
+Muscle Shoals	US
+Moissac	FR
+Mangawan	IN	Mangawān
+Mebane	US
+Maranding	PH
+Mayfield	GB
+Macquarie Fields	AU
+Motupe	PE
+Maribondo	BR
+Montividiu	BR
+Mucambo	BR
+Mallet	BR
+Moss Point	US
+Mirabela	BR
+Martinsville	US
+Mirai	BR	Miraí
+Morwell	AU
+Millbury	US
+Moulay Abdallah	MA
+Mahabaleshwar	IN	Mahābaleshwar
+Middlewich	GB
+Mount Dennis	CA
+Milford Haven	GB
+Maktar	TN
+Market Deeping	GB
+Morelos	MX
+Miguel Auza	MX
+Mahuta	TZ
+Melkbosstrand	ZA
+Monjas	GT
+Meru	FR	Méru
+Minalin	PH
+Mount Dora	US
+Makrakomi	GR	Makrakómi
+Muynoq	UZ	Mŭynoq
+Miranorte	BR
+Mossend	GB
+Montecristo	CO
+Mudgeeraba	AU
+Montecristo	AR
+Mallow	IE
+Mambore	BR	Mamborê
+Motobu	JP
+Marti	CU	Martí
+Mont-Laurier	CA
+Makabana	CG
+Muisne	EC
+Mickten	DE
+Mogotio	KE
+Manapakkam	IN
+Minas de Oro	HN
+Mayuan	CN
+Matu	MY
+Mandakad	IN	Mandākād
+Mittegrossefehn	DE	Mittegroßefehn
+Mambang Di Awan	MY
+Monticello	US
+Mani	CO	Maní
+McKenzie Lake	CA
+Mecapaca	BO
+Mouvaux	FR
+Manati	CU	Manatí
+Moldova Noua	RO	Moldova Nouă
+Mengwang	CN
+Monteroni di Lecce	IT
+Mercerville	US
+Manzanoua	CI
+Mawson Lakes	AU
+Malo	IT
+Marsfield	AU
+Muttur	IN	Muttūr
+Majholi	IN
+Maylands	AU
+Mmadinare	BW
+Mentone	AU
+Meckenbeuren	DE
+Muarajawa	ID
+Mogeiro	BR
+Mottola	IT
+McPherson	US
+Mabanza	RW
+Mazidagi	TR	Mazıdağı
+Malu	CN
+Monoko Zohi Deux	CI
+Muchobor Wielki	PL	Muchobór Wielki
+Marumori	JP
+Manoel Vitorino	BR
+Melfi	IT
+Macka	TR	Maçka
+Meadville	US
+Muri	CH
+Markranstaedt	DE	Markranstädt
+Marracuene	MZ
+Monte Belo	BR
+Medway	US
+Macara	EC	Macará
+Merate	IT
+Middleburg	US
+Maslyanino	RU
+Midsomer Norton	GB
+Mashava	ZW
+Mid-Cambridge	US
+Mallankinar	IN	Mallānkinar
+Monte di Procida	IT
+Marple	GB
+Malibu	US
+Madanpur	IN
+Menzel Hayet	TN
+Monschau	DE
+Mehraban	IR	Mehrabān
+Malaimachchampatti	IN	Malaimāchchampatti
+Monsummano Terme	IT
+Meghnagar	IN
+Melfi	TD
+Madagali	NG
+Mounds View	US
+Mikhaylov	RU
+Mont-roig del Camp	ES
+Moreira	PT
+Mundi	IN
+Mogwase	ZA
+Malandag	PH
+Mjoelby	SE	Mjölby
+Montemor-o-Novo	PT
+Mostardas	BR
+Mwanga	TZ
+Milngavie	GB
+Myllypuro	FI
+Mering	DE
+Makarska	HR
+Mandir Hasaud	IN
+Maslice	PL	Maślice
+Mangalapadi	IN	Mangalapādi
+Mesolongi	GR	Mesolóngi
+Malsian	IN	Malsiān
+Mantenopolis	BR	Mantenópolis
+Mont-sur-Marchienne	BE
+Maboke	ZA
+Muri	IN
+Mar de Espanha	BR
+Masoko	TZ
+Mazenod	LS
+Malbaza	NE
+Mallapuram	IN	Mallāpuram
+Minden	US
+Madhuru	IN	Madhūru
+Middle Valley	US
+Moulay Driss Zerhoun	MA
+Markham	US
+Maracai	BR	Maracaí
+Murud	IN
+McComb	US
+Malmedy	BE	Malmédy
+Malhador	BR
+Mogocha	RU
+Mont-Alban	FR
+Malya	TZ
+Montgomeryville	US
+Maxcanu	MX	Maxcanú
+Mutata	CO	Mutatá
+Maclear	ZA
+Mora	SE
+Manegaon	IN	Mānegaon
+Malorita	BY
+Moody	US
+Malkera	IN
+Medankarwadi	IN
+Maribyrnong	AU
+Machico	PT
+Mahendranagar	IN
+Madanayakahalli	IN
+Minabe	JP
+Maba	ID
+Mungwi	ZM
+Mettingen	DE
+Morrumbene	MZ
+Mablethorpe	GB
+Meambar	HN	Meámbar
+Madimba	TZ
+Maisach	DE
+Mirandela	PT
+Mankoeng	ZA
+Midleton	IE
+Mayyil	IN	Mayyīl
+Mulsen	DE	Mülsen
+Markdorf	DE
+Mengede	DE
+Mogilno	PL
+Minto	AU
+Marandahalli	IN	Mārāndahalli
+Malhipur	IN	Mālhīpur
+Maddington	AU
+Magude	MZ
+Meco	ES
+Maromme	FR
+Midland Acres	KY
+Meerzorg	SR
+Mabitac	PH
+Mangatarem	PH
+Marilandia	BR	Marilândia
+Mutterstadt	DE
+Maindargi	IN
+Mount Parker	HK
+Mandeville	US
+Montabaur	DE
+Mandleshwar	IN	Māndleshwar
+Mandalgovi	MN
+Miller Place	US
+Mutoko	ZW
+Mosina	PL
+Montolivet	FR
+Mursan	IN	Mursān
+Morropon	PE	Morropón
+Mombris	DE	Mömbris
+Mundali	IN	Mundāli
+Mavitayi	IN	Mavitāyi
+Maslak	TR
+Mafra	PT
+Machelen	BE
+Mehrestan	IR	Mehrestān
+Marsdijk	NL
+Manerbio	IT
+Minamisanriku	JP
+Madina Wandifa	SN
+Monovar	ES	Monóvar
+Mullassheri	IN	Mullasshēri
+Marylebone	GB
+Manfla	CI
+Monte Argentario	IT
+Marquetalia	CO
+Mashat	IN	Mashāt
+Mirwah Gorchani	PK
+Mucuge	BR	Mucugê
+Mayskiy	RU
+Min Kone	MM
+Mount Sinai	US
+Miringa	NG
+Maogong	CN
+Marabba	SD
+Mysliborz	PL	Myślibórz
+Matuu	KE
+Mazha	CN
+Moranbah	AU
+Mortugaba	BR
+Me Taw	MM
+Mubarakpur Dobas	IN	Mubārakpur Dobās
+Moreira Sales	BR
+Mossley Hill	GB
+Mato Verde	BR
+Martuni	AM
+Montataire	FR
+Mettet	BE
+Marwar Junction	IN
+Meharrize	EH
+Mermaid Waters	AU
+Manjacaze	MZ
+Mankuwa	IN	Mānkuwa
+Mezdra	BG
+Mariana	PH
+Murnau am Staffelsee	DE
+Monti	IT
+Mirontsi	KM
+Mana-Camp	IN
+Mykhaylivka	UA
+Monfort Heights	US
+Mingyu	CN
+Mtama	TZ
+Majengo	KE
+Mundemba	CM
+Majhauli	IN
+Mamqan	IR	Mamqān
+Motegi	JP
+Maldhe	IN	Māldhe
+Menfi	IT
+Mazzarino	IT
+Minari	JP
+Maltrata	MX
+Mount Frere	ZA
+Morgan City	US
+Mehran	IR	Mehrān
+Matonga	TZ
+Mikashevichy	BY
+Mado Gashi	KE
+Mala	CN
+Mau Narok	KE
+Made	NL
+Mbekenyera	TZ
+Manevychi	UA
+Market Drayton	GB
+Menzel Ennour	TN
+Madala	NG
+Mailaram	IN	Mailāram
+Minehead	GB
+Madina do Boe	GW	Madina do Boé
+Murewa	ZW
+Medellin	PH
+Magdagachi	RU
+Miechow	PL	Miechów
+Montrose	GB
+Montmagny	CA
+Manly West	AU
+Machina	NG
+Mutum Biyu	NG
+Majikavo Koropa	YT
+Macedonia	US
+Marly	FR
+Makron	IN
+Muong Nhe	VN	Mường Nhé
+Magnolia	US
+Mount Gravatt East	AU
+Maida Hill	GB
+Mexico	US
+Medina Sidonia	ES
+Mokshan	RU
+Markha	RU
+Munchenstein	CH	Münchenstein
+Matca	RO
+Mitai	JP
+Manto	HN
+Morsbach	DE
+Metsemotlhaba	BW
+Mehsari	IN	Mehsāri
+Mack	US
+Mount Annan	AU
+Mondeville	FR
+Moralzarzal	ES
+Mericourt	FR	Méricourt
+Monster	NL
+Mohnesee	DE	Möhnesee
+Moss Bluff	US
+Munchberg	DE	Münchberg
+Muleba	TZ
+Mountain Park	US
+Manukan	PH
+Mulino	RU
+Maru	NG
+Montegranaro	IT
+Margherita di Savoia	IT
+Mazamet	FR
+Myrnyi	UA
+Mercato San Severino	IT
+Muna	MX
+Mikhaylovskoye	RU
+Masila	IN
+Melchor de Mencos	GT
+Mudgee	AU
+Montanhas	BR
+Malaya	PH
+Mejaniga	IT
+Mendota	US
+Mions	FR
+Mays Chapel	US
+Murrayville	CA
+Montegnee	BE	Montegnée
+Marcelandia	BR	Marcelândia
+Madridejos	ES
+Modameedipalle	IN
+Mellieha	MT	Mellieħa
+Morangis	FR
+Meghraj	IN
+Melton South	AU
+Mahalpur	IN
+Marpingen	DE
+Miesbach	DE
+Mai Khet	TH
+Machados	BR
+Mount Lawley	AU
+Mandra	GR	Mándra
+Manimutharu	IN
+Martinopole	BR	Martinópole
+Mango	US
+Magalia	US
+Mezobereny	HU	Mezőberény
+Milicz	PL
+Manohar Thana	IN	Manohar Thāna
+Merriam	US
+Monbetsu-honcho	JP	Monbetsu-honchō
+Munhall	US
+Minooka	US
+Macusani	PE
+Manching	DE
+Malesice	CZ	Malešice
+Marungur	IN	Marungūr
+Magapit	PH
+Mineiros do Tiete	BR	Mineiros do Tietê
+Mountain Ash	GB
+Mendota Heights	US
+Marcali	HU
+Meitingen	DE
+Murgud	IN	Murgūd
+Majdal Shams	SY
+Montelupo Fiorentino	IT
+Mapandan	PH
+Mallammaduri	NG
+Morbach	DE
+Malpasse	FR	Malpassé
+Mesker-Yurt	RU
+Muromtsevo	RU
+Mount Kisco	US
+Majagual	CO
+Messstetten	DE	Meßstetten
+Mtimbira	TZ
+Mezhdurechenskiy	RU
+Mulaikkaraippatti	IN	Mūlaikkaraippatti
+Maidan Garhi	IN
+Murska Sobota	SI
+Myronivka	UA
+Mountain Creek	AU
+Morazan	HN	Morazán
+Missal	BR
+Mandal	NO
+Moita Bonita	BR
+Millington	US
+Marktheidenfeld	DE
+Marino	IE
+Mineral del Monte	MX
+Mcleodganj	IN
+Miedzychod	PL	Międzychód
+Merti	KE
+Minamiise	JP
+Mountain Top	US
+Mancha Real	ES
+Mahu Khurd	IN
+Mahagama	IN	Mahāgama
+Manavalakurichi	IN	Manavālakurichi
+Mitchellville	US
+Matino	IT
+Milton-Parc	CA
+Martin	US
+Matias Olimpio	BR	Matias Olímpio
+Marmara Ereglisi	TR	Marmara Ereğlisi
+Miaoxi	CN
+Miastko	PL
+Meulebeke	BE
+Melsele	BE
+Mena	UA
+Muggia	IT
+Malvern	US
+Munsingen	CH	Münsingen
+Marudur	IN	Marudūr
+Moparipalaiyam	IN	Moparipālaiyam
+Moyynkum	KZ
+Mortlake	GB
+Mehmood Pora	IN
+Murfatlar	RO
+Meconta	MZ
+Methil	GB
+Modena Park	US
+Mona Vale	AU
+Mayapur	IN	Māyāpur
+Machulishchy	BY
+Merchweiler	DE
+Markt Schwaben	DE
+Maryanaj	IR	Maryānaj
+Mamre	ZA
+Matsuda-soryo	JP	Matsuda-sōryō
+Moengo	SR
+Marquette-lez-Lille	FR
+Miami Shores	US
+Maltby	US
+Monteux	FR
+Mizue	JP
+Monagrillo	PA
+Malente	DE
+Madoge	CI	Madogé
+Murghob	TJ
+Matunda	KE
+Marinette	US
+Mantua	CU
+Muskegon Heights	US
+Medpalli	IN
+Mauli Jagran	IN
+Mayrtup	RU
+Mahuver	IN
+Michendorf	DE
+Minneola	US
+Middlesboro	US
+Mikhnevo	RU	Mikhnëvo
+Moorslede	BE
+Montigny-en-Gohelle	FR
+Machadodorp	ZA
+Maktampur	IN
+Mykonos	GR
+Mara Rosa	BR
+Melle	BE
+Mariehamn	AX
+Maxhutte-Haidhof	DE	Maxhütte-Haidhof
+Mulungu do Morro	BR
+Masalukot Uno	PH
+Muurame	FI
+Mandu	IN	Māndu
+Margaride	PT
+Muscoy	US
+Matamba	TZ
+Morro Bay	US
+Montefiascone	IT
+Massena	US
+Myjava	SK
+Melchendorf	DE
+Miro Khan	PK
+Monki	PL	Mońki
+Mengyan	CN
+Mulungu	BR
+Morlenbach	DE	Mörlenbach
+Macerata Campania	IT
+Merewether	AU
+Markland Wood	CA
+Mora	ES
+Madalena	PT
+Mugango	TZ
+Moshkovo	RU
+Moreilandia	BR	Moreilândia
+Mindif	CM
+Mayevka	KG
+Madhogarh	IN	Mādhogarh
+Mallur	IN	Māllūr
+Matiguas	NI	Matiguás
+Mitzic	GA
+Montesarchio	IT
+Mithapur	IN
+Mainvilliers	FR
+Marovantaza	MG
+Mahe	CN
+Marangaroo	AU
+Middle Island	US
+Murrumba Downs	AU
+Mingoyo	TZ
+Monterey Park	CA
+Morbegno	IT
+Mospyne	UA
+Macajuba	BR
+Muelheim-Kaerlich	DE	Mülheim-Kärlich
+Marai Kalan	IN	Marāi Kalān
+Minicoy	IN
+Mohgaon	IN
+Manaira	BR	Manaíra
+Momiraso	CI
+Manville	US
+Monkhams	GB
+Manor	IN
+Mudki	IN
+Moglingen	DE	Möglingen
+Melvindale	US
+Manjanadi	IN	Manjanādi
+Muong Pon	VN	Mường Pồn
+Maniago	IT
+Meliana	ES
+Manglya	IN	Mānglya
+Mala Vyska	UA
+Macomer	IT
+Merces	BR	Mercês
+Mount Airy	US
+Mengenich	DE
+Miaoba	CN
+Miajadas	ES
+Matina	BR
+Melres	PT
+Muragacha	IN	Muragācha
+Magdolnanegyed	HU
+Morongial	IN
+Martinsicuro	IT
+Mortdale	AU
+Maurilandia	BR	Maurilândia
+Mohammadan	IR	Mohammadān
+Madhoganj	IN	Mādhoganj
+Mure	JP
+Macin	RO	Măcin
+Makungu	TZ
+Morris Park	US
+Montegrotto Terme	IT
+Mandinari	GM
+Montgat	ES
+Mbres	CF	Mbrés
+Moldava nad Bodvou	SK
+Muttukavundanpudur	IN	Muttukavundanpudūr
+Mandello del Lario	IT
+Monsenhor Gil	BR
+Monaragala	LK
+Merowe	SD
+Maxaranguape	BR
+Moimenta da Beira	PT
+Mengen	DE
+Mariinskiy Posad	RU
+Menai	AU
+Massa Lubrense	IT
+Moralillo	MX
+Mirante	BR
+Morningside	AU
+Mogotes	CO
+Meuselwitz	DE
+Montevista	PH
+Maglod	HU	Maglód
+Moorooka	AU
+Montlouis-sur-Loire	FR
+Marlton	US
+Mikrorayon IV	UA
+Mercier	CA
+Meymand	IR
+Muang Phon-Hong	LA	Muang Phôn-Hông
+Maple Leaf	CA
+Mianrud	IR	Mīānrūd
+Monmouth	GB
+Mirik	IN
+Maynard	US
+Mashhad Rizeh	IR	Mashhad Rīzeh
+Motetema	ZA
+Mayfield	US
+Majdanpek	RS
+Mayiladi	IN	Mayilādi
+Mondai	BR	Mondaí
+Mambajao	PH
+Mold	GB
+Manyue	CN
+Marshall-McCallum	CA
+Marcala	HN
+Mae Tha	TH
+Monmouth	US
+Marsaskala	MT
+Montignoso	IT
+Madara	NG
+Maiyama	NG
+Mahabe	MG
+Maile	ZA
+Makhjan	IN	Mākhjan
+Mantasoa	MG
+Marsa Alam	EG
+Mavinga	AO
+Mhamid	MA
+Miadanandriana	MG
+Morkhoj	DK	Mørkhøj
+Mutiara Damansara	MY
+Muros	ES
+Murowana Goslina	PL	Murowana Goślina
+Mottingham	GB
+Mongoumba	CF
+Meadela	PT
+Makow Mazowiecki	PL	Maków Mazowiecki
+Mihail Kogalniceanu	RO	Mihail Kogălniceanu
+Mazowe	ZW
+Mscislau	BY
+Malysheva	RU
+Molsheim	FR
+Mirdad Muafi	PK
+Malvern	AU
+Mossley	GB
+Mengibar	ES
+Mount Pritchard	AU
+Modakkurichchi	IN
+Macleod	AU
+Mohelnice	CZ
+Majengo	TZ
+Moncks Corner	US
+Manduri	BR
+Morinville	CA
+Mariluz	BR
+Maizieres-les-Metz	FR	Maizières-lès-Metz
+Micheweni	TZ
+Maceira	PT
+Mussomeli	IT
+Marsassoum	SN
+Monceau-sur-Sambre	BE
+Munchenbuchsee	CH	Münchenbuchsee
+Marseille Vauban	FR
+Matalam	PH
+Mesyagutovo	RU
+Moree	AU
+Muddanuru	IN	Muddanūru
+Marchtrenk	AT
+Merrydale	US
+Minnehaha	US
+Matraville	AU
+Murrumbeena	AU
+Munteni	RO
+Marten	DE
+Myrzakent	KZ
+Maddela	PH
+Mesetas	CO
+Mankapur	IN	Mankāpur
+Mbengwi	CM
+Malkerns	SZ
+Margarita	CO
+Morrinsville	NZ
+Manaure	CO
+Mohpada	IN
+Makushino	RU
+Mhasla	IN
+Mihalgazi	TR
+Mudgere	IN
+Monnakato	ZA
+Mountain House	US
+Modelu	RO
+Mazatecochco	MX
+Malveira	PT
+Martensville	CA
+Meiziya	CN
+Masinigudi	IN
+Mosjoen	NO	Mosjøen
+Mariatrost	AT
+Marsciano	IT
+Masku	FI
+Moorebank	AU
+Miramar	PE
+Miltenberg	DE
+Masally	AZ
+Makariv	UA
+Mettuppalaiyam	IN	Mettuppālaiyam
+Manoel Urbano	BR
+Morrell Park	US
+Mwatate	KE
+Morki	RU
+Mizhhirya	UA
+Marrupa	MZ
+Mga	RU
+Maryport	GB
+Maple Hills	CA
+Miasskoye	RU
+Mahaban	IN	Mahāban
+Markopoulo	GR	Markópoulo
+Minamino	JP
+Makanya	TZ
+Mooloolaba	AU
+Minano	JP
+Mery-sur-Oise	FR	Méry-sur-Oise
+Marginea	RO
+Machalpur	IN	Māchalpur
+Mount Evelyn	AU
+Moanalua	US
+Metsamor	AM
+Mmametlhake	ZA
+Maksatikha	RU
+Montagne Blanche	MU
+Marlboro Village	US
+Montoro	ES
+Mansoa	GW	Mansôa
+Mehrian	IR	Mehrīān
+Moravska Trebova	CZ	Moravská Třebová
+Mierlo	NL
+Maneromango	TZ
+Marigat	KE
+Maidstone	AU
+Maua da Serra	BR	Mauá da Serra
+Mohlin	CH	Möhlin
+Marvast	IR
+Mascali	IT
+Molinella	IT
+Magurele	RO	Măgurele
+Moe	AU
+Morant Bay	JM
+Malagueno	AR	Malagueño
+Moka	MU
+Majlesi	IR	Majlesī
+Melmoth	ZA
+Moura	PT
+Maraial	BR
+Mirjaveh	IR	Mīrjāveh
+Martubah	LY	Martūbah
+Mercato	IT
+Mendeleyevskiy	RU
+Morehead City	US
+Meerhout	BE
+Milevsko	CZ
+Mound	US
+Mouans-Sartoux	FR
+Manalongon	PH
+Martano	IT
+Mohammad Yar	IR	Moḩammad Yār
+Medowie	AU
+Mellunmaeki	FI	Mellunmäki
+Milajerd	IR	Mīlājerd
+Mandasa	IN
+Mirnoye	UA
+Miribel	FR
+Mindresti	MD	Mîndreşti
+Mamontovo	RU
+Miches	DO
+Marcionilio Souza	BR	Marcionílio Souza
+Marostica	IT
+Markt Indersdorf	DE
+Massa Lombarda	IT
+McMillan	CA
+Montmorency	AU
+Mattan	IN
+Minervino Murge	IT
+Modra	SK
+Mirante da Serra	BR
+Merrill	US
+Mapleton	US
+Maranello	IT
+Milnrow	GB
+Maxeville	FR	Maxéville
+Mhlambanyatsi	ZA
+Mayfield	AU
+Mehatpur Basdehra	IN
+Mantsebo	LS
+Montescaglioso	IT
+Morak	IN
+Magny-les-Hameaux	FR
+Medina	PH
+Maoli	IN
+Millview	CA
+Monteforte Irpino	IT
+Maheshari	IN
+Madera Acres	US
+Morgenzon	ZA
+Marck	FR
+Magherafelt	GB
+Mununga	ZM
+Mangodara	BF
+Mnichovo Hradiste	CZ	Mnichovo Hradiště
+Monte-Carlo	BR
+Mata Verde	BR
+Mukharram al Fawqani	SY	Mukharram al Fawqānī
+Mae Hong Son	TH
+Montes Altos	BR
+Merville	FR
+Mancora	PE	Máncora
+Marianna	US
+Moyeuvre-Grande	FR
+Masinayakkanpatti	IN	Māsināyakkanpatti
+Mahora	NZ
+Muyu	CN
+Marano Vicentino	IT
+Mirebalais	HT
+Morada Nova de Minas	BR
+Magstadt	DE
+Macquarie Park	AU
+Micco	US
+Miyada	JP
+Mahuta	NG
+Mowad	IN	Mowād
+Marco de Canavezes	PT
+Mwembe	TZ
+Minnampalli	IN
+Market Warsop	GB
+Manamodu	IN
+Mburucuya	AR	Mburucuyá
+Mpraeso	GH
+Memmelsdorf	DE
+Marshalswick	GB
+Meltham Mills	GB
+Mem Martins	PT
+Manteno	US
+Marcacao	BR	Marcação
+Mechanicsburg	US
+Mbamba Bay	TZ
+Modrica	BA	Modriča
+Malmyzh	RU
+Masfut	AE	Maşfūţ
+Monett	US
+Madeira	US
+Minatomirai	JP
+Marguerittes	FR
+Moskalenki	RU	Moskalënki
+Molalla	US
+Miradouro	BR
+Mamedkala	RU
+Montecito	US
+Masalovka	RU
+Montigny-le-Tilleul	BE
+Manjeshvar	IN	Manjēshvar
+Martinengo	IT
+Mogral	IN	Mogrāl
+Maria Enzersdorf	AT
+Makhambet	KZ
+Mberubu	NG
+Musawa	NG
+Mahroni	IN
+Mangualde	PT
+Matias Cardoso	BR
+Medulla	US
+Mont-Tremblant	CA
+Matelica	IT
+Molasur	IN	Molasūr
+Marat	SA	Marāt
+Mhasal	IN	Mhāsāl
+Miagao	PH
+Mucuchies	VE	Mucuchíes
+Moisei	RO
+Mahala	UA
+Marina del Rey	US
+Mirpur Bhtoro	PK
+Munnuru	IN	Munnūru
+Minignan	CI
+Matawan	US
+Manappakkam	IN
+Marasesti	RO	Mărășești
+Malinovka	RU
+Meulan-en-Yvelines	FR
+Maragondahalli	IN
+Maysville	US
+Milagres do Maranhao	BR	Milagres do Maranhão
+Mamontovka	RU
+Mendig	DE
+Milaor	PH
+Mascota	MX
+Miles City	US
+Medicina-Buda	IT
+Melton West	AU
+Montmelo	ES	Montmeló
+Marconia	IT
+Mounana	GA
+Muttargi	IN
+Macouria	GF
+Magas	RU
+Marovatolena	MG
+Miaoya	CN
+Marathon	US
+Medziphema	IN
+Messkirch	DE	Meßkirch
+Maiquinique	BR
+Mittenwalde	DE
+Magnago	IT
+Mentone	US
+Mishkino	RU
+Moundsville	US
+Mionica	BA
+Madinani	CI
+Magill	AU
+Mirto	IT
+Marilandia do Sul	BR	Marilândia do Sul
+Munirabad	IN	Munirābād
+Malhada de Pedras	BR
+Morden	CA
+Malov	DK	Måløv
+Marite	ZA
+Medemblik	NL
+Maluti	ZA
+Mhlume	SZ
+Monastyryshche	UA
+Migennes	FR
+Montague	US
+Malvinas Argentinas	AR
+Monte Alegre do Sul	BR
+Midalam	IN
+Mount Louisa	AU
+Maragua	KE
+Mataundh	IN
+Mansfield	AU
+Mareeba	AU
+Moape	CI	Moapé
+Mecca	US
+Miguel Ahumada	MX
+Malverne	US
+Mosman Park	AU
+Meze	FR	Mèze
+Memel	ZA
+Milcovul	RO
+Moncarapacho	PT
+Meythet	FR
+Marcolandia	BR	Marcolândia
+Moratalla	ES
+Manalurpettai	IN	Manalūrpettai
+Manu	IN
+Mont-Saint-Martin	FR
+Malhar	IN	Malhār
+Monson	US
+Mayanhe	CN
+Malminkartano	FI
+Mierzyn	PL
+Moussayo	CI
+Mystic Island	US
+Midway City	US
+Montecchio Emilia	IT
+Maitum	PH
+Mount Rainier	US
+Malangas	PH
+Mankkaa	FI
+Muramvya	BI
+Montvale	US
+Meitar	IL
+Mel Seval	IN
+Moran Town	IN
+Menzel Kamel	TN
+Moss Vale	AU
+Maripasoula	GF
+Molochnoye	RU
+Millersville	US
+Mogoytuy	RU
+Mundo Nuevo	MX
+Milisauti	RO	Milişăuţi
+Martins Soares	BR
+Marlborough	GB
+Mrakovo	RU
+Manda	TZ
+Maagoula	TN
+Maloye Ganyushkino	KZ
+Mitchelton	AU
+Mainaschaff	DE
+Menominee	US
+Mirpur Sakro	PK
+Meget	RU
+Mahopac	US
+Mglin	RU
+Maibong	IN
+Monsenhor Paulo	BR
+Manicahan	PH
+Mandrem	IN
+Malhargarh	IN	Malhārgarh
+Meinersen	DE
+Mooroopna	AU
+Mockmuhl	DE	Möckmühl
+Mayo	US
+Molinetto	IT
+Majhgawan	IN	Majhgawān
+Marlborough Park	CA
+Monteagudo	BO
+Mamurras	AL
+Marske-by-the-Sea	GB
+Murtosa	PT
+Makaha	US	Mākaha
+Medebach	DE
+Miraflores	CO
+Mahaddayweyne	SO
+Mango Hill	AU
+Moraujo	BR	Moraújo
+Mataraca	BR
+Muhos	FI
+Mehmand	IN
+Mlyniv	UA
+Milici	BA	Milići
+Monifieth	GB
+Mozzate	IT
+Malchin	DE
+Mattru Jong	SL
+Martins	BR
+Muhlhausen	DE	Mühlhausen
+Mision San Pablo	MX	Misión San Pablo
+Muxima	AO
+Monona	US
+Mudashedde	IN	Mūdashedde
+Majgaon	IN
+Moyuta	GT
+Makkinayakkinpatti	IN	Mākkināyakkinpatti
+Milattur	IN	Milattūr
+Miroslava	RO
+Mambai	BR	Mambaí
+Merstham	GB
+Mahtomedi	US
+Magalhaes Barata	BR	Magalhães Barata
+Makedonska Kamenica	MK
+Mangasamudram	IN
+Mount Sheridan	AU
+Mourenx	FR
+Mekambo	GA	Mékambo
+Meriden	GB
+Malzeville	FR	Malzéville
+Mirrabooka	AU
+Moritzburg	DE
+Musafir-Khana	IN	Musāfir-Khāna
+Manhasset	US
+Montpelier	US
+Mount Joy	US
+Maidenbower	GB
+Mamathes	LS
+Mahomet	US
+Montoro Superiore	IT
+Mikhaylovskaya	RU
+Moulay Bousselham	MA
+Monistrol-sur-Loire	FR
+Malinalco	MX
+Molugan	PH
+Mikasa	JP
+Millis	US
+Miranda	PH
+Merrow	GB
+Margineni-Munteni	RO	Mărgineni-Munteni
+Madeiro	BR
+Mordialloc	AU
+Mottella	IT
+Marstons Mills	US
+Melqa el Ouidane	MA
+Merikanjaka	MG
+Montagnana	IT
+Muconda	AO
+Muzhucode	IN
+Melton	AU
+Mittenwald	DE
+Morpara	BR	Morpará
+Murygino	RU
+Moraleja	ES
+Mahavelona	MG
+Munnerstadt	DE	Münnerstadt
+Muro del Alcoy	ES
+Mahindale	IN	Mahindāle
+Muzo	CO
+Mascoutah	US
+Montecorvino Rovella	IT
+Matadepera	ES
+Mendeleyevo	RU
+Merksplas	BE
+Montmorillon	FR
+Manticao	PH
+Myskhako	RU
+Maennedorf	CH	Männedorf
+Manvel	US
+Mol	RS
+Mammoth Lakes	US
+Masuguru	TZ
+Memni	CI
+Malagon	ES	Malagón
+Mayna	RU
+Motatei	RO	Moţăţei
+Marcelino Vieira	BR
+Monaghan	IE
+Morococha	PE
+Metro Harbour	HK
+Moirans	FR
+Mamit	IN
+MalemHodar	SN	Malèm Hodar
+Mill Plain	US
+Meadow Springs	AU
+Myo Thit Ga	MM
+Mazamitla	MX
+Membertou	CA
+Miranda do Corvo	PT
+Mount Vista	US
+Minakshipuram	IN	Mīnākshipuram
+Mount Merrion	IE
+Mashi	NG
+Monte Hermoso	AR
+Minas de Barroteran	MX	Minas de Barroterán
+Meltham	GB
+Massah	LY
+Mably	FR
+Masindi Port	UG
+Muribeca	BR
+Manoufla	CI
+Maracaja	BR	Maracajá
+Muchkapskiy	RU
+Milan	US
+Malayadi	IN
+Mabini	PH
+Magnery	CI	Magnéry
+Mykilske	UA
+Medyn	RU
+Mandurah city centre	AU
+Mohr	IR
+Meru	IN
+Minuwangoda	LK
+Minuyan	PH
+Mahenge	TZ
+Murphysboro	US
+Mallar	IN	Mallār
+Mattighofen	AT
+Maoba	CN
+Marcoussis	FR
+Martuk	KZ
+Miory	BY
+Marina di Schiavonea	IT
+Monte Castelo	BR
+Manhush	UA
+Malynivka	UA
+Mtsamboro	YT
+Moutier	CH
+Mukwonago	US
+Marina di Cerveteri	IT
+Meldorf	DE
+Manor Park	CA
+Molbergen	DE
+Mamungan	PH
+Mill End	GB
+Mayqayyng	KZ
+Monahans	US
+Mangvadi	IN	Māngvādi
+Melenci	RS
+Mira	PT
+Marayong	AU
+Mundathikod	IN	Mundathikōd
+Murgeni	RO
+Mori	IT
+Marly	CH
+Musile di Piave	IT
+Mukawa	JP
+Magnaga	PH
+Marmolejo	ES
+Mulanay	PH
+Mehmet Akif Ersoy	TR
+Maple Glen	US
+Mankivka	UA
+Mathurapur	IN	Mathurāpur
+Magaliesburg	ZA
+Morehead	US
+Manpur	IN	Mānpur
+Maunula	FI
+Muban Thep Thani	TH
+Manda	IN	Mānda
+Motta Visconti	IT
+Meta	IT
+Molodyozhnoye	UA
+Mestrino	IT
+Manor	US
+Masaya	PH
+Mazingarbe	FR
+Muchobor Maly	PL	Muchobór Mały
+Monserrat	ES
+McCook	US
+Monsenhor Hipolito	BR	Monsenhor Hipólito
+Murmari	IN	Murmāri
+Marke	BE
+Maya	PH
+Margaret River	AU
+Meadow Lakes	US
+Malaudh	IN
+Mutge	IN
+Mwaya	TZ
+Mikulov	CZ
+Murrells Inlet	US
+Mataquescuintla	GT
+Maria Elena	CL	María Elena
+Mishelevka	RU
+Moya	KM
+Malinao Ilaya	PH
+Maan	IN
+Mayakoffikro	CI
+Maslovka	RU
+Murda	IN
+Moringen	DE
+Mount Cook	NZ
+Milan	CO	Milán
+Mihailesti	RO	Mihăileşti
+Minas do Leao	BR	Minas do Leão
+Marengo	US
+Maryland	AU
+Mando	NG
+Mszana Dolna	PL
+Mondim de Basto	PT
+Malanpur	IN	Mālanpur
+Moya	ES
+Mariastaden	SE
+Motueka	NZ
+Monessen	US
+Miranda do Douro	PT
+Macaubal	BR
+Meximieux	FR
+Mochumi	PE	Mochumí
+Munhoz	BR
+Muehlenberg	DE	Mühlenberg
+Mozzo	IT
+Marwad	IN
+Mentor-on-the-Lake	US
+Melissa	US
+Montalbano Jonico	IT
+Major Vieira	BR
+Mount Horeb	US
+Mamala	PH
+Maquine	BR	Maquiné
+Murton	GB
+Mermaid Beach	AU
+McGregor	US
+Mexia	US
+Muslyumovo	RU
+Meru	MY
+Midland Beach	US
+Maglaj	BA
+Magogeni	ZA
+Mmankgodi	BW
+Mercogliano	IT
+Mezzouna	TN
+Maheshlundi	IN
+Mborou	CI
+Malchow	DE
+Mtskheta	GE
+Montecillo	MX
+Mareno di Piave	IT
+Maule	CL
+Manavalassery	IN
+Mansfield Center	US
+Mount Hawthorn	AU
+Musselkanaal	NL
+Murillo Colonia	US
+Margate	AU
+Monteiropolis	BR	Monteirópolis
+Morrow	US
+Maravilhas	BR
+Makary	CM
+Mohajeran	IR	Mohājerān
+Midland Park	US
+Mindarie	AU
+Muiden	NL
+Middleborough Center	US
+Markaz-e Sayyidabad	AF	Markaz-e Sayyidābād
+Mappano	IT
+Minzhu	CN
+Maima	CN
+Medina	CO
+Masandra	UA
+Maclovio Rojas	MX
+Mead	US
+Mertola	PT	Mértola
+Mamonovo	RU
+Maieru	RO	Măieru
+Mehun-sur-Yevre	FR	Mehun-sur-Yèvre
+Macurure	BR	Macururé
+Marilena	BR
+Marnate	IT
+Mitterteich	DE
+Mount Maunganui	NZ
+Mindszent	HU
+Moletai	LT	Molėtai
+Motta di Livenza	IT
+Maigo	PH
+Mozelos	PT
+Martellago	IT
+Morewadi	IN
+Malka	RU
+Muencheberg	DE	Müncheberg
+Miacatlan	MX	Miacatlán
+Mala Danylivka	UA
+Madyembeni	ZA
+Mount Sterling	US
+Mill Bay	CA
+Montella	IT
+Muniz Ferreira	BR
+Murashi	RU
+Manesti	RO	Măneşti
+Manze	AL	Manzë
+Makawao	US
+Mobaye	CF
+Minnetrista	US
+Mairabari Town	IN
+Mahur	IN
+Meerhoven	NL
+Matanao	PH
+Marathonas	GR	Marathónas
+Magenta	NC
+Melissano	IT
+Maerne	IT
+Manzariyeh	IR	Manz̧arīyeh
+Malini	RO	Mălini
+Miami	AU
+Mills River	US
+Moanalua Valley	US
+Manakkody	IN
+Marpole South	CA
+Masquefa	ES
+Mulaguntapadu	IN	Mūlaguntapādu
+Madison Park	US
+Messancy	BE
+Mohpa	IN
+Merritt	CA
+Merei	RO
+Moranha	IN	Morānha
+Mantua	US
+Mahra	CI
+Malemort-sur-Correze	FR	Malemort-sur-Corrèze
+Mediesu Aurit	RO	Medieşu Aurit
+Mairehau	NZ
+Menzel Bouzaiane	TN
+Malangali	TZ
+Mordovo	RU
+Mirjhapar	IN
+McDowall	AU
+Montezo	CI	Montézo
+Maria Grande	AR	María Grande
+Mooroobool	AU
+Murwillumbah	AU
+Maracineni	RO	Mărăcineni
+Markneukirchen	DE
+Markivka	UA
+Marereni	KE
+Moravske Budejovice	CZ	Moravské Budějovice
+Maentyharju	FI	Mäntyharju
+Mikuszowice	PL
+Mbigou	GA
+Mahishkhalipara	BD	Mahishkhālipāra
+Manazuru	JP
+My Loc	VN	Mỹ Lộc
+Mims	US
+Monts	FR
+Mera	IN
+Milltown	US
+Miasteczko Slaskie	PL	Miasteczko Śląskie
+Mavikent	TR
+Milton-Freewater	US
+Maraja do Sena	BR	Marajá do Sena
+Mount Carmel	US
+Malabrigo	AR
+Murino	RU
+Mezhova	UA
+Malabag	PH
+Margny-les-Compiegne	FR	Margny-lès-Compiègne
+Meldola	IT
+Meleiro	BR
+Merrimac	AU
+Miloslavov	SK
+Morieres-les-Avignon	FR	Morières-lès-Avignon
+Manato	MG
+Macherio	IT
+Mirecourt	FR
+Motona	JP
+Mount Moorosi	LS
+Moelan-sur-Mer	FR	Moëlan-sur-Mer
+Mircea Voda	RO	Mircea Vodă
+Marseillan	FR
+Middlebury	US
+Mount Colah	AU
+Maetinga	BR
+Malpur	IN	Mālpur
+Mistelbach	AT
+Morishita	JP
+Mellouleche	TN	Melloulèche
+Mokhsogollokh	RU
+Mathibela	ZA
+Middle Ridge	AU
+Moapa Valley	US
+Melekhovo	RU
+Monte Maiz	AR	Monte Maíz
+Mang GJen	VN	Măng Đen
+Monte Blanco	MX
+Merry Pebble Stream	ZA
+Mansar	IN
+Moodiesburn	GB
+Maminigui	CI
+Mabashi	JP
+Malaiba	PH
+Montezuma	BR
+Mel Pattambakkam	IN	Mel Pattāmbākkam
+Minapasoc	PH
+Mountainside	US
+Mega	ET	Mēga
+Maxdorf	DE
+McKinnon	AU
+Mount Ivy	US
+Mezokovacshaza	HU	Mezőkovácsháza
+Miaoquan	CN
+Mechanicstown	US
+Mederdra	MR
+Malka	JO	Malkā
+Mina Clavero	AR
+Mira Monte	US
+Montellano	ES
+Mole	CN
+Manjalumoodu	IN
+Marco Simone	IT
+Michelau	DE
+Macambira	BR
+Mazatan	MX	Mazatán
+Mainleus	DE
+Muhmand Dara	AF
+Malpica	ES
+Moalboal	PH
+Maviljan A	ZA
+Mazamari	PE
+Maulawin	PH
+Myadzyel	BY
+Monte Porzio Catone	IT
+Murg	DE
+Majhauli Khetal	IN
+Maulbronn	DE
+Moragudi	IN
+Murakambattu	IN
+Maraita	HN
+Maria Aurora	PH
+Maythalun	PS	Maythalūn
+Malaya Purga	RU
+Martignas-sur-Jalle	FR
+Manoel Viana	BR
+Mougnini	CI
+Mircesti	RO	Mirceşti
+Mtambile	TZ
+Mayya	RU
+Myers Corner	US
+Massarelos	PT
+Martins Ferry	US
+Messini	GR	Messíni
+Monjaras	HN	Monjarás
+Maseno	KE
+Muliang	CN
+Montoir-de-Bretagne	FR
+Morjim	IN
+Mezzolombardo	IT
+Manas	RU
+Mattersburg	AT
+Mount Olympus	US
+Machern	DE
+Manorhaven	US
+Mandai	IN
+Milson	NZ
+Mokrous	RU
+Morrilton	US
+Monte Vera	AR
+Marjaghal	IR
+Mboutt	MR
+Mount Cotton	AU
+Milton Upper Mills	US
+Matnog	PH
+Magaramkent	RU
+Marizopolis	BR	Marizópolis
+Moyamba	SL
+Marzanabad	IR	Marzanābād
+Minante Segundo	PH
+Macgregor	AU
+Mandavla	IN	Māndavla
+Mede	IT
+Makarov	RU
+Madras	US
+Morrope	PE	Mórrope
+Meung-sur-Loire	FR
+Millrise	CA
+Minusio	CH
+Montevallo	US
+Magallanes	PH
+Madras A	ZA
+Montblanc	ES
+Montefrio	ES	Montefrío
+Moncion	DO	Monción
+Motygino	RU
+Mambolo	SL
+Magnan Beaumettes	FR
+Muro	ES
+Maslice Male	PL	Maślice Małe
+Maro	IN	Māro
+Montrose	AU
+Melilli	IT
+Miyahara	JP
+Mesudiye	TR
+Minehama-menagata	JP
+Modbury Heights	AU
+Madona	LV
+Mamers	FR
+Mont-Joli	CA
+Mokrin	RS
+Macedo de Cavaleiros	PT
+Mimizan	FR
+Mont-Saint-Guibert	BE
+Montdidier	FR
+Maripa	BR	Maripá
+Marquelia	MX
+Merl	LU
+Miyanoura	JP
+Milton Brandao	BR	Milton Brandão
+Mount Pleasant	AU
+Miramar	CR
+Mushayrif	AE
+Merrylands West	AU
+Meggen	CH
+Matarbari	IN
+Montluel	FR
+Millidgeville	CA
+Monte Urano	IT
+Mayabon	PH
+Mezocsat	HU	Mezőcsát
+Mechetinskaya	RU
+Mezhozernyy	RU	Mezhozërnyy
+Magureni	RO	Măgureni
+Midhurst	GB
+Mitraon	IN	Mitrāon
+Mariglianella	IT
+Mukurwe-ini	KE
+Mhangura	ZW
+Muranovo	RU
+Manwal	IN	Manwāl
+Morez	FR
+Metelen	DE
+Maracalagonis	IT
+Macclenny	US
+Machacalis	BR
+Macultepec	MX
+Mordelles	FR
+Medfield	US
+Midnapore	CA
+Managok	PH
+Membrilla	ES
+Ministro Andreazza	BR
+Marotta	IT
+Muggelheim	DE	Müggelheim
+Maenttae	FI	Mänttä
+Mele	VU
+Mundy Pond	CA
+Mattydale	US
+Mayakonda	IN	Māyakonda
+Maharajganj	IN	Mahārājganj
+Mingtong	CN
+Matureia	BR	Maturéia
+Mount Ayliff	ZA
+Mutlangen	DE
+Market Weighton	GB
+Mortagne-sur-Sevre	FR	Mortagne-sur-Sèvre
+Morlupo	IT
+Monument	US
+Malvik	NO
+Melendugno	IT
+Misasa	JP
+Marcellina	IT
+Melhus	NO
+Mongomo	GQ
+Muecheln	DE	Mücheln
+Milliken	US
+Madridejos	PH
+Mullovka	RU
+Mahlidih	IN
+Moires	GR	Moíres
+Mattapoisett	US
+Mnisek pod Brdy	CZ	Mníšek pod Brdy
+Moraine	US
+Mariopolis	BR	Mariópolis
+Mabaruma	GY
+Miyajuku	JP
+Moordorf	DE
+Magione	IT
+Muraidih	IN
+Mudersbach	DE
+Mincivan	AZ
+Montlhery	FR	Montlhéry
+Mala Strana	CZ	Malá Strana
+Meliki	GR	Melíki
+Mount Darwin	ZW
+Morteau	FR
+Markovo	RU
+Malesherbes	FR
+Mbinda	CG
+Metropolis	US
+Mutzig	FR
+Mezapa	HN
+Molendinar	AU
+Mimon	CZ	Mimoň
+Morciano di Romagna	IT
+Mambulo	PH
+Mamnur	IN	Mamnūr
+Malmesbury	GB
+Montale	IT
+Mulvane	US
+Matamata	NZ
+Marineo	IT
+Mayo-Belwa	NG
+Monero	BR	Moneró
+Mali	GN
+Mill	NL
+Marble Falls	US
+Magarlor	IN
+Moncofa	ES
+Mayumba	GA
+Maule	FR
+Mynaemaeki	FI	Mynämäki
+Mszczonow	PL	Mszczonów
+Mudurnu	TR
+Milse	DE
+Mihaesti	RO	Mihăeşti
+Mistrato	CO	Mistrató
+Manduel	FR
+Matsumae	JP
+Mellrichstadt	DE
+Mayantoc	PH
+Merrimac	US
+Muggensturm	DE
+Margate City	US
+Manzanares el Real	ES
+Malicboy	PH
+Mila Doce	US
+Mezohegyes	HU	Mezőhegyes
+Milford	GB
+Mutsalaul	RU
+Masunga	BW
+Madkai	IN
+Manikkapuram	IN	Mānikkāpuram
+Miyaly	KZ
+Monte San Giusto	IT
+Munduk	ID
+Marles-les-Mines	FR
+Malling	DK
+Mawpat	IN
+Marmaracik	TR	Marmaracık
+Malters	CH
+Marvin	US
+Malalag	PH
+Madzhalis	RU
+Mulanpur	IN	Mulānpur
+Migne	FR	Migné
+Moama	AU
+Mayor Buratovich	AR
+Mendonca	BR	Mendonça
+Morata de Tajuna	ES	Morata de Tajuña
+Mesoraca	IT
+Mukhiguda	IN
+Moeckern	DE	Möckern
+Maninihon	PH
+Mme-Bafumen	CM
+Manat	PH
+Miramar Beach	US
+Metsola	FI
+Marchwood	GB
+Markkayankottai	IN	Mārkkayankottai
+Manziana	IT
+Manastirea	RO	Mânăstirea
+Minalur	IN
+Mahdalynivka	UA
+Misliyah	SA	Mislīyah
+Menges	SI	Mengeš
+Minien East	PH
+Molchanovo	RU
+Munford	US
+Midland	AU
+Moorsele	BE
+Molochansk	UA
+Macael	ES
+Manoora	AU
+Mocoreta	AR	Mocoretá
+Milano Due	IT
+Marvejols	FR
+Manistee	US
+Martin Kertvaros	HU	Martin Kertváros
+Murraysburg	ZA
+Mantalongon	PH
+Middenbeemster	NL
+Madiana	GM
+Mecayapan	MX
+Murr	DE
+Morokro	CI
+Manly Vale	AU
+Macea	RO
+Machecoul	FR
+Marinhas	PT
+Matarnia	PL
+Mount Cashel	CA
+Malta	BR
+Morro Redondo	BR
+Macalelon	PH
+Mayar	IN	Māyar
+Mount Healthy	US
+Mapiripan	CO	Mapiripán
+Marly-la-Ville	FR
+Mala Kladusa	BA	Mala Kladuša
+Morro Reuter	BR
+Meridianville	US
+Metsavan	AM
+Mota del Cuervo	ES
+Malmberget	SE
+Moronou	CI
+McKees Rocks	US
+Milagros	PH
+Montfort-sur-Meu	FR
+Mrgashat	AM
+Monforte del Cid	ES
+Mota Natava	IN
+Mariyenburg	RU
+Mirabad	IR	Mīrābād
+Monte Israel	PE
+Muang Hongsa	LA	Muang Hôngsa
+Medanos	AR	Médanos
+Mamonas	BR
+Masratu	IN	Masrātu
+Meghahatuburu	IN
+Manoc-Manoc	PH
+Maquoketa	US
+Marsillargues	FR
+Millom	GB
+Mirpur	IN	Mīrpur
+Mantsonyane	LS
+Mansaba	GW	Mansabá
+Mpeketoni	KE
+Madeley	AU
+Magtaking	PH
+Mbaoussiessou	CI	Mbaoussiéssou
+Malaunay	FR
+Magor	GB
+Mirchi	IN
+Mayaky	UA
+McMasterville	CA
+Milharado	PT
+Myshkin	RU
+Mercedes	BR
+Maitengwe	BW
+Mayland Heights	CA
+Mathangwane	BW
+Miyanshahr	IR
+Magabeni	ZA
+Monga	CI
+Mari-Turek	RU
+Moor Park	GB
+Matenveld	NL
+Mana	GF
+Mathadahatti	IN
+Marignier	FR
+Mahuli	IN
+Mittelschontal	DE	Mittelschöntal
+Mambusao	PH
+Maenniku	EE	Männiku
+Mundybash	RU
+Meerbeke	BE
+Maria Helena	BR
+Malasila	PH
+Mount Zion	US
+Murovani Kurylivtsi	UA
+Moerbeke	BE
+Maasim	PH
+Mitzpe Ramon	IL
+Monachil	ES
+Miao	IN	Miāo
+Matlang	PH
+Mahino	CI
+Mer	FR
+Mourmelon-le-Grand	FR
+Moorabbin	AU
+Munno Para West	AU
+Malyye Derbety	RU
+Meymanatabad	IR	Meymanatābād
+Monte Compatri	IT
+Mamayvtsi	UA
+Meraux	US
+Manasquan	US
+Mohanpur	IN
+Mikomeseng	GQ
+Montadas	BR
+Macia	AR	Maciá
+Mbumburu	SB
+Mehatpur	IN
+Macalong	PH
+Morattuppalaiyam	IN	Morattuppālaiyam
+Murcki	PL
+Mullaloo	AU
+Marinhais	PT
+Magnitka	RU
+Mugeni	RO
+Mexicanos	MX
+Missaglia	IT
+Melfort	CA
+Melor	MY
+Medzilaborce	SK
+Massagno	CH
+McCordsville	US
+Machap	MY
+Magatos	PH
+Melykut	HU	Mélykút
+Milton Center	US
+Mondelange	FR
+Mokeko	CG	Mokéko
+Malone	US
+Monte Real	PT
+Modrice	CZ	Modřice
+Maglavit	RO
+Moosic	US
+Makow Podhalanski	PL	Maków Podhalański
+Melpedu	IN
+Miercurea Nirajului	RO
+Marton	NZ
+McRae	US
+Mee Pya	MM
+Montbard	FR
+Machadinho	BR
+Mahale	CI	Mahalé
+Mattinata	IT
+Mittagong	AU
+Maribo	DK
+Mataniko	SB
+Matasaru	RO	Mătăsaru
+Monte do Carmo	BR
+Mabouo	CI
+Mockrehna	DE
+Mala Bilozerka	UA
+Markt Erlbach	DE
+Marange-Silvange	FR
+Massa Marittima	IT
+Marigot	MF
+Manningtree	GB
+Mengkofen	DE
+Monduli	TZ
+Montehermoso	ES
+Majano	IT
+Mount Warren Park	AU
+Muduperar	IN
+Matigara	IN
+Marlin	US
+Moores Mill	US
+Maasbracht	NL
+Mainhardt	DE
+Melesse	FR
+Mooinooi	ZA
+Meeuwen	BE
+Moravsky Krumlov	CZ	Moravský Krumlov
+Mahapoli	IN
+Madang	CN
+Madan	BG
+Morghan	IR	Morghān
+Mihai Viteazu	RO
+Montpon-Menesterol	FR	Montpon-Ménestérol
+Mena	US
+Muehlau	AT	Mühlau
+Meerssen	NL
+Monaca	US
+Main Beach	AU
+Masingbi	SL
+Mitrofanovka	RU
+Monte Kristal	MX
+Mohmaiki	IN
+Manunda	AU
+Malmok	AW
+Mengerskirchen	DE
+Mavrodin	RO
+Minchinbury	AU
+Mtito Andei	KE
+Mahragaon	IN	Mahrāgaon
+Mapimi	MX	Mapimí
+Mochicahui	MX
+Muenchwilen	CH	Münchwilen
+Muden	DE	Müden
+Muenzenberg	DE	Münzenberg
+MacEwan	CA
+Marlow Heights	US
+Monastyryska	UA
+Mikrorayon III	UA
+Montchanin	FR
+Moeiwadi	TH
+Moroura	JP
+Makedonski Brod	MK
+Moreira de Conegos	PT
+Motilla del Palancar	ES
+Mendes Pimentel	BR
+Mohammadi	IR	Moḩammadī
+Mattur	IN	Māttūr
+Makiv	UA
+Minfla	CI
+Macuco	BR
+Mala Verhunka	UA
+Marieville	CA
+Majhihara	IN
+Malomerice	CZ	Maloměřice
+Mouy	FR
+Mullsjoe	SE	Mullsjö
+Melville	AU
+Mambagaton	PH
+Massa di Somma	IT
+Mundolsheim	FR
+Meadowbank	NZ
+Mahonda	TZ
+Morshyn	UA
+Mali Losinj	HR	Mali Lošinj
+Monkstown	IE
+Mantongouine	CI	Mantongouiné
+Margarita Belen	AR	Margarita Belén
+Marbletown	US
+Maria Cristina	PH
+Monetnyy	RU
+Magnanville	FR
+Munkebo	DK
+Manguzi	ZA
+Milot	HT
+Marksville	US
+Morris Plains	US
+Mizhirah	SA
+Meersburg	DE
+Msanga	TZ
+Medina de Pomar	ES
+Masaya Sur	PH
+Mazaricos	ES
+Minot Air Force Base	US
+Mainit	PH
+Montcalm	CA
+Malax	FI
+Mysen	NO
+Mayflower Village	US
+Mugardos	ES
+Mekenziyevi Hory	UA
+Mutki	TR
+Mamusa	XK	Mamuša
+Mabinay	PH
+Mecitoezue	TR	Mecitözü
+Moraleja de Enmedio	ES
+Meano	ES	Meaño
+Miedzyzdroje	PL	Międzyzdroje
+Montfoort	NL
+Monte Buey	AR
+Macachin	AR	Macachín
+Maydolong	PH
+Mahneshan	IR	Māhneshān
+Mui Wo Kau Tsuen	HK
+Mishkovo-Pohorilove	UA
+Moskovskoye	RU
+Modbury North	AU
+Motema	SL
+Mascotte	US
+Menzel Heurr	TN
+Morolica	HN
+Magam	IN	Māgām
+Mremani	KM	Mrémani
+Mstera	RU
+Maudsland	AU
+Malonne	BE
+Mercedes	CR
+Mucurici	BR
+Maralik	AM
+Muriaro	IN	Muriāro
+Marsa	MT
+Marcabeli	EC	Marcabelí
+Monte Olimpino	IT
+Morahalom	HU	Mórahalom
+Mulur	IN
+Magny-en-Vexin	FR
+Mansuriyeh	IR	Manşūrīyeh
+Maguyam	PH
+Musaabad	IR	Mūsáābād
+Mordogan	TR	Mordoğan
+Mocorito	MX
+Mmathete	BW
+Monchique	PT
+Mapalacsiao	PH
+Milove	UA
+Mandeure	FR
+Menziken	CH
+Magpet	PH
+Matasari	RO	Mătăsari
+Meckesheim	DE
+Muerzzuschlag	AT	Mürzzuschlag
+Mont Albert North	AU
+Myrina	GR	Mýrina
+Mir Bachah Kot	AF	Mīr Bachah Kōṯ
+Malabar	AU
+Mejdan - Obilicevo	BA	Mejdan - Obilićevo
+Mailag	PH
+Muizen	BE
+Martan-Chu	RU
+Monitos	CO	Moñitos
+Mitchell Park	AU
+Murs-Erigne	FR	Mûrs-Erigné
+Masera di Padova	IT	Maserà di Padova
+Menucourt	FR
+Medvode	SI
+Mehrhoog	DE
+Mibrigue	CI	Mibrigué
+Mendon	US
+Minamida	JP
+Monamon	PH
+Media	US
+Merelim	PT
+Merivale	NZ
+Miramar	PT
+Mansur Chak	IN
+Mashkat	IR
+Marshyntsi	UA
+Monteiasi	IT
+Macieira de Cambra	PT
+Malberg	NL
+Magaluf	ES
+Mere	BE
+Manitou Springs	US
+Montorio	IT
+Manyas	TR
+Meri-Rastila	FI
+Milhaud	FR
+Mournies	GR	Mourniés
+Merriwa	AU
+Marsh Harbour	BS
+Maicanesti	RO	Măicăneşti
+Moonah	AU
+Molochnyy	RU
+Mazan	FR
+Modbury	AU
+Monash	AU
+Mount Royal	CA
+Mogosoaia	RO	Mogoşoaia
+Mount Arlington	US
+Ming Wah Dai Ha	HK
+Mallemort	FR
+Marar	IN	Marār
+McKenzie	US
+Milford	NZ
+Matheran	IN	Mātherān
+Maludam	MY
+Megalopoli	GR	Megalópoli
+Mehrabad	IR	Mehrābād
+Marmirolo	IT
+Muye	CN
+Marco da Oliveirinha	PT
+Min Ga Lun	MM
+Mborla-Dioulasso	CI
+Mochitlan	MX	Mochitlán
+Maiori	IT
+Madinat ash Shamal	QA	Madīnat ash Shamāl
+Meadow Lake	CA
+Moba	CN
+Manston	GB
+Mondariz	ES
+Mulayjah	SA
+Montanaro	IT
+Moral de Calatrava	ES
+Moab	US
+Malicherla	IN
+Matendonk	NL
+Moneteau	FR	Monéteau
+Meilahti	FI
+Midfield	US
+Mykulychyn	UA
+Massape do Piaui	BR	Massapê do Piauí
+Montevideo	US
+Mubarikpur	IN	Mubārikpur
+Mattarello	IT
+Mosrentgen	RU
+Makhalino	RU
+Manoel Emidio	BR	Manoel Emídio
+Measham	GB
+Moghanjuq	IR	Moghānjūq
+Marystown	CA
+Mayisad	HT
+Mandouri	TG
+Meda	PT	Mêda
+Mamboma	SL
+Malkinia Gorna	PL	Małkinia Górna
+Mondragon	PH
+Munoz East	PH	Muñoz East
+Mohana	IN
+Moog	PH
+Mahuda	IN
+Medlanky	CZ	Medlánky
+Mont Belvieu	US
+Mohammadabad	IR	Moḩammadābād
+Mastacani	RO	Măstăcani
+Muleshoe	US
+Montreal-Ouest	CA	Montréal-Ouest
+Momignies	BE
+Marsannay-la-Cote	FR	Marsannay-la-Côte
+Mecatlan	MX	Mecatlán
+Middleton Grange	AU
+Meijel	NL
+Montrose-Ghent	US
+Marslet	DK	Mårslet
+Mangampeta	IN
+Mettamalai	IN
+Miba	CN
+Marklowice	PL	Markłowice
+Marum	NL
+Miguel Esteban	ES
+Mechanicville	US
+Manzano	IT
+Martonvasar	HU	Martonvásár
+Moosinning	DE
+Munster	FR
+Mangapapa	NZ
+Morija	LS
+Matsavana	ZA
+Munderkingen	DE
+Mojacar	ES
+Miklostelep	HU	Miklóstelep
+Mocksville	US
+Maji Mazuri	KE
+Malton	GB
+Malava	KE
+Megeve	FR	Megève
+Mbeni	KM	Mbéni
+Mramani	KM
+Moeda	BR
+Milton Village	US
+Montbau	ES
+Montorio al Vomano	IT
+Maloh	PH
+Murgul	TR
+Moorsel	BE
+Mocesti	RO	Moceşti
+Myslakowice	PL	Mysłakowice
+Maurage	BE
+Montebello Vicentino	IT
+Motca	RO	Moţca
+Mae Chai	TH
+Mudau	DE
+Mino	ES	Miño
+Mirleft	MA
+Mehinli	TM
+Mosli Pt I	IN
+Moia	ES	Moià
+Molfsee	DE
+Mirabella Imbaccari	IT
+Monee	US
+Malmslaett	SE	Malmslätt
+Manethi	IN
+Montaigu	FR
+Metchosin	CA
+Momlingen	DE	Mömlingen
+Marchin	BE
+Mahala	BA
+Medina de Rioseco	ES	Medina de Ríoseco
+Mornant	FR
+Miresu Mare	RO	Mireşu Mare
+Mezhevoy	RU
+Maffra	AU
+Martignacco	IT
+Munkkivuori	FI
+Maasbree	NL
+Moroeni	RO
+Manjakollai	IN
+Mesquita	BR
+Morganville	US
+Mount Forest	CA
+Mathis	US
+Mihaileni	RO	Mihăileni
+Moulay Yacoub	MA
+Moultonborough	US
+Majhiari	IN	Majhiāri
+Memramcook	CA
+Mabanda	BI
+Marennes	FR
+Mkhchyan	AM
+Mittenaar	DE
+Munroe Falls	US
+Mudabettu	IN	Mūdabettu
+Muszyna	PL
+Mamer	LU
+Marseille Endoume	FR
+Marina di Andora	IT
+Mezcala	MX
+Manlucahoc	PH
+Mios	FR
+Manipura	IN
+Mendham	US
+Maasdijk	NL
+Majur	RS
+Mangrove Bay	CN
+Masachapa	NI
+Mehmand Chak	PK
+Mihintale	LK
+Morro da Cruz	BR
+Mughalabad	PK
+Murrays Bay	NZ
+Mushketove	UA
+Mastaiciai	LT
+Matuizos	LT
+Mata-Utu	WF
+Merkine	LT	Merkinė

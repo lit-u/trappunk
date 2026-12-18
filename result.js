@@ -48,8 +48,14 @@ Object.assign(lt,{tabAchievements:"Pasiekimai",tabClub:"MY CLUB",clubLoading:"Kr
 Object.assign(en,{tabAchievements:"Achievements",tabClub:"MY CLUB",clubLoading:"Loading club…",clubUnavailable:"Club is currently unavailable.",tabProfile:"Profile",tabLabel:"Profile sections"});
 Object.assign(lt,{tabTraining:"Treniruotės",trainingHint:"JSON treniruotės · nepatvirtintos. Jos nekeičia QR rekordų, pasiekimų ar reitingų.",importJson:"IMPORT JSON",chooseRounds:"Pasirink savo serijas",chooseHint:"Patikrink žaidėją ir pažymėk tik savo serijas.",selectAll:"Pažymėti visas",importSave:"Išsaugoti pasirinktas",cancelImport:"Atšaukti",trainingPublic:"Viešai rodyti JSON treniruotes (nepatvirtintos).",trainingBests:"Asmeniniai treniruočių rekordai",trainingHistory:"Importuotos serijos",training_count:"Serijos",training_avg:"Vidurkis",training_format:"Nepalaikomas JSON formatas arba per didelis failas.",training_invalid:"Netinkami serijos duomenys.",training_closed:"Importas dar neatidarytas.",training_public_profile:"Pirma įjunk viešą profilį.",training_ignored:"Praleistos netinkamos ar nebaigtos serijos: ",training_added:"Naujai išsaugota: ",training_duplicate:"Pasikartojančios serijos neįrašytos.",training_private:"Treniruotės privačios. Viešumas galimas tik įjungus viešą profilį.",training_unknown:"Data nežinoma",confirmedHistory:"Patvirtintos QR serijos",targetLegend:"HIT1 · HIT2 · MISS"});
 Object.assign(en,{tabTraining:"Training",trainingHint:"JSON training · unverified. These do not change QR records, achievements or rankings.",importJson:"IMPORT JSON",chooseRounds:"Choose your series",chooseHint:"Check the player and select only your own series.",selectAll:"Select all",importSave:"Save selected",cancelImport:"Cancel",trainingPublic:"Share JSON training publicly (unverified).",trainingBests:"Personal training bests",trainingHistory:"Imported series",training_count:"Series",training_avg:"Average",training_format:"Unsupported JSON format or file too large.",training_invalid:"Invalid series data.",training_closed:"Import is not open yet.",training_public_profile:"Enable your public profile first.",training_ignored:"Invalid or incomplete series skipped: ",training_added:"Newly saved: ",training_duplicate:"Duplicate series were not saved.",training_private:"Training is private. Sharing requires a public profile.",training_unknown:"Unknown date",confirmedHistory:"Verified QR series",targetLegend:"HIT1 · HIT2 · MISS"});
+lt.cardAgeGroup="Amžiaus grupė (nevieša)";en.cardAgeGroup="Age group (private)";
 lt.demoProfileNote="Demonstracinis profilis. Tikri duomenys nesaugomi.";en.demoProfileNote="Demo profile. No real data is stored.";lt.history=lt.confirmedHistory;en.history=en.confirmedHistory;
+Object.assign(lt,{cardGender:"Lytis (nevieša)",genderMale:"Vyriška",genderFemale:"Moteriška",notSpecified:"Nenurodyta",cardCountry:"Šalis",countryPublic:"Viešai rodyti šalį ir įtraukti į šalies filtrą.",countryResults:"Vieši patvirtinti rekordai pagal šalį",countryResultsHint:"Ne oficialus varžybų reitingas. Rodoma iki 100 įrašų.",countrySearch:"Rodyti",countryEmpty:"Viešų rekordų nėra.",invalid_country:"Pasirink šalį.",settingsHint:"Adresas sukuriamas pagal Nick. Amžius, lytis ir TFGUN numeris neviešinami."});
+Object.assign(en,{cardGender:"Gender (private)",genderMale:"Male",genderFemale:"Female",notSpecified:"Not specified",cardCountry:"Country",countryPublic:"Show my country publicly and include it in country filters.",countryResults:"Public verified bests by country",countryResultsHint:"Not official competition rankings. Up to 100 entries.",countrySearch:"Show",countryEmpty:"No public bests.",invalid_country:"Choose a country.",settingsHint:"Your address follows your Nick. Age, gender and TFGUN serial stay private."});
+Object.assign(lt,{title:"Profilis",subtitle:"Tavo rezultatai, treniruotės ir klubai.",goToProfile:"Profilis",tabAchievements:"Rekordai",showMore:"Rodyti daugiau",showLess:"Rodyti mažiau",filterAll:"Visi",sortLatest:"Naujausi",sortBest:"Geriausi",formDetails:"Paskutinės 8 serijos",filterCategory:"Kategorija",sortOrder:"Rikiavimas"});
+Object.assign(en,{title:"Profile",subtitle:"Your results, training and clubs.",goToProfile:"Profile",tabAchievements:"Best results",showMore:"Show more",showLess:"Show less",filterAll:"All",sortLatest:"Latest",sortBest:"Best",formDetails:"Last 8 series",filterCategory:"Category",sortOrder:"Sort"});
 let activeTab="achievements",training=null,pending=[],trainingBusy=false,trainingLoadedFor=null;
+let historyCategory="all",historySort="latest",historyLimit=5;
 const tabs=["achievements","club","training","profile"];
 function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true;}
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
@@ -157,8 +163,8 @@ function renderBests(container,records,history=null){
       form.setAttribute("aria-label",lang==="lt"?"Paskutinių serijų vidurkis procentais":"Recent series average in percent");
       form.append(node("strong",f.percent===null?"—":f.percent+"%"),node("small",f.recent.length+" "+t("series")));
       item.append(form);
-      const recent=node("div",null,"best-recent");
-      recent.append(node("small",f.recent.length?t("formRecent"):t("formUnknown")));
+      const recent=node(container.id==="records"?"details":"div",null,"best-recent");
+      recent.append(node(container.id==="records"?"summary":"small",f.recent.length?t("formRecent"):t("formUnknown")));
       if(f.recent.length){const chips=node("div",null,"recent-scores");for(const score of f.recent)chips.append(node("span",String(score),"recent-score"));recent.append(chips);}
       item.append(recent);
     }
@@ -228,21 +234,112 @@ for(const name of tabs){
 }
 Object.assign(lt,{pilot_invite:"Privatus bandymas. Pirmiausia atverk savo asmeninę kvietimo nuorodą ir sukurk kortelę.",pilot_private:"Šiame bandyme vieši profiliai ir vaikų registracija išjungti.",pilotPublic:"Viešas profilis kol kas išjungtas (privatus bandymas)."});
 Object.assign(en,{pilot_invite:"Private pilot. Open your invitation and create your player card first.",pilot_private:"Public profiles and child registration are disabled during this pilot.",pilotPublic:"Public profile is disabled during the private pilot."});
+Object.assign(lt,{locationLabel:"Miestas / šalis (neprivaloma)",locationPlaceholder:"Pvz. Palanga arba Lietuva",locationManual:"Įrašyti rankiniu būdu",locationClear:"Išvalyti",locationSource:"Vietovių katalogas:",locationSearching:"Ieškoma…",locationMissing:"Nėra pasiūlymų. Įrašyk miestą rankiniu būdu arba pasirink šalį.",locationUnavailable:"Miestų katalogas nepasiekiamas. Galima įrašyti rankiniu būdu.",locationChoose:"Pasirink vietą iš sąrašo arba įrašyk rankiniu būdu.",locationInvalid:"Miesto pavadinimas: iki 20 lotyniškų raidžių, skaičių, tarpų arba brūkšnelių.",locationManualHint:"Įrašyk miestą (iki 20 simbolių) ir, jei nori, pasirink šalį.",locationCountryOnly:"Tik šalis"});
+Object.assign(en,{locationLabel:"City / country (optional)",locationPlaceholder:"E.g. Palanga or Lithuania",locationManual:"Enter manually",locationClear:"Clear",locationSource:"Place directory:",locationSearching:"Searching…",locationMissing:"No suggestions. Enter a city manually or choose a country.",locationUnavailable:"City directory unavailable. You can enter the place manually.",locationChoose:"Choose a place from the list or enter it manually.",locationInvalid:"City: up to 20 Latin letters, digits, spaces or hyphens.",locationManualHint:"Enter a city (up to 20 characters) and optionally select a country.",locationCountryOnly:"Country only"});
+let locationMode="saved",locationRequest=0,locationStatus="",locationLabel="";
+const cityCache=new Map();
+function locationText(city,code){return [city,ProfileCountries.name(code,lang)].filter(Boolean).join(", ");}
+function closeLocationOptions(){
+  locationRequest++;
+  $("location-options").replaceChildren();
+  $("location-options").hidden=true;
+}
+function locationMessage(key=""){locationStatus=key;$("location-status").textContent=key?t(key):"";}
+function setLocation(city,code,label=city){
+  closeLocationOptions();locationMode="saved";locationLabel=label||city;
+  $("card-city").value=city||"";$("card-country").value=code||"";
+  $("card-location").value=locationText(locationLabel,code);
+  $("location-manual-country").hidden=true;
+  $("card-location").maxLength=120;
+  $("country-public").checked=false;
+  syncCountryConsent();locationMessage();
+}
+function locationOptions(items){
+  const box=$("location-options");box.replaceChildren();
+  for(const item of items){
+    const button=document.createElement("button");button.type="button";button.className="location-option";
+    const name=document.createElement("span");name.textContent=ProfileCountries.flag(item.code)+" "+item.label;
+    const detail=document.createElement("small");detail.textContent=item.city?ProfileCountries.name(item.code,lang):t("locationCountryOnly");
+    button.append(name,detail);button.onclick=()=>setLocation(item.city,item.code,item.city?item.label:"");box.append(button);
+  }
+  box.hidden=!items.length;
+}
+async function searchLocation(){
+  const q=$("card-location").value.trim();
+  if(locationMode==="manual"){$("card-city").value=q;locationMessage(ProfileLocations.cityValid(q)?"locationManualHint":"locationInvalid");return;}
+  if(!q){setLocation("","");return;}
+  closeLocationOptions();locationMode="search";
+  $("card-city").value="";$("card-country").value="";$("country-public").checked=false;syncCountryConsent();
+  if(q.length<2){locationMessage();return;}
+  const token=locationRequest,places=ProfileLocations.countryResults(q,lang),bucket=ProfileLocations.bucket(q);
+  locationOptions(places);locationMessage(bucket?"locationSearching":places.length?"":"locationMissing");
+  if(!bucket)return;
+  try{
+    if(!cityCache.has(bucket)){
+      const response=await fetch("/assets/profile-cities/"+bucket+".txt");
+      if(!response.ok)throw Error("catalogue");
+      cityCache.set(bucket,await response.text());
+    }
+    if(token!==locationRequest||locationMode!=="search")return;
+    const cities=ProfileLocations.cityResults(cityCache.get(bucket),q,10,lang==="lt"?"LT":null);
+    locationOptions([...cities,...places]);locationMessage(cities.length||places.length?"":"locationMissing");
+  }catch{if(token===locationRequest&&locationMode==="search")locationMessage("locationUnavailable");}
+}
+$("card-location").oninput=searchLocation;
+$("card-location").onkeydown=e=>{
+  if(e.key==="Escape"){closeLocationOptions();return;}
+  if(e.key==="ArrowDown"&&!$("location-options").hidden){e.preventDefault();$("location-options").children[0]?.focus();}
+  if(e.key==="Enter"&&locationMode==="search"){e.preventDefault();locationMessage("locationChoose");}
+};
+$("location-clear").onclick=()=>setLocation("","");
+$("location-manual").onclick=()=>{
+  const text=locationMode==="search"?$("card-location").value:$("card-city").value;
+  closeLocationOptions();locationMode="manual";locationLabel="";
+  $("card-location").value=text;$("card-location").maxLength=20;$("card-city").value=text;
+  $("location-manual-country").hidden=false;
+  locationMessage(ProfileLocations.cityValid(text)?"locationManualHint":"locationInvalid");
+  $("card-location").focus();
+};
+function locationReady(){
+  if(locationMode==="search"){locationMessage("locationChoose");return false;}
+  if(!ProfileLocations.cityValid($("card-city").value)){locationMessage("locationInvalid");return false;}
+  return true;
+}
+function countryOptions(){
+  for(const id of ["card-country","country-filter"]){
+    const select=$(id),previous=select.value;
+    select.replaceChildren(new Option(t("notSpecified"),""));
+    const options=ProfileCountries.codes.map(code=>[code,ProfileCountries.name(code,lang)]).sort((a,b)=>a[1].localeCompare(b[1],lang));
+    for(const [code,name] of options)select.add(new Option(name,code));
+    select.value=previous;
+  }
+  $("card-location").placeholder=t("locationPlaceholder");
+  if(locationMode==="saved")$("card-location").value=locationText(locationLabel,$("card-country").value);
+  if(locationStatus)locationMessage(locationStatus);
+}
+function syncCountryConsent(){
+  const allowed=$("public-toggle").checked&&!!$("card-country").value&&!profile?.restrictedPilot;
+  $("country-public").disabled=!allowed;
+  if(!allowed)$("country-public").checked=false;
+}
+$("public-toggle").onchange=syncCountryConsent;
+$("card-country").onchange=()=>{$("country-public").checked=false;syncCountryConsent();};
 function syncSettings(){
   const s=profile?.settings;
   if(s&&profile!==settingsProfile){
     settingsProfile=profile;
     applySkin(s.skin);applyAvatar(s.avatar);
     if(!publicView){$("public-toggle").checked=s.isPublic===true;
-      if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age").value=profile.card.age==null?"":String(profile.card.age);$("card-serial").value=profile.card.gunSerial||"";}
+      if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age-group").value=profile.card.ageGroup||"";$("card-serial").value=profile.card.gunSerial||"";$("card-gender").value=profile.card.gender||"";setLocation(profile.card.city||"",profile.card.country||"");$("country-public").checked=profile.card.countryPublic===true;}
     }
   }
-  if(profile?.restrictedPilot){$("card-age").min=18;$("public-toggle").checked=false;$("public-toggle").disabled=true;$("public-toggle-label").textContent=t("pilotPublic");}
+  if(profile?.restrictedPilot){for(const option of $("card-age-group").options||[])option.disabled=!!option.value&&!ProfileAgeGroups.adult(option.value);$("public-toggle").checked=false;$("public-toggle").disabled=true;$("public-toggle-label").textContent=t("pilotPublic");}
   const owner=canEditProfile()||profileDemo;
   $("profile-settings").hidden=!owner;$("demo-profile-note").hidden=!profileDemo;$("save-settings").disabled=profileDemo;
   $("card-fields").hidden=!owner||!profile.card;
   $("card-name").disabled=!owner||!profile.card||profile.handleChangesRemaining===0;
   if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
+  syncCountryConsent();
   updateAddressPreview();
   const quota=profile?.handleChangesRemaining;$("handle-quota").hidden=!owner||!Number.isInteger(quota);$("handle-quota").textContent=Number.isInteger(quota)?t("handleQuota")+quota+t("handleQuotaPeriod"):"";
   $("public-link").hidden=!s?.isPublic||!s?.handle||publicView||demo;
@@ -256,9 +353,42 @@ function updateAddressPreview(){
   $("handle").textContent=/^[a-z0-9][a-z0-9_-]{2,23}$/.test(handle)?"trapfan.com/@"+handle:"—";
 }
 $("card-name").oninput=updateAddressPreview;
+Object.assign(lt,{
+ competitionQr:"Varžybų QR su profilio duomenimis",competitionClub:"Atstovaujamas klubas",competitionNoClub:"Be klubo",
+ competitionQrHint:"Parodyk tik organizatoriui. QR perduoda ID, slapyvardį, miestą, šalį, amžiaus grupę (jei nurodyta), TFGUN numerį, avatarą, lytį (jei nurodyta) ir pasirinktą klubą. Duomenys išsaugomi varžybų valdiklyje.",
+ competitionQrError:"Nepavyko sukurti QR. Patikrink išsaugotą profilį."
+});
+Object.assign(en,{
+ competitionQr:"Competition QR with profile details",competitionClub:"Represented club",competitionNoClub:"No club",
+ competitionQrHint:"Show only to the organiser. The QR shares ID, nickname, city, country, age group (if provided), TFGUN number, avatar, gender (if provided) and selected club. Data is saved on the competition controller.",
+ competitionQrError:"Could not create QR. Check your saved profile."
+});
+function drawCompetitionQR(){
+ const card=$("competition-card"),wrap=$("competition-qr-wrap"),canvas=$("competition-qr"),error=$("competition-qr-error"),select=$("competition-club");
+ wrap.hidden=true;error.hidden=true;canvas.width=canvas.height=0;
+ if(!card.open||!$("member-card").open||publicView||demo||!profile?.card)return;
+ try{
+  const clubs=globalThis.TrapCommunityProfile?.competitionClubs()||[],previous=select.value;
+  select.replaceChildren();
+  const option=document.createElement("option");option.value="";option.textContent=t("competitionNoClub");select.append(option);
+  for(const club of clubs){const o=document.createElement("option");o.value=club.id;o.textContent=club.displayName;select.append(o);}
+  select.value=clubs.some(c=>c.id===previous)?previous:"";
+  const club=clubs.find(c=>c.id===select.value);
+  const matrix=trapfanQR.profile({id:profile.id,name:profile.name,city:profile.card.city,country:profile.card.country??null,ageGroup:profile.card.ageGroup??null,
+   gunSerial:profile.card.gunSerial,avatar:activeAvatar,gender:profile.card.gender,clubId:club?.id,clubName:club?.name});
+  const s=12,q=4,ctx=canvas.getContext("2d");canvas.width=canvas.height=(matrix.length+q*2)*s;
+  ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle="#000";
+  matrix.forEach((row,y)=>row.forEach((dark,x)=>{if(dark)ctx.fillRect((x+q)*s,(y+q)*s,s,s);}));wrap.hidden=false;
+ }catch{error.hidden=false;}
+}
+$("competition-club").onchange=drawCompetitionQR;
+$("competition-card").ontoggle=drawCompetitionQR;
+$("member-card").ontoggle=()=>{if(!$("member-card").open)$("competition-card").open=false;drawCompetitionQR();};
 function drawMemberQR(){
   const show=!!profile?.card&&!publicView&&!demo&&/^TF-\d{6}$/.test(profile.id);
   $("member-card").hidden=!show;
+  if(!show)$("competition-card").open=false;
+  drawCompetitionQR();
   if(!show)return;
   $("member-qr-id").textContent=visibleId(profile.id);
   $("member-qr-name").textContent=profile.name;
@@ -270,7 +400,7 @@ function drawMemberQR(){
   qrId=profile.id;
 }
 $("download-qr").onclick=()=>{if(publicView||demo||!profile?.card||qrId!==profile.id)return;const a=document.createElement("a");a.download=profile.id+".png";a.href=$("member-qr").toDataURL("image/png");a.click();};
-$("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential)return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
+$("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential||credential.startsWith("s1_"))return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
 function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
 // Display original completion time in the viewer's local timezone; never use import time.
 function seriesDate(r){
@@ -353,35 +483,59 @@ $("training-public").onchange=async()=>{
  catch(e){$("training-status").textContent=t(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
  finally{trainingBusy=false;renderTraining();}
 };
+function renderBestHistory(){
+ const rows=(profile?.history||[]).map(x=>({...x,day:x.end?new Date(x.end*1000).toISOString().slice(0,10):null}));
+ const filtered=TrapResultView.select(rows,historyCategory,historySort,category);
+ renderSeries($("history"),filtered.slice(0,historyLimit),true);
+ $("history-empty").hidden=filtered.length>0;
+ $("history-count").textContent=Math.min(historyLimit,filtered.length)+"/"+filtered.length;
+ $("history-more").hidden=filtered.length<=5;
+ $("history-more").textContent=t(historyLimit>=filtered.length?"showLess":"showMore");
+ $("history-category").value=historyCategory;$("history-sort").value=historySort;
+ $("history-filters").hidden=!rows.length;
+}
+$("history-category").onchange=()=>{historyCategory=$("history-category").value;historyLimit=5;renderBestHistory();};
+$("history-sort").onchange=()=>{historySort=$("history-sort").value;historyLimit=5;renderBestHistory();};
+$("history-more").onclick=()=>{const n=TrapResultView.select(profile?.history||[],historyCategory,historySort,category).length;historyLimit=historyLimit>=n?5:historyLimit+10;renderBestHistory();};
+$("my-charts").onclick=()=>{
+ if(publicView||demo||profileDemo||!credential||!Array.isArray(profile?.history)||!profile.history.length)return;
+ const snapshot={format:"trapfan-private-qr-snapshot-v1",nick:profile.name,series:profile.history.map(s=>({h:s.h,c:s.c,program:s.program,first:s.first,second:s.second,score:s.score,ended:s.end}))};
+ try{sessionStorage.setItem("trapfan.private.charts.once.v1",JSON.stringify({expires:Date.now()+60000,snapshot}));location.href="/records?private=1&from=profile&lang="+lang;}
+ catch{$("my-charts-status").textContent=lang==="lt"?"Nepavyko atidaryti privačios peržiūros.":"Could not open private view.";}
+};
 function renderProfile(){
   $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
   if(!profile)return;
   const displayName=publicView?"@"+profile.handle:profile.name;
-  $("profile-title").textContent=displayName;
+  $("profile-nick").textContent=displayName;
+  const code=publicView?profile.country:profile.card?.country;
+  const flag=$("profile-flag");flag.hidden=!ProfileCountries.valid(code);flag.textContent=ProfileCountries.flag(code);flag.title=ProfileCountries.name(code,lang);flag.setAttribute("aria-label",flag.title);
   $("initial").textContent=(publicView?profile.handle:profile.name).slice(0,1);
   $("player-id").textContent=publicView?"":visibleId(profile.id);
   $("player-id").hidden=publicView;
   $("avatar-picker").hidden=publicView;
   $("private-history").hidden=publicView;
+  $("my-charts").hidden=publicView||demo||profileDemo||!credential||!Array.isArray(profile.history)||!profile.history.length;
+  $("my-charts").textContent=lang==="lt"?"MANO CHARTS":"MY CHARTS";
   renderBests($("records"),profile.best||[],publicView?null:profile.history||[]);
-  $("history").replaceChildren();
-  renderSeries($("history"),(profile.history||[]).map(x=>({...x,day:x.end?new Date(x.end*1000).toISOString().slice(0,10):null})),true);
-  $("history-empty").hidden=(profile.history||[]).length>0;
+  renderBestHistory();
   renderBadges();renderTraining();
 }
 function render(){
-  syncSettings();syncSkin();syncAvatar();syncTabs();
+  countryOptions();syncSettings();syncSkin();syncAvatar();syncTabs();
   document.documentElement.lang=lang;
-  document.title=lang==="lt"?"Olympic Trap – Mano pasiekimai":"Olympic Trap – My achievements";
+  document.title=lang==="lt"?"TrapFan – Profilis":"TrapFan – Profile";
   $("lang").textContent=lang==="lt"?"EN":"LT";
   for(const el of document.querySelectorAll("[data-msg]"))el.textContent=t(el.dataset.msg);
   $("footer-docs").href="/docs/index.html?lang="+lang;
   $("footer-tree").href="/challenge.html?lang="+lang;
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
   drawMemberQR();
+  $("backup-recovery").hidden=!!credential?.startsWith("s1_");
   $("status").textContent=t(statusKey);
   $("skin-picker").hidden=publicView;
   $("own-profile-link").hidden=!publicView;
+  $("country-results").hidden=demo||!profile||!!profile.restrictedPilot;
   $("privacy-footer").hidden=publicView;
   if(publicView){
     $("page-title").textContent=profile?"@"+profile.handle:t("publicReady");
@@ -413,12 +567,18 @@ function render(){
     $("saved").hidden=!saved; if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
   }
   renderProfile();
+  globalThis.TrapProfileConnect?.sync({profile,credential,publicView,demo:profileDemo,lang});
+  globalThis.TrapQrChartsProfile?.sync({profile,credential,publicView,demo,lang});
+  globalThis.TrapSunsProfile?.sync({profile,credential,publicView,demo,lang});
   globalThis.TrapOwnerClub?.sync({profile,credential,publicView,demo,lang});
+  globalThis.TrapFamilyProfile?.sync({profile,credential,publicView,demo,profileDemo,familyDemo:query.get("family")==="1",lang,data,saved});
+  globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
+  globalThis.TrapPhotoDemo?.sync({enabled:profileDemo&&!publicView,lang});
 }
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
 const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
 const demoProfile={name:"TEST ALPHA",id:"TF-000001 · DEMO",best:[{h:2,c:2,program:3,score:19,series:2},{h:1,c:2,program:1,score:14,series:1}],history:[{h:2,c:2,program:3,score:19,end:1796100000},{h:2,c:2,program:3,score:16,end:1796000000},{h:1,c:2,program:1,score:14,end:1795900000}]};
-function readCredential(){try{const v=localStorage.getItem(KEY);return /^[a-f0-9]{64}$/.test(v||"")?v:null;}catch{return null;}}
+function readCredential(){try{const v=localStorage.getItem(KEY);return /^(?:s1_)?[a-f0-9]{64}$/.test(v||"")?v:null;}catch{return null;}}
 function createCredential(){
   const v=Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,"0")).join("");
   // Keep the SAME recovery credential as register.html, including retries.
@@ -428,21 +588,48 @@ async function request(body){
   const res=await fetch("/api/result-receipt",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),cache:"no-store"});
   const json=await res.json();if(!res.ok)throw Error(json.error==="pilot_closed"?"closed":json.error||"unavailable");return json;
 }
+$("country-filter-form").onsubmit=async e=>{
+  e.preventDefault();const country=$("country-filter").value;if(!ProfileCountries.valid(country))return;
+  $("country-list").replaceChildren();$("country-status").textContent=t("loading");
+  try{
+    const response=await request({action:"publicResults",country});
+    if($("country-filter").value!==country)return;
+    for(const row of response.results){
+      const line=document.createElement("div");line.className="country-result-row";
+      const link=document.createElement("a");link.href="/@"+encodeURIComponent(row.handle);link.textContent=ProfileCountries.flag(country)+" @"+row.handle;
+      const score=document.createElement("span");score.textContent="H"+row.h+"C"+row.c+" · ISSF "+row.program+" · "+row.score+"/25";
+      line.append(link,score);$("country-list").append(line);
+    }
+    $("country-status").textContent=response.results.length?"":t("countryEmpty");
+  }catch(e){$("country-status").textContent=t(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+};
+$("country-filter").onchange=()=>{$("country-list").replaceChildren();$("country-status").textContent="";};
 $("profile-settings").onsubmit=async e=>{
   e.preventDefault();
   if(publicView||demo||!profile?.settings||!credential)return;
+  if(profile.card&&!locationReady())return;
   $("save-settings").disabled=true;settingsStatus=null;$("settings-status").textContent="";
   try{
     const body={action:"updateProfile",recoveryToken:credential,
       isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
-    if(profile.card){const age=$("card-age").value;body.card={name:$("card-name").value,city:$("card-city").value,age:age===""?null:Number(age),gunSerial:$("card-serial").value.trim()||null};}
+    if(profile.card){body.card={name:$("card-name").value,city:$("card-city").value,ageGroup:$("card-age-group").value||null,gunSerial:$("card-serial").value.trim()||null,gender:$("card-gender").value||null,country:$("card-country").value||null,countryPublic:$("country-public").checked};}
     const r=await request(body);
     profile=r.profile;settingsStatus="settingsSaved";trainingLoadedFor=null;
   }catch(e){settingsStatus=Object.hasOwn(lt,e.message)?e.message:"unavailable";}
   finally{$("save-settings").disabled=false;render();}
 };
 $("claim").onsubmit=async e=>{
-  e.preventDefault();if(saved||!data)return;
+  e.preventDefault();if(saved||!data||$("save").disabled)return;
+  $("save").disabled=true;
+  try{
+    const target=await globalThis.TrapFamilyProfile?.choose();
+    if(target){
+      const r=await globalThis.TrapFamilyProfile.claimSelected(target,proof,data.result);
+      newRecord=false;saved=true;if(!demo)history.replaceState(null,"",location.pathname+location.search);
+      setStatus(demo?"demo":r.created?"done":"duplicate");return;
+    }
+  }catch(e){if(e.message!=="family_choose")setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");return;}
+  finally{$("save").disabled=false;render();}
   if(demo){
     newRecord=isNewBest(data.result);
     profile.history.unshift({...data.result});
@@ -474,7 +661,7 @@ $("claim").onsubmit=async e=>{
     render();return;
   }
   // Keep the fragment available for a retry or refresh until saving succeeds.
-  if(demo){profile=structuredClone(demoProfile);if(profileDemo){profile.card={city:"VILNIUS",age:null,gunSerial:null};profile.settings={handle:"test-alpha",isPublic:false,skin:"play",avatar:"silhouette"};profile.handleChangesRemaining=3;}profile.history=profile.history.map((r,i)=>({...r,outcomes:Array.from({length:25},(_,j)=>j<r.score?((j+i)%7===0?2:1):3)}));data=structuredClone(demoData);setStatus("demo");render();return;}
+  if(demo){profile=structuredClone(demoProfile);if(profileDemo){profile.card={city:"VILNIUS",ageGroup:null,gunSerial:null};profile.settings={handle:"test-alpha",isPublic:false,skin:"play",avatar:"silhouette"};profile.handleChangesRemaining=3;}if(profileDemo){profile.history=Array.from({length:12},(_,i)=>({h:i%3===0?1:2,c:2,program:i%3===0?1:3,score:14+(i*3)%11,end:1796100000-i*2700}));profile.best=[{h:1,c:2,program:1,score:23,series:4},{h:2,c:2,program:3,score:24,series:8}];}profile.history=profile.history.map((r,i)=>({...r,outcomes:Array.from({length:25},(_,j)=>j<r.score?((j+i)%7===0?2:1):3)}));data=structuredClone(demoData);setStatus("demo");render();return;}
   credential=readCredential();
   try{
     if(hash.has("p")){
@@ -489,4 +676,5 @@ $("claim").onsubmit=async e=>{
   }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
   render();
 })();
+
 

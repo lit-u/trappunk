@@ -1,0 +1,6583 @@
+Shanghai	CN
+Shenzhen	CN
+Sao Paulo	BR	São Paulo
+Seoul	KR
+Shenyang	CN
+Suzhou	CN
+Shijiazhuang	CN
+Sydney	AU
+Singapore	SG
+Saint Petersburg	RU
+Santiago	CL
+Surat	IN
+Shantou	CN
+Shiyan	CN
+Surabaya	ID
+Salvador	BR
+Shaoxing	CN
+Santo Domingo	DO
+Sapporo	JP
+Songjiang	CN
+Sanaa	YE
+Shangqiu	CN
+Sharjah	AE
+Soweto	ZA
+Semarang	ID
+San Antonio	US
+Stockholm	SE
+Suqian	CN
+South Tangerang	ID
+San Diego	US
+Saitama	JP
+Shiraz	IR
+Shubra al Khaymah	EG	Shubrā al Khaymah
+Suwon	KR
+Sadr City	IQ
+Srinagar	IN
+Shymkent	KZ
+Samara	RU
+Sofia	BG
+Shangrao	CN
+Sendai	JP
+Sokoto	NG
+Sanya	CN
+Shaoguan	CN
+Shivaji Nagar	IN
+San Jose	US
+Sholapur	IN
+Sargodha	PK
+Sale	MA	Salé
+Sanhe	CN
+Sultanah	SA	Sulţānah
+Setagaya	JP
+Salem	IN
+Sao Luis	BR	São Luís
+Seongnam-si	KR
+Sialkot	PK
+Sulaymaniyah	IQ
+Soshanguve	ZA
+Samarinda	ID
+Saratov	RU
+Shangyu	CN
+San Francisco	US
+Sakai	JP
+San Pedro Sula	HN
+Seattle	US
+Sorocaba	BR
+Shaoyang	CN
+Shah Alam	MY
+Shizuishan	CN
+Serang	ID
+Sao Jose dos Campos	BR	São José dos Campos
+San Luis Potosi	MX	San Luis Potosí
+Sagamihara	JP
+Saltillo	MX
+Subang Jaya	MY
+Santo Domingo Oeste	DO
+Santo Domingo Este	DO
+Suez	EG
+Sarajevo	BA
+Shizuoka	JP
+Sevilla	ES
+Situbondo	ID
+Sanmenxia	CN
+Santo Andre	BR	Santo André
+Suining	CN
+Soacha	CO
+Siping	CN
+Suizhou	CN
+Stuttgart	DE
+Sanming	CN
+Sangli	IN	Sāngli
+Shuangyashan	CN
+Samarkand	UZ
+Shekhupura	PK
+Suginami	JP
+Shihezi	CN
+South Boston	US
+Surrey	CA
+Sukkur	PK
+Sheffield	GB
+Santiago de Cuba	CU
+Sishui	CN
+Sevastopol	UA
+Sungai Petani	MY
+Selayang Baru Utara	MY
+Sahiwal	PK
+Shangluo	CN
+Surakarta	ID
+San Salvador	SV
+Sacramento	US
+Salta	AR
+Serra	BR
+Siliguri	IN
+Santa Marta	CO
+Sha Tin	HK
+Shanwei	CN
+Sancaktepe	TR
+Saharanpur	IN	Sahāranpur
+Skopje	MK
+Shouguang	CN
+Seeb	OM
+Staten Island	US
+Sao Joao de Meriti	BR	São João de Meriti
+Sanliurfa	TR	Şanlıurfa
+Shyamnagar	IN
+Sandakan	MY
+Sultangazi	TR
+Stavropol	RU
+Shuozhou	CN
+Sham Shui Po	HK
+Sumgayit	AZ
+Shinagawa	JP
+Santos	BR
+San Juan	PR
+Saltivka	UA
+Sunshine Coast	AU
+Szczecin	PL
+Sejong	KR
+Samsun	TR
+Saurimo	AO
+Santa Fe	AR
+San-Pedro	CI	San-Pédro
+Samut Prakan	TH
+Suita	JP
+Sector 3	RO
+Savar	BD
+Shibganj	BD
+Seremban	MY
+Sector 6	RO
+Sukabumi	ID
+Samba	AO
+Santarem	BR	Santarém
+Sultanbeyli	TR
+San Jose del Monte	PH
+Sinjhoro	PK
+Setapak	MY
+Sao Jose dos Pinhais	BR	São José dos Pinhais
+Shinjuku	JP
+Sikasso	ML
+Sanandaj	IR
+San Pedro	PH
+Soledad	CO
+Serekunda	GM
+Sao Vicente	BR	São Vicente
+Safi	MA
+Simferopol	UA
+San Jose	CR	San José
+Smolensk	RU
+Soyapango	SV
+Sochi	RU
+Shivamogga	IN
+San Miguelito	PA
+Shahjanpur	IN	Shāhjānpur
+Suzano	BR
+Saransk	RU
+Sisli	TR	Şişli
+Santa Ana	US
+Sariwon-si	KP	Sariwŏn-si
+Shahriar	IR	Shahrīār
+Stockton	US
+Sapele	NG
+Santa Catarina	MX
+Sumbawanga	TZ
+Saint Paul	US
+Saltivskyi	UA
+Solwezi	ZM
+South Dublin	IE
+Surgut	RU
+Swansea	GB
+San Pablo	PH
+Santol	PH
+Sao Jose	BR	São José
+Southend-on-Sea	GB
+Semey	KZ
+Sector 2	RO
+San Cristobal	VE	San Cristóbal
+Sonipat	IN	Sonīpat
+Sinuiju	KP	Sinŭiju
+Sector 4	RO
+Sumida	JP
+Songea	TZ
+Sekondi	GH
+Sao Goncalo	BR	São Gonçalo
+Satna	IN
+Sfax	TN
+Sumare	BR	Sumaré
+Santa Teresa del Tuy	VE
+Sincelejo	CO
+Suncheon	KR
+Strasbourg	FR
+Saugor	IN
+Saddiqabad	PK
+Santa Maria	BR
+Sector 5	RO
+Southampton	GB
+Shibin al Kawm	EG	Shibīn al Kawm
+Sengkang New Town	SG
+Sterlitamak	RU
+Sohag	EG
+Sapopemba	BR
+Saint-Marc	HT
+Sao Carlos	BR	São Carlos
+Saskatoon	CA
+Shimonoseki	JP
+Sivas	TR
+Sacoma	BR	Sacomã
+Skardu	PK
+Sao Jose de Ribamar	BR	São José de Ribamar
+Stoke-on-Trent	GB
+Shiqi	CN
+Suicheng	CN
+Sumy	UA
+Sari	IR
+Saint-Louis	SN
+Singkawang	ID
+Suihua	CN
+Santiago del Estero	AR
+Setif	DZ	Sétif
+Santiago de Surco	PE
+San Fernando	PH
+Santa Clara	CU
+Singa	SD
+San Bernardo	CL
+Soka	JP	Sōka
+San Miguel	SV
+Shijie	CN
+Sinfra	CI
+Syktyvkar	RU
+Shahkot	PK
+Sikar	IN	Sīkar
+Sabzevar	IR
+Sasebo	JP
+Sete Lagoas	BR
+Sri Ganganagar	IN
+Sylhet	BD
+Scottsdale	US
+Sant Marti	ES	Sant Martí
+Sivakasi	IN
+Saga	JP
+Singida	TZ
+Shibuya	JP
+Son Tay	VN	Sơn Tây
+Spokane	US
+Sabya	SA	Şabyā
+San Lorenzo	PY
+Sosnowiec	PL
+Staryy Oskol	RU
+Shrirampur	IN	Shrīrāmpur
+Sector 1	RO
+Somerset West	ZA
+Sucre	BO
+Sinop	BR
+Sungai Buloh	MY
+Sandton	ZA
+Sousse	TN
+Soyo	AO
+Soc Trang	VN	Sóc Trăng
+Shakhty	RU
+Saveh	IR	Sāveh
+Shevchenkivskyi	UA
+Singrauli	IN
+Sorong	ID
+Santa Luzia	BR
+Samambaia	BR
+San Pedro de Macoris	DO	San Pedro de Macorís
+Santa Rosa	PH
+Sobral	BR
+San Bernardino	US
+Salt Lake City	US
+Sa Dec	VN
+Shagamu	NG
+Sepang	MY
+Sabadell	ES
+Sidi Bel Abbes	DZ
+Sao Leopoldo	BR	São Leopoldo
+Shashamane	ET
+San Felipe	VE
+Sumbe	AO
+Segou	ML	Ségou
+Shikarpur	PK
+Secunderabad	IN
+Sodo	ET
+Swindon	GB
+Sale Al Jadida	MA	Salé Al Jadida
+Severnyy	RU
+Sumedang	ID
+Sirjan	IR
+Saidpur	BD
+Salatiga	ID
+Sibu	MY
+Sawangan	ID
+Sambhal	IN
+Suzuka	JP
+Severodvinsk	RU
+Surulere	NG
+Sunrise Manor	US
+Sambalpur	IN
+Syzran	RU
+Sai Mai	TH
+Sorsogon	PH
+Sutton	GB
+Shreveport	US
+Shangri-La	CN
+Springs	ZA
+San Sebastian	ES	Donostia / San Sebastián
+Sopara	IN	Sopāra
+Sujangarh	IN	Sūjāngarh
+St Helens	GB
+Sants-Montjuic	ES	Sants-Montjuïc
+Saarbruecken	DE	Saarbrücken
+Skikda	DZ
+Singosari	ID
+Sirsa	IN
+Santa Clarita	US
+Sultan Pur Majra	IN
+Sacaba	BO
+Shahuwadi	IN
+Shulin	TW
+Shivpuri	IN
+Surendranagar	IN
+Si Racha	TH
+Silchar	IN
+Saki	NG
+Seogwipo	KR
+Spring Valley	US
+Santa Rosa	US
+Sambizanga	AO
+Sittwe	MM
+Santa Ana	SV
+Saint-Etienne	FR	Saint-Étienne
+Salem	US
+Siverek	TR
+Senador Canedo	BR
+Sakura	JP
+Santander	ES
+Shimla	IN
+Shahin Shahr	IR	Shāhīn Shahr
+Sao Caetano do Sul	BR	São Caetano do Sul
+Sioux Falls	US
+Springfield	US
+Sunderland	GB
+San Luis	AR
+San Miguel	AR
+Sampit	ID
+Songcheng	CN
+Saqqez	IR
+Shahrud	IR
+Slough	GB
+Sitapur	IN	Sītāpur
+Solingen	DE
+Santana de Parnaiba	BR	Santana de Parnaíba
+Sidon	LB
+Salalah	OM	Şalālah
+Suleja	NG
+Sayama	JP
+Sullana	PE
+Szeged	HU
+Salamanca	MX
+Salavat	RU
+Sukrah	TN
+Skudai	MY
+Sunggal	ID
+Salzburg	AT
+Salinas	US
+San Blas-Canillejas	ES
+Saharsa	IN
+Sitiawan	MY
+Sunnyvale	US
+Sao Mateus	BR	São Mateus
+Settat	MA
+Saint-Denis	RE
+Shomolu	NG
+San Cristobal	DO	San Cristóbal
+Sanshui	CN
+Souk Ahras	DZ
+Simele	IQ
+Sumayl	IQ
+Songnim-ni	KP
+Strogino	RU
+Stavanger	NO
+Sykhiv	UA
+Shujaabad	PK
+Suwaylih	JO	Ṣuwayliḥ
+Serilingampalle	IN
+Setia Alam	MY
+Shantipur	IN	Shāntipur
+Santa Rita	BR
+Split	HR
+Shunan	JP	Shūnan
+Sabha	LY
+Saguenay	CA
+Sao Rafael	BR
+Sujiatun	CN
+Siguiri	GN
+Sarria-Sant Gervasi	ES	Sarrià-Sant Gervasi
+Savannah	US
+Salamanca	ES
+Shevchenko	UA
+Sasaram	IN	Sasarām
+Slobidskyi	UA
+Spanish Town	JM
+Syracuse	US
+San Jose	PH
+Shillong	IN
+Surprise	US
+Shahrisabz	UZ
+Sant Andreu	ES
+Saida	DZ	Saïda
+Samalut	EG	Samālūţ
+Salto	BR
+Shimotoda	JP
+Shengavit	AM
+Shuizhai	CN
+Saham	OM	Şaḩam
+Shanhaiguan	CN
+Shinyanga	TZ
+Sollentuna	SE
+Siem Reap	KH
+Sidoarjo	ID
+Sabah as Salim	KW	Şabāḩ as Sālim
+Stockport	GB
+Sarh	TD
+San Juan del Rio	MX	San Juan del Río
+Sekondi-Takoradi	GH
+Santa Cruz do Sul	BR
+Sao Lucas	BR
+Srikakulam	IN
+Subang	ID
+San Jose del Cabo	MX	San José del Cabo
+Saaba	BF
+Sasolburg	ZA
+Shiqiao	CN
+Siwan	IN	Siwān
+Shahreza	IR	Shahreẕā
+San Mateo	PH
+San Juan	PH
+Sibiu	RO
+Shenglilu	CN
+Singaraja	ID
+Sinnuris	EG	Sinnūris
+Sandacho	JP	Sandachō
+Schaerbeek	BE
+Silifke	TR
+Sao Felix do Xingu	BR	São Félix do Xingu
+Sapucaia do Sul	BR
+Sterling Heights	US
+Surat Thani	TH
+Soubre	CI	Soubré
+Shangzhi	CN
+Shuangcheng	CN
+Sidi Husayn	TN	Sīdī Ḥusayn
+Seri Kembangan	MY
+Sennar	SD
+San Martin	PE
+Sonargaon	BD	Sonārgaon
+Sam Son	VN	Sầm Sơn
+Santo Antonio	CN	Santo António
+Salford	GB
+Sherbrooke	CA
+Sabara	BR	Sabará
+Shahr-e Kord	IR
+Satkhira	BD	Sātkhira
+Stamford	US
+Sinah	IQ	Sīnah
+Shuanglonghu	CN
+Sakakah	SA
+Serpukhov	RU
+Shache	CN
+Siheungdong	KR
+Seto	JP
+Sirajganj	BD
+Siguatepeque	HN
+Songnan	CN
+Soedermalm	SE	Södermalm
+Shajing	CN
+Sancti Spiritus	CU	Sancti Spíritus
+Sertaozinho	BR	Sertãozinho
+Simi Valley	US
+Shakargarh	PK
+Santa Cruz	PH
+Solihull	GB
+San Carlos del Zulia	VE
+Santa Clara	US
+Sunset Park	US
+Salerno	IT
+Savannakhet	LA
+Sukawati	ID
+Saint Peters	GB
+Sakiet ed Daier	TN
+Shahecheng	CN
+Sultan Kudarat	PH
+Semnan	IR
+Santa Tecla	SV
+Sorriso	BR
+Salvaleon de Higueey	DO	Salvaleón de Higüey
+Samandag	TR	Samandağ
+Schoeneberg	DE	Schöneberg
+Sheepshead Bay	US
+Shahr-e Sadra	IR	Shahr-e Ṣadrā
+San Pedro de la Paz	CL
+Siracusa	IT
+Stara Zagora	BG
+Sawai Madhopur	IN
+Shahdad Kot	PK
+San Carlos	VE
+Satara	IN
+Solntsevo	RU
+Sambrial	PK
+Silang	PH
+Salihli	TR
+Santana	BR
+Sarandi	BR
+Sepatan	ID
+Sao Lourenco da Mata	BR	São Lourenço da Mata
+Setubal	PT	Setúbal
+San Rafael	AR
+Shaoshan	CN
+Sokode	TG	Sokodé
+Saanich	CA
+Sano	JP
+Shunyi	CN
+Serangoon	SG
+Serangoon New Town	SG
+Soreang	ID
+Smolyanskyi	UA
+San Tung Chung Hang	HK
+Suan Luang	TH
+Sanxia	TW
+Silopi	TR
+Simoes Filho	BR	Simões Filho
+Somaroboro	ZA
+Salto	UY
+Siirt	TR
+Songyuan	CN
+Shahdadpur	PK
+Shchyolkovo	RU
+Shaowu	CN
+Satu Mare	RO
+Suriapet	IN	Suriāpet
+Set Ka Lay	MM
+Sogamoso	CO
+Sainte-Foy	CA
+Sao Pedro da Aldeia	BR	São Pedro da Aldeia
+Sultanpur	IN	Sultānpur
+Sembawang Estate	SG
+Sengerema	TZ
+Sutton Coldfield	GB
+Seversk	RU
+Shilong	CN
+Sergiyev Posad	RU
+San Juan	AR
+Sehore	IN
+Santiago	PH
+Sohar	OM
+Shaping	CN
+South Fulton	US
+Sherpur	BD
+Siegen	DE
+Sirte	LY
+Son La	VN	Sơn La
+Sydney	CA
+Sergeli	UZ
+Subulussalam	ID
+Sandy Springs	US
+San Justo	AR
+Saint-Paul	RE
+Santa Maria	US
+Salzgitter	DE
+Saijo	JP	Saijō
+Salaqi	CN
+Soyibug	IN	Soyībug
+Seguela	CI	Séguéla
+Sangla Hill	PK
+San Mateo	US
+San	ML
+Santa Rosa	AR
+Skhidni Kvartaly	UA
+Shahzadpur	BD	Shāhzādpur
+Seoni	IN
+Shabqadar	PK
+Sabanalarga	CO
+Sebeta	ET
+Sungai Penuh	ID
+Shuifu	CN
+Shchukino	RU
+Shushtar	IR	Shūshtar
+Szekesfehervar	HU	Székesfehérvár
+Sidi Slimane	MA
+South Bend	US
+Simmering	AT
+Sangju	KR
+Sao Cristovao	BR	São Cristóvão
+Suruc	TR	Suruç
+Standerton	ZA
+Solikamsk	RU
+Sungailiat	ID
+Si Maha Phot	TH
+Sakado	JP
+Sakata	JP
+Sabt Alalayah	SA
+Sakiet ez Zit	TN
+Sentul	MY
+Seri Manjung	MY
+Shahrak-e Pardisan	IR	Shahrak-e Pardīsān
+Subotica	RS
+Suifenhe	CN
+Sumedang Utara	ID
+Srodmiescie	PL	Śródmieście
+San Angelo	US
+Shikohabad	IN	Shikohābād
+San Chaung	MM
+Siauliai	LT	Šiauliai
+Saku	JP
+Siverskodonetsk	UA
+Sarapul	RU
+Saint-Laurent	CA
+Soma	TR
+Spring Hill	US
+Sao Sebastiao	BR	São Sebastião
+Slupsk	PL	Słupsk
+Serov	RU
+Silvassa	IN
+Shamli	IN	Shāmli
+Santa Cruz de Yojoa	HN
+Sadatpur Gujran	IN	Sādatpur Gujran
+Swabi	PK
+Sumber	ID
+Schwerin	DE
+Soligorsk	BY
+South Gate	US
+Shibata	JP
+Stellenbosch	ZA
+Saint-Denis	FR
+Sparks	US
+Sardarshahr	IN	Sardārshahr
+Sahibganj	IN	Sāhibganj
+Sanand	IN	Sānand
+Shimada	JP
+Shkoder	AL	Shkodër
+Shenjiamen	CN
+San Fernando	ES
+Spokane Valley	US
+Sanjo	JP	Sanjō
+Sao Joao del Rei	BR	São João del Rei
+Song Cau	VN	Sông Cầu
+Shuangliao	CN
+Santa Monica	US
+Stilfontein	ZA
+San Marcos	US
+Sunyani	GH
+Semenyih	MY
+Selong	ID
+Sibolga	ID
+Serra Talhada	BR
+Sassari	IT
+Santa Barbara	US
+Stevenage	GB
+Southport	GB
+Soran	IQ
+Surallah	PH
+Sablayan	PH
+San Leandro	US
+Saquarema	BR
+San Juan Bautista	VE
+San Vicente	AR
+Saphan Sung	TH
+Sangyoung	MM
+Sandy Hills	US
+Shahdol	IN
+Sambava	MG
+Shwebo	MM
+Sao Domingos	BR
+Sangrur	IN	Sangrūr
+Suffolk	US
+Sugar Land	US
+Sarov	RU
+Samannud	EG	Samannūd
+Surigao	PH
+San Antonio	CL
+Santa Fe	US
+Sandy	US
+Settsu	JP
+Sefrou	MA
+Son Tra	VN	Sơn Trà
+Shizilu	CN
+Sarni	IN	Sārni
+Svetlanovskiy	RU
+Soc Son	VN	Sóc Sơn
+Sandnes	NO
+Santo Amaro	BR
+Sekimachi	JP
+Santa Ines	BR	Santa Inês
+Sintang	ID
+Sathon	TH
+Seropedica	BR	Seropédica
+Sumenep	ID
+St Albans	GB
+Sunrise	US
+Salina Cruz	MX
+Suceava	RO
+Saint-Pierre	RE
+Sliven	BG
+South Shields	GB
+San Pedro	US
+Sabratah	LY	Şabrātah
+Sao Bento do Sul	BR	São Bento do Sul
+Sirsilla	IN
+Sinwon-up	KP	Sinwŏn-ŭp
+San Jose de Guanipa	VE	San José de Guanipa
+Sioux City	US
+Shirvan	IR	Shīrvān
+Sobradinho II	BR
+Shikokuchuo	JP	Shikokuchūō
+Sidi Kacem	MA
+Sinhyeon	KR
+San Martin	AR	San Martín
+Saint-Hubert	CA
+Sahand	IR
+Sabaneta	CO
+Shiwan	CN
+Saunda	IN
+Sesto San Giovanni	IT
+Salmas	IR	Salmās
+Scunthorpe	GB
+Sarishabari	BD	Sarishābāri
+San Tan Valley	US
+Sokcho	KR
+San Timoteo	VE
+Sao Miguel	BR	São Miguel
+Santa Cecilia	BR
+Shanting	CN
+South Suffolk	US
+Serrinha	BR
+Somerville	US
+Serpong	ID
+Srikalahasti	IN
+Sangmelima	CM	Sangmélima
+Sha Tin Wai	HK
+Stockton-on-Tees	GB
+San Jose Pinula	GT	San José Pinula
+Songlou	CN
+San Francisco	PH
+Sathorn	TH
+Sylmar	US
+Saint-Leonard	CA	Saint-Léonard
+Sao Roque	BR	São Roque
+Shadrinsk	RU
+Senhor do Bonfim	BR
+Shitanjing	CN
+Sagaing	MM
+Savarkundla	IN
+Southall	GB
+Sirs al Layyanah	EG	Sirs al Layyānah
+San Juan	PE
+Szombathely	HU
+Springdale	US
+Shap Pat Heung	HK
+Santo Angelo	BR	Santo Ângelo
+Songling	CN
+Santa Rosa	BR
+Shulan	CN
+Suva	FJ
+Siedlce	PL
+South Surrey	CA
+Shush	IR	Shūsh
+Seyid Sadiq	IQ
+Scranton	US
+Surman	LY	Şurmān
+Sarqant	KZ
+Shirpur	IN
+Shrewsbury	GB
+Saint Joseph	US
+Sandu	CN
+Shiki	JP
+Stoney Creek	CA
+Sakon Nakhon	TH
+San Ramon	US
+Shibukawa	JP
+Shirbin	EG	Shirbīn
+Shouxian	CN
+South Ozone Park	US
+Sindhnur	IN	Sindhnūr
+Sankt Gallen	CH
+Souk El Arbaa	MA
+Sapiranga	BR
+Schiedam	NL
+Srivilliputhur	IN
+Shangmei	CN
+Sukagawa	JP
+Spijkenisse	NL
+Schaumburg	US
+Sunamganj	BD	Sunāmganj
+Shancheng	CN
+Silao de la Victoria	MX
+Seven Oaks	CA
+Seosan	KR
+Suixi	CN
+Shelby	US
+Sarai Alamgir	PK
+Sipalay	PH
+South Lawndale	US
+Shibin al Qanatir	EG	Shibīn al Qanāţir
+Shahabad	IN	Shāhābād
+Sewon	ID
+Solok	ID
+Sikandarabad	IN	Sikandarābād
+Shostka	UA
+Southfield	US
+Siemianowice Slaskie	PL	Siemianowice Śląskie
+Sihanoukville	KH
+Shixing	CN
+Saint George	US
+Selva Alegre	PE
+Sitrah	BH
+Steglitz Bezirk	DE	Steglitz
+Socopo	VE	Socopó
+Sangareddi	IN	Sangāreddi
+Shumen	BG
+Sobradinho	BR
+Suva Reka	XK
+Sagay	PH
+Sarnia	CA
+Sakrand	PK
+Sheopur	IN
+Santa Lucia	ES	Santa Lucía
+Sunzha	RU
+Santa Isabel do Para	BR	Santa Isabel do Pará
+Saint John	CA
+Shakhtarsk	UA
+Sragen	ID
+Solana	PH
+Shangsi	CN
+Silver Spring	US
+Shahrixon	UZ
+Sopur	IN
+Szolnok	HU
+Stargard	PL
+Serendah	MY
+Sur	OM
+Sougueur	DZ
+Shenzhen City Centre	CN
+Soedertaelje	SE	Södertälje
+Sherwood Park	CA
+Samar	UA
+Suratgarh	IN
+Shiguai	CN
+Sirvan	AZ	Şirvan
+Schweizer-Reneke	ZA
+Shankou	CN
+Stafford	GB
+San Joaquin	VE	San Joaquín
+Shima	CN
+Segamat	MY
+Satpayev	KZ
+Santa Cruz de Mara	VE
+Sayyan	YE	Sayyān
+Shajapur	IN	Shājāpur
+Suwalki	PL	Suwałki
+San Leonardo	PH
+Sunam	IN	Sunām
+Soja	JP	Sōja
+Sint-Niklaas	BE
+Sosnovyy Bor	RU
+Sheki	AZ
+San Isidro	PE
+Sabae	JP
+Saldanha	ZA
+Soeke	TR	Söke
+Stamford Hill	GB
+Samastipur	IN	Samāstipur
+Strovolos	CY	Stróvolos
+San Mateo Atenco	MX
+San Fernando	PE
+Sitamarhi	IN	Sītāmarhi
+Saraburi	TH
+Shuangfengqiao	CN
+Songjianghe	CN
+Subic	PH
+Sirnak	TR	Şırnak
+Shorkot	PK
+Sangamner	IN
+San Luis	CU
+South San Francisco	US
+Sousa	BR
+Shiojiri	JP
+Shajing Town	CN
+Saint-Nazaire	FR
+Solna	SE
+Sidi Aissa	DZ	Sidi Aïssa
+Saiki	JP
+Seinaejoki	FI	Seinäjoki
+Siddipet	IN
+Shaozhuang	CN
+Sayhat	SA	Sayhāt
+South Jordan	US
+Sanchazi	CN
+Stalowa Wola	PL
+Sokaraja	ID
+Smila	UA
+Sosnovka	RU
+Sagunto	ES
+Silvan	TR
+Salgueiro	BR
+Saint Cloud	US
+Saint Charles	US
+Shangkou	CN
+San Ildefonso	PH
+San Miguel	PH
+San Clemente	US
+Sattahip	TH
+Sokhumi	GE
+Supaul	IN
+Suyangshan	CN
+Schenectady	US
+Sinnar	IN
+Salama	GT	Salamá
+Skhirate	MA
+Slavyansk-na-Kubani	RU
+Shawnee	US
+Sumusta al Waqf	EG	Sumusţā al Waqf
+Sodegaura	JP
+Skokie	US
+Shikang	CN
+Siuri	IN
+Sahuayo de Morelos	MX
+Sandefjord	NO
+Sheptytskyi	UA
+Skanes	TN
+Santa Cruz	US
+Surubim	BR
+Santiago	PE
+Sibi	PK
+San Pedro de Copan	HN	San Pedro de Copán
+Shendi	SD
+Shimodate	JP
+Samut Sakhon	TH
+Slatina	RO
+Siddharthanagar	NP
+Shanwang	CN
+Shizhai	CN
+Sheikhpura	IN
+Sirsi	IN
+Sorgun	TR
+Sumbawa Besar	ID
+Santa Lucia	AR	Santa Lucía
+Semporna	MY
+Sale	GB
+Shiroi	JP
+Songyang	CN
+Shuikou	CN
+Sopron	HU
+Shulyavka	UA
+Shuangyang	CN
+Sibsagar	IN	Sibsāgar
+Sagua la Grande	CU
+Sanghar	PK
+Seremban 2	MY
+Smederevo	RS
+Siddhapur	IN
+Svetlogorsk	BY
+San Andres Tuxtla	MX	San Andrés Tuxtla
+Songkhla	TH
+Scarborough	GB
+Sibay	RU
+Stryi	UA
+Shahada	IN	Shāhāda
+Sig	DZ
+Savona	IT
+Sindelfingen	DE
+Schwaebisch Gmuend	DE	Schwäbisch Gmünd
+Slawi	ID
+Svobodnyy	RU
+Stupino	RU
+Sahaswan	IN	Sahaswān
+Sidi Bennour	MA
+Soroti	UG
+San Miguel	PE
+Sirhind	IN
+Stodulky	CZ	Stodůlky
+Sarandi	AR	Sarandí
+Seraing	BE
+San Marcos	CO
+Shuya	RU
+Shchekino	RU	Shchëkino
+Swidnica	PL	Świdnica
+Sanyoonoda	JP	Sanyōonoda
+Setia Tropika	MY
+Shimotsuke	JP
+Stroud	GB
+Sandaohezi	CN
+Sennan	JP
+Sao Borja	BR	São Borja
+Saravan	IR	Sarāvān
+Santutxu	ES
+Sviblovo	RU
+Saint Clair Shores	US
+Shegaon	IN
+Sao Miguel do Guama	BR	São Miguel do Guamá
+San Cristobal	CU
+Sengkang	ID
+Shirakawa	JP
+Sonsonate	SV
+San Felipe	CL
+Sahagun	CO	Sahagún
+San Rafael	US
+Santo Tome	AR	Santo Tomé
+San Francisco	AR
+Sarpsborg	NO
+Simpang Renggam	MY
+Slutsk	BY
+Stralsund	DE
+Solnechnogorsk	RU
+Suozhen	CN
+Shwegu	MM
+Salehieh	IR	Ṣāleḥīeh
+San Pedro Ayampuc	GT
+Shiqiaozi	CN
+Sao Gabriel	BR	São Gabriel
+San Pedro de Jujuy	AR
+Sakurai	JP
+Shibuzi	CN
+Serres	GR	Sérres
+San Andres	CO	San Andrés
+Sillod	IN
+South Vineland	US
+Sanford	US
+Serian	MY
+Streatham	GB
+Simpang Empat	MY
+Sarcelles	FR
+Santa Rosa de Cabal	CO
+Sira	IN	Sīra
+Santee	US
+Shenliu	CN
+Stolberg	DE
+Sundsvall	SE
+Shanhecun	CN
+Santo Tomas	PH
+Sherkot	IN
+Siu Lek Yuen	HK
+Sankarankovil	IN
+South Whittier	US
+Saint-Andre	RE	Saint-André
+Suiling	CN
+Sakaidecho	JP	Sakaidechō
+Sokol	RU
+Stourbridge	GB
+Samalkot	IN	Sāmalkot
+Sattenapalle	IN
+Sendhwa	IN
+Sao Francisco	BR	São Francisco
+Sukuta	GM
+Saint-Michel	CA
+Sanchuan	CN
+Sitou	CN
+Sleman	ID
+Smyrna	US
+Sankt Augustin	DE
+San Francisco	CR
+San Rafael	VE
+San Antonio	PY
+Serowe	BW
+Shibirghan	AF	Shibirghān
+Swietochlowice	PL	Świętochłowice
+Snizhne	UA
+Shoreline	US
+San Fernando	TT
+Saint-Quentin	FR
+Sesvete	HR
+Satte	JP
+South Croydon	GB
+Shijonawate	JP	Shijōnawate
+Sarasota	US
+Sabac	RS	Šabac
+Sharifabad	PK
+Shilin	CN
+Saint-Jerome	CA	Saint-Jérôme
+Sabinas	MX
+Sangaredi	GN	Sangarédi
+Sahibabad Daulotpur	IN	Sāhibābād Daulotpur
+San Josecito	VE
+San Marcos	SV
+Sibonga	PH
+Sagar	IN	Sāgar
+Sihor	IN
+Swedru	GH
+Sittingbourne	GB
+Sidhi	IN
+Spring	US
+Sau Mau Ping	HK
+Samana	IN	Samāna
+Shella	IN
+Suzaka	JP
+Schweinfurt	DE
+Sartrouville	FR
+Sabbashahr	IR	Şabbāshahr
+Saint-Louis	RE
+Severomorsk	RU
+Siena	IT
+Starachowice	PL
+Santiago Teyahualco	MX
+Smethwick	GB
+Safaga	EG
+Shiquan	CN
+Suphan Buri	TH
+Sotsmisto	UA
+Shahpur	IN	Shāhpur
+Sao Tome	ST	São Tomé
+Sri Dungargarh	IN	Sri Dūngargarh
+Sampang	ID
+Sandila	IN	Sandīla
+Santa Isabel	BR
+Silivri	TR
+Sinan	KR
+Swakopmund	NA
+Svyatoshyn	UA
+Sultanganj	IN	Sultānganj
+Saint-Brieuc	FR
+Sherman Oaks	US
+Sao Francisco do Sul	BR	São Francisco do Sul
+Shiogama	JP
+Southaven	US
+Saint Peters	US
+Siruguppa	IN
+Sironj	IN
+South Hill	US
+Songlingcun	CN
+Santo Estevao	BR	Santo Estêvão
+Sammamish	US
+Sanzhuang	CN
+Shiraoka	JP
+Se	MO	Sé
+Sandwip	BD	Sandwīp
+Sar-e Pul	AF
+Satkania	BD	Sātkania
+San Severo	IT
+Secondigliano	IT
+Sao Lourenco	CN	São Lourenço
+Segovia	ES
+Sagrada Familia	ES	Sagrada Família
+Shahr-e Babak	IR	Shahr-e Bābak
+Sado	JP
+South Shore	US
+Susangerd	IR	Sūsangerd
+Sanhui	CN
+Shorapur	IN	Shorāpur
+Stratford	US
+Samfya	ZM
+Sape	BR	Sapé
+Siocon	PH
+Shujalpur	IN	Shujālpur
+Susono	JP
+Sidlaghatta	IN
+Seydisehir	TR	Seydişehir
+Sidi Taibi	MA
+Staines	GB
+Shuijiang	CN
+Salo	FI
+Saint-Malo	FR
+Sidikalang	ID
+Shanji	CN
+Sangkapura	ID
+Suhum	GH
+Saint Croix	VI
+Skien	NO
+San Mateo	VE
+Schwerte	DE
+Sunabeda	IN
+Speyer	DE
+Saint-Hyacinthe	CA
+South Peabody	US
+Saint-Gilles	BE
+Salur	IN	Sālūr
+Snezhinsk	RU
+Sfantu Gheorghe	RO	Sfântu Gheorghe
+Samara	ET
+Semenovskoye	RU	Semënovskoye
+Sheladiz	IQ	Shelādiz
+Sri Petaling	MY
+Stonecrest	US
+Sayanogorsk	RU
+San Luis de la Paz	MX
+Sardhana	IN
+Sunnyside	US
+Silkeborg	DK
+Sao Bento do Una	BR	São Bento do Una
+Shuanghe	CN
+Skarzysko-Kamienna	PL	Skarżysko-Kamienna
+Satka	RU
+Sorokyne	UA
+Saginaw	US
+Sillanwali	PK
+Salekhard	RU
+Samaniego	CO
+Skierniewice	PL
+Soloma	GT
+Sungai Siput	MY
+Suwa	JP
+Stillwater	US
+Santiago	BR
+Singaparna	ID
+Summerville	US
+South Bel Air	US
+South Benfleet	GB
+Sheboygan	US
+San Pedro	MX
+Scafati	IT
+Sao Joaquim da Barra	BR	São Joaquim da Barra
+Sombor	RS
+Sanmu	JP
+Slonim	BY
+Sittard	NL
+Shtip	MK
+Sosnovaya Polyana	RU
+Saipan	MP
+Sonaguera	HN
+San Lorenzo	IT
+Soest	DE
+Shinas	OM	Shināş
+Santangpu	CN
+Shuangfu	CN
+Sadasivpet	IN
+Salina	US
+Shima	JP
+Sungai Raya	ID
+Saonre	BF	Saonré
+Sao Benedito	BR	São Benedito
+San Lorenzo	AR
+Singen	DE
+Sidi Bouzid	TN
+Suluova	TR
+Shakiso	ET
+Stuttgart-Ost	DE
+Settimo Torinese	IT
+Shelekhov	RU
+San Pedro	AR
+Santana do Ipanema	BR
+Sebin Karahisar	TR	Şebin Karahisar
+San Luis Obispo	US
+Sevran	FR
+Shunhe	CN
+Sri Aman	MY
+Shchuchinsk	KZ
+Sao Jose de Mipibu	BR	São José de Mipibu
+Starogard Gdanski	PL	Starogard Gdański
+Sawara	JP
+Santa Ana	PH
+Sidrolandia	BR	Sidrolândia
+San Marcos	GT
+Sanremo	IT
+Shido	JP
+Sipe Sipe	BO
+Santurtzi	ES
+San Jacinto	US
+Sunlou	CN
+Selu	IN
+Saint-Herblain	FR
+Singkil	ID
+Stepnogorsk	KZ
+Sao Domingos de Rana	PT	São Domingos de Rana
+Sao Mateus do Sul	BR	São Mateus do Sul
+Shaji	CN
+Surin	TH
+Seohara	IN	Seohāra
+Sena Madureira	BR
+Sarakhs	IR
+Sanjiao	CN
+Sardasht	IR
+Sankeshu	CN
+Shime	JP
+Staaken	DE
+Staryy Malgobek	RU
+Sadao	TH
+Sao Lourenco	BR	São Lourenço
+San Gil	CO
+Shijiao	CN
+Stare Mesto	SK	Staré Mesto
+Stavroupoli	GR	Stavroúpoli
+Safonovo	RU
+Safwa	SA	Şafwá
+Santa Barbara	VE	Santa Bárbara
+Shuanggou	CN
+Sesto Fiorentino	IT
+Sao Bento	BR	São Bento
+Syrets	UA
+Sarpol-e Zahab	IR	Sarpol-e Z̄ahāb
+Santo Domingo	CU
+Shertallai	IN
+Solola	GT	Sololá
+Santiago de Veraguas	PA
+Soccavo	IT
+Sedrata	DZ
+Salcedo	DO
+Saint Louis Park	US
+Shebekino	RU
+San Isidro	AR
+Sidi Amar	DZ
+San Diego	ES
+Soliman	TN
+Sundergarh	IN
+Sarab	IR	Sarāb
+Soest	NL
+Slavonski Brod	HR
+Sariaya	PH
+Sykies	GR	Sykiés
+Scandicci	IT
+Sayreville	US
+Shangyun	CN
+Shinden	JP
+Santana do Paraiso	BR	Santana do Paraíso
+Strezhevoy	RU
+Sentani	ID
+Salinopolis	BR	Salinópolis
+San Buenaventura	MX
+Si Sa Ket	TH
+Salisbury	GB
+Sidi Salim	EG	Sīdī Sālim
+Suresnes	FR
+Strongsville	US
+Straubing	DE
+Shuitu	CN
+Sieradz	PL
+Sugito	JP
+Shinshiro	JP
+Songhwa	KP
+Sonqor	IR
+Seabra	BR
+Severn	US
+Siyabuswa	ZA
+Sereflikochisar	TR	Şereflikoçhisar
+Shuanglong	CN
+Sihora	IN	Sihorā
+Sarikei	MY
+Sour el Ghozlane	DZ
+Sayansk	RU
+Serrana	BR
+San German	CU	San Germán
+Salinas	EC
+Saint Thomas Mount	IN
+Salto de Pirapora	BR
+Shyorongi	RW
+Sevilla	CO
+Santa Quiteria	BR	Santa Quitéria
+Shihao	CN
+Sertolovo	RU
+Sagae	JP
+Sakete	BJ	Sakété
+Sao Lourenco do Sul	BR	São Lourenço do Sul
+Shoranur	IN	Shōranūr
+Sabang	ID
+Samal	PH
+Suhl	DE
+Southington	US
+Sierra Vista	US
+Shimabara	JP
+Sovetsk	RU
+Sainthia	IN
+San Bruno	US
+Svitlovodsk	UA
+Schertz	US
+Sojat	IN
+Sandikli	TR	Sandıklı
+Simdega	IN
+Sicklerville	US
+Sayreville Junction	US
+Sebikhotane	SN	Sébikhotane
+Sivaganga	IN
+Su-ngai Kolok	TH
+Sharypovo	RU
+Seregno	IT
+Sukheke Mandi	PK
+Simao Dias	BR	Simão Dias
+Seodong	KR
+Saran	KZ
+Shimo-tsuma	JP
+Selebi-Phikwe	BW
+Santa Helena	BR
+Suakin	SD
+Soavinandriana	MG
+Santos Dumont	BR
+Sangarebougou	ML	Sangarébougou
+Southglenn	US
+Sikandra Rao	IN
+Santa Elena	EC
+State College	US
+Santyoku	KR
+Sumoto	JP
+Saint-Eustache	CA
+Smara	MA
+Stretford	GB
+Shone	ET	Shonē
+San Dona di Piave	IT	San Donà di Piave
+Sijung	KP
+Santa Rosa	EC
+Sali	SN
+Stare Misto	UA
+Surampatti	IN	Sūrampatti
+Shadegan	IR	Shādegān
+Shiji	CN
+Schorndorf	DE
+Saint-Priest	FR
+Sorel-Tracy	CA
+Shakhtinsk	KZ
+Slobozia	RO
+San Vicente	SV
+Salima	MW
+Sidi Yahia El Gharb	MA
+Shahin Dezh	IR	Shāhīn Dezh
+Shirone	JP
+Salon-de-Provence	FR
+Socorro	BR
+Shamkhir	AZ
+Shelton	US
+Seevetal	DE
+Shubrakhit	EG	Shubrākhīt
+Saundatti	IN
+Sao Fidelis	BR	São Fidélis
+Sehwan	PK
+Shinjo	JP	Shinjō
+Sesimbra	PT
+Strawberry Hill	CA
+South Valley	US
+Sengkurong	BN
+Salwa	KW	Salwá
+Swinoujscie	PL	Świnoujście
+Sao Gotardo	BR	São Gotardo
+Stittsville	CA
+Sakhipur	BD
+Sirinhaem	BR	Sirinhaém
+Sants	ES
+Sumter	US
+Shepetivka	UA
+Sinjai	ID
+Swords	IE
+Souma	DZ
+Sete	FR	Sète
+Sherman	US
+Sherghati	IN	Sherghāti
+Savelugu	GH
+Sighetu Marmatiei	RO	Sighetu Marmaţiei
+Sonyachnyi	UA
+Silainiai	LT	Šilainiai
+Sciacca	IT
+Savanur	IN	Savanūr
+Suedstadt	DE	Südstadt
+Streamwood	US
+Sihu	CN
+San Gabriel	US
+San Isidro	ES
+Sabalgarh	IN
+Shamakhi	AZ
+Solan	IN
+Sahab	JO	Saḩāb
+Soe	ID
+San Javier	CL
+Salinas	BR
+San Juan del Cesar	CO
+Sasayama	JP
+Swidnik	PL	Świdnik
+Sathupalli	IN
+Shwenatha	MM
+Sama	ES
+Shakopee	US
+San Andres Cholula	MX	San Andrés Cholula
+Segovia	CO
+Shuanghuai	CN
+Sungho 1-tong	KP	Sŭngho 1-tong
+Sanjiang	CN
+Shu	KZ
+Sawtelle	US
+Svetlograd	RU
+Shepherds Bush	GB
+Samalkha	IN	Samālkha
+Savigny-sur-Orge	FR
+Sanok	PL
+Spandau	DE
+Shichuan	CN
+Senekal	ZA
+San Clemente	CL
+Sabaneta	VE
+Simei New Town	SG
+San Pascual	PH
+San Martin	SV	San Martín
+Saint-Ouen	FR
+Sedam	IN
+Sampsonievskiy	RU
+Sipitang	MY
+Soanierana Ivongo	MG
+Sirohi	IN
+Sana	PE	Saña
+Sultan sa Barongis	PH
+Siegburg	DE
+Sumerpur	IN
+Soria	ES
+Sremska Mitrovica	RS
+Sakuragawa	JP
+Sidi Khaled	DZ
+Spruce Grove	CA
+Shili	CN
+Sao Raimundo Nonato	BR	São Raimundo Nonato
+Stanton	US
+Sunbury	AU
+Sagauli	IN
+Skelmersdale	GB
+Saint-Joseph	RE
+Sanawad	IN	Sanāwad
+Sao Joao da Barra	BR	São João da Barra
+Sankt Ingbert	DE
+Safed	IL
+Sangaria	IN	Sangariā
+San Antonio	PH
+Sao Joao Batista	BR	São João Batista
+Schwabach	DE
+Santo Ovidio	PT	Santo Ovídio
+Szczecinek	PL
+Sharm el-Sheikh	EG
+Shinshicho	ET
+Saarlouis	DE
+Sinjar	IQ	Sinjār
+Sochaczew	PL
+Sao Pedro	BR	São Pedro
+Sidi Barani	EG	Sīdī Barānī
+Shawinigan	CA
+Sant Antoni	ES
+Savalou	BJ
+Surbiton	GB
+Sento Se	BR	Sento Sé
+Saronno	IT
+Suluru	IN	Sūlūru
+Songwon	KP	Songwŏn
+Songwon-up	KP	Songwŏn-ŭp
+Saint-Chamond	FR
+Shahbazpur	IN
+Spanish Fork	US
+Stirling	GB
+Steyr	AT
+Spartanburg	US
+Santa Rosa de Osos	CO
+Sint-Truiden	BE
+Santaluz	BR
+Sathyamangalam	IN
+Saray	AZ
+Sonepur	IN
+San Antonio de Padua	AR
+Saint-Raphael	HT	Saint-Raphaël
+Shahe	CN
+Stendal	DE
+Satana	IN	Satānā
+Stare Strasnice	CZ	Staré Strašnice
+Severna Park	US
+St Albans	AU
+Sungurlu	TR
+Sun City	US
+Sarangpur	IN	Sārangpur
+Sewell	US
+Sandur	IN	Sandūr
+Struga	MK
+Santa Cruz	BR
+Sao Manuel	BR	São Manuel
+Santos Lugares	AR
+Sumusta as Sultani	EG	Sumusţā as Sulţānī
+Sestroretsk	RU
+Sderot	IL
+Sindgi	IN
+Salvatierra	MX
+San Pablo	CO
+South Jordan Heights	US
+Sao Caitano	BR	São Caitano
+Sam Phran	TH
+Sirur	IN	Sirūr
+Sinsheim	DE
+Saint-Benoit	RE	Saint-Benoît
+Sukhothai	TH
+Sassuolo	IT
+Serik	TR
+Santa Teresa	MX
+Sarzedo	BR
+Skoevde	SE	Skövde
+Santiago	MX
+South Miami Heights	US
+Stouffville	CA
+Sunan	KP
+Sant Adria de Besos	ES	Sant Adrià de Besòs
+Stratford	GB
+Serdobsk	RU
+Simpang	ID
+Schaffhausen	CH
+Shetou	TW
+San Juan	US
+Salyan	AZ
+Sohna	IN
+Schwaebisch Hall	DE	Schwäbisch Hall
+Sunset	CA
+Sarankhola	BD
+San Juan Capistrano	US
+Sutton in Ashfield	GB
+Sheyban	IR	Sheybān
+Sainte-Marguerite	FR
+Sukhoy Log	RU
+Sakaiminato	JP
+Srono	ID
+Solano	PH
+Slantsy	RU
+Sugai	JP
+Sheraro	ET
+Sadabad	IN	Sadābād
+Sokolohirsk	UA
+Serangoon Garden	SG
+Setouchi	JP
+Shikaripura	IN
+Shirdi	IN
+Seskine	LT	Šeškinė
+Sepetiba	BR
+San Jose de Mayo	UY	San José de Mayo
+Sanmiao	CN
+Santa Teresa	BR
+Sanare	VE
+Sai Kung	HK
+Saddat al Hindiyah	IQ	Saddat al Hindīyah
+Sosa	JP	Sōsa
+Shimen	CN
+Shiso	JP	Shisō
+Sinkat	SD
+Sholinganallur	IN
+San Salvario	IT
+Skelleftea	SE	Skellefteå
+Sidi ech Chahmi	DZ
+Stutterheim	ZA
+Sahneh	IR	Şaḩneh
+Santa Ana	VE
+San Martin Azcatepec	MX	San Martín Azcatepec
+Shidui	CN
+Sumberpucung	ID
+Surandai	IN	Sūrandai
+Sinende	BJ	Sinendé
+Safranbolu	TR
+Shumerlya	RU
+San Pablo Autopan	MX
+Saint Albans	AU
+Smarhon	BY	Smarhoń
+Slavuta	UA
+Samut Songkhram	TH
+Sopot	PL
+Sabanagrande	CO
+Shtime	XK
+Sibu Jaya	MY
+Staraya Derevnya	RU
+Smichov	CZ	Smíchov
+Sungai Lalang	MY
+Sirkazhi	IN	Sīrkāzhi
+San Pedro Alcantara	ES	San Pedro Alcántara
+Saint-Raphael	FR	Saint-Raphaël
+Santa Cruz	CL
+Simav	TR
+Saint-Leu	RE
+San Isidro	CR
+Sabana de Mendoza	VE
+Soma	JP	Sōma
+Saioua	CI	Saïoua
+Spisska Nova Ves	SK	Spišská Nová Ves
+Sao Jose do Belmonte	BR	São José do Belmonte
+Sinop	TR
+Selama	MY
+Stow	US
+Santa Fe do Sul	BR	Santa Fé do Sul
+Six-Fours-les-Plages	FR
+Safidon	IN
+Sitten	CH
+Shikarpur	IN	Shikārpūr
+Sankeshwar	IN
+San Dimas	US
+Salgotarjan	HU	Salgótarján
+San Miguel Topilejo	MX
+San Jose de Metan	AR	San José de Metán
+Santa Cruz del Sur	CU
+Steinfurt	DE
+Swadlincote	GB
+Satun	TH
+Sighisoara	RO	Sighișoara
+Sundbyberg	SE
+Sassandra	CI
+San Vicente	CR
+Seelze	DE
+Sao Joaquim de Bicas	BR	São Joaquim de Bicas
+Sainte-Marie	RE
+Soyagaon	IN	Soyāgaon
+Same	TZ
+Sangola	IN	Sāngola
+Staraya Russa	RU
+Saqultah	EG	Sāqultah
+Sertania	BR	Sertânia
+Sao Desiderio	BR	São Desidério
+San Nicolas	PH
+Starokostyantyniv	UA
+Saraqib	SY
+Serra do Ramalho	BR
+San Antero	CO
+Szekszard	HU	Szekszárd
+Sambir	UA
+Slavgorod	RU
+San Juan Nepomuceno	CO
+Salto	AR
+Studio City	US
+Salisbury	US
+Somanda	TZ
+Shahpura	IN	Shāhpura
+Shrewsbury	US
+Saba	HN	Sabá
+Strumica	MK
+Shuangjiang	CN
+Schio	IT
+San Isidro	MX
+Sakhnin	IL	Sakhnīn
+Shuanghekou	CN
+Shobara	JP	Shōbara
+Schoten	BE
+Sonson	CO	Sonsón
+Sicuani	PE
+Surrey City Centre	CA
+Suitland-Silver Hill	US
+San Luis	PH
+Shetan	CN
+Sitionuevo	CO
+Sidi Abid	TN
+Strood	GB
+Segezha	RU
+Shiroishi	JP
+Soo	JP
+Santiago Atitlan	GT	Santiago Atitlán
+Sao Luiz Gonzaga	BR	São Luiz Gonzaga
+Shuangfeng	CN
+Somerton	US
+Salaya	IN	Salāya
+Saumur	FR
+Socorro	US
+Siaya	KE
+Sibiti	CG
+Sao Lazaro	CN	São Lázaro
+Seaside	US
+Shawei	CN
+Southport	AU
+San Onofre	CO
+San Kamphaeng	TH
+Shingu	JP	Shingū
+Srvanampatti	IN
+Silver Lake	US
+Sakumona	GH
+Security-Widefield	US
+Sanchor	IN	Sānchor
+Sneek	NL
+Sarkikaraagac	TR	Şarkîkaraağaç
+Sungkai	MY
+Shimoda	JP
+Santana do Acarau	BR	Santana do Acaraú
+Selibaby	MR	Sélibaby
+Setharja Old	PK
+Stains	FR
+Shaqlawah	IQ	Shaqlāwah
+San Donato	IT
+Shamshabad	IN
+Sebdou	DZ
+Sik	MY
+Soro	IN
+Stuhr	DE
+Solomyanka	UA
+Saoner	IN
+Somma Vesuviana	IT
+Safadasht	IR	Ṣafādasht
+Santa Rosa Beach	US
+Shaodian	CN
+Santana do Araguaia	BR
+Saknepalli	IN
+Sun Prairie	US
+Slobodskoy	RU
+Saybag	CN
+Schiltigheim	FR
+Springville	US
+Sao Gabriel da Palha	BR	São Gabriel da Palha
+Shaqra	SA
+San Narciso	PH
+Snowdon	CA
+Sint-Amandsberg	BE
+Shunzhou	CN
+Shepparton	AU
+San Pawl il-Bahar	MT	San Pawl il-Baħar
+Sao Miguel Arcanjo	BR	São Miguel Arcanjo
+Sant Joan Despi	ES	Sant Joan Despí
+Shirley	GB
+Sibut	CF
+Shafi Pur Ranhola	IN
+Saint-Dizier	FR
+Slagelse	DK
+Sahar	YE	Saḩar
+Sadpalli	IN	Sādpalli
+Sattur	IN
+Sharqpur Sharif	PK
+Sasvad	IN	Sāsvad
+Santa Rita	VE
+Sao Luis do Quitunde	BR	São Luís do Quitunde
+Shek Lei	HK
+Santa Pola	ES
+Sosnovoborsk	RU
+Salqin	SY	Salqīn
+Sidi Bin Zinah	LY	Sīdī Bin Zīnah
+Sijua	IN
+San Luis	US
+San Carlos	CL
+Sedhiou	SN	Sédhiou
+Sapezal	BR
+Samjiyon-up	KP	Samjiyŏn-ŭp
+Stratford	CA
+Save	BJ	Savé
+San Javier	ES
+Songo	AO
+Sri Madhopur	IN	Sri Mādhopur
+Stanley	GB
+Savonlinna	FI
+Sarahs	TM
+Sakai-nakajima	JP
+Siliana	TN
+Singanallur	IN	Singānallūr
+Sasaguri	JP
+Songbai	CN
+Saint-Georges	CA
+Shrigonda	IN	Shrīgonda
+Sibenik	HR	Šibenik
+Songo	MZ
+Shambu	ET
+Soissons	FR
+Surfers Paradise	AU
+Shamsabad	IN	Shamsābād
+Sao Jose do Egito	BR	São José do Egito
+Sarpi	IT
+Saratoga	US
+Shuangtang	CN
+Sidi Moussa	DZ
+Senigallia	IT
+Sholinghur	IN
+South Kingstown	US
+Saint Neots	GB
+Saint-Ambroise	FR
+San Luis de Since	CO	San Luis de Sincé
+San Benito	GT
+Sorochinsk	RU
+Statesboro	US
+Suran	SY	Şūrān
+Shagang	CN
+Smolyan	BG
+Salt	ES
+Sotteville-les-Rouen	FR	Sotteville-lès-Rouen
+Sabirabad	AZ
+Sao Jose da Tapera	BR	São José da Tapera
+Spalding	GB
+Synelnykove	UA
+Santa Paula	US
+Suzak	KG
+San Pedro de Uraba	CO	San Pedro de Urabá
+Sahnaya	SY	Şaḩnāyā
+Sherwood	US
+Springfield Gardens	US
+Stratford-upon-Avon	GB
+Stella	IT
+Sam Sen Nai	TH
+Santa Barbara	BR	Santa Bárbara
+Starominskaya	RU
+Sint-Pieters-Leeuw	BE
+Siraspur	IN
+San Agustin	MX	San Agustín
+Schoenebeck	DE	Schönebeck
+San Pablo	US
+Srem	PL	Śrem
+Savage	US
+Saladillo	AR
+Sarkhej	IN
+Sidareja	ID
+Schwelm	DE
+Shibushi	JP
+Sidfa	EG	Şidfā
+Serenje	ZM
+Selogiri	ID
+Svishtov	BG
+Shangpa	CN
+Schnelsen	DE
+Seoni Malwa	IN	Seoni Mālwa
+Shatura	RU
+Suong	KH
+Socorro	CO
+Soledade	BR
+Sombrio	BR
+Shurash	IQ	Shūrash
+Southlake	US
+San Carlos	US
+Sesheke	ZM
+Sacele	RO	Săcele
+Serra Negra	BR
+Sasovo	RU
+San Rafael del Sur	NI
+Shiyeli	KZ
+Springe	DE
+San Paolo	IT
+San Miguel Ajusco	MX
+Shahrak-e Qods	IR
+Soledad	VE
+Shahbazpur Town	BD	Shāhbāzpur Town
+Sardrud	IR	Sardrūd
+Sidi Amrane	DZ
+Sanana	ID
+Stadera	IT
+Santa Rita	IT
+Seydi	TM	Seýdi
+Sebauh	MY
+Sao Gabriel do Oeste	BR	São Gabriel do Oeste
+Sola	NO
+Srandakan	ID
+Stanford-le-Hope	GB
+Saint-Laurent-du-Var	FR
+Saintes	FR
+Sevenoaks	GB
+Sidi Okba	DZ
+Silistra	BG
+Sankagiri	IN
+Sagwara	IN	Sāgwāra
+Singojuruh	ID
+South Horizons	HK
+Santarem	PT	Santarém
+Sosnogorsk	RU
+Smach Mean Chey	KH
+Semikler	TR	Şemikler
+Santa Isabel	MX
+Southgate	US
+Saint-Leu	FR
+Shindand	AF	Shīnḏanḏ
+Saito	JP
+San Roque	ES
+Seonghwan	KR
+Shahhat	LY
+Santa Cruz Cabralia	BR	Santa Cruz Cabrália
+San Fernando	MX
+San Sebastian	GT	San Sebastián
+Selcuk	TR	Selçuk
+Shizhi	CN
+San Simon	PH
+Sirsaganj	IN	Sirsāganj
+Shelek	KZ
+Sainte-Julie	CA
+Swarzedz	PL	Swarzędz
+Santa Clara	AO
+Senftenberg	DE
+Suar	IN	Suār
+Senhora da Hora	PT
+Sumiyoshi	JP
+Sueca	ES
+Sarny	UA
+Saint-Cloud	FR
+Sarno	IT
+San Miguel	CR
+Sikka	IN
+Sirdaryo	UZ
+Schererville	US
+Simancas	ES
+Shwe Lin Ban	MM
+Sens	FR
+Sabaa Aiyoun	MA
+Santo Tomas	CO	Santo Tomás
+Soron	IN
+Sue	JP
+Suryampalaiyam	IN	Sūryampālaiyam
+Sanqu	CN
+Shipley	GB
+Sept-Iles	CA	Sept-Îles
+Sandanski	BG
+Sequeira	PT
+Sa Kaeo	TH
+Sumpango	GT
+San Felipe	MX
+Sant Pere de Ribes	ES
+San Donato Milanese	IT
+Sonamukhi	IN	Sonāmukhi
+Saky	UA
+Segrate	IT
+Sujanpur	IN	Sujānpur
+Schwandorf in Bayern	DE
+SeaTac	US
+Sursuru	TR
+Shiggaon	IN
+Stockbridge	US
+Sidi Ghazi	EG	Sīdī Ghāzī
+Sheohar	IN
+Suisun	US
+Sachin	IN	Sachīn
+Sungai Dua	MY
+South Chicago	US
+Sibulan	PH
+Shcherbinka	RU
+Shangi	RW
+Sheoganj	IN
+Stuttgart Feuerbach	DE
+Saalfeld	DE
+Santa Maria	PH
+Sahavato	MG
+Saint Helier	JE
+Shanwa	TZ
+Slidell	US
+Sanctorum	MX
+Sfizef	DZ
+Sulur	IN
+Szentes	HU
+South Riverdale	CA
+Seguin	US
+Sisak	HR
+Shirley	US
+Sabana de Torres	CO
+Sterling	US
+Safita	SY	Şāfītā
+Sijunjung	ID
+Sunbury-on-Thames	GB
+Sonderborg	DK	Sønderborg
+Saratoga Springs	US
+Santa Rosa de Copan	HN	Santa Rosa de Copán
+Sao Jose do Norte	BR	São José do Norte
+Sitges	ES
+Sundern	DE
+Shaker Heights	US
+Sofifi	ID
+Sita Road	PK
+Sao Miguel do Iguacu	BR	São Miguel do Iguaçu
+Shakhtarske	UA
+Selm	DE
+Sankrail	IN	Sānkrāil
+San Pedro	CR
+San Carlos	UY
+Sausar	IN
+Sestao	ES
+Soroca	MD
+San Rafael Abajo	CR
+Shalqar	KZ
+Sadri	IN	Sādri
+Santa Rita de Cassia	BR	Santa Rita de Cássia
+Santiago de Tolu	CO	Santiago de Tolú
+Saint-Constant	CA
+Shakaskraal	ZA
+Sonbong	KP	Sŏnbong
+Svendborg	DK
+Siburan	MY
+Sebes	RO	Sebeş
+Spanaway	US
+Simen	CN
+Sao Joaquim	BR	São Joaquim
+San Giovanni Rotondo	IT
+Sikonge	TZ
+Shalkar	KZ
+Smederevska Palanka	RS
+Siavonga	ZM
+Shovot	UZ
+Samitah	SA	Şāmitah
+Sao Bernardo	BR	São Bernardo
+Semirom	IR	Semīrom
+Sungai Besar	MY
+Safashahr	IR	Şafāshahr
+Sinkasse	TG	Sinkassé
+Stoughton	US
+Sankt Wendel	DE
+Samba	IN	Sāmba
+Sannois	FR
+Stabat	ID
+Stalybridge	GB
+Shenkottai	IN
+Srinivaspur	IN	Srīnivāspur
+Sayula	MX
+Salou	ES
+Samokov	BG
+Sacramento	BR
+Strausberg	DE
+Stantsiya Novyy Afon	GE
+Sibi	ML
+Saugus	US
+Se	BJ	Sé
+Stevens Point	US
+Selinunte	IT
+Shuanglu	CN
+Superior	US
+Supia	CO	Supía
+Sidi Akkacha	DZ
+Sankarapatti	IN
+Shofirkon Shahri	UZ
+Songadh	IN
+Shahganj	IN	Shāhganj
+Sooretama	BR
+Salor	UZ
+Sao Martinho	PT	São Martinho
+Shoreview	US
+Smithtown	US
+Santa Catalina	PH
+Segbana	BJ	Ségbana
+Sprockhoevel	DE	Sprockhövel
+San Miniato Basso	IT
+Sapouy	BF
+Sanchez-Mira	PH
+Saikai	JP
+Semiluki	RU
+Sangzhe	CN
+Statesville	US
+Susaki	JP
+Sintra	PT
+South Pasadena	US
+Shituo	CN
+Schmallenberg	DE
+Sutrapara	IN	Sutrāpāra
+Santiago Papasquiaro	MX
+South Laurel	US
+Sao Jose da Lapa	BR	São José da Lapa
+San Juan	CR
+Sungai Udang	MY
+Szczytno	PL
+Saaxo	SO
+Sao Joao dos Patos	BR	São João dos Patos
+Si Satchanalai	TH
+Santo Antonio	PT	Santo António
+Savigny-le-Temple	FR
+Sagara	JP
+Shaykh Miskin	SY	Shaykh Miskīn
+Siyazan	AZ
+Stara Darnytsya	UA
+Scandiano	IT
+Sham Tseng	HK
+Shimo-furano	JP
+Semboku	JP
+Swiecie	PL	Świecie
+Suitland	US
+Sokoni	TZ
+Susehri	TR	Suşehri
+Shahrak-e Taleqani	IR	Shahrak-e Ţāleqānī
+Strathfield	AU
+Sarubetsu	JP
+Staveley	GB
+Sahuarita	US
+Silao	IN
+Silapathar	IN
+Sepuka	TZ
+Shanghuang	CN
+Sao Joao Nepomuceno	BR	São João Nepomuceno
+Soure	BR
+Shek Kip Mei Estate	HK
+South Portland	US
+Shahedshahr	IR	Shāhedshahr
+Sakuradai	JP
+Subaykhan	SY	Subaykhān
+SS2	MY
+Sendafa	ET
+Soko	ID
+Salaga	GH
+Senador Pompeu	BR
+Saddleworth	GB
+San Rafael	CR
+Showt	IR	Showţ
+Saraj	MK
+Salamina	GR	Salamína
+Starkville	US
+Shardara	KZ
+Sundarnagar	IN
+Surif City	PS
+South Yarra	AU
+Sainte-Therese	CA	Sainte-Thérèse
+Sapanca	TR
+Steveston	CA
+Sandusky	US
+Santa Ana	PE
+Saryaghash	KZ
+Sidi Merouane	DZ	Sidi Mérouane
+Saiha	IN
+Sanchaba	GM
+Sandomierz	PL
+Shrirangapattana	IN	Shrīrangapattana
+Stonegate-Queensway	CA
+Sohagpur	IN	Sohāgpur
+Siwah	EG	Sīwah
+Sucy-en-Brie	FR
+Sandi	IN	Sāndi
+Soledad	US
+Satuba	BR
+Saujana	SG
+Seririt	ID
+Shali	RU
+Shiraguppi	IN
+Sirari	TZ
+Stung Treng	KH
+Santa Maria do Para	BR	Santa Maria do Pará
+Souza Gare	CM
+San Andres Itzapa	GT	San Andrés Itzapa
+South Morang	AU
+San Felipe	CR
+Sadulshahar	IN
+Sanger	US
+Sakleshpur	IN
+San Fernando	US
+Santeramo in Colle	IT
+Sagure	ET	Sagurē
+Skegness	GB
+Szigetszentmiklos	HU	Szigetszentmiklós
+Soignies	BE
+Sriperumbudur	IN	Srīperumbūdūr
+Selby	GB
+South Granville	CA
+Sarria	ES	Sarrià
+Shelui	TZ
+Susurluk	TR
+Safipur	IN	Safīpur
+South Salt Lake	US
+Solenzo	BF
+Short Pump	US
+Sandviken	SE
+Saltpond	GH
+San Luis Jilotepeque	GT
+Siraha	NP
+Shamgarh	IN	Shāmgarh
+Saint-Die-des-Vosges	FR	Saint-Dié-des-Vosges
+Steeles	CA
+Seal Beach	US
+San Borja	BO
+San Luis	HN
+Sankt Poelten	AT	Sankt Pölten
+Sevlievo	BG
+Shwegyin	MM
+Salzkotten	DE
+Sachse	US
+Sun City West	US
+San Benito	US
+Sastamala	FI
+Slavutych	UA
+Singapur	IN	Singāpur
+Sahaspur	IN
+San Felipe	GT
+Sarreguemines	FR
+Sumperk	CZ	Šumperk
+Sao Sebastiao do Cai	BR	São Sebastião do Caí
+Staunton	US
+Selma	US
+Sao Jeronimo	BR	São Jerônimo
+South Windsor	US
+Smaliavicy	BY	Smaliavičy
+San Antonio Tecomitl	MX	San Antonio Tecómitl
+Saddle Ridge	CA
+St Austell	GB
+Skopin	RU
+Sants - Badal	ES
+Scaggsville	US
+Sotouboua	TG
+Shuangshi	CN
+Santa Luzia do Parua	BR	Santa Luzia do Paruá
+Siribala Coro	ML
+Semenov	RU	Semënov
+Sainte-Suzanne	RE
+South Plainfield	US
+Syke	DE
+Sabana de Parra	VE
+South Riding	US
+Shandan	CN
+Sitarganj	IN	Sitārganj
+Spinaceto	IT
+Siuliban	IN
+Songgang	CN
+Searcy	US
+Sikandarpur	IN
+Samphanthawong	TH
+Srisailain	IN	Srīsailain
+Salvaterra	BR
+San Juan Ixtayopan	MX
+Samborondon	EC	Samborondón
+Schleswig	DE
+Suryaraopeta	IN
+Summerlin South	US
+Someshvara	IN	Sōmēshvara
+Sebastian	US
+San Miguel el Alto	MX
+Svay Rieng	KH
+Scottburgh	ZA
+Sabanagrande	HN
+Starnberg	DE
+Sao Joao da Ponte	BR	São João da Ponte
+Sudbury	GB
+Sao Joao do Paraiso	BR	São João do Paraíso
+Sonneberg	DE
+Shendi	ET
+Santa Eugenia	ES
+Strathroy	CA
+Sliedrecht	NL
+Savantvadi	IN	Sāvantvādi
+Sao Joao	BR	São João
+Se	BR
+Senja	SG
+Squamish	CA
+Sarkisla	TR	Şarkışla
+Sadalgi	IN
+Sarjamda	IN
+Sbeitla	TN
+Sora	IT
+Sevres	FR	Sèvres
+Spinea-Orgnano	IT
+Sovetskiy	RU
+Srikandamangalam	IN	Srīkandamangalam
+Skawina	PL
+Semi	BJ
+Saint-Pol-sur-Mer	FR
+Songwa	TZ
+Santa Gertrudes	BR
+Sidi Ifni	MA
+Szentendre	HU
+San Fermin	ES	San Fermín
+Shoham	IL
+Scotch Plains	US
+Semikarakorsk	RU
+Steenbergen	NL
+San Jacinto	CO
+Selouane	MA
+Seriate	IT
+Sidi Abdelli	DZ
+San Carlos	CO
+Sreekaryam	IN
+Shivpur Charcha	IN
+Stellingen	DE
+San Jose Iturbide	MX	San José Iturbide
+Shishgarh	IN	Shīshgarh
+Sevilimedu	IN
+San Lorenzo	US
+Sanzhi	TW
+Scampia	IT
+Sobue	JP
+San Marcos	NI
+Sangerhausen	DE
+Salah Bey	DZ
+Srimangal	BD
+Shirahama	JP
+Soygaon	IN
+Shurugwi	ZW
+Selargius	IT
+Sete Rios	PT
+Schoemansdal	ZA
+Sao Joao de Pirabas	BR	São João de Pirabas
+Schijndel	NL
+Senador Guiomard	BR
+South Old Bridge	US
+San Sebastiano	IT
+Swiebodzice	PL	Świebodzice
+Sisophon	KH
+Sucre	CO
+Sibate	CO	Sibaté
+Stassfurt	DE	Staßfurt
+Seondha	IN
+Sasel	DE
+Stadthagen	DE
+Sehnde	DE
+Solon	US
+Sivagiri	IN
+San Lorenzo Acopilco	MX
+Stary Bohumin	CZ	Starý Bohumín
+Siofok	HU	Siófok
+Sechura	PE
+Simunjan	MY
+Sanza Pombo	AO
+Scheveningen	NL
+Sremcica	RS	Sremčica
+Sao Jorge de Arroios	PT	São Jorge de Arroios
+Swinton	GB
+Safwan	IQ	Şafwān
+San Antonio de Areco	AR
+Saidpur	IN
+Shahriston	TJ
+Sibbo	FI
+Sheno	ET
+Sinngu	MM
+Sainte-Anne	GP
+Severskaya	RU
+Sambhar	IN	Sāmbhar
+Suehbaatar	MN	Sühbaatar
+Schmargendorf	DE
+Seveso	IT
+Southbank	AU
+Shibao	CN
+Sarande	AL	Sarandë
+Schwetzingen	DE
+Sliema	MT
+Saint-Nicolas	BE
+Seaford	GB
+Sholavandan	IN
+San Vicente	CL
+Somerset East	ZA
+San Jose del Valle	MX	San José del Valle
+Segundo Ensanche	ES
+Sidi Rahal	MA
+Saint-Ghislain	BE
+Sirakoro Meguetana	ML	Sirakoro Méguétana
+Sanehwal	IN	Sānehwāl
+Sisauli	IN
+Shuen Wan	HK
+Senapparetti	IN
+Saiku	JP	Saikū
+South Ockendon	GB
+Shizunai-furukawacho	JP	Shizunai-furukawachō
+Sifra	ET
+Sofo-Birnin-Gwari	NG
+Seaham	GB
+South Elgin	US
+Sergach	RU
+San Lazzaro	IT
+Sao Vicente Ferrer	BR	São Vicente Ferrer
+Suket	IN
+San Lorenzo	HN
+Sandyford	IE
+Setti Fatma	MA
+San Martin	CO	San Martín
+Senden	DE
+Strakonice	CZ
+Silvania	BR	Silvânia
+Snina	SK
+Sahawar	IN	Sahāwar
+Sidhauli	IN	Sidhaulī
+Shabestar	IR
+South Bradenton	US
+Santo Antonio	BR	Santo Antônio
+Springvale	AU
+Shobu	JP	Shōbu
+Sarapaka	IN	Sarapāka
+Someshwar	IN
+Shigang	CN
+Sunny Isles Beach	US
+Svetlyy	RU
+Staraya Kupavna	RU
+Somerset	US
+San Cataldo	IT
+Sao Joao da Madeira	PT	São João da Madeira
+Summit	US
+Siwana	IN	Siwāna
+Scharnhorst	DE
+South Holland	US
+Silva Jardim	BR
+Santiago de Cao	PE
+Sakti	IN	Saktī
+Serro	BR
+Soltau	DE
+Sancoale	IN
+Seesen	DE
+Sokolov	CZ
+Sainte-Foy-les-Lyon	FR	Sainte-Foy-lès-Lyon
+Smithfield	US
+Siyeke	CN
+South Parkdale	CA
+Sangod	IN
+Swanley	GB
+Sakaraha	MG
+Sondershausen	DE
+Santa Maria de Jesus	GT	Santa María de Jesús
+San Miguel del Monte	AR
+South Euclid	US
+Santa Maria Atzompa	MX	Santa María Atzompa
+Sakri	IN
+Sroda Wielkopolska	PL	Środa Wielkopolska
+Swiebodzin	PL	Świebodzin
+Shendurjana	IN
+Sugar Hill	US
+Shibetsu	JP
+Saint-Lo	FR	Saint-Lô
+South Lake Tahoe	US
+Sombrerete	MX
+Surajgarh	IN	Sūrajgarh
+San Pablo	CR
+Samthar	IN
+Shawan	CN
+Suai	TL
+Santa Rita	HN
+Sahline	TN
+Selydove	UA
+Sedalia	US
+Sceaux	FR
+Shimanovsk	RU
+Sintra-Nema	GW
+Shahpur Chakar	PK
+Stoneham	US
+Shangchong	CN
+Stadtallendorf	DE
+Sao Joao do Piaui	BR	São João do Piauí
+Speke	GB
+Siilinjaervi	FI	Siilinjärvi
+Schortens	DE
+Sugita	JP
+Shelbyville	US
+Sire	ET	Sīrē
+Seligenstadt	DE
+Sonthofen	DE
+Saint-Mande	FR	Saint-Mandé
+Siqueira Campos	BR
+Santo Antonio do Ica	BR	Santo Antônio do Içá
+South Milwaukee	US
+San Ignacio	BZ
+Santa Cruz de Mora	VE
+Sampues	CO	Sampués
+Sanaur	IN
+Sheksna	RU
+Sao Jose da Laje	BR	São José da Laje
+Shazand	IR	Shāzand
+Serchhip	IN	Serchhīp
+Saint Andrews	US
+San Jose de Ocoa	DO	San José de Ocoa
+San Nicola la Strada	IT
+Sasmuan	PH
+Sulmona	IT
+Sao Marcos	BR	São Marcos
+San Pedro Totoltepec	MX
+Samtredia	GE
+Suvorov	RU
+Stowmarket	GB
+Shuren	CN
+Shigu	CN
+Sanjianzai	CN
+Sitampiky	MG
+Soanindrariny	MG
+Sabuncu	AZ	Sabunçu
+Solin	HR
+Swellendam	ZA
+Sao Simao	BR	São Simão
+Santa Vitoria	BR	Santa Vitória
+Sindi	IN
+Shama Junction	GH
+Shonai	JP
+Sarauli	IN
+Showa	JP	Shōwa
+Sendagi	JP
+Silver Firs	US
+Saint-Genis-Laval	FR
+Senanga	ZM
+South El Monte	US
+San Rafael	MX
+Saint-Louis	FR
+Sidney	US
+Salamedu	IN	Sālamedu
+Soemmerda	DE	Sömmerda
+Sweetwater	US
+Sahoua	CI
+Saclepea	LR
+Saw Bwar Gyi Kone	MM
+Sandhurst	GB
+Suto Orizare	MK	Šuto Orizare
+Sortavala	RU
+Shisui	JP
+Simpsonville	US
+Suntu	ET
+Samalapuram	IN	Sāmalāpuram
+Shek O	HK
+Surovikino	RU
+Shanghe	CN
+Sedan	FR
+Senago	IT
+Sligo	IE
+Stadtlohn	DE
+Stamford	GB
+Stourport-on-Severn	GB
+Savda	IN	Sāvda
+Silvania	CO
+Sapulpa	US
+Sampla	IN	Sāmpla
+South San Jose Hills	US
+Sheung Shui	HK
+Sobinka	RU
+Schofield-Wheeler	US
+Sao Joaquim do Monte	BR	São Joaquim do Monte
+Sarzana	IT
+San Pablo Jocopilas	GT
+Secunda	ZA
+Sena Nikhom	TH
+Suibara	JP
+Sukhodilsk	UA
+Sensuntepeque	SV
+Sainte-Marie	MQ
+Schilde	BE
+Sokal	UA
+Sarwar	IN
+Sharifabad	IR	Sharīfābād
+Sao Jose de Piranhas	BR	São José de Piranhas
+Sankt Peter	AT
+Santa Anita	MX
+Somoto	NI
+Senta	RS
+Saatli	AZ	Saatlı
+Sao Felipe	BR	São Felipe
+Stoke	NZ
+Sebt Gzoula	MA
+Strzelce Opolskie	PL
+Sala	SK	Šaľa
+Settur	IN	Settūr
+Saperna Slobidka	UA
+Stebnyk	UA
+Sainte-Rose	GP
+Skive	DK
+Sulphur	US
+Surajpur	IN
+Shiozawa	JP
+Sredneuralsk	RU
+South Saint Paul	US
+Sampaloc	PH
+Sandown	GB
+Stephenville	US
+Sekong	LA
+Senec	SK
+Schagen	NL
+Suleswaranpatti	IN	Sūleswaranpatti
+Sunagawa	JP
+Shemonaikha	KZ
+Shilongba	CN
+Sirumugai	IN
+Schroeder	BR
+Singanuram	IN	Singānuram
+Shimosuwa	JP
+Sing Buri	TH
+Saraipali	IN
+Suermene	TR	Sürmene
+Salgado	BR
+Schwanewede	DE
+Sambiase	IT
+Sankt Martin	AT
+Sawar	IN
+Slobodka	RU
+Sook Kalan	PK
+Stadskanaal	NL
+Sultonobod	UZ
+Sungai Simpang	SG
+Surian	IR
+Surkhpur	PK
+Stenlose	DK	Stenløse
+San Juan de Uraba	CO	San Juan de Urabá
+Sueyoshicho-ninokata	JP	Sueyoshichō-ninokata
+Sullya	IN
+Socastee	US
+Siswa Bazar	IN	Siswā Bāzār
+Siahkal	IR	Sīāhkal
+Sarigam INA	IN
+Saynshand	MN
+Saint-Lazare	CA
+Seddouk	DZ
+Saint-Jean-de-Braye	FR
+Sirka	IN
+Steinhagen	DE
+St Clair	AU
+Selden	US
+Sankaraperi	IN
+Selangau	MY
+Santa Luzia do Para	BR	Santa Luzia do Pará
+Southbury	US
+Sonari	IN	Sonāri
+Sawankhalok	TH
+Sand Springs	US
+Sile	TR	Şile
+Slovyansk	UA
+Sendamangalam	IN
+Simonesia	BR	Simonésia
+Saint-Gratien	FR
+Snellville	US
+Seminyih	MY
+Sparta	US
+Shui Chuen O	HK
+Sam Roi Yot	TH
+Sarai Naurang	PK
+Suarez	CO	Suárez
+Suutarila	FI
+Salmon Creek	US
+Samrala	IN	Samrāla
+Sinchu Alagi	GM
+Sevan	AM
+Spanish Lake	US
+Soho	GB
+Samuyuzi	CN
+San Tin	HK
+San Juan Zitlaltepec	MX
+Seferihisar	TR
+Sungai Jawi	MY
+Schmalkalden	DE
+Sriramnagar	IN	Srīrāmnagar
+Saint Kilda	AU
+Sint-Katelijne-Waver	BE
+Seymour	US
+Santrampur	IN
+Sil-li	KP
+Schwalmtal	DE
+Salcaja	GT	Salcajá
+Salmon Arm	CA
+Sojitra	IN	Sojītra
+Singur	IN
+Shusha	AZ
+Singarayakonda	IN	Singarāyakonda
+Schopfheim	DE
+Senges	BR	Sengés
+Sulzbach-Rosenberg	DE
+Shitan	CN
+Senica	SK
+Steilshoop	DE
+Sint-Andries	BE
+Sabaudia	IT
+Sansheng	CN
+Sironko	UG
+Sun Valley	US
+Sukumo	JP
+Schwalmstadt	DE
+Spoleto	IT
+Sun City Center	US
+Straseni	MD	Strășeni
+Sardulgarh	IN
+Schifferstadt	DE
+Sondrio	IT
+Silverdale	US
+Schneverdingen	DE
+Shchigry	RU
+Seven Hills	AU
+Sabalpur	IN
+Shehera	IN
+Shoreham-by-Sea	GB
+Shaoyun	CN
+Sanary-sur-Mer	FR
+Senlis	FR
+Surianwan	IN	Suriānwān
+Siwani	IN	Siwāni
+Secaucus	US
+Sedeh Lanjan	IR	Sedeh Lanjān
+San Rafael Oriente	SV
+Sokolka	PL	Sokółka
+Saco	US
+Sung Wong Toi	HK
+Southbridge	US
+Samho-rodongjagu	KP
+Saratok	MY
+Silla	ES
+Semdinli	TR	Şemdinli
+Sylvania	US
+Sanxi	CN
+So Uk	HK
+Selestat	FR	Sélestat
+Stonegate	US
+Saraykoey	TR	Sarayköy
+Sao Joao da Talha	PT	São João da Talha
+Shimokizukuri	JP
+Shirati	TZ
+Sabie	ZA
+Si Mahosot	TH
+Suhe	CN
+Skhodnya	RU
+Somandepalle	IN
+Sierpc	PL
+South Elmsall	GB
+Syosset	US
+Slyudyanka	RU
+Siu Sai Wan Estate	HK
+Solsumba	IN
+San Jose de Colinas	HN	San José de Colinas
+South Burlington	US
+Sompeta	IN
+Sai Wan Ho	HK
+Shushenskoye	RU
+Saint-Roch	FR
+Serrita	BR
+Sunchales	AR
+Shadipur Julana	IN	Shādīpur Julāna
+Sumag	PH
+So Uk Estate	HK
+Shekou	CN
+San Marcelino	PH
+Sarstedt	DE
+Sinda	ZM
+Schwalbach	DE
+Samraong	KH
+Suwanee	US
+Srirampur	IN	Srirāmpur
+Sorgues	FR
+Sinmak	KP
+San Mariano	PH
+Saint-Barthelemy	FR	Saint-Barthélémy
+Sugamo	JP
+Stroitel	RU
+Sanharo	BR	Sanharó
+Silvani	IN	Silvāni
+Seara	BR
+Seputeh	MY
+Saylac	SO
+Sachsenheim	DE
+Seynod	FR
+Szamotuly	PL	Szamotuły
+Santa Iria da Azoia	PT	Santa Iria da Azóia
+Serasa	BN
+Schramberg	DE
+Sunshine West	AU
+Starodub	RU
+San Diego	CO
+San Mauro Torinese	IT
+San Bartolome	ES	San Bartolomé
+Southsea	GB
+Santa Rosa Jauregui	MX	Santa Rosa Jáuregui
+Shumikha	RU
+Szczepin	PL
+Schkeuditz	DE
+Savli	IN	Sāvli
+Stafford	US
+Sirgitti	IN	Sirgittī
+Sulejowek	PL	Sulejówek
+Saint Andrews	GB
+Santa Elena	AR
+San Ferdinando	IT
+Santa Cruz del Norte	CU
+Shenandoah	US
+Saint Ives	AU
+Santa Rosa	CO
+Solonopole	BR	Solonópole
+Seppa	IN
+Saladas	AR
+Shafter	US
+Say	NE
+San Pascual	ES
+Shaoyu	CN
+Santa Brigida	ES	Santa Brígida
+Sapucaia	BR
+Sherrelwood	US
+Sagua de Tanamo	CU	Sagua de Tánamo
+Saint-Avold	FR
+Shimoigusa	JP
+Saint-Omer	FR
+Santiago Ixcuintla	MX
+Sokolow Podlaski	PL	Sokołów Podlaski
+Siquirres	CR
+Steubenville	US
+Studenicani	MK	Studeničani
+Springboro	US
+San Po Kong	HK
+Sestu	IT
+Sarvestan	IR	Sarvestān
+San Benito Abad	CO
+Szarvas	HU
+Sulaco	HN
+Seminole	US
+Souzas	BR
+Singampunari	IN
+Shobudahama	JP	Shōbudahama
+Shek Kip Mei	HK
+Salamina	CO
+Santa Rosa	PE
+Sulechow	PL	Sulechów
+Satoraljaujhely	HU	Sátoraljaújhely
+San Vicente	CO
+Santa Fe Springs	US
+Satyamangala	IN	Satyāmangala
+Sakchu-up	KP	Sakchu-ŭp
+Serra Preta	BR
+Son Rapinya	ES
+Stony Plain	CA
+Sint-Genesius-Rode	BE
+Sir Muttra	IN
+Sandbach	GB
+Santo Anastacio	BR	Santo Anastácio
+Samdari	IN
+Skadovsk	UA
+Saiyad-ul-ajaib	IN
+Sanniquellie	LR
+Scarsdale	US
+Sinzig	DE
+Sheridan	US
+Sarai Mir	IN	Sarāi Mīr
+Sunnybank Hills	AU
+Salaspils	LV
+Silappadi	IN	Sīlappādi
+Saint-Amand-les-Eaux	FR
+Seyah Cheshmeh	IR
+San Pa Tong	TH
+Spennymoor	GB
+Sayat	TM	Saýat
+Shiraoi	JP
+Santuario	CO
+Sacavem	PT	Sacavém
+Santana do Cariri	BR
+Sycamore	US
+Salpetriere	FR	Salpêtrière
+Sin-le-Noble	FR
+San Jose del Quince	MX	San José del Quince
+Svobody	RU
+Sint-Gillis-Waas	BE
+South Hadley	US
+Sao Miguel do Tapuio	BR	São Miguel do Tapuio
+Shaw	US
+Santiago Momoxpan	MX
+Sigatoka	FJ
+Shirhatti	IN
+Scarborough	AU
+Stowbtsy	BY
+Schmelz	DE
+Sagrada Familia	CL
+Slubice	PL	Słubice
+Szazhalombatta	HU	Százhalombatta
+Salonta	RO
+Stevenson Ranch	US
+South Houston	US
+Settiyarpatti	IN	Settiyārpatti
+Sigli	ID
+Sylvan Lake	CA
+Saint Matthews	US
+Safety Harbor	US
+Skvyra	UA
+Sarai Akil	IN	Sarāi Ākil
+San Pedro	BZ
+Saraktash	RU
+Sapeacu	BR	Sapeaçu
+San Rafael de Onoto	VE
+Shioiri	JP
+Sleaford	GB
+San Bonifacio	IT
+Sudbury	US
+Saint-Cyr-sur-Loire	FR
+Solrod Strand	DK	Solrød Strand
+Sehitler	TR	Şehitler
+Sivagirippatti	IN
+South Orange	US
+Stabroek	BE
+Seabrook	US
+San Cristobal	ES
+San Salvador El Seco	MX
+Suvorovskaya	RU
+Schluechtern	DE	Schlüchtern
+Sonobe	JP
+Slany	CZ	Slaný
+Seaford	AU
+Sanxenxo	ES
+Simin Shahr	IR	Sīmīn Shahr
+Santa-Luzia	GW
+Sitangkai	PH
+Siwei	CN
+Santa Barbara	GT	Santa Bárbara
+Serinhisar	TR
+Sao Paulo de Frades	PT	São Paulo de Frades
+Sake	CD
+Steenwijk	NL
+Selb	DE
+San Salvador Atenco	MX
+San Salvo	IT
+Sashiogi	JP	Sashiōgi
+Sakassou	CI
+San Esteban	CL
+Shaktinagar	IN
+Samalka	IN	Samālka
+Sitio Novo	BR	Sítio Novo
+Svalyava	UA
+Serra Dourada	BR
+Souto Soares	BR
+Sume	BR	Sumé
+Solanea	BR	Solânea
+Sao Sepe	BR	São Sepé
+Sao Pedro da Cova	PT	São Pedro da Cova
+Sadabe	MG
+Scarborough	TT
+San Diego	CR
+Stekene	BE
+Saint-Joseph	MQ
+San Antonio Oeste	AR
+Sestri Levante	IT
+Serafina Correa	BR	Serafina Corrêa
+Svilengrad	BG
+South Ogden	US
+Sint-Oedenrode	NL
+Shenzhenwan	CN
+Samobor	HR
+San Miniato	IT
+Sao Joao do Soter	BR	São João do Soter
+San Jorge	AR
+Siralkoppa	IN	Sirālkoppa
+Sant Celoni	ES
+Sithurajapuram	IN
+Sibanicu	CU	Sibanicú
+Sayville	US
+Stockach	DE
+Sawang Daen Din	TH
+San Carlos Park	US
+Salinas de Hidalgo	MX
+Saint Ives	GB
+Saoula	DZ
+Savigliano	IT
+South Ruislip	GB
+Sasazuka	JP
+Sierre	CH
+Sartell	US
+Sao Paulo do Potengi	BR	São Paulo do Potengi
+Schneeberg	DE
+Solothurn	CH
+Sainte-Catherine	CA
+Serinyol	TR
+Shorewood	US
+Segev Shalom	IL
+Shimobuchi	JP
+Sallanches	FR
+Scarborough Village	CA
+Samburvadakara	IN	Sāmbūrvadakara
+Saint Pierre	MU
+Santa Rosa Treinta	MX
+Shpola	UA
+Sarangpore	IN
+San Lorenzo	CO
+Scordia	IT
+Suchiapa	MX
+Salitre	BR
+Santa Clara del Mar	AR
+Sun Tin Wai	HK
+Sacile	IT
+Saffron Walden	GB
+Swift Current	CA
+Sudak	UA
+Saginomiya	JP
+San Juan Bautista	PY
+Sigmaringen	DE
+Samurou	IN
+Sandalfoot Cove	US
+Suzzara	IT
+Severo-Zadonsk	RU
+Shintomi	JP
+Stockelsdorf	DE
+Salumbar	IN	Sālūmbar
+Savanna-la-Mar	JM
+Santa Maria	AR	Santa María
+Sonkach	IN
+Stockerau	AT
+Saluzzo	IT
+Segbwema	SL
+Swansea	US
+San Estanislao	CO
+South Norwood	GB
+Sekimachi-minami	JP
+Seka	TH
+Sevierville	US
+Saint Peter Port	GG
+Snuol	KH
+Stuart	US
+Sundakkampalaiyam	IN	Sundakkāmpālaiyam
+Suurmetsae	FI	Suurmetsä
+Santa Lucia	UY	Santa Lucía
+Sikeston	US
+Sindkhed Raja	IN
+Susner	IN
+Sam Shing	HK
+Sertanopolis	BR	Sertanópolis
+Saint Michael	US
+South River	US
+Santa Margarida	BR
+Seeheim-Jugenheim	DE
+Stonebridge	CA
+Sunset	US
+Sulzbach	DE
+Schofield Barracks	US
+Shopian	IN
+San Pedro Carcha	GT	San Pedro Carchá
+Sananduva	BR
+Shuzenji	JP
+Streetsboro	US
+Schiebroek	NL
+Shahgarh	IN	Shāhgarh
+Strassgang	AT	Straßgang
+Shizukuishi	JP
+San Martin de Pangoa	PE	San Martín de Pangoa
+San Pedro de Lloc	PE
+Saran	FR
+Sparta	GR
+Stepney	GB
+Sesena	ES	Seseña
+Stara Pazova	RS
+Surkhakhi	RU
+Sudley	US
+Svyatopetrivske	UA
+San Miguel De Abona	ES
+Stern	DE
+Shahr Sultan	PK
+Shilovo	RU
+San Francisco	SV
+Sanwer	IN	Sānwer
+Svatove	UA
+Schrobenhausen	DE
+Staszow	PL	Staszów
+San Vicente	PH
+Scicli	IT
+Strzegom	PL
+Sukhinichi	RU
+Sulphur Springs	US
+Saint-Loup	FR
+Siloam Springs	US
+Santiago Tulantepec	MX
+Saint-Leu-la-Foret	FR	Saint-Leu-la-Forêt
+Svitavy	CZ
+Sezze	IT
+San Juan de Flores	HN
+Seafair	CA
+Shahi	IN	Shāhi
+Siuna	NI
+Saint-Fons	FR
+Swierczewo	PL	Świerczewo
+Simga	IN
+Satiro Dias	BR	Sátiro Dias
+Saint-Avertin	FR
+Sarigerme	TR
+Sint-Kruis	BE
+Sodhri	PK
+Sangre Grande	TT
+Seven Sisters	GB
+Shahrak	AF
+Starobilsk	UA
+Sunland Park	US
+Shan Chaung	MM
+Southchase	US
+Senirkent	TR
+Saint-Egreve	FR	Saint-Égrève
+Sava	IT
+Seagoville	US
+Sayo	JP	Sayō
+Sankt Leonhard	AT
+Santiago Tlacotepec	MX
+Srivaikuntam	IN
+Sanarate	GT
+Sunel	IN
+Sagalo	ML
+Steinbach	CA
+Surry Hills	AU
+Slobozhanske	UA
+San Clemente	PE
+Sant Just Desvern	ES
+Swanscombe	GB
+Saint-Henri	CA
+Sinnai	IT
+Salgar	CO
+Schiffweiler	DE
+Strawberry Mansion	US
+Sonpet	IN
+Staphorst	NL
+Santa Lucia	CO	Santa Lucía
+Salsomaggiore Terme	IT
+Santa Juliana	BR
+Svetogorsk	RU
+Swidwin	PL	Świdwin
+Simleu Silvaniei	RO	Şimleu Silvaniei
+Soba	NG
+Shively	US
+Steffisburg	CH
+Strizkov	CZ	Střížkov
+Sinanju	KP
+Stjordalshalsen	NO	Stjørdalshalsen
+Semender	RU
+Sumidouro	BR
+Sashiki	JP
+Stara Lubovna	SK	Stará Ľubovňa
+Siderno	IT
+San Antonio	PE
+Sarai Sidhu	PK
+Sim	RU
+Spenge	DE
+Satalkheri	IN	Sātalkheri
+Salangaippalaiyam	IN	Salangaippālaiyam
+San Javier	AR
+Sabanitas	PA
+Sao Pedro do Sul	BR	São Pedro do Sul
+Saltash	GB
+Sanjan	IN
+Satipo	PE
+Sassenheim	NL
+San Pablo Oztotepec	MX
+Shushary	RU
+South Hayling	GB
+Strunino	RU
+Schwarzenberg	DE
+San Juan de Dios	CR
+Skalica	SK
+Santiago Tuxtla	MX
+Sahindere	TR	Şahindere
+Stapleford	GB
+Sonzacate	SV
+Santa Barbara	PH
+Sarikamis	TR	Sarıkamış
+Santafe	ES	Santafé
+Siemiatycze	PL
+Somotillo	NI
+Sang-e Charak	AF	Sang-e Chārak
+Sayla	IN	Sāyla
+Schwechat	AT
+Staffanstorp	SE
+Seoni Chhapara	IN	Seoni Chhapāra
+Suzun	RU
+Slobozia	MD
+Simiti	CO	Simití
+San Luis del Palmar	AR
+Storrs	US
+Sarvar	HU	Sárvár
+Straelen	DE
+Sayan	IN
+Santo Cristo	BR
+Santomera	ES
+Sunland	US
+Sao Joao Evangelista	BR	São João Evangelista
+Solhan	TR
+Seaford	US
+Shal	IR	Shāl
+Sashalom	HU
+Sucre	EC
+Srivardhan	IN	Srīvardhan
+Stallings	US
+Sofrino	RU
+Saint John West	CA
+Susanville	US
+Soumagne	BE
+Santa Cruz	AW
+Sereg	SK	Sereď
+Salto do Lontra	BR
+South Yuba City	US
+Santa Teresita	AR
+Saram	IN	Sāram
+Soma	GM
+Shihui	CN
+Salesopolis	BR	Salesópolis
+Safi	JO
+Sao Felix do Coribe	BR	São Félix do Coribe
+Sinazongwe	ZM
+Schwyz	CH
+Soalala	MG
+Sultan Pur	IN
+Seven Oaks	US
+Sant Agusti	ES	Sant Agustí
+Sarykemer	KZ
+Southwest Waterfront	US
+Sinfin	GB
+Shchuchyn	BY
+Solec Kujawski	PL
+Saligram	IN
+Shrivardhan	IN
+Santa Barbara	HN	Santa Bárbara
+Sorada	IN
+Setsan	MM
+Shadwell	GB
+Sanyang	GM
+Sooke	CA
+Springfield Lakes	AU
+San Andres Xecul	GT	San Andrés Xecul
+Spanish Springs	US
+Sabou	BF
+San Rafael Arriba	CR
+Sumbal	IN
+Santiago de Maria	SV	Santiago de María
+Sakaki	JP
+Shanto	ET
+Suluktu	KG
+Saidpur	PK
+San Jose Village	MP
+Sanpetru	RO	Sânpetru
+Shokat as-Sufi	PS
+Sinabang	ID
+Sintansin	KR
+Sur Bahir	PS	Şūr Bāhir
+Soernaeinen	FI	Sörnäinen
+Sao Joao do Triunfo	BR	São João do Triunfo
+Senaki	GE
+Salinas da Margarida	BR
+Songon	CI
+Silute	LT
+Sinsang-ni	KP
+Sarangarh	IN	Sārangarh
+Settimo Milanese	IT
+Shek Pai Wan Estate	HK
+San Nicolas de Bari	CU	San Nicolás de Bari
+Shelar	IN
+Saposoa	PE
+Santa Ana Nextlalpan	MX
+San Miguel Canoa	MX
+Santa Maria	PE	Santa María
+Somma Lombardo	IT
+Saint John	US
+Schwarzenbek	DE
+Summerside	CA
+Seri Iskandar	MY
+Sadhaura	IN	Sādhaura
+Sidhpura	IN
+Skoczow	PL	Skoczów
+Santo Tomas	NI	Santo Tomás
+Sidi Lmokhtar	MA
+Scottsbluff	US
+Sayalgudi	IN
+Somampalaiyam	IN	Somāmpālaiyam
+Suhagi	IN	Suhāgi
+Shahba	SY	Shahbā
+Soyatkalan	IN
+Sarriguren	ES
+Siddapur	IN	Siddāpur
+Sigulda	LV
+Skovlunde	DK
+Satlapur	IN
+Sokone	SN
+Shklov	BY
+Sable-sur-Sarthe	FR	Sablé-sur-Sarthe
+Sangali	PH
+Sorrento	IT
+Scottsboro	US
+San Gwann	MT	San Ġwann
+Sakharkherda	IN
+Svirsk	RU
+Saint-Sylvestre	FR
+San Ramon	PE	San Ramón
+Stadtbergen	DE
+Senador La Rocque	BR
+Siran	TR	Şiran
+Shatian	CN
+Sarrebourg	FR
+Sai Wan	HK
+Simoes	BR	Simões
+Santa Elena	PH
+Santa Cruz del Valle	MX
+Sakoli	IN	Sākoli
+Sanur	ID
+Skipton	GB
+Sobhodero	PK
+San Giorgio Ionico	IT
+Samsikapuram	IN	Samsikāpuram
+Singerei	MD	Sîngerei
+Santo Tomas	SV	Santo Tomás
+Schwaz	AT
+Saint John East	CA
+Severinia	BR	Severínia
+Spiesen-Elversberg	DE
+Shichinohe	JP
+Sudna	IN	Sudnā
+San Lucas Toliman	GT	San Lucas Tolimán
+Sonora	BR
+Saint-Jean-de-Luz	FR
+Shahkot	IN	Shāhkot
+Sada	ES
+San Gabriel	EC
+South Farmingdale	US
+Squinzano	IT
+Slupca	PL	Słupca
+So Kwun Wat	HK
+Southgate	GB
+Swieqi	MT
+Scott Lake	US
+Saint-Just	FR
+Sarasota Springs	US
+Schriesheim	DE
+Saint-Tronc	FR
+Sung Noen	TH
+Sai Buri	TH
+Sandhausen	DE
+San Vicente	MX
+Sao Pedro do Piaui	BR	São Pedro do Piauí
+Salon	IN
+Sendarappatti	IN	Sendārappatti
+Shani	NG
+Sale	AU
+Sukhodol	RU
+Shukugo	JP	Shukugō
+San Cristobal	AR	San Cristóbal
+Saint-Maurice	FR
+Sivandipuram	IN
+Sassenberg	DE
+Songgai	CN
+Seiro	JP	Seirō
+Stone	GB
+Shankill	IE
+Saraikela	IN
+Sahlkamp	DE
+Sabinopolis	BR	Sabinópolis
+Solnechnyy	RU
+Salinera Colan	PE	Salinera Colán
+Sefwi	GH
+Sremska Kamenica	RS
+Storozhynets	UA
+Strabane	GB
+Sathankulam	IN
+Saman	IR	Sāmān
+Schwalbach am Taunus	DE
+San Nicolas	AW
+Samarate	IT
+Sao Jose do Cedro	BR	São José do Cedro
+Schleiden	DE
+Samora Correia	PT
+Shahpur	PK
+Shidi	CN
+Sainte-Monique	CA
+Schiffdorf	DE
+Shijak	AL
+Soeng Sang	TH
+Shankargarh	IN
+Shilka	RU
+Saloa	BR	Saloá
+San Vicente	PA
+Satwas	IN	Satwās
+Stablowice	PL	Stabłowice
+Santa Maria A Vico	IT
+San Jose el Alto	MX	San José el Alto
+Sarmi	ID
+Shergarh	IN
+Si Chiang Mai	TH
+Santa Brigida	BR	Santa Brígida
+Sitamau	IN	Sītāmau
+Sao Joao do Araguaia	BR	São João do Araguaia
+Shiyu	CN
+Simaria	IN
+Soller	ES	Sóller
+Santa Catalina	CO
+Stepnoye	RU
+Santa Marinella	IT
+Stolin	BY
+Santo Tirso	PT
+Santa Adelia	BR	Santa Adélia
+Sidi Zouine	MA
+Santa Ursula	ES	Santa Úrsula
+Saco dos Limoes	BR
+Shumanay	UZ
+Szerszenie	PL
+San Jose del Rincon	AR	San José del Rincón
+Soroksar	HU	Soroksár
+Sayula de Aleman	MX	Sayula de Alemán
+Sabana de la Mar	DO
+Santa Branca	BR
+Sun Lakes	US
+Srimushnam	IN	Srīmushnam
+Seekonk	US
+Santa Ana	CO
+South Venice	US
+San Andres de Giles	AR	San Andrés de Giles
+Seikgyi	MM
+Saryozek	KZ
+Sidi Bou Lanouar	MA
+Sukma	IN
+Sefaatli	TR	Şefaatlı
+Simcoe	CA
+Soalkuchi	IN
+Saint Simon Mills	US
+Saraland	US
+Stein	DE
+Srednyaya Akhtuba	RU
+Saij	IN
+Statte	IT
+San Jacinto Amilpas	MX
+Saboeiro	BR
+Santo Augusto	BR
+Suhut	TR	Şuhut
+Savgadh	IN
+Simeria	RO
+Sintiou Bamambe	SN	Sintiou Bamambé
+Sanquan	CN
+Saint Helena Bay	ZA
+San Jose de Jachal	AR	San José de Jáchal
+Stanford	US
+Steinheim	DE
+Sarayan	IR	Sarāyān
+San Cristoforo	IT
+San Giljan	MT	San Ġiljan
+Shijiba	CN
+Swampscott	US
+Sharonville	US
+Sirius	RU
+Semien	CI	Sémien
+Serra Branca	BR
+Solap	IN
+San Miguel Chicaj	GT
+Stony Brook	US
+Somovo	RU
+Strombeek-Bever	BE
+Salida	US
+Sienna Plantation	US
+Supe	PE
+Sideropolis	BR	Siderópolis
+Seiada	TN	Seïada
+Sivni	IN
+Scierie	CI
+Straengnaes	SE	Strängnäs
+San Pedro Pochutla	MX
+Schermbeck	DE
+San Carlos	AR
+San Pablo	GT
+San Pietro Vernotico	IT
+Surrey Hills	AU
+Sanquelim	IN
+Sar Bu Taung	MM
+San Pedro Tultepec	MX
+Saarwellingen	DE
+Saint-Giniez	FR
+Skoghall	SE
+Sai Ying Pun	HK
+Sirathu	IN	Sirāthu
+Strathmore	CA
+San Andres	HN	San Andrés
+Sainte-Maxime	FR
+Sangin	AF	Sangīn
+Saint-Francois	FR	Saint-François
+Spitak	AM
+Serui	ID
+Samorin	SK	Šamorín
+Singapperumalkovil	IN	Singapperumālkovil
+Sainte-Marie	CA
+Sharon	US
+Stoke Gifford	GB
+Sanski Most	BA
+Sanaswadi	IN
+Skanderborg	DK
+Schmoelln	DE	Schmölln
+Southern Pines	US
+Sao Ludgero	BR	São Ludgero
+Shepshed	GB
+Sainyabuli	LA
+Sasni	IN	Sāsni
+Sahali	CA
+Strand	NO
+Seyssinet-Pariset	FR
+San Marino	US
+Siriraj	TH
+San Carlos	DO
+San Carlos	NI
+Solana Beach	US
+Serrolandia	BR	Serrolândia
+Sauri	NG
+Shau Kei Wan	HK
+Sarbogard	HU	Sárbogárd
+Sauk Rapids	US
+South Park Township	US
+Slawno	PL	Sławno
+Solaro	IT
+Sitio do Mato	BR	Sítio do Mato
+Santa Barbara	CL	Santa Bárbara
+San Antonio Abad	ES
+Sukth	AL
+San Marco in Lamis	IT
+Sungai Koyan	MY
+Saint James	US
+Shazi	CN
+San Leone Mose	IT	San Leone Mosè
+Sechi	CI	Séchi
+Skuratovskiy	RU
+South Sioux City	US
+Sendenhorst	DE
+San Andres Mixquic	MX	San Andrés Mixquic
+Shi Yomi	IN
+Suwasra	IN	Suwāsra
+San Miguel Octopan	MX
+Sukhpar	IN
+Sarezzo	IT
+Sveti Nikole	MK
+San Marcos	MX
+Sudogda	RU
+Shakhan	KZ
+Saka	JP
+Salamanca	CL
+Schoeningen	DE	Schöningen
+San Juan Chamelco	GT
+Sabanilla	CR
+Streetly	GB
+Solms	DE
+Santa Rosa de Lima	SV
+Sheerness	GB
+Spring Lake	US
+Schwabmunchen	DE	Schwabmünchen
+Saint-Gilles	FR
+Santa Juana	CL
+Sukayama	JP
+Sekinchan	MY
+Sakawa	JP
+Souk Lahad	TN
+San Mateo Ixtatan	GT	San Mateo Ixtatán
+Sternberk	CZ	Šternberk
+Sebuyau	MY
+Sannieshof	ZA
+Suchindram	IN
+Sanhuikou	CN
+Selouma	GN
+Selenginsk	RU
+Streator	US
+Sovetskoye	KG
+Sisian	AM
+Sinematiali	CI	Sinématiali
+Soddy-Daisy	US
+Snoqualmie	US
+Short Hills	US
+Socuellamos	ES	Socuéllamos
+Sambre	IN	Sāmbre
+San Jeronimo	CO	San Jerónimo
+Svetlyy Yar	RU
+Saddle Brook	US
+Scharnhorst-Ost	DE
+Sao Benedito do Sul	BR	São Benedito do Sul
+Starovelichkovskaya	RU
+Saviano	IT
+Santa Leopoldina	BR
+Surab	PK
+Santa Maria del Rio	MX	Santa María del Río
+Stenungsund	SE
+Szigethalom	HU
+Serra do Mel	BR
+Sala	SE
+Stiring-Wendel	FR
+South Kannanur	IN
+Saint Marys	US
+Stocksbridge	GB
+Steinkjer	NO
+South Charleston	US
+Sao Luis do Curu	BR	São Luís do Curu
+Shahritus	TJ
+Sorsk	RU
+Stjordal	NO	Stjørdal
+Shuiyang	CN
+Saint Ann	US
+Sagana	KE
+Saint Simons Island	US
+Shadow Hills	US
+Signal Hill	CA
+Saint Augustine	US
+Sawa Sawa	KE
+Shaliuhe	CN
+Stahnsdorf	DE
+Shiloh	US
+Selyatino	RU
+San Julian	MX	San Julián
+Saruhanli	TR	Saruhanlı
+Songan	CI
+Sprimont	BE
+Sanyuan	CN
+Sintok	MY
+Suf	JO	Sūf
+Sandringham	NZ
+Suzu	JP
+Singarbil	BD	Singārbīl
+Saumlaki	ID
+Sipocot	PH
+Street	GB
+Serula	IN
+Scheessel	DE	Scheeßel
+Sannicolau Mare	RO	Sânnicolau Mare
+Saint Helens	US
+Sangao	BR	Sangão
+Skyview Ranch	CA
+Stoecken	DE	Stöcken
+Shimura	JP
+Southern River	AU
+Sonoyta	MX
+Salakhid	SY	Şalākhid
+Si Bun Rueang	TH
+Stefanesti	RO	Ştefăneşti
+Sulingen	DE
+Sancang	CN
+Shuangjinhui	CN
+San Juan	EC
+Sarigoel	TR	Sarıgöl
+Sawyerpuram	IN
+Sines	PT
+Szprotawa	PL
+San Siro	IT
+Santa Ana de Yacuma	BO
+South Slope	CA
+Sanderstead	GB
+Springvale South	AU
+sa Pobla	ES
+Sulz am Neckar	DE
+Sanlucar la Mayor	ES	Sanlúcar la Mayor
+Salobrena	ES	Salobreña
+Serra Azul	BR
+Simplicio Mendes	BR	Simplício Mendes
+Stupava	SK
+Santa Barbara	CO	Santa Bárbara
+Siemensstadt	DE
+Saint-Francois	GP	Saint-François
+Sete Barras	BR
+Spittal an der Drau	AT
+Santana	RO	Sântana
+Shirwal	IN
+San Jose	AR	San José
+Schlieren	CH
+Santanyi	ES	Santanyí
+Sylacauga	US
+San Anselmo	US
+Songnae-ri	KP	Sŏngnae-ri
+Shimen	TW
+Swartruggens	ZA
+San Pedro Apatlaco	MX
+Sankadiokro	CI
+Sonegaon	IN
+Signa	IT
+South Perth	AU
+Spiez	CH
+Strathcona	CA
+South Daytona	US
+Sangar	IR
+Soghad	IR	Şoghād
+San Rafael	CO
+Sabaur	IN
+Surcin	RS	Surčin
+Saddlebrooke	US
+St Kilda East	AU
+Sidmouth	GB
+Siasi	PH
+San Marcellino	IT
+Samarvarni	IN
+Silvi	IT
+Sembedu	IN
+Singarva	IN
+South Upi	PH
+San Antonio la Isla	MX
+Shelbourne	CA
+Santa Lucia	EC	Santa Lucía
+San Antonio	VE
+Ski	NO
+Sandy Hill	CA
+Sosenskiy	RU
+Sillamaee	EE	Sillamäe
+Siat	IN	Siāt
+Spaichingen	DE
+Santana do Matos	BR
+Scornicesti	RO	Scorniceşti
+Sundumbili	ZA
+San Juan Bautista	ES
+Sangan	IR	Sangān
+Shalateen	EG
+Schongau	DE
+Saverne	FR
+Steamboat Springs	US
+Shalatin	EG	Shalātīn
+Saint-Claude	FR
+Sirappalli	IN	Sirāppalli
+Soni	TZ
+Soledad de Doblado	MX
+Santo Domingo	CO
+Strzelin	PL
+Sarableh	IR	Sarābleh
+Solonytsivka	UA
+Shuanglongchang	CN
+Sansepolcro	IT
+Spring Creek	US
+Santa Filomena	BR
+Sopela	ES
+Sydney Mines	CA
+Schoonhoven	NL
+Starotitarovskaya	RU
+Sidney	CA
+Stezzano	IT
+Somain	FR
+Sureshjan	IR	Sūreshjān
+Sint-Michiels	BE
+Sabinov	SK
+Sikandra	IN
+Santa Cruz	CR
+Soederhamn	SE	Söderhamn
+Stanytsya-Luhanska	UA
+Sao Joao do Caru	BR	São João do Carú
+Saltcoats	GB
+Senjan	IR	Senjān
+South Miami	US
+San Marcos Huixtoco	MX
+Suwannaphum	TH
+Son Servera	ES
+Seclin	FR
+Siu Hei	HK
+Shek Wai Kok	HK
+San Josecito	CR
+Saint-Gaudens	FR
+Sankt Leon-Rot	DE
+Suamico	US
+Saint-Cyr-sur-Mer	FR
+Sapatgram	IN	Sapatgrām
+Sobrado	BR
+San Gabriel Chilac	MX
+Stony Point	US
+Salgado de Sao Felix	BR	Salgado de São Félix
+Szydlowiec	PL	Szydłowiec
+Speedway	US
+Saubara	BR
+Sacapulas	GT
+Scharbeutz	DE
+Senahu	GT	Senahú
+Sankheda	IN
+Suknah	LY	Sūknah
+Siverskiy	RU
+Saint-Barnabe	FR	Saint-Barnabé
+Stamboliyski	BG
+San German	PR	San Germán
+Saurikh	IN
+Sollies-Pont	FR	Solliès-Pont
+Santiago del Teide	ES
+Sunshine North	AU
+Sakamoto	JP
+Snihurivka	UA
+Saint-Mauront	FR
+Schoenefeld	DE	Schönefeld
+Snezhnogorsk	RU
+Sam	BJ
+Sailana	IN	Sailāna
+San Pedro Cahro	MX
+Stepanavan	AM
+Sarihamzali	TR	Sarıhamzalı
+Saint-Amand-Montrond	FR
+Shepherdsville	US
+Surazh	RU
+Savaneta	AW
+Sibirskiy	RU
+Scotts Valley	US
+Skhira	TN
+Satraud Kalan	IN	Sātraud Kalān
+Sawa	IN	Sāwa
+Santirbazar	IN
+Sinaia	RO
+Sangalkam	SN
+Schoeneiche	DE	Schöneiche
+Smithfield	AU
+Suoi Nghe	VN	Suối Nghệ
+Sakarcaege	TM	Sakarçäge
+San Pedro Los Banos	MX	San Pedro Los Baños
+Sarospatak	HU	Sárospatak
+Solofra	IT
+Sirmaur	IN
+Spreitenbach	CH
+San Prisco	IT
+Snaresbrook	GB
+Santa Ana	MX
+Saint-Louis du Nord	HT
+Sagopshi	RU
+Saint-Paul-les-Dax	FR	Saint-Paul-lès-Dax
+Shetpe	KZ
+Santa Rita	PY
+San Juan Tezompa	MX
+Satgawan	IN
+Sindo	KP
+Sarjapur	IN	Sarjāpur
+Schiller Park	US
+Storesti	RO	Storeşti
+Serra do Salitre	BR
+Shitab Diara	IN	Shitāb Diāra
+Sugarland Run	US
+San Juan Bautista	PA
+Svedala	SE
+Sidsar	IN
+Seryshevo	RU
+Spilimbergo	IT
+Sungjibaegam	KP	Sŭngjibaegam
+Sao Goncalo do Para	BR	São Gonçalo do Pará
+Santa Maria Maior	PT
+Snyder	US
+Somerville	AU
+Santa Rosalia	MX	Santa Rosalía
+Saint Heliers	NZ
+Somersworth	US
+Stroud Green	GB
+Sharafat	IR	Sharāfat
+Schalksmuehle	DE	Schalksmühle
+Shatou Residential	CN
+Shiida	JP
+Sala Consilina	IT
+Shubarkuduk	KZ
+Sevugampatti	IN
+Sandy Bay	AU
+South Lyon	US
+Sajir	SA	Sājir
+Shaydon	TJ
+Sao Miguel das Matas	BR	São Miguel das Matas
+Semelhe	PT
+Sidi Ben Adda	DZ
+South Penrith	AU
+Seven Hills	US
+Sao Felix da Marinha	PT	São Félix da Marinha
+Sajoszentpeter	HU	Sajószentpéter
+Salsipuedes	DO
+Sao Bento do Sapucai	BR	São Bento do Sapucaí
+Sensenti	HN
+Saint Romuald	CA
+Sandy	GB
+Stokke	NO
+San Salvador	AR
+Shahapur	IN	Shāhāpur
+Santa Mariana	BR
+Saitual	IN
+Skofja Loka	SI	Škofja Loka
+Summerland	CA
+Strehaia	RO
+Sunninghill	GB
+Santa Comba Dao	PT	Santa Comba Dão
+San Sebastian	PR	San Sebastián
+Sakib	JO
+Songshu	CN
+Shalushka	RU
+Santona	ES	Santoña
+Santana do Mundau	BR	Santana do Mundaú
+Schotten	DE
+Signal Hill	US
+Sun Village	US
+Saint-Martin-de-Crau	FR
+Saint-Junien	FR
+San Pedro Martir	MX	San Pedro Mártir
+Secret Harbour	AU
+South Melbourne	AU
+Stary Liskovec	CZ	Starý Lískovec
+Santa Margalida	ES
+Shady Hills	US
+Shailer Park	AU
+San Carlos de Guaroa	CO
+Swan Hill	AU
+Syston	GB
+Sirasso	CI
+San Pedro	CO
+Satuek	TH
+Santa Ignacia	PH
+Schuettorf	DE	Schüttorf
+Sovata	RO
+Sofiyivka	UA
+Supe Puerto	PE
+Skara	SE
+Samana	DO	Samaná
+Shipunovo	RU
+Sargur	IN	Sargūr
+Shellmont	CA
+Sorso	IT
+Shagonar	RU
+Shaba	CN
+Sales Oliveira	BR
+Shchastya	UA
+Strommen	NO	Strømmen
+Sungam-nodongjagu	KP	Sŭngam-nodongjagu
+Sason	TR
+Shahr-e Emam	IR	Shahr-e Emām
+Sarakagui	CI
+Saavedra	CL
+Shichijo	JP	Shichijō
+San Ignacio	AR
+Santa Fe	BR	Santa Fé
+Shirud	IR	Shīrūd
+Sapang	PH
+Singhana	IN	Singhāna
+Surrey Centre	CA
+Sanchez	DO	Sánchez
+Surbo	IT
+Sanrha	IN	Sānrha
+Sevur	IN	Sēvūr
+Sidi Tabet	TN
+Sorab	IN
+Struer	DK
+Syeverne	UA
+Sebt Bni Garfett	MA
+Saint-Saulve	FR
+Sebba	BF
+Stein	NL
+Sonamura	IN	Sonāmura
+Spearfish	US
+Santa Cruz de Bezana	ES
+Stanwell	GB
+San Miguel Xoxtla	MX
+Sinor	IN
+Szigetvar	HU	Szigetvár
+Sonseca	ES
+Santa Rosa de Sacco	PE
+Sao Joao do Manhuacu	BR	São João do Manhuaçu
+San Pablo Atlazalpan	MX
+Srirampura	IN
+Shivatkar	IN
+Soyaux	FR
+Saire	BR	Sairé
+Santo Andre	PT	Santo André
+Spencer	US
+Sadat	IN	Sādāt
+Salvador	ES
+Saint Peter	US
+Sanjiaocheng	CN
+Sarab-e Taveh	IR	Sarāb-e Tāveh
+Senzoku	JP
+Sao Tiago	BR	São Tiago
+Saraykent	TR
+Sainte-Savine	FR
+Seringueiras	BR
+Salem	DE
+Sierra Madre	US
+Starokamyshinsk	RU
+Sao Bras de Alportel	PT	São Brás de Alportel
+Stonehaven	GB
+Sobreda	PT
+Stollberg	DE
+Svitlodarsk	UA
+Sarlat-la-Caneda	FR	Sarlat-la-Canéda
+Saint-Max	FR
+Saunalahti	FI
+Saint-Raymond	CA
+San Bernardo	AR
+Samukh	AZ
+South Yarmouth	US
+Sinzheim	DE
+Stelle	DE
+Shixia	CN
+Spaoh	MY
+Schwaigern	DE
+San Juan Cotzal	GT
+South Hedland	AU
+Saint Albans	US
+Saitlaw	IN	Sāitlaw
+Sonoma	US
+Sao Felix	BR	São Félix
+Seneffe	BE
+Satrikh	IN
+Saucillo	MX
+Suffern	US
+Salfit	PS	Salfīt
+Senhora do Porto	PT
+Stetten	DE
+Svetlogorsk	RU
+Sete Quedas	BR
+Sassenburg	DE
+Spuyten Duyvil	US
+Sarafand	LB
+San Pedro de Atacama	CL
+Satosho	JP	Satoshō
+Soata	CO	Soatá
+Suyo	PH
+San Antonio	CR
+Sal Rei	CV
+Solim	IN
+Santarcangelo	IT
+Satrod Khas	IN
+Sandringham	AU
+Sidi Yahya Zaer	MA
+Sebayeng	ZA
+Silves	PT
+Starokorsunskaya	RU
+Sanwei	CN
+Steynsrus	ZA
+Storm Lake	US
+Sindirgi	TR	Sındırgı
+Summerfield	US
+Sturgis	US
+Shimogamo	JP
+Shirebrook	GB
+Sao Jose do Calcado	BR	São José do Calçado
+Siversk	UA
+Show Low	US
+Shamsabad	IR	Shamsābād
+Soritor	PE
+San Sebastian	HN	San Sebastián
+Sakkimangalam	IN
+Samashki	RU
+Stijena	BA
+San Miguel	EC
+Sosnivka	UA
+Sholakkorgan	KZ
+Sedriano	IT
+Suoyarvi	RU
+Santa Catarina Mita	GT
+Sidi Rahhal	MA
+Sangmeshwar	IN	Sangmeshwār
+Sedro-Woolley	US
+Sycow	PL	Syców
+Sanba	CN
+Staden	BE
+Stradella	IT
+Sungai Sumun	MY
+Sassnitz	DE
+Sinj	HR
+Stokes Valley	NZ
+Santa Maria del Real	HN	Santa María del Real
+San Ramon	CR	San Ramón
+Simojovel de Allende	MX
+Spa	BE
+Sussex	US
+Saks	US
+Sirugamani	IN
+Sipovo	BA	Šipovo
+Santa Ponsa	ES
+Schwieberdingen	DE
+San Nicolas Galeana	MX	San Nicolás Galeana
+Siltara	IN
+Silverwood Heights	CA
+Seberi	BR
+Sarkad	HU
+Someren	NL
+Susice	CZ	Sušice
+Somers Point	US
+Staryye Dorogi	BY
+Sao Joao do Ivai	BR	São João do Ivaí
+Sanjwal	PK
+Sutherland	AU
+Srirampuram	IN	Srīrāmpuram
+Saint-Canut	CA
+Schierstein	DE
+Sassenage	FR
+Samarskoye	RU
+Sallaumines	FR
+Sainte-Adele	CA	Sainte-Adèle
+Sucupira do Norte	BR
+Satellite Beach	US
+Scottdale	US
+Sakae	JP
+San Alberto	CO
+Staromyshastovskaya	RU
+Sabana Yegua	DO
+Surinam	MU
+Snovsk	UA
+Soto la Marina	MX
+Stauceni	MD	Stăuceni
+Sakhrah	JO	Şakhrah
+Salzhemmendorf	DE
+Suthalia	IN	Suthālia
+Sarai Ekdil	IN
+Santa Ana Tlacotenco	MX
+Shcholkine	UA
+Satai	IN
+Shakawe	BW
+Santa Maria Madalena	BR
+Sydenham	AU
+Salo	IT	Salò
+Santaquin	US
+Sehnsa	PK
+Santana do Maranhao	BR	Santana do Maranhão
+Shukat as Sufi	PS	Shūkat aş Şūfī
+Steenokkerzeel	BE
+Selimpasa	TR	Selimpaşa
+Sawla	GH
+Sa Pa	VN
+Selsey	GB
+Sendagaya	JP
+Segeltorp	SE
+San Juanito	MX
+San Pedro Zacapa	HN
+Sivrihisar	TR
+San Cesareo	IT
+San Jacinto	PH
+Stranraer	GB
+Side	TR
+San Lorenzo	PE
+Sebring	US
+San Agustin Tlaxiaca	MX	San Agustín Tlaxiaca
+Sauk Village	US
+Soledar	UA
+Santa Comba	ES
+Sao Joao das Lampas	PT	São João das Lampas
+Saude	BR	Saúde
+Safapur	IN	Safāpūr
+Saph	CI
+Sortland	NO
+San Carlos Centro	AR
+Swanage	GB
+Shibayama	JP
+Surappattu	IN	Sūrappattu
+San Juan de Abajo	MX
+Santa Terezinha	BR
+Springbok	ZA
+Santena	IT
+Seitifla	CI	Séitifla
+Sylvania	AU
+Sarpang	BT
+Schueren	DE	Schüren
+Sietinfla	CI	Siétinfla
+Saint-Esteve	FR	Saint-Estève
+Sandona	CO	Sandoná
+Sidcup	GB
+Saravli	IN
+Sedona	US
+Senhora dos Remedios	BR	Senhora dos Remédios
+Seini	RO
+Suan	CO
+Sabinanigo	ES	Sabiñánigo
+Slavyanka	RU
+Struthers	US
+Sarapui	BR	Sarapuí
+Shepton Mallet	GB
+Sarnen	CH
+Serafimovskiy	RU
+Shakhovskaya	RU
+Slacks Creek	AU
+Subukia	KE
+Silver Springs	US
+Solano	CO
+Savastepe	TR	Savaştepe
+Shamva	ZW
+Sao Romao	BR	São Romão
+Sangouine	CI	Sangouiné
+Spresiano	IT
+Sindo	KE
+Spitalfields	GB
+Spangen	NL
+Sankaramanallur	IN
+Sao Geraldo	BR	São Geraldo
+Sidi Bou Ali	TN
+Sukhpur Solhani	IN
+Shapur Jan	IR	Shāpūr Jān
+Saint-Felicien	CA	Saint-Félicien
+Selkirk	CA
+Saudades	BR
+Siquijor	PH
+Schlitz	DE
+Saint-Marcel	FR
+Shannon	IE
+Salpazari	TR	Şalpazarı
+Sans Souci	AU
+Sleepy Hollow	US
+Sao Jose de Areal	IN	São José de Areal
+Selho	PT
+Septemes-les-Vallons	FR	Septèmes-les-Vallons
+Sabaoani	RO	Săbăoani
+Snodland	GB
+Seaton	AU
+Shekhpura	IN
+Salto do Jacui	BR	Salto do Jacuí
+Serrano do Maranhao	BR	Serrano do Maranhão
+San Roque	AR
+Sarayoenue	TR	Sarayönü
+Schonaich	DE	Schönaich
+San Blas	MX
+Sao Jose do Jacuipe	BR	São José do Jacuípe
+Sikkarayapuram	IN
+Saint-Pancrace	FR
+Staryye Atagi	RU
+Siklos	HU	Siklós
+Steinbach am Taunus	DE
+Saidabad	IN
+Sippy Downs	AU
+Sussen	DE	Süßen
+Sagarejo	GE
+Sogam	IN	Sogām
+Sovetskaya	RU
+Sotkamo	FI
+Shasta Lake	US
+Saint-Claude	GP
+Steinen	DE
+Serra Caiada	BR
+Santa Cruz Amilpas	MX
+South Clearbrook	CA
+Shuniah	CA
+Spryfield	CA
+Shayu	CN
+Sirpur	IN
+Sheregesh	RU
+Santiago Jamiltepec	MX
+Shepperton	GB
+Solnechniy	RU
+Shakhtersk	RU	Shakhtërsk
+Sao Filipe	CV	São Filipe
+Sardao	PT	Sardão
+Sulecin	PL	Sulęcin
+Saint-Jerome	FR	Saint-Jérôme
+Santiago Tilapa	MX	Santiago Tílapa
+Seville Grove	AU
+Saint-Lazare	FR
+Sherlovaya Gora	RU
+Saladoblanco	CO
+Sartana	UA
+Sedgefield	ZA
+Salaverry	PE
+Sholokhovskiy	RU
+San Ignacio de Moxo	BO
+Sax	ES
+Santa Ana Pacueco	MX
+Skwierzyna	PL
+Szerencs	HU
+Skerries	IE
+Sascut	RO
+Sidi Bou Othmane	MA
+Sardis	CA
+Skovorodino	RU
+Silver City	US
+Sahatavy	MG
+Samonta Bazar	BD
+Sangkhla Buri	TH
+Sarajiq	IQ	Sarājīq
+Sassier	HT
+Shchemylivka	UA
+Skodstrup	DK	Skødstrup
+Songgangdong	KR
+Szeghalom	HU
+Shixi	CN
+South Huron	CA
+Simbach am Inn	DE
+Strzelce Krajenskie	PL	Strzelce Krajeńskie
+Shildon	GB
+Sao Tome	BR	São Tomé
+Spreydon	NZ
+Sufian	IR	Şūfīān
+Song	MY
+Sursee	CH
+Sorkheh	IR
+Sowerby Bridge	GB
+Sniatyn	UA
+Saint-Julien	FR
+Spruce Hill	US
+Santa Maria do Oeste	BR
+Sodesucre Village	CI
+Sarupathar	IN
+Sainte-Anne	FR
+Setubinha	BR
+Shangde	CN
+Success	AU
+Sunshine Hills	CA
+Sebastopol	AU
+Sangsong-ni	KP	Sangsŏng-ni
+Sernovodsk	RU
+Santa Rosa	MX
+Safiabad	IR	Şafīābād
+Spearwood	AU
+San Manuel	PH
+Siano	IT
+Serafimovich	RU
+Springbank Hill	CA
+Svidnik	SK	Svidník
+Shahjahanpur	IN	Shāhjahānpur
+Shwe Kokko	MM
+Stropkov	SK
+Soham	GB
+Sada	YT
+Sidi as Sayd	LY	Sīdī aş Şayd
+San Enrique	PH
+Sasaima	CO
+Soeda	JP
+Sucha Beskidzka	PL
+Santa Rosa do Sul	BR
+Sapu Padidu	PH
+Santiago Cuautlalpan	MX
+Shimizu	JP
+Sago	CI
+Sztum	PL
+San Gyi Wa	MM
+Silverton	US
+Sholur	IN	Shōlūr
+Socorro	PH
+Sao Conrado	BR	São Conrado
+Santa Rita Aplaya	PH
+Sunjia	CN
+Staryye Ozinki	RU
+Salisbury North	AU
+Saevja	SE	Sävja
+Senju	JP
+Sanjian	CN
+San Juan de Opoa	HN
+Seorinarayan	IN	Seorīnārāyan
+Sitio do Quinto	BR	Sítio do Quinto
+Sumner	US
+Subiaco	AU
+Southborough	US
+Safford	US
+San Pedro La Laguna	GT
+Saint-Vallier	FR
+Snohomish	US
+Santo Nino	PH	Santo Niño
+Salmanshahr	IR	Salmānshahr
+Sunbury	US
+Sangonera la Verde	ES
+Soquel	US
+Santa Clara	PT
+Stakeford	GB
+Shijia	CN
+Steyning	GB
+Stirling	AU
+Shyroke	UA
+San Roque Dau First	PH
+Stenhousemuir	GB
+Suipacha	AR
+Shelkovskaya	RU
+San Juan de la Vega	MX
+Sambuceto	IT
+Sundance	CA
+Sarmakovo	RU
+Saidia	MA
+Suchanino	PL
+Sulibele	IN	Sūlibele
+Segezikule	CN
+Sredets	BG
+Shifang	CN
+Shiqian	CN
+Sao Joao de Ver	PT	São João de Ver
+Salvatierra de Mino	ES	Salvatierra de Miño
+Sarushi	JP
+Santiago Juxtlahuaca	MX
+Sunshine	AU
+Silat al Harithiyah	PS	Sīlat al Ḩārithīyah
+Stephanskirchen	DE
+Saldus	LV
+Storkow	DE
+Smoline	UA
+San Jose de Gracia	MX	San José de Gracia
+Shayan	KZ
+Senillosa	AR
+Santa Ana	GT
+Sherborne	GB
+Singoli	IN
+Salacak	TR
+Saint-Servais	BE
+Steger	US
+Sugar Grove	US
+Smorumnedre	DK	Smørumnedre
+Svay Rumpea	KH
+Santiago Nonualco	SV
+Santa Cruz	CV
+Saint-Amable	CA
+Shanmen	CN
+San Agustin	CO	San Agustín
+Saltsjoebaden	SE	Saltsjöbaden
+Sisa	PE
+Sikensi	CI
+Scalby	GB
+Sigefredo Pacheco	BR
+Sopiste	MK	Sopište
+Sibundoy	CO
+Saint-Lambert	FR
+Somers	US
+Southwick	US
+Simian	RO	Şimian
+Saint-Doulchard	FR
+Smolenskoye	RU
+Suelldorf	DE	Sülldorf
+South Huntington	US
+Savannah Acres	KY
+Sufipind	IN
+Saron	ZA
+Suzemka	RU	Suzëmka
+Samata	JP
+Steinfeld	DE
+Sao Roque	PT	São Roque
+Suhr	CH
+San Lorenzo	PR
+Strijen	NL
+Siroki Brijeg	BA	Široki Brijeg
+Staryi Krym	UA
+Saint-Cyprien-Plage	FR
+Saint Francis	US
+Santa Flavia	IT
+Santokhgarh	IN
+Sturovo	SK	Štúrovo
+Sande	DE
+Shira	RU
+Strathpine	AU
+Seaton Delaval	GB
+Saint Pete Beach	US
+Sage Hill	CA
+Scalea	IT
+Sloboda	UA
+Shijiang	CN
+Surany	SK	Šurany
+Samdrup Jongkhar	BT
+Shinkafi	NG
+Samsat	TR
+Sohana	IN	Sohāna
+Shortlands	GB
+Shahe Residential	CN
+San Valentino Torio	IT
+Statenkwartier	NL
+Schwaikheim	DE
+Sankt Valentin	AT
+Stevenston	GB
+Sindos	GR	Síndos
+Sweet Home	US
+Sannicandro di Bari	IT
+Serravalle	SM
+Sison	PH
+Seven Corners	US
+Siret	RO
+Solymar	HU	Solymár
+Saldana	CO	Saldaña
+Stuarts Draft	US
+Smithville	US
+Silves	BR
+Samayanallur	IN	Samayanallūr
+Sepolno Krajenskie	PL	Sępólno Krajeńskie
+Sutton	US
+Scotchtown	US
+Surak	IR	Sūrak
+Szubin	PL
+Spata	GR	Spáta
+Sainte-Luce	MQ
+Saint-Sauveur	CA
+Santpur	IN	Sāntpur
+Suchedniow	PL	Suchedniów
+Sugahama	JP
+Saint Dennis	US
+Shuishi	CN
+Sagboya	CI
+Studenka	CZ	Studénka
+Steti	CZ	Štětí
+Stryzhavka	UA
+Salkhad	SY	Şalkhad
+Shatale	ZA
+San Cristobal Cucho	GT	San Cristóbal Cucho
+Succasunna	US
+Saeffle	SE	Säffle
+Saint-Jean	FR
+San Francisco	HN
+Sint-Lievens-Houtem	BE
+Sinuapa	HN
+Springwood	AU
+Schlangen	DE
+Saint-Vith	BE
+Saint-Jean-de-Vedas	FR	Saint-Jean-de-Védas
+Staritsa	RU
+Steinbach-Hallenberg	DE
+Shawano	US
+San Isidro	PH
+Sebnitz	DE
+Suochi	CN
+Sheffield	US
+Sophia Antipolis	FR
+Saline	US
+Sayaxche	GT	Sayaxché
+Salair	RU
+Subtanjalla	PE
+San Juan de Betulia	CO
+Stovring	DK	Støvring
+Shar	KZ
+Stanhope Gardens	AU
+Sannohe	JP
+Souq Al Had Bradya	MA
+Senur	IN
+Sigtuna	SE
+Shiye	CN
+Schlaatz	DE
+Stuttgart	US
+Shawnessy	CA
+Slatina	CZ
+Salto Grande	BR
+Schmitten	DE
+Santa Sylvina	AR
+Sint-Stevens-Woluwe	BE
+Sheffield Lake	US
+Saint-Jean-le-Blanc	FR
+Sudlohn	DE	Südlohn
+Smizany	SK	Smižany
+Sokilnyky	UA
+Scott	US
+Silleda	ES
+Steinheim am Albuch	DE
+Saeby	DK	Sæby
+Sohagi	IN	Sohāgi
+Sa Rai	VN	Sa Rài
+Saarenkylae	FI	Saarenkylä
+Saltaire	GB
+Saman	GH
+Selfoss	IS
+Sogne	NO	Søgne
+s-Gravendeel	NL
+San Elizario	US
+San Hipolito	MX	San Hipólito
+Samayac	GT
+Santana do Manhuacu	BR	Santana do Manhuaçu
+Salinas Victoria	MX
+Serihio	CI	Sérihio
+Schleiz	DE
+Senkoey	TR	Şenköy
+Soelvesborg	SE	Sölvesborg
+Sandymount	IE
+Saint Sampson	GG
+Svoge	BG
+Sabana Grande	PR
+Stary Sacz	PL	Stary Sącz
+San Mateo Xoloc	MX
+Sturgeon Bay	US
+Serebryanyye Prudy	RU
+San Pedro Cholula	MX
+Sohbatpur	PK
+Shahr-e Pir	IR	Shahr-e Pīr
+Samma	JO	Şammā
+Sernur	RU
+Santa Isabel do Ivai	BR	Santa Isabel do Ivaí
+Sroda Slaska	PL	Środa Śląska
+Saint-Ave	FR	Saint-Avé
+Santa Rosa del Sur	CO
+Shoshong	BW
+Smiths Falls	CA
+Stare Miasto	PL
+Strepy-Bracquegnies	BE	Strépy-Bracquegnies
+Sokyryany	UA
+Shuangquan	CN
+Shamshi	IN
+Sanji	KR
+Sitka	US
+San Luis	PE
+Szentgotthard	HU	Szentgotthárd
+Sao Joao da Baliza	BR	São João da Baliza
+Swissvale	US
+Saikubo	JP
+South Amboy	US
+Sergeyevka	KZ
+Sokolac	BA
+Sremski Karlovci	RS
+Saint-Pierre	FR
+Sann	PK
+Sechelt	CA
+Saarijaervi	FI	Saarijärvi
+Sethiyathope	IN
+Sabaudia	BR	Sabáudia
+San Marcos de Colon	HN	San Marcos de Colón
+Scherpenzeel	NL
+Sint-Martens-Lennik	BE
+Santana	PT
+Sayadpur	IN
+San Pablo Huixtepec	MX
+Samaro	PK
+Satubinha	BR
+Schaafheim	DE
+Sedavi	ES	Sedaví
+San Vendemiano	IT
+Shatki	RU
+Shijialiang	CN
+Salisbury East	AU
+Saori	IN	Sāori
+Spilamberto	IT
+Santa Barbara	MX	Santa Bárbara
+Saint Stephens	US
+Sarupathar Bengali	IN
+Slikkerveer	NL
+Strzyzow	PL	Strzyżów
+Sima	KM
+Saint James	KY
+Savannah	KY
+Selendi	TR
+Soltanabad	IR	Solţānābād
+Shushice	AL	Shushicë
+Schomberg	DE	Schömberg
+Satiawala	IN	Satiāwāla
+Sishilichengzi	CN
+Slatina	HR
+Siggiewi	MT	Siġġiewi
+Sultan Hamud	KE
+Santanopolis	BR	Santanópolis
+Sarbisheh	IR	Sarbīsheh
+Seybaplaya	MX
+Sao Jose do Cerrito	BR	São José do Cerrito
+Sitia	GR
+Sariyahsi	TR	Sarıyahşi
+Sotomayor	CO
+Soresina	IT
+Scorze	IT	Scorzè
+Sabak Bernam	MY
+Stembert	BE
+Sovet	TJ
+San Lorenzo	NI
+Schellerten	DE
+Soto del Real	ES
+Southwater	GB
+San Guillermo	AR
+Sao Pedro do Ivai	BR	São Pedro do Ivaí
+Schwarzenbruck	DE
+San Raimundo	GT
+San Maurizio	IT
+Sao Joao do Sul	BR	São João do Sul
+Southwest Schuylkill	US
+Santo Cristo	PH
+Sellersburg	US
+Savur	TR
+South Brisbane	AU
+Santiago de la Pena	MX	Santiago de la Peña
+Salcea	RO
+San Severino Marche	IT
+Sint Willebrord	NL
+Spassk-Ryazanskiy	RU
+Shubarshi	KZ
+Sampao	PH
+San Gavino Monreale	IT
+Santa Lucia	PH
+Steynsburg	ZA
+Suntar	RU
+Semonkong	LS
+Solotvyno	UA
+Salinas	UY
+Sontra	DE
+Sunnybank	AU
+Storrington	GB
+Sorisole	IT
+Serramanna	IT
+Saint-Gely-du-Fesc	FR	Saint-Gély-du-Fesc
+Sallisaw	US
+Santa Maria Rayon	MX	Santa María Rayón
+Santa Elena	BZ
+Samoylovka	RU
+Sterkstroom	ZA
+Santa Lucia di Piave	IT
+Sinimbu	BR
+Seyyedan	IR	Seyyedān
+Southside	US
+San Luis	MX
+Silver Springs	CA
+Siparia	TT
+Soeguetlue Mahallesi	TR	Söğütlü Mahallesi
+Sononzo	CI
+Stony Hill	JM
+Saint-Affrique	FR
+San Lucas el Grande	MX
+Seisui	JP
+Santa Maria de Belem	PT	Santa Maria de Belém
+Sunset Hills	US
+Sortino	IT
+Secovce	SK	Sečovce
+Signal Mountain	US
+Strugi-Krasnyye	RU
+Suwayr	SA	Şuwayr
+Sundarapandiyam	IN	Sundarapāndiyam
+Sychevka	RU	Sychëvka
+San Andres Azumiatla	MX	San Andrés Azumiatla
+Steinhausen	CH
+Saint-Esprit	MQ
+Sulebhavi	IN	Sulebhāvi
+Salice Salentino	IT
+San Nicolo a Trebbia	IT	San Nicolò a Trebbia
+Saint-Charles	FR
+Shendabad	IR	Shendābād
+San Antonio	CO
+Spotswood	US
+Shojihigashi	JP
+Sene	FR	Séné
+South Kensington	US
+Santa Rita de Caldas	BR
+Stoeckheim	DE	Stöckheim
+Salliquelo	AR	Salliqueló
+Shirud	IN
+Sidi Ameur	TN
+Sesto Calende	IT
+Stara Tura	SK	Stará Turá
+Sagne	MR	Sagné
+Shaughnessy	CA
+Semmipalaiyam	IN	Semmipālaiyam
+Soko	CI
+San Miguel Duenas	GT	San Miguel Dueñas
+Somero	FI
+San Juan Tilapa	MX
+Soure	PT
+Santa Rita Tlahuapan	MX
+Seremban 3	MY
+Sanchi	IN	Sānchi
+Santa Maria	CV
+Sawbridgeworth	GB
+Su-ay	PH
+Siler City	US
+Sopo	CO	Sopó
+Stans	CH
+San Pedro Buenavista	MX
+Silva Escura	PT
+Sanatoga	US
+Shamkhal	RU
+San Mauro Pascoli	IT
+Segorbe	ES
+Seye	MX	Seyé
+Saricam	TR	Sarıçam
+Sohlde	DE	Söhlde
+Sterrebeek	BE
+Sirintepe	TR	Şirintepe
+Staufenberg	DE
+San Lorenzo	VE
+Solsona	ES
+Skidaway Island	US
+Schwaig	DE
+Samo	CI
+Spelle	DE
+South Lockport	US
+Somerset	CA
+Singera	MD	Sîngera
+Sint-Martens-Latem	BE
+Sogod	PH
+Sappemeer	NL
+Shiprock	US
+Santiago	CR
+Sarmiento	AR
+Sugarmill Woods	US
+Simaluguri	IN
+Sargatskoye	RU
+Staraya Stanitsa	RU
+Suksun	RU
+San Pedro Atocpan	MX
+Seneca	US
+Sadova	RO
+San Luis Acatlan	MX	San Luis Acatlán
+Saraiya	IN
+Sorala	IN
+Suelysap	HU	Sülysáp
+Seiersberg	AT
+San Juan Xiutetelco	MX
+Soliera	IT
+Spicchio-Sovigliana	IT
+San Giuseppe Jato	IT
+Sangeorz-Bai	RO	Sângeorz-Băi
+Siltamaeki	FI	Siltamäki
+Srigobindpur	IN	Srīgobindpur
+Schnaittach	DE
+Selters	DE
+Shotts	GB
+Silver Heights	CA
+Seer Hamdan	IN
+San Juan Tepulco	MX
+Schonungen	DE
+Siegsdorf	DE
+Sipkovica	MK	Šipkovica
+Shinkoyasu	JP
+Strathmore	AU
+Saint Anthony	US
+San Vittore Olona	IT
+Shlomi	IL
+Sibul	PH
+Sade	NG
+Sangaree	US
+Spring Valley Lake	US
+Santa Cruz	JM
+Sosnovskoye	RU
+San Jose las Palmas	MX	San José las Palmas
+Simonkylae	FI	Simonkylä
+Sao Joao do Arraial	BR	São João do Arraial
+Shaft	IR
+Sauzal	ES
+Schoppingen	DE	Schöppingen
+Sergokala	RU
+Sapli	CI
+Sol	ES
+Saltinho	BR
+Schifflange	LU
+Savsat	TR	Şavşat
+Succivo	IT
+Sanivarapupeta	IN	Sanivārapupeta
+Selviria	BR	Selvíria
+Sibassor	SN
+Sagang	PH
+Salisbury	AU
+Saint-Mitre	FR
+Savoy	US
+Smolenskaya	RU
+Saveni	RO	Săveni
+Shelburne	CA
+San Basilio	PH
+Saint Rose	US
+Santa Barbara do Sul	BR	Santa Bárbara do Sul
+Siniscola	IT
+Sarbhog	IN
+Salinungan Proper	PH
+Santa Cruz de Minas	BR
+Saha	IN	Sāha
+Sao Vicente do Sul	BR	São Vicente do Sul
+San Jeronimo	GT	San Jerónimo
+San Martin Hidalgo	MX	San Martín Hidalgo
+Sheringham	GB
+Silver Berry	CA
+Skye	AU
+Samamiya	NG
+Saint-Hippolyte	CA
+Santhia	IT	Santhià
+Shimo-ichigi	JP
+Shathah	SY	Shaţḩah
+Sharlyk	RU
+Sakahogi	JP
+San Isidro	PR
+Septemvri	BG
+South Bunbury	AU
+South San Gabriel	US
+Soukka	FI
+Sodankylae	FI	Sodankylä
+Soplaviento	CO
+Spanish Fort	US
+Santa Cruz Atizapan	MX	Santa Cruz Atizapán
+Satghara	IN
+Saint-Gregoire	FR	Saint-Grégoire
+Shanklin	GB
+Soeguetlue	TR	Söğütlü
+Skurup	SE
+Sbikha	TN
+Sirukkaveripakkam	IN	Sirukkāveripākkam
+Santa Ana	CR
+South Beach	US
+Serranopolis	BR	Serranópolis
+Sol Posto	PT
+San Pietro in Casale	IT
+Sant Julia de Loria	AD	Sant Julià de Lòria
+Sarimpur	IN
+Sengiley	RU
+Samarkandyk	KG
+Sangueya	GN	Sanguéya
+Sarila	IN	Sarīla
+South End	NI
+Sinchu Balla	GM
+Siria	RO	Şiria
+Svenstrup	DK
+Serzedo	PT
+Stilbaai	ZA
+Semily	CZ
+Soro	DK	Sorø
+Samphantawong	TH
+Suvani	IN
+San Miguel Vindho	MX
+Storozhevaya	RU
+Sigaboy	PH
+Simmern	DE
+Santa Teresa di Riva	IT
+Silverado	CA
+Shiranuka	JP
+South Cambie	CA
+Stayton	US
+Saint-Apollinaire	CA
+Sternschanze	DE
+San Rafael	CL
+Senatobia	US
+Selvazzano Dentro	IT
+Sonnenberg	DE
+San Bartolo	MX
+San Nicolas	ES	San Nicolás
+Saladan	TH
+Segarcea	RO
+Sen Monorom	KH
+Son Ferriol	ES
+Simoca	AR
+Suya	NG
+Strullendorf	DE
+Siluko	NG
+Sanclerlandia	BR	Sanclerlândia
+San Ignacio	PE
+Silsden	GB
+Sutherlin	US
+Sjoebo	SE	Sjöbo
+Shabankareh	IR	Shabānkāreh
+Salehabad	IR	Şāleḩābād
+Suedliche Innenstadt	DE	Südliche Innenstadt
+Saacow	SO
+San Juan Nepomuceno	PY
+Silway 7	PH
+Silly	BE
+Sahapur	IN	Sāhāpur
+Skiatook	US
+Serra Ricco	IT	Serra Riccò
+Schipkau	DE
+Shangus	IN
+Sewai	IN	Sewāi
+Saeveland	NO	Sæveland
+Sardinata	CO
+Sans Souci	US
+Saint Johns	US
+Staraya Sunzha	RU
+Sisakht	IR	Sīsakht
+Southwest Ranches	US
+Scenic Acres	CA
+Sran-Belakro	CI	Sran-Bélakro
+Suponevo	RU
+Sheboygan Falls	US
+Sedlcany	CZ	Sedlčany
+Sandpoint	US
+Siriri	BR
+Sidi Amor Bou Hajela	TN
+Santa Cruz Balanya	GT	Santa Cruz Balanyá
+Sosnytsia	UA
+Sedaikavundanur	IN	Sedaikavundanūr
+Stavrovo	RU
+Sukasada	ID
+Seethanagaram	IN
+Saki	JP
+Satohata	JP
+Sakit	IN	Sakīt
+San Andros	BS
+Sferracavallo	IT
+Santiago do Cacem	PT	Santiago do Cacém
+Sarmeola	IT
+Star	US
+Sharingol	MN	Sharïngol
+Sao Jose da Barra	BR	São José da Barra
+San Juan del Sur	NI
+Sande	PT
+Salemi	IT
+San Antonio La Paz	GT
+Sidi Ahmed	MA
+Settithangal	IN	Settithāngal
+Salach	DE
+Sangeorgiu de Mures	RO	Sângeorgiu de Mureş
+Summit Park	US
+San Giovanni Gemini	IT
+Sawang Wirawong	TH
+Shencang	CN
+Suraia	RO
+Stiens	NL
+Shiliu	CN
+Sanluri	IT
+Schubelbach	CH	Schübelbach
+Santiago Alseseca	MX
+Sabi	GM
+Sandorfalva	HU	Sándorfalva
+Swan View	AU
+Stolac	BA
+Saint Martin	US
+Scotia	US
+Sanxing	CN
+Satlyk	TM	Şatlyk
+Sepolno	PL	Sępolno
+Sonogishukugo	JP	Sonogishukugō
+Sabanoezue	TR	Şabanözü
+Senador Firmino	BR
+Sadamitsu	JP
+Sosua	DO	Sosúa
+San Julian	BO
+Sopwell	GB
+Stefan Voda	MD	Ştefan Vodă
+Svit	SK
+Sao Filipe Praia	CV	São Filipe Praia
+Sretensk	RU
+Salazie	RE
+Soltvadkert	HU
+Stribro	CZ	Stříbro
+Sinchu Sorry	GM
+Sololo	KE
+Selah	US
+Sohland	DE
+South Beloit	US
+Saint-Loubes	FR	Saint-Loubès
+Sebastopol	US
+Schelle	BE
+Sona	PA	Soná
+Sanhoukro	CI
+Santa Croce Camerina	IT
+Stockstadt am Main	DE
+Saint-Pierre-du-Mont	FR
+Southwood Acres	US
+Sylva	RU
+Sandys Parish	BM
+Sint-Amands	BE
+Slawharad	BY
+Schweich	DE
+Sleidinge	BE
+Striano	IT
+Soltaniyeh	IR	Solţānīyeh
+Santa Maria del Tule	MX	Santa María del Tule
+Sentmenat	ES
+Saint-Denis-en-Val	FR
+Shiravagilu	IN	Shiravāgilu
+Saint-Pol-de-Leon	FR	Saint-Pol-de-Léon
+Sovico	IT
+Sursk	RU
+Serrania	BR
+Sausset-les-Pins	FR
+Stanmore	AU
+Scobinti	RO	Scobinţi
+Sorbhog	IN
+Santa Maria Xadani	MX	Santa María Xadani
+Sound Beach	US
+Sidi Alouane	TN
+Spotts	KY
+Sisteron	FR
+Santa Maria	CL	Santa María
+Salzbergen	DE
+Shahrak-e Goldasteh	IR
+Santiago Acatlan	MX	Santiago Acatlán
+Sukekawa	JP
+Sadjoavato	MG
+Saint-Benoit	FR	Saint-Benoît
+Saint-Philippe	CA
+Serra Negra do Norte	BR
+Sevsk	RU
+Saint-Marcellin	FR
+Santa Venera	MT
+Sarkhonkalateh	IR	Sarkhonkalāteh
+Sembianallur	IN
+Somcuta Mare	RO	Şomcuta Mare
+Sappington	US
+Seffner	US
+Sandston	US
+St Johnsbury	US
+San Patricio	MX
+Siakakro	CI
+San Gaspar Tonatico	MX
+Santiponce	ES
+Shajin	CN
+Solone	UA
+San Jose el Verde	MX	San José el Verde
+Senoba	TR	Şenoba
+Salami	IR	Salāmī
+Soisy-sur-Seine	FR
+San Miguel Siguila	GT	San Miguel Sigüilá
+Sultandagi	TR	Sultandağı
+Sorbiers	FR
+Slivnitsa	BG
+Shahbaz	IR	Shahbāz
+Shediac	CA
+Soesterberg	NL
+South Pointe	CA
+San Miguel Cuyutlan	MX	San Miguel Cuyutlán
+Scheia	RO
+South Terwillegar	CA
+Shinmachi	JP
+Semibratovo	RU
+Sariveliler	TR	Sarıveliler
+Sarangani	PH
+Sunari Kalan	IN	Sunāri Kalān
+South Arm	CA
+Shianda	KE
+Same	TL
+Santa Rita Village	GU
+Sharur City	AZ
+Stornoway	GB
+Saint-Flour	FR
+Surami	GE
+Silvis	US
+Santa Fe do Araguaia	BR	Santa Fé do Araguaia
+Sargaon	IN
+Sarichioi	RO
+Saint Louis	US
+Stonehouse	GB
+South Berwick	US
+Strathaven	GB
+Siegfriedviertel	DE
+Sarukhan	AM
+Silvia	CO
+Stolzenau	DE
+Shanga	NG
+Swainsboro	US
+Sao Mamede	BR	São Mamede
+Saguday	PH
+Sioux Center	US
+Sunbury-York South	CA
+Szemeretelep	HU
+Slovenska Bistrica	SI
+Schulzendorf	DE
+Sombreffe	BE
+Salzano	IT
+Sanjeli	IN
+Santa Cruz do Arari	BR
+Sagna	RO
+Sankt Ruprecht	AT
+San Jose	PE	San José
+Salahonda	CO
+Sirgora	IN
+Solway	NZ
+Saint-Genis-Pouilly	FR
+Segre	FR	Segré
+Sironcha	IN	Sironchā
+Sezimovo Usti	CZ	Sezimovo Ústí
+Soederkoeping	SE	Söderköping
+Saint-Jean-de-Monts	FR
+Savulca	TR
+Sucua	EC	Sucúa
+Santa Maria Huatulco	MX	Santa María Huatulco
+Seyssins	FR
+Sidqabad	AF	Sidqābād
+Sautron	FR
+Sherwood	CA
+Solleftea	SE	Sollefteå
+Sumpong	PH
+Setana	JP
+Sipilou	CI
+Saidpura	IN
+Sikhong Sekmai	IN
+Simeonovgrad	BG
+Sturry	GB
+Salto del Guaira	PY	Salto del Guairá
+Shalash	IR	Shālāsh
+Srbac	BA
+Sivasli	TR	Sivaslı
+Sarmasu	RO	Sărmaşu
+Shiding	TW
+Susuman	RU
+Sandwich	US
+Sud Mennucci	BR
+Schierling	DE
+Sericita	BR
+Sadakhlo	GE
+San Sebastian	SV	San Sebastián
+Shuangshan	CN
+Shengli	CN
+Siaton	PH
+Surskoye	RU
+Sirvintos	LT	Širvintos
+Sao Jose de Uba	BR	São José de Ubá
+Sao Luiz	BR	São Luiz
+Shaftesbury	GB
+Shefford	GB
+Saleh Shahr	IR	Ṣāleḥ Shahr
+Sobeslav	CZ	Soběslav
+Sibalom	PH
+Suyuan	CN
+Slavkov u Brna	CZ
+Sardarpur	IN	Sardārpur
+Silewara	IN	Silewāra
+Swamimalai	IN	Swāmimalai
+Summer Hill	AU
+Sabancuy	MX
+Susah	LY	Sūsah
+Sekicho-furumaya	JP	Sekichō-furumaya
+Sawston	GB
+Senador Sa	BR	Senador Sá
+Sileby	GB
+Santa Isabel	PR
+Santpoort-Noord	NL
+Sommacampagna	IT
+Strathmore	US
+Swaffham	GB
+Swroop Nagar	IN
+Santa Rosa	PY
+San Marcos de Leon	MX	San Marcos de León
+Shefford	CA
+Sucaf Ci Village	CI
+Skagen	DK
+Slovenj Gradec	SI
+Sampacho	AR
+Southport	US
+Sangke	CN
+Sanibel	US
+Summit View	US
+San Andres	GT	San Andrés
+Sankt Leon	DE
+Saint-Renan	FR
+Shibecha	JP
+Suyan	PH
+Somvarpet	IN	Somvārpet
+Saint-Prix	FR
+Swanzey	US
+Shumilino	BY
+Solarino	IT
+Sao Pedro do Turvo	BR	São Pedro do Turvo
+Saragaon	IN	Sāragaon
+Southeast Gate	CN
+Sathamba	IN
+Spring Hill	AU
+Stryn	NO
+Soroa	CU
+Schesslitz	DE	Scheßlitz
+Sennett Estate	SG
+Silvalde	PT
+Santa Anita Huiloac	MX
+Sirsia	IN
+Stanley Park	CA
+Sarandi del Yi	UY	Sarandí del Yi
+Stroemstad	SE	Strömstad
+Sparanise	IT
+Spassk	RU
+Suardi	AR
+Seward	US
+Sao Pedro dos Ferros	BR	São Pedro dos Ferros
+San Pedro de Tutule	HN
+San Vicente Pacaya	GT
+Scherpenheuvel	BE
+Shamokin	US
+San Andres Calpan	MX	San Andrés Calpan
+Seredyna-Buda	UA
+Sakaridani	JP
+San Jorge	NI
+San Sperate	IT
+Sausalito	US
+Sembe	CG	Sémbé
+Shahrak-e Shatarreh	IR	Shahrak-e Shāţarreh
+Santa Lucia	BR	Santa Lúcia
+Sorrento	AU
+Skjern	DK
+Sabroom	IN
+Stewarton	GB
+Salal	TD
+Sorbolo	IT
+Santa Eulalia	MX
+Sullivan	US
+San Ramon	UY	San Ramón
+Schelklingen	DE
+Sao Roque de Minas	BR	São Roque de Minas
+San Juan Opico	SV
+Santa Ana	AR
+Staranzano	IT
+Szentlorinc	HU	Szentlőrinc
+Safety Bay	AU
+Sarzeau	FR
+Smirnykh	RU
+Sekigahara	JP
+Slapanice	CZ	Šlapanice
+Shabo	UA
+Sallent	ES
+Sematan	MY
+Schutterwald	DE
+Siebnen	CH
+Saint-Victoret	FR
+Seaton	GB
+Sedziszow Malopolski	PL	Sędziszów Małopolski
+Selizharovo	RU
+Sankarnagar	IN
+Spratzern	AT
+Shevchenkove	UA
+Santa Cruz	HN
+Santa Ana Maya	MX
+Seia	PT
+Santo Tomas La Union	GT	Santo Tomás La Unión
+San Stino di Livenza	IT
+Sacueni	RO	Săcueni
+Sumbuya	SL
+Sao Joao do Oriente	BR	São João do Oriente
+Somerfield	NZ
+Sierakowice	PL
+Sharhorod	UA
+Sao Miguel de Taipu	BR	São Miguel de Taipu
+Santa Luzia do Norte	BR
+San Miguel Tlaixpan	MX
+Shimonita	JP
+Sulzbach am Main	DE
+Santa Lucia	IT
+Sindou	BF
+Sarai Khas	IN
+Serino	IT
+San Pedro Arriba	MX
+Sojas	IR	Sojās
+San Cesario di Lecce	IT
+Sainte-Rose	RE
+Seefeld	DE
+Shangxing	CN
+Szent Imre-kertvaros	HU	Szent Imre-kertváros
+Sacriston	GB
+Santana de Pirapama	BR
+Saerbeck	DE
+San Martin	US
+San Ciro de Acosta	MX
+Santana da Boa Vista	BR
+Sanctuary Point	AU
+Sori	KE
+Smeeni	RO
+Sakhnovshchyna	UA
+Silwad	PS	Silwād
+Saint-Girons	FR
+Sainte-Adresse	FR
+Suomussalmi	FI
+Sambaina	MG
+Shibam	YE	Shibām
+Seaforth	AU
+Saint-Juery	FR	Saint-Juéry
+Sahy	SK	Šahy
+Shirley	NZ
+Soverato Marina	IT
+Solt	HU
+Suances	ES
+Shortandy	KZ
+Sennoy	RU
+Sierra Grande	AR
+Senno	BY
+San Juan Cosala	MX	San Juan Cosalá
+South Weber	US
+Szklarska Poreba	PL	Szklarska Poręba
+Slanic	RO	Slănic
+Shengjin	AL	Shëngjin
+Soultz-Haut-Rhin	FR
+Sturtevant	US
+Scappoose	US
+Slangerup	DK
+Sivac	RS
+Stratham Station	US
+Serra dos Aimores	BR	Serra dos Aimorés
+Shiromoto	JP
+Silveira	PT
+Skarszewy	PL
+Sudzha	RU
+Sturgeon Falls	CA
+Serignan	FR	Sérignan
+Sommatino	IT
+Sunderbani	IN
+Saria	IN
+Staraya Mayna	RU
+Saint-Peray	FR	Saint-Péray
+Sohela	IN
+Sallynoggin	IE
+Sarthebari	IN
+Strpce	XK	Štrpce
+Selenice	AL	Selenicë
+South Cleveland	US
+Sibirtsevo	RU
+Sobotka	PL	Sobótka
+Sao Thome das Letras	BR	São Thomé das Letras
+Saint-Chamas	FR
+Slawkow	PL	Sławków
+Stratmoor	US
+Shalamzar	IR	Shalamzār
+Sal	JO	Sāl
+San	CI
+Stare Bielsko	PL
+Sant Lluis	ES	Sant Lluís
+Saint-Remi	CA	Saint-Rémi
+Salcininkai	LT	Šalčininkai
+Semarwara	IN	Semarwāra
+Seme	SN	Sémé
+Saint-Berthevin	FR
+Santa Clara do Sul	BR
+Subusub	PH
+San Pietro Clarenza	IT
+Soligalich	RU
+Sanuru	IN	Sānūru
+Salvador do Sul	BR
+Santa	CI
+San Juan Bautista	PE
+Sondu	KE
+Safende	CV
+Schwanau	DE
+Sennori	IT
+Schriever	US
+Sagpon	PH
+Santa Ana Nopalucan	MX
+Sicaya	PE
+San Donaci	IT
+Suchdol	CZ
+Stotfold	GB
+Santiago	CO
+Slave Lake	CA
+San Juan del Puerto	ES
+Sao Jose do Ouro	BR	São José do Ouro
+Savusavu	FJ
+Shiqiang	CN
+San Carlos Sija	GT
+San Jeronimito	MX
+Serra Redonda	BR
+Sastobe	KZ
+San Antonio Mihuacan	MX	San Antonio Mihuacán
+Sequim	US
+Sogel	DE	Sögel
+Soanpeta	IN
+Sirmione	IT
+Shanyang	CN
+Sormiou	FR
+Siculeni	RO
+Sundar	MY
+Salzweg	DE
+Sao Vicente de Minas	BR	São Vicente de Minas
+Stegaurach	DE
+Stevensville	US
+Shchaslyve	UA
+Shevchenka	UA
+Sulak	RU
+Sese	BW
+Sahuye	CI	Sahuyé
+Solesino	IT
+Serdang	MY
+Stickney	US
+Shangzi	CN
+Shentong	CN
+Simrishamn	SE
+Stanwood	US
+Sahnidih	IN
+San Luis	GT
+Salug	PH
+San Joaquin Coapango	MX	San Joaquín Coapango
+Saint-Zotique	CA
+Santa Rita de Minas	BR
+Selcetta	IT
+San Benito	AR
+Sedziszow	PL	Sędziszów
+Savenay	FR
+Scionzier	FR
+San Clemente	ES
+Sao Joao	PT	São João
+Santiago de Chuco	PE
+Southwell	GB
+Santa Maria Jajalpa	MX	Santa María Jajalpa
+Shanling	CN
+Souderton	US
+Surankot	IN	Surankōt
+Sidi Bouzid	MA
+Saint-Anselme	CA
+Sao Tomas de Aquino	BR	São Tomás de Aquino
+Soustons	FR
+Stepps	GB
+Simitli	BG
+Souda	GR	Soúda
+Sidi Bibi	MA
+Sumeg	HU	Sümeg
+Sinzing	DE
+Srebrenik	BA
+Selamba	IN
+Sapotra	IN
+Sapri	IT
+Segni	IT
+Santa Maria de Cayon	ES	Santa María de Cayón
+Sharanga	RU
+Selieguhe	CI	Séliéguhé
+Shivrajpur	IN	Shivrājpur
+Springfield	AU
+San Pedro de Coche	VE
+Santa Cruz del Monte	MX
+Sobrado	PT
+Stafford Heights	AU
+Staryy Cherek	RU
+Shenzhen	TW
+Sorkhrud-e Gharbi	IR	Sorkhrūd-e Gharbī
+Shikama	JP
+Santo Domingo	CL
+Sapopema	BR
+Stadtroda	DE
+Sabathu	IN	Sabāthu
+Santana da Vargem	BR
+Sunnyvale	NZ
+Shalya	RU
+Sebezh	RU
+Shikhany	RU
+Silsbee	US
+San Juan Huactzinco	MX
+San Felipe Orizatlan	MX	San Felipe Orizatlán
+Sint-Lenaarts	BE
+Seneca Falls	US
+Saint Gabriel	US
+Salat	TR
+Scottsburg	US
+Supsekh	RU
+Spisska Bela	SK	Spišská Belá
+Starcevo	RS	Starčevo
+Sinegorskiy	RU
+Selattanpatti	IN	Selattānpatti
+Sherburn in Elmet	GB
+Sint-Laureins	BE
+Sheragada	IN
+Schwarzheide	DE
+Stavelot	BE
+Senov	CZ	Šenov
+Spirovo	RU
+Sinn	DE
+Southampton Parish	BM
+Saint-Ismier	FR
+South Tamworth	AU
+Santa Maria la Alta	MX	Santa María la Alta
+Santa Ana Jilotzingo	MX
+San Jeronimo Coyula	MX	San Jerónimo Coyula
+Saanen	CH
+Shemysheyka	RU
+Suonenjoki	FI
+Spinazzola	IT
+Sianow	PL	Sianów
+Szabadszallas	HU	Szabadszállás
+Sao Jose do Piaui	BR	São José do Piauí
+Send	GB
+Shentala	RU
+Springs	US
+Starchiojd	RO
+Stresovice	CZ	Střešovice
+Sulakyurt	TR
+Svinninge	DK
+Sao Carlos do Ivai	BR	São Carlos do Ivaí
+Shields	US
+Staroye Arakchino	RU
+Serpa	PT
+Strasburg	US
+Stare Mesto	CZ	Staré Město
+Sulop	PH
+Sandersdorf	DE
+Sammichele di Bari	IT
+Saint Blazey	GB
+Santana dos Garrotes	BR
+Shivnandanpur	IN
+Sinalunga	IT
+Southam	GB
+Surgana	IN	Surgāna
+Siesta Key	US
+Sanabis	BH	Sanābis
+Severo-Yeniseyskiy	RU
+Sao Bras	BR	São Brás
+Seota	IN
+Southeast Arcadia	US
+St Helens Park	AU
+Soltepec	MX
+San Jose De Sisa	PE
+Slatyne	UA
+Sater	IN	Sāter
+Scharn	NL
+Stephenville	CA
+Sardarapat	AM
+Skelton	GB
+Shyryayeve	UA
+Satikran	CI
+Shanwangping	CN
+Sarpara	IN
+Sefidar	IR	Sefīdār
+Stei	RO	Ștei
+Selwerd	NL
+Spezzano Albanese	IT
+Santiago de Cuenda	MX
+Sharkan	RU
+San Zenon	CO	San Zenón
+Shakhbout City	AE
+Salawagan	PH
+Shaffa	NG
+Sheidow Park	AU
+Sbiba	TN
+Shahrak-e Pabedana	IR	Shahrak-e Pābedānā
+Sao Romao	PT	São Romão
+Sangramnagar	IN
+San Felice Circeo	IT
+Semenovka	RU
+South Mackay	AU
+Skole	UA
+Sravana Belgola	IN	Srāvana Belgola
+Stainforth	GB
+Scorrano	IT
+Swifterbant	NL
+Spring Lake Park	US
+Sudova Vyshnia	UA
+Seysses	FR
+Sirnach	CH
+San Antonio	PR
+Sandim	PT
+Sint-Maria-Lierde	BE
+Szecseny	HU	Szécsény
+Sevilla La Nueva	ES
+Sanguem	IN
+Sakiet Sidi Youssef	TN
+Sudden Valley	US
+Sarayi	RU
+Santa Maria a Monte	IT
+Sales	BR
+Saint-Antoine	FR
+Silaiman	IN	Silaimān
+South Monroe	US
+Stratford	NZ
+Salay	PH
+Saedinenie	BG
+Saranga	IN
+Solvay	US
+Stafford	AU
+Soleuvre	LU
+Sint-Denijs-Westrem	BE
+Schliersee	DE
+Salsipuedes	AR
+Sealy	US
+Sutasi	TR	Sutaşı
+Sarmasag	RO	Şărmăşag
+Schwarzenfeld	DE
+Stockton Heath	GB
+Svetla nad Sazavou	CZ	Světlá nad Sázavou
+Santa Albertina	BR
+Satrampadu	IN	Satrampādu
+Spinetta Marengo	IT
+San Manuel	HN
+Shouqiao	CN
+Santa Isabel	CO
+Sini	IN
+Saint-Honore	CA	Saint-Honoré
+Salinas	PR
+Schonkirchen	DE	Schönkirchen
+Salvador do Mundo	IN
+San Jose Acatempa	GT	San José Acatempa
+Sulkowice	PL	Sułkowice
+Sabrosa	PT
+Settimo San Pietro	IT
+Sandown	ZA
+San Matias	BO	San Matías
+Saint-Vaast	BE
+Salas	ES
+Strathalbyn	AU
+Souffelweyersheim	FR
+St Leonards	AU
+Storvreta	SE
+Sarmanovo	RU
+South Wentworthville	AU
+Suce-sur-Erdre	FR	Sucé-sur-Erdre
+Sao Miguel do Anta	BR	São Miguel do Anta
+Skaelskor	DK	Skælskør
+Sadovoye	RU
+Sandrigo	IT
+Sulejow	PL	Sulejów
+San Juan Cancuc	MX
+Sapperton	CA
+Sinnamon Park	AU
+Sinaai	BE
+Schoeffengrund	DE	Schöffengrund
+Sekovici	BA	Šekovići
+Silchar Part-X	IN
+Sapucai-Mirim	BR	Sapucaí-Mirim
+Sauchie	GB
+Shajiang	CN
+Stene	BE
+Schwendi	DE
+Sandominic	RO	Sândominic
+Soedra Sandby	SE	Södra Sandby
+Saint Johns	NZ
+San Ignacio	PH
+Synyoozernyi Masyv	UA
+Sunakhala	IN	Sunākhala
+Skowhegan	US
+Slim River	MY
+Sao Joao do Oeste	BR	São João do Oeste
+Shatrovo	RU
+Slovensky Grob	SK	Slovenský Grob
+San Lucas Ojitlan	MX	San Lucas Ojitlán
+Strasburg	DE
+Shintoku	JP
+Sully-sur-Loire	FR
+Speichersdorf	DE
+Stolpen	DE
+South Williamsport	US
+Saligao	IN
+Skutskaer	SE	Skutskär
+Samatiguila	CI
+Spreckelsville	US
+Surahammar	SE
+Schlangenbad	DE
+Savran	UA
+San Matias Cuijingo	MX	San Matías Cuijingo
+Son Loc	VN	Sơn Lộc
+Sultanhisar	TR
+Santa Cruz Naranjo	GT
+Siuntio	FI
+Sabana Seca	PR
+Senise	IT
+Sydenham	NZ
+Sivunipalli	IN
+Shifnal	GB
+Saekylae	FI	Säkylä
+Sala	IT
+Seymour	AU
+Santo Rosario	PH
+Stulpicani	RO
+Salitrillo	MX
+Santa Cruz do Bispo	PT
+Suria	ES	Súria
+Saruhashi	JP
+Shankrampet	IN
+Saarburg	DE
+Sussuapara	BR
+Shekou Residential	CN
+Shyngyrlau	KZ
+Steilacoom	US
+Swarthmore	US
+Scanzorosciate	IT
+Senador Amaral	BR
+Saham al Kaffarat	JO	Saḩam al Kaffārāt
+Sorokino	RU
+Studley	GB
+Serra San Bruno	IT
+Saint-Pierre	PM
+Springlands	NZ
+Stra	IT
+Saykro	CI
+Sao Jose do Jacuri	BR	São José do Jacuri
+Sains-en-Gohelle	FR
+Sayan	PE	Sayán
+Saint-Joseph-du-Lac	CA
+Santa Catalina Sur	PH
+Schoorl	NL
+Saint Johnsbury	US
+Stronie Slaskie	PL	Stronie Śląskie
+San Pablo La Laguna	GT
+Sanri	IN	Sānri
+Silveiras	BR
+Svesa	UA
+Sangrampur	IN	Sangrāmpur
+Sokolovyy	RU
+Satsuma	US
+Santo Inacio	BR	Santo Inácio
+Silvianopolis	BR	Silvianópolis
+San Vincenzo	IT
+Sarnico	IT
+Sacalaz	RO	Săcălaz
+Schuyler	US
+San Juan Tuxco	MX
+Sao Jose do Xingu	BR	São José do Xingu
+Sebis	RO	Sebiş
+Slavicin	CZ	Slavičín
+South Grafton	AU
+San Agustin Tlaxco	MX	San Agustín Tlaxco
+Sandtown-Winchester	US
+Sancraiu de Mures	RO	Sâncraiu de Mureş
+Soldanesti	MD	Şoldăneşti
+Sky Lake	US
+Siteki	SZ
+Shwe Pyauk	MM
+Srednebelaya	RU
+Sargans	CH
+Savino	RU
+Singtam	IN
+Sottrum	DE
+Saint-Lys	FR
+Sarandi Grande	UY	Sarandí Grande
+Sungai Hanching	BN
+Snagov	RO
+Suciu de Sus	RO
+St Johns Park	AU
+Santa Ernestina	BR
+Saratovskaya	RU
+Sirukalathur	IN
+Santarem Novo	BR	Santarém Novo
+Sasso Marconi	IT
+Saint Martinville	US
+San Esteban Tizatlan	MX	San Esteban Tizatlán
+Sao Joao da Serra	BR	São João da Serra
+Salto da Divisa	BR
+Stone Mountain	US
+Saudade do Iguacu	BR	Saudade do Iguaçu
+Sis	IR	Sīs
+Sancraieni	RO	Sâncrăieni
+Strellc i Eperm	XK	Strellc i Epërm
+Surhuisterveen	NL
+San Luis Apizaquito	MX
+Sepenedyokaha	CI	Sépénédyokaha
+Southwood	CA
+San Martino in Rio	IT
+Salvacion	PH
+Si Pa Phin	VN	Si Pa Phìn
+Sierakow	PL	Sieraków
+Semenivka	UA
+Shahrak-e Madani	IR	Shahrak-e Madanī
+Steinenbronn	DE
+Suncho Corral	AR
+Sao Cristovao do Sul	BR	São Cristovão do Sul
+Schrozberg	DE
+Stadtoldendorf	DE
+Silat az Zahr	PS	Sīlat az̧ Z̧ahr
+Silea	IT
+San Adrian	ES	San Adrián
+Sanegourifla	CI	Sanégourifla
+San Vitaliano	IT
+Slaton	US
+Shklo	UA
+Scoresby	AU
+Sao Vicente	PT	São Vicente
+Senas	FR	Sénas
+Stavyshche	UA
+Son Ferrer	ES
+Sylvester	US
+Sivar	IN
+Strensall	GB
+Saint-Remy	FR	Saint-Rémy
+Seloncourt	FR
+Starobesheve	UA
+Soroksar-Ujtelep	HU	Soroksár-Ujtelep
+Spangenberg	DE
+Spasskoye	RU
+Sezana	SI	Sežana
+Stewartville	US
+Szczawnica	PL
+Sutysky	UA
+Sao Juliao	BR	São Julião
+Subiaco	IT
+Surfside	US
+Staraya Kulatka	RU
+Stride Hill	CA
+Sifoe	GM
+Savinesti	RO	Săvineşti
+Sinamar	PH
+Santa Cruz	PT
+Segredo	BR
+Santa Maria del Cami	ES	Santa Maria del Camí
+Strassen	LU
+Siu Chik Sha	HK
+Sao Domingos	GW	São Domingos
+Schepdaal	BE
+Surte	SE
+Souppes-sur-Loing	FR
+Sefophe	BW
+Sar	BH	Sār
+Shuvalovo	RU
+Singair	BD
+Starobin	BY
+Sultan Naga Dimaporo	PH
+San Agustin	PE
+Schaan	LI
+Scorteni	RO	Scorţeni
+Shibli-Umm al-Ghanam	IL	Shibli–Umm al-Ghanam
+Saint-Florentin	FR
+Seaford Rise	AU
+Sauerlach	DE
+Sonta	RS
+San Jose Poaquil	GT	San José Poaquil
+Santa Rosa de Lima	GT
+Shuitian	CN
+St Leonards	GB
+Svaety Jur	SK	Svätý Jur
+Seelow	DE
+Saint-Cesaire	CA	Saint-Césaire
+Shirgaon	IN
+Schaijk	NL
+Sukhobezvodnoye	RU
+San Michele	IT
+Szikszo	HU	Szikszó
+South Valley Stream	US
+Satan	KP
+Schoeppenstedt	DE	Schöppenstedt
+Saltburn-by-the-Sea	GB
+Sao Joao do Sabugi	BR	São João do Sabugi
+Sarugamori	JP
+Strzelno	PL
+Sairang	IN
+Silver Hill	US
+Staporkow	PL	Stąporków
+Sharkovshchina	BY
+Seano	IT
+Spas-Klepiki	RU
+Sodra Sandby	SE	Södra Sandby
+Sinanpasa	TR	Sinanpaşa
+Saint-Tropez	FR
+Selyshche 8 Bereznya	UA
+Salisbury Downs	AU
+Santaella	ES
+San Juan Tepa	MX
+Steelton	US
+Salapungan	PH
+Soelderholz	DE	Sölderholz
+Sosnovo	RU
+Shahpurabad	IR	Shāhpūrābād
+Sauce	UY
+St Francis Bay	ZA
+Smyshlyayevka	RU
+San Sebastian	MX	San Sebastián
+Sambuca di Sicilia	IT
+Sitkiye	TR	Sıtkıye
+Stavern	NO
+Shashe Mooke	BW
+Sarikhosor	TJ
+Sattiyavijayanagaram	IN
+Selim	TR
+Shenkursk	RU
+Sao Jose dos Ramos	BR	São José dos Ramos
+Saint-Bonnet-de-Mure	FR
+Stawell	AU
+Surgeres	FR	Surgères
+Santa Elena	SV
+Shemordan	RU
+Sosnovka	KG
+San Jose Tetel	MX	San José Tetel
+Serigbangan	CI	Sérigbangan
+Sunnyhills	NZ
+Santa Maria del Oro	MX	Santa María del Oro
+Sorumsand	NO	Sørumsand
+South Patrick Shores	US
+Stanilesti	RO	Stănileşti
+Sissach	CH
+Sejny	PL
+Sint Pancras	NL
+Santiago Acutzilapan	MX
+Scinawa	PL	Ścinawa
+Sertao Santana	BR	Sertão Santana
+Szczyrk	PL
+Skeldon	GY
+Sleeuwijk	NL
+Sint-Kwintens-Lennik	BE
+South Windsor	AU
+Shirochanka	RU
+Saq	IR	Sāq
+Svislach	BY
+San Giorgio di Piano	IT
+Shawmont	US
+Schlusselfeld	DE	Schlüsselfeld
+Shihoro	JP
+Sobrance	SK
+Sajipanadu	IN
+Sarna	IN
+Santa Cruz Verapaz	GT
+Schleusingen	DE
+Suga-inadazutsumi	JP
+Sanheba	CN
+Schallstadt	DE
+Sosnovo-Ozerskoye	RU	Sosnovo-Ozërskoye
+San Jose Temascatio	MX	San José Temascatío
+San Pablo de Borbur	CO
+Sioux Lookout	CA
+Simsbury Center	US
+Skhour Rehamna	MA
+Saint-Memmie	FR
+Santa Cruz do Piaui	BR	Santa Cruz do Piauí
+Sandown	US
+Santo Domingo	NI
+Santa Rita do Itueto	BR
+Seilles	BE
+Soconusco	MX
+Sarrat	PH
+Sasciori	RO	Săsciori
+Santa Ines West	PH
+Setteville	IT
+Sarrians	FR
+Straldzha	BG
+Saint Helena	US
+Sakaouo	CI
+Salbris	FR
+Saue	EE
+Sao Goncalo	PT	São Gonçalo
+Sefidshahr	IR
+Saujon	FR
+Shady Side	US
+Sorrento	HK
+Sipote	RO	Şipote
+Sitai	CN
+Sandstone Valley	CA
+Spring Ridge	US
+Saint-Genest-Lerpt	FR
+Selinsgrove	US
+Saint-Nicolas	FR
+Saktasanala	IN
+Sterlibashevo	RU
+Sao Pedro do Iguacu	BR	São Pedro do Iguaçu
+Sanpetru Mare	RO	Sânpetru Mare
+Sansari	IN
+Sigayevo	RU
+Sandnessjoen	NO	Sandnessjøen
+Sungai Kob	MY
+Shamkhal-Termen	RU
+South Lake	AU
+San Donnino	IT
+Shizi	CN
+Samattur	IN	Samattūr
+San Miguel Contla	MX
+San Pedro de Cajas	PE
+Sefton	AU
+Sickte	DE
+San Lorenzo Oyamel	MX
+Sokur	RU
+Sandersville	US
+Secusigiu	RO
+Sezanne	FR	Sézanne
+Sherpura	IN
+Southold	US
+Soukourougban	CI
+Stanford	ZA
+Sutherland	CA
+Santo Domingo	CR
+Sebastopol	MU
+Sausheim	FR
+Simolandia	BR	Simolândia
+Smirnovo	KZ
+South Oroville	US
+Solvang	US
+Stockstadt am Rhein	DE
+Salitrillos	CR
+Stafa	CH	Stäfa
+Sinton	US
+San Juan Pueblo	HN
+Suchitoto	SV
+Sainte-Sigolene	FR	Sainte-Sigolène
+San Mateo del Mar	MX
+Suklayin	PH
+San Bartolo	PE
+Shchyrets	UA
+Staroleushkovskaya	RU
+Selkirk	GB
+South Apopka	US
+Strazhitsa	BG
+Saa	CM
+Salamba	IN
+Salgadinho	BR
+Smithfield	ZA
+San Pedro del Parana	PY	San Pedro del Paraná
+Smidovich	RU
+Sejenane	TN
+Sindangan	PH
+Shahrak-e Qamsar	IR	Shahrak-e Qamşar
+South Tucson	US
+Saint-Laurent-Blangy	FR
+Santa Justina	PH
+Spring Grove	US
+Saint Kilda	NZ
+Suza	IR	Sūzā
+Serra de Sao Bento	BR	Serra de São Bento
+Sulucan	PH
+Sarhala	CI
+Sharon Hill	US
+Sluknov	CZ	Šluknov
+Souanke	CG	Souanké
+Sinnersdorf	DE
+South Gate Ridge	US
+St Andrews	AU
+Shatsk	RU
+Sommariva del Bosco	IT
+Sutton	IE
+Sky Tower	HK
+Santa Carmem	BR
+Strelka	RU
+San Jose de Maipo	CL	San José de Maipo
+Subkhankulovo	RU
+Serravalle Scrivia	IT
+Sernancelhe	PT
+San Antonio Huista	GT
+San Bernardino	MX
+Shangping	CN
+Sanica	BA
+Second Street	CA
+Snowflake	US
+Sunnyside	CA
+Saldarriaga	MX
+Saliste	RO	Sălişte
+Sherwood-McCarthy	CA
+Starokucherganovka	RU
+Stavnsholt	DK
+Sumirago	IT
+Si Ma Cai	VN
+Serradifalco	IT
+Simenqian	CN
+Shankar	IN
+San Pelayo	CO
+Serta	PT	Sertã
+Sverdlovskiy	RU
+Sanayi	TR
+Saal	DE
+Shantobe	KZ
+Stolniceni-Prajescu	RO	Stolniceni-Prăjescu
+San Victor Arriba	DO	San Víctor Arriba
+Silver Lakes	US
+Stella	ZA
+San Policarpio	PH
+Sertaneja	BR
+Scone	AU
+Soledade de Minas	BR
+Siatista	GR	Siátista
+Snyderville	US
+Starobaltachevo	RU
+Sainghin-en-Weppes	FR
+San Jeronimo	PE	San Jerónimo
+Stefanesti-Sat	RO	Ştefăneşti-Sat
+Salym	RU
+Soelde	DE	Sölde
+Staryi Sambir	UA
+Sotsmistechko	UA
+Sasbach	DE
+Staraya Vichuga	RU
+Savinskiy	RU
+Steszew	PL	Stęszew
+Susa	IT
+Saint-Henri	FR
+Southside	AU
+Sanyu	CN
+Susz	PL
+Seichamps	FR
+Salamanca	US
+Sao Joao do Caiua	BR	São João do Caiuá
+Szczawno-Zdroj	PL	Szczawno-Zdrój
+Suda	RU
+Syumsi	RU
+San Pedro Abajo	MX
+Sud Jan	IR	Sūd Jān
+San Nicolas	MX	San Nicolás
+San Roque	CO
+Saviese	CH	Savièse
+Salgareda	IT
+Simbahan	PH
+Saint-Jorioz	FR
+San Pedro Zictepec	MX
+Sambaiba	BR	Sambaíba
+Satraud Khurd	IN	Sātraud Khurd
+Swartz Creek	US
+San Roque	MX
+San Juan Colorado	MX
+Seman	CI	Séman
+St Lawrence	JE
+South Toowoomba	AU
+Shippensburg	US
+Sharan	RU
+Strathdale	AU
+Soriano nel Cimino	IT
+Spirano	IT
+Sotuta	MX
+Sanchursk	RU
+Sources Chaudes	HT
+Stepnoye Ozero	RU
+Sertao	BR	Sertão
+Saint-Hubert	BE
+Stochov	CZ
+Svencionys	LT	Švenčionys
+San Mateo	GT
+Sarina	AU
+Sincik	TR
+Smigiel	PL	Śmigiel
+San Andres	PH
+Scaer	FR	Scaër
+Santa Maria Coatepec	MX
+Shadbad-e Mashayekh	IR	Shādbād-e Mashāyekh
+Selty	RU
+Salavan	LA
+Sastre	AR
+Simiane-Collongue	FR
+San Pablo Huitzo	MX
+Santana do Itarare	BR	Santana do Itararé
+Sirvan	TR	Şirvan
+Skuodas	LT
+Santander Jimenez	MX	Santander Jiménez
+Shupenze	AL	Shupenzë
+Samayapuram	IN
+San Bernardino	GT
+Sao Pedro do Sul	PT	São Pedro do Sul
+Shell Cove	AU
+Sin	IR	Sīn
+Stettler	CA
+Saggez Abad	IR	Saggez Ābād
+Santa Luzia	PT
+Severiano Melo	BR
+Salvav	IN
+Saint Clair	US
+Saint-Galmier	FR
+Seguie	CI	Séguié
+South Granville	AU
+Senhora de Oliveira	BR
+Sao Martinho	BR	São Martinho
+Sivrice	TR
+Sollenau	AT
+Southampton	US
+Siem Reab	KH
+Sedico	IT
+Stanisic	RS	Stanišić
+Santa Monica	PH
+Sefid Dasht	IR	Sefīd Dasht
+Saanich Core	CA
+Semirara	PH
+Shumsk	UA
+Sulzbach an der Murr	DE
+Srpska Crnja	RS
+Serednie Vodiane	UA
+Sittensen	DE
+Shenfield	GB
+Somerdale	US
+San Rafael del Norte	NI
+Saint-Alban-Leysse	FR
+Sialgudri	IN
+Santa Catalina Norte	PH
+Somone	SN
+Santo Pipo	AR	Santo Pipó
+Shepley	GB
+Skare	SE	Skåre
+Stroudsburg	US
+Saint-Philippe	RE
+Sovetskoye	RU
+Saint-Aubin-de-Medoc	FR	Saint-Aubin-de-Médoc
+Saint-Pie	CA
+Skoropuskovskiy	RU
+Suefla	CI	Suéfla
+Saidapur	IN	Saidāpur
+Santa Rosa de Aguan	HN	Santa Rosa de Aguán
+Sonsbeck	DE
+Stockum	DE
+Santo Domingo Petapa	MX
+Sageata	RO	Săgeata
+San Ildefonso	ES
+Sayre	US
+Saimbeyli	TR
+South Coogee	AU
+Sao Mamede	PT	São Mamede
+South Hooksett	US
+Soyung	PH
+Siewierz	PL
+Sao Miguel do Couto	PT	São Miguel do Couto
+Soncino	IT
+Sladkovicovo	SK	Sládkovičovo
+Shangan	CN
+Sherwood Manor	US
+St Ives	GB
+Samrai	IN
+Sars	RU
+Stary Plzenec	CZ	Starý Plzenec
+Suwayhan	AE	Suwayḩān
+Sredniy	RU
+Suolahti	FI
+Shuangcha	CN
+Starke	US
+Samtse	BT
+Sao Jose do Goiabal	BR	São José do Goiabal
+Sankt Margrethen	CH
+Shahrak-e Emam Hasan	IR	Shahrak-e Emām Ḩasan
+Sarioglan	TR	Sarıoğlan
+Strawberry	US
+San Andres Ocotlan	MX	San Andrés Ocotlán
+San Miguel Ameyalco	MX
+Salitral	PE
+Shahrinav	TJ
+Sangvi	IN
+San Jose Teacalco	MX	San José Teacalco
+Sefhare	BW
+Souassi	TN
+Solbiate Olona	IT
+South District	GI
+Saint-Alban	FR
+Suncook	US
+Shimoichi	JP
+Stanthorpe	AU
+Saevsjoe	SE	Sävsjö
+Severnoye	RU
+Sinjil	PS
+Steyerberg	DE
+San Benito Xaltocan	MX
+Stapleton	US
+Sato	JP
+Shotor Khar	IR	Shotor Khār
+Shelley	GB
+Somerton Park	AU
+Suharau	RO	Suharău
+Sihlea	RO
+Smithers	CA
+Sijsele	BE
+San Marcos	HN
+Schwaan	DE
+Sonnefeld	DE
+San Pablo Tecalco	MX
+Sanjali	IN
+Serhiyivka	UA
+Southlands	CA
+Stokesdale	US
+San Jose de Lourdes	MX
+Sumilao	PH
+Suesel	DE	Süsel
+Santa Luz	BR
+Satulung	RO
+Staromykhailivka	UA
+Sirna	RO	Şirna
+Senwamokgope	ZA
+Songnong	CN
+San Miguel de Cauri	PE
+Savyntsi	UA
+Saint-Mihiel	FR
+Senkvice	SK	Šenkvice
+Samassi	IT
+Shalazhi	RU
+Savin Hill	US
+Sidi Allal Tazi	MA
+Sabha	JO	Şabḩā
+Sao Jose da Vitoria	BR	São José da Vitória
+Santana do Riacho	BR
+San Benedetto Po	IT
+Seyyedabad	IR	Seyyedābād
+South Gastonia	US
+Stara Synyava	UA
+Schoenheide	DE	Schönheide
+Saintry-sur-Seine	FR
+San Pedro Tlanixco	MX
+Sentinela do Sul	BR
+Straja	RO
+Sanandrei	RO	Sânandrei
+Struisbaai	ZA
+Smiths Station	US
+Singhesar Asthan	IN
+Sussex	CA
+Stuhlingen	DE	Stühlingen
+Saint-Pathus	FR
+Sanga-Sanga	PH
+Santa Maria Ixtulco	MX	Santa María Ixtulco
+Spokoynaya	RU
+Sual	PH
+Stockheim	DE
+San Rafael del Yuma	DO
+Strib	DK
+Sallins	IE
+Strathfieldsaye	AU
+South Haven	US
+Straznice	CZ	Strážnice
+Schaftlarn	DE	Schäftlarn
+Sarabia	MX
+Saint Paul Park	US
+San Pablo	CL
+Sambek	RU
+Seelbach	DE
+Shiriya	IN
+Smolyaninovo	RU
+Songping	CN
+Saranac Lake	US
+Sangeru	RO	Sângeru
+Sessa Aurunca	IT
+Shigony	RU
+Southdale	CA
+Shatsk	UA
+Shikaoi	JP
+Stryszawa	PL
+Schlusser	US
+Shillington	US
+Stadtilm	DE
+Sinduria	IN
+San Mateo Ixtacalco	MX
+Smedjebacken	SE
+Saja	IN	Sāja
+Sloneczne	PL	Słoneczne
+Szczebrzeszyn	PL
+Schaerding	AT	Schärding
+Sawtry	GB
+Silvanopolis	BR	Silvanópolis
+Sambayadi	TR	Şambayadı
+Santa Rosa del Sara	BO
+Schladen	DE
+Shoji	JP
+Slavsk	RU
+Saint-Joseph	FR
+Scituate	US
+Siziano	IT
+Santa Maria da Serra	BR
+Saulx-les-Chartreux	FR
+Sardaran	IR	Sardārān
+Sinaloa de Leyva	MX
+Sainte-Menehould	FR
+Santorso	IT
+Sachkhere	GE
+Salies-de-Bearn	FR	Salies-de-Béarn
+Sunset Beach-Pupukea	US	Sunset Beach-Pūpūkea
+Szczytna	PL
+Skalite	SK	Skalité
+San Andres Ixtlan	MX	San Andrés Ixtlán
+Sadikyuezi	CN	Sadikyüzi
+Schuylkill Haven	US
+Sisimiut	GL
+Shkotovo	RU
+South Hobart	AU
+Saint-Imier	CH
+Shahdad	IR	Shahdād
+Spalt	DE
+San Benigno Canavese	IT
+Saint-Apollinaire	FR
+Stanovoye	RU
+Solidao	BR	Solidão
+Schliengen	DE
+Slinger	US
+San Jose el Vidrio	MX	San José el Vidrio
+Saranap	US
+Santos Reyes Nopala	MX
+Serhetabat	TM
+Smilavicy	BY	Smilavičy
+Salto de Agua	MX
+San Pedro Itzican	MX	San Pedro Itzicán
+Sersheim	DE
+Santa Rosa	CW
+Schengen	LU
+Shevington	GB
+Silverspring	CA
+South Highpoint	US
+Saraura Kalan	IN	Saraura Kalān
+Shimomatsumoto	JP
+Salto do Itarare	BR	Salto do Itararé
+San Giuseppe	IT
+Santa Gertrudis	MX
+Saint Clairsville	US
+Schwarza	DE
+Sankt Johann	DE
+Samapleu	CI
+Sidirokastro	GR	Sidirókastro
+Satteldorf	DE
+So Kwun Wat Tsuen	HK
+Simmerath	DE
+Santa Barbara	PR
+Sao Jorge do Ivai	BR	São Jorge do Ivaí
+Salvaterra de Magos	PT
+Scarperia	IT
+Schwarmstedt	DE
+Sumiswald	CH
+Samangaon	IN
+Sanyi	CN
+Shilian	CN
+Sunnyslope	US
+Sechenovo	RU
+San Alejo	SV
+Starozhilovo	RU
+Sane-Gaze	CI	Sané-Gazé
+Stansbury park	US
+Sabang	PH
+Shimoseki	JP
+Stornara	IT
+Stolbovaya	RU
+Strzalkowo	PL	Strzałkowo
+San Jose Agua Azul	MX	San José Agua Azul
+Sint Michiel Liber	CW
+San Juan Coajomulco	MX
+Sirik	IR	Sīrīk
+Sobralia	BR	Sobrália
+San Cipirello	IT
+Sabana Iglesia	DO
+Shuganu	IN
+Simpang	MY
+Saruk	IR	Sarūk
+Semur-en-Auxois	FR
+Sarvabad	IR	Sarvābād
+Schollnach	DE	Schöllnach
+Sugarcreek	US
+Salistea de Sus	RO	Săliştea de Sus
+Sefikeng	LS
+Sao Nicolau	BR	São Nicolau
+Soteapan	MX
+Salisbury Heights	AU
+Shaqqa	SY	Shaqqā
+Shaw Heights	US
+Sotnikovskoye	RU
+Sangolqui	EC	Sangolquí
+Spas-Demensk	RU
+Sabino	BR
+South Molton	GB
+Starokozache	UA
+Selbach	BR
+Sardoa	BR	Sardoá
+Sawmills	US
+Sanvordem	IN
+Sao Pedro do Suacui	BR	São Pedro do Suaçuí
+Shalman	IR	Shalmān
+South Hurstville	AU
+South Bay	US
+Santa Monica	BR
+Shohimardon	UZ
+Sidi Jaber	MA
+Sok Kwu Wan	HK
+Soleto	IT
+Springhill	US
+San Nicolo a Tordino	IT	San Nicolò a Tordino
+Shazui	CN
+Srbica	XK
+Sheldon	US
+Stalpeni	RO	Stâlpeni
+Shannon	CA
+Strzyza	PL	Strzyża
+San Luis de la Loma	MX
+Saphane	TR	Şaphane
+Shvartsevskiy	RU
+Summerside	US
+San Gines de la Jara	ES	San Ginés de la Jara
+Sergeyevka	RU
+Suseni	RO
+Sant Pol de Mar	ES
+Sekimachi-higashi	JP
+Singleton	AU
+Saguing	PH
+Shahe Jiangong	CN
+Smiltene	LV
+Sanislau	RO	Sanislău
+Subulia	IN
+Santes	FR
+Simod	PH
+Stari Kuty	UA
+San Gabriel	PH
+Sengmai	IN
+Sagzi	IR	Sagzī
+Schriek	BE
+Slobozia Bradului	RO
+Starocherkasskaya	RU
+Stara Vyzhivka	UA
+Saint-Germain-du-Puy	FR
+Spallumcheen	CA
+Shanor-Northvue	US
+Staplehurst	GB
+Sihasa	IN	Sihāsa
+Seddon	AU
+Samsula-Spruce Creek	US
+Sury-le-Comtal	FR
+Santo Domingo	PH
+Setamai	JP
+Soum	SN
+Sinilian First	PH
+Seshcha	RU
+Shipston on Stour	GB
+Sain Alto	MX
+Staroaleyskoye	RU
+Seubersdorf	DE
+Sevenum	NL
+Soave	IT
+Sao Jose de Caiana	BR	São José de Caiana
+San Damian Texoloc	MX	San Damián Texoloc
+Schilksee	DE
+Scone	GB
+Sauveniere	BE	Sauvenière
+Sunne	SE
+Sea Cliff	US
+Sikhera	IN
+Skutec	CZ	Skuteč
+Sulit	PH
+Spirit Lake	US
+Saint-Valery-en-Caux	FR
+Sturlic	BA	Šturlić
+Suleqan	IR	Sūleqān
+Santana de Mangueira	BR
+Sechtem	DE
+Son Roca	ES
+Sirib	PH
+Shkurinskaya	RU
+Spanbroek	NL
+Saltillo	US
+Shady Hollow	US
+San Martin Caltenco	MX	San Martín Caltenco
+San Pedro	BO
+Sha Tau Kok	HK
+Sagnino	IT
+Samsung Renjia	CN
+Santa Venerina	IT
+Sape	ID
+Senggigi	ID
+Sint Annaparochie	NL
+Sint-Antonius	BE
+Sorrento Valley	US
+Sports Square	CN
+Stepanivka	UA
+Stift Quernheim	DE
+Sungai Lembing	MY
+Syenitsa	BY
+Sakiai	LT	Šakiai
+Svencioneliai	LT	Švenčionėliai
+Silale	LT	Šilalė
+San Marino	SM
+Skaidiskes	LT	Skaidiškės
+Seduva	LT	Šeduva
+Sargenai	LT	Sargėnai
+Stanley	FK
+Sventoji	LT	Šventoji
+Simnas	LT
+Salantai	LT
+Senieji Trakai	LT
+Seda	LT
+Senoji Varena	LT	Senoji Varėna
+Seta	LT	Šėta
+Sveicarija	LT	Šveicarija
+Seirijai	LT
+Siaulenai	LT	Šiaulėnai
+Smalininkai	LT
+Sestokai	LT	Šeštokai

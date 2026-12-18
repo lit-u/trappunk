@@ -1,0 +1,3 @@
+# TRAPFAN local place suggestions
+Source: [GeoNames](https://www.geonames.org/), [daily cities500 export](https://download.geonames.org/export/dump/cities500.zip), snapshot 2026-12-06. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Modified: population >=5000, Lithuania (all places in source), and national capitals; keep ASCII city names compatible with the legacy 20-character device format; deduplicate city + country; split by initial; order by population descending. Columns: ASCII name, ISO country code, optional local name. No coordinates or personal data. Not a complete list of all settlements. Regenerate using scripts/build-profile-cities.py with downloaded cities500.zip.

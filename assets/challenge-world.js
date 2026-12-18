@@ -59,7 +59,7 @@
   if(view!=="challenges"){
    const notes={live:T("Live TFCompete integration is not connected yet.","Tiesioginis TFCompete ryšys dar neprijungtas."),upcoming:T("Competition calendar and registration are not connected yet.","Varžybų kalendorius ir registracija dar neprijungti."),results:T("Official archived competition results are not connected yet.","Oficialių varžybų archyvas dar neprijungtas."),rankings:T("Ranking rules and verified data are pending.","Reitingų taisyklės ir patvirtinti duomenys dar ruošiami."),records:T("Verified sports records are not connected yet.","Patvirtinti sportiniai rekordai dar neprijungti.")};
    box.append(entry(compNames[view],notes[view]));
-   if(["results","rankings","records"].includes(view))box.append(node("p",T("The records-table demo remains in the full development Preview.","Rekordų lentelių demonstracija lieka pilnoje kūrimo Preview versijoje."),"small"));
+   if(["results","rankings","records"].includes(view)){const link=node("a",T("CHARTS · DEMO","CHARTS · DEMO"),"btn");link.href="/records?lang="+(lt?"lt":"en");box.append(link);}
   }
  }
  document.querySelectorAll("[data-competition]").forEach(b=>b.onclick=()=>showCompetition(b.dataset.competition));

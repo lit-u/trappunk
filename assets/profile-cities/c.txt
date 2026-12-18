@@ -1,0 +1,4469 @@
+Chongqing	CN
+Chengdu	CN
+Cairo	EG
+Changchun	CN
+Cape Town	ZA
+Chennai	IN
+Chattogram	BD
+Casablanca	MA
+Changzhou	CN
+Changsha	CN
+Caracas	VE
+Chicago	US
+Cali	CO
+Coimbatore	IN
+Cordoba	AR	Córdoba
+Curitiba	BR
+Conakry	GN
+Camayenne	GN
+Chengtangcun	CN
+Chaozhou	CN
+Caloocan	PH
+Changshu	CN
+Ciudad Juarez	MX	Ciudad Juárez
+Can Tho	VN	Cần Thơ
+Cixi	CN
+Changde	CN
+Calgary	CA
+Callao	PE
+Changzhi	CN
+Chelyabinsk	RU
+Copenhagen	DK
+Campinas	BR
+Changwon	KR
+Chiba	JP
+Ciudad Guayana	VE
+Chandigarh	IN
+Cebu City	PH
+Chihuahua	MX
+Chengde	CN
+Cartagena	CO
+Columbus	US
+Charlotte	US
+Campo Grande	BR
+Cancun	MX	Cancún
+Cheongju-si	KR
+Cochabamba	BO
+Chenzhou	CN
+Culiacan	MX	Culiacán
+Cankaya	TR	Çankaya
+Chuzhou	CN
+Cucuta	CO	Cúcuta
+Cagayan de Oro	PH
+Changning	CN
+Cotonou	BJ
+Camama	AO
+Cheonan	KR
+Calumbo	AO
+Colombo	LK
+Chongming	CN
+Cuenca	EC
+Chisinau	MD
+Comilla	BD
+Chunian	PK
+Contagem	BR
+Cuiaba	BR	Cuiabá
+Chizhou	CN
+Coyoacan	MX	Coyoacán
+Cuttack	IN
+Chiclayo	PE
+Cimahi	ID
+Calamba	PH
+Cho Lon	VN	Chợ Lớn
+Cuautitlan Izcalli	MX	Cuautitlán Izcalli
+Chuxiong	CN
+Cabinda	AO
+Calabar	NG
+Cuauhtemoc	MX	Cuauhtémoc
+Cangzhou	CN
+Carrefour	HT
+Cheboksary	RU
+Ciudad Lopez Mateos	MX	Ciudad López Mateos
+Caxias do Sul	BR
+Chengguan Qu	CN	Chéngguān Qū
+Cilegon	ID
+Ciudad Apodaca	MX
+Colorado Springs	US
+Constantine	DZ
+Campina Grande	BR
+Cusco	PE
+Chimoio	MZ
+Christchurch	NZ
+Ciudad Bolivar	VE	Ciudad Bolívar
+Chaoyang	CN
+Cumana	VE	Cumaná
+Caruaru	BR
+Cazenga	AO
+Carapicuiba	BR	Carapicuíba
+Chak Jhumra	PK
+Chongzuo	CN
+Cotabato	PH
+Caucaia	BR
+Cariacica	BR
+Cardiff	GB
+Chitungwiza	ZW
+Cascavel	BR
+Canberra	AU
+Cleveland	US
+Cibinong	ID
+Cuito	AO	Cuíto
+Cabimas	VE
+Chita	RU
+Camagueey	CU	Camagüey
+Chifeng	CN
+Central Coast	AU
+Corrientes	AR
+Coventry	GB
+Cirebon	ID
+Cabanatuan City	PH
+Celaya	MX
+Cuernavaca	MX
+Ciudad Victoria	MX
+Ciudad Obregon	MX	Ciudad Obregón
+Chanda	IN	Chānda
+Canoas	BR
+Chipata	ZM
+Chongjin	KP
+Cordoba	ES	Córdoba
+Camacari	BR	Camaçari
+Chiniot	PK
+Constanta	RO	Constanţa
+Chimbote	PE
+Corpus Christi	US
+Cherepovets	RU
+Catania	IT
+Cincinnati	US
+Coatzacoalcos	MX
+Cabuyao	PH
+Ciudad Benito Juarez	MX	Ciudad Benito Juárez
+Chinju	KR
+Changyi	CN
+Ciudad del Este	PY
+Cholula	MX
+Cau Giay	VN	Cầu Giấy
+Cileungsir	ID
+Ceilandia	BR	Ceilândia
+Cluj-Napoca	RO
+Chuncheon	KR
+Cainta	PH
+Chernihiv	UA
+Chapeco	BR	Chapecó
+Capao Redondo	BR
+Cherkasy	UA
+Corum	TR	Çorum
+Chengzhong	CN
+Chula Vista	US
+Cite Soleil	HT	Cité Soleil
+Chernivtsi	UA
+Chiayi City	TW
+Chandler	US
+Chilanzar	UZ
+Changle	CN
+Cilacap	ID
+Chingola	ZM
+Carabanchel	ES
+Cotia	BR
+Colonia del Valle	MX
+Cidade Ademar	BR
+Czestochowa	PL	Częstochowa
+City of Westminster	GB
+Chemnitz	DE
+Chitato	AO
+Coro	VE
+Chigasaki	JP
+Chofu	JP	Chōfu
+Ciudad Ojeda	VE
+Cabo Frio	BR
+Centurion	ZA
+Campo Limpo	BR
+Chesapeake	US
+Craiova	RO
+Colombo	BR
+Changzheng	CN
+Croix-des-Bouquets	HT
+Ciudad Lineal	ES
+Criciuma	BR	Criciúma
+Chang-hua	TW
+Changhua	TW
+Ca Mau	VN	Cà Mau
+Cork	IE
+Concepcion	CL	Concepción
+Chi Linh	VN	Chí Linh
+Campeche	MX
+Chon Buri	TH
+Ciudad Acuna	MX	Ciudad Acuña
+Commonwealth	PH
+Citeureup	ID
+Centralniy	RU
+Cigli	TR	Çiğli
+Cartagena	ES
+Cape Coast	GH
+Chandpur	BD	Chāndpur
+Coban	GT	Cobán
+Cao Lanh	VN	Cao Lãnh
+Chungju	KR
+Ciputat	ID
+Ciampea	ID
+Cordoba	MX	Córdoba
+Cabo San Lucas	MX
+Corlu	TR	Çorlu
+Chapra	IN	Chāpra
+Cajamarca	PE
+Cypress	US
+Charleroi	BE
+Chakwama	NG
+Changji	CN
+Capiata	PY	Capiatá
+Ciudad Madero	MX
+Castanhal	BR
+Cidade Tiradentes	BR
+Curug	ID
+Ciudad del Carmen	MX
+Cam Pha	VN	Cẩm Phả
+Ciudad de Las Heras	AR
+Chilpancingo	MX
+Changyuan	CN
+Cienfuegos	CU
+Castello de la Plana	ES	Castelló de la Plana
+Cergy-Pontoise	FR
+Cua	VE	Cúa
+Cidade Dutra	BR
+Carletonville	ZA
+Chattanooga	US
+Chandannagar	IN
+Cuautitlan	MX	Cuautitlán
+Chlef	DZ
+Concepcion	PH
+Cape Coral	US
+Chhindwara	IN	Chhindwāra
+Cianjur	ID
+Cikupa	ID
+Cuddalore	IN
+Croydon	GB
+Carolina	PR
+Chuo	JP	Chūō
+Chetumal	MX
+Calabozo	VE
+Carupano	VE	Carúpano
+Clarksville	US
+Calama	CL
+Comitan	MX	Comitán
+Corona	US
+Caxias	BR
+Chirchiq	UZ
+Capas	PH
+Coquimbo	CL
+Chatuchak	TH
+Chittoor	IN
+Camaragibe	BR
+Cary	US
+Catamarca	AR
+Centro Habana	CU
+Chom Thong	TH
+Cuautla	MX
+Chincha Alta	PE
+Cairns	AU
+Chenghua	CN
+Can Giuoc	VN	Cần Giuộc
+Chillan	CL	Chillán
+Chishtian	PK
+Cagliari	IT
+Coquitlam	CA
+Ciudad Delicias	MX
+Clermont-Ferrand	FR
+Colima	MX
+Cacuaco	AO
+Cam Ranh	VN
+Colina	CL
+Chamberi	ES	Chamberí
+Chitradurga	IN
+Cambridge	GB
+Concordia	AR
+Campo Largo	BR
+Canakkale	TR	Çanakkale
+Cachoeirinha	BR
+Cai Lay	VN	Cai Lậy
+Columbia	US
+Chhatarpur	IN
+Ciego de Avila	CU	Ciego de Ávila
+Chertanovo Yuzhnoye	RU
+Chas	IN
+Chichicastenango	GT
+Circoiscrizione II	IT
+Cangaiba	BR
+Comodoro Rivadavia	AR
+Coimbra	PT
+Catacamas	HN
+Chamartin	ES	Chamartín
+Choloma	HN
+Crato	BR
+Conselheiro Lafaiete	BR
+Chaohu	CN
+Candelaria	PH
+Cidade Lider	BR
+Cheras	MY
+Cam Pha Mines	VN	Cẩm Phả Mines
+Cartago	CO
+Cap-Haitien	HT	Cap-Haïtien
+Cameta	BR	Cametá
+Cizre	TR
+Circoiscrizione VIII	IT
+Carrollton	US
+Charleston	US
+Cerro	CU
+Circoiscrizione III	IT
+Cedar Rapids	US
+Colchester	GB
+Chaman	PK
+Caala	AO	Caála
+Cambridge	CA
+Coral Springs	US
+Charlottenburg	DE
+Colatina	BR
+Copiapo	CL	Copiapó
+Charallave	VE
+Cadiz	PH
+Carnot	CF
+Copacabana	BR
+Concord	US
+Chu	VN	Chũ
+Chiang Mai	TH
+Cikampek	ID
+Circoiscrizione V	IT
+Chinandega	NI
+Chaeryong-ni	KP	Chaeryŏng-ni
+Ciudad Valles	MX
+Chia	CO	Chía
+Crawley	GB
+Caraguatatuba	BR
+Cherkessk	RU
+Calumpit	PH
+Carora	VE
+Chikmagalur	IN	Chikmagalūr
+Chico	US
+Chon Thanh	VN	Chơn Thành
+Catchiungo	AO
+Charsadda	PK
+Churu	IN	Chūru
+Cabudwaaq	SO
+Cheremushky	UA
+Catanduva	BR
+Cagua	VE
+Cheltenham	GB
+Camboriu	BR	Camboriú
+Clearwater	US
+Cacak	RS	Čačak
+Cadiz	ES
+Co GJo	VN	Cờ Đỏ
+Chittorgarh	IN
+Chenggu	CN
+Cavite City	PH
+Chunga	ZM
+Cubatao	BR	Cubatão
+Carlsbad	US
+Catalao	BR	Catalão
+Codo	BR	Codó
+Chililabombwe	ZM
+Chengqiao	CN
+Chorzow	PL	Chorzów
+Costa Mesa	US
+Chesterfield	GB
+City of Port Phillip	AU
+Chanduasi	IN
+Chichawatni	PK
+Carmona	PH
+Chongfu	CN	Chóngfú
+Ciudad Guzman	MX	Ciudad Guzmán
+Chelmsford	GB
+Chiquimula	GT
+Cileunyi	ID
+Cambe	BR	Cambé
+Caen	FR
+Cambridge	US
+Ciamis	ID
+Centennial	US
+Coronel Fabriciano	BR
+Catbalogan	PH
+College Station	US
+Castelar	AR
+Coronel	CL
+Chalus	IR	Chālūs
+Circoiscrizione VI	IT
+Catia La Mar	VE
+Cheremushki	RU	Cherëmushki
+Cikarang	ID
+Coatepeque	GT
+Chinautla	GT
+Clovis	US
+Campo Mourao	BR	Campo Mourão
+Chikushino-shi	JP
+Cursino	BR
+Chumakivskyi	UA
+Caieiras	BR
+Cabudare	VE
+Curico	CL	Curicó
+Ciutat Vella	ES
+Chilliwack	CA
+Chilakalurupet	IN	Chilakalūrupet
+Chakwal	PK
+Chirmiri	IN
+Chikusei	JP
+Calasiao	PH
+Chinatown	US
+Chust	UZ
+Cacapava	BR	Caçapava
+Colonia Lindavista	MX
+Chanthaburi	TH
+Clinton Township	US
+Choma	ZM
+Circoiscrizione IV	IT
+Corumba	BR	Corumbá
+Caldas Novas	BR
+Cardenas	CU	Cárdenas
+Compton	US
+Chengzihe	CN
+Chitose	JP
+Catarman	PH
+Chalisgaon	IN
+Cesena	IT
+Chimaltenango	GT
+Caotun	TW
+Caloundra	AU
+Ceyhan	TR
+Caceres	ES	Cáceres
+Ciudad Rio Bravo	MX	Ciudad Río Bravo
+Cipolletti	AR
+Closepet	IN
+Catumbela	AO
+Cerete	CO	Cereté
+Chomedey	CA
+Cacem	PT	Cacém
+Ceske Budejovice	CZ	České Budějovice
+Carson	US
+Changping	CN
+Chirala	IN	Chīrāla
+Cajamar	BR
+Concepcion	VE	Concepción
+Caringin	ID
+Cuamba	MZ
+Cidade Ocidental	BR
+Cardenas	MX	Cárdenas
+Chauk	MM
+Chinhoyi	ZW
+Caratinga	BR
+Cankiri	TR	Çankırı
+Chester	GB
+Cubal	AO
+Cafunfo	AO
+Cela	AO
+Caceres	BR	Cáceres
+Calauan	PH
+Circoiscrizione VII	IT
+Chengxiang	CN
+Cruzeiro do Sul	BR
+Cicurug	ID
+Calabanga	PH
+Carmel	US
+Contai	IN
+Chosica	PE
+Campo di Marte	IT
+Centro	ES
+Cienaga	CO	Ciénaga
+Canarsie	US
+Citrus Heights	US
+Campana	AR
+Canton	US
+Caguas	PR
+Chaykovskiy	RU
+Clifton	US
+Cai Rang	VN	Cái Răng
+Chigorodo	CO	Chigorodó
+Cannock	GB
+Champaign	US
+Coari	BR
+Cacoal	BR
+Chino	US
+Courbevoie	FR
+Creteil	FR	Créteil
+Como	IT
+Ciudad Mante	MX
+Cottbus	DE
+Chiguayante	CL
+Carrao	BR
+Chita	JP
+Cerkezkoey	TR	Çerkezköy
+Cicero	US
+Cianorte	BR
+Chilla Soroda Bangar	IN	Chilla Soroda Bāngar
+Carpina	BR
+Ceuta	ES
+Charlesbourg	CA
+Changqing	CN
+Cruzeiro	BR
+Cukai	MY
+Colombes	FR
+Caldas	CO
+Coslada	ES
+Cranston	US
+Curvelo	BR
+Chatham	GB
+Casa Verde	BR
+Chapadinha	BR
+Cachoeira do Sul	BR
+Cung Kiem	VN	Cung Kiệm
+Calarca	CO	Calarcá
+Cacador	BR	Caçador
+Cyberjaya	MY
+Ceara-Mirim	BR	Ceará-Mirim
+Chaigou	CN
+Catanzaro	IT
+Cam Le	VN	Cẩm Lệ
+Coffs Harbour	AU
+Chiang Rai	TH
+Curepipe	MU
+Circoiscrizione I	IT
+Carlisle	GB
+Chino Hills	US
+Colon	PA	Colón
+Castrop-Rauxel	DE
+Ciranjang-hilir	ID
+Campo Limpo Paulista	BR
+Caninde	BR	Canindé
+Cozumel	MX
+Coyah	GN
+Champigny-sur-Marne	FR
+Caledon	CA
+Crewe	GB
+Ciudad Satelite	PE
+Camden	US
+Chintamani	IN
+Cinisello Balsamo	IT
+Ciudad Choluteca	HN
+Chekhov	RU
+Cheektowaga	US
+Concordia	BR	Concórdia
+Crateus	BR	Crateús
+Cu Chi	VN	Củ Chi
+Ciudad Real	ES
+Changnyeong	KR
+Cannes	FR
+Calais	FR
+Casoria	IT
+Chimbas	AR
+Chokolivka	UA
+Chandpur	IN	Chāndpur
+Cao Bang	VN	Cao Bằng
+Cosmopolis	BR	Cosmópolis
+Chibuto	MZ
+Canary Wharf	GB
+Chilca	PE
+Cloverdale	CA
+Caserta	IT
+Chopda	IN
+Candeias	BR
+Chiryu	JP	Chiryū
+Casa Nova	BR
+Channapatna	IN
+Caidian	CN
+Castro	BR
+Chernogorsk	RU
+Campo Formoso	BR
+Changtu	CN
+Cremona	IT
+Carpi	IT
+Centreville	US
+Campo Belo	BR
+Celle	DE
+Chingford	GB
+Cherry Hill	US
+Contramaestre	CU
+Capanema	BR
+Chivacoa	VE
+Chau GJoc	VN	Châu Đốc
+Confederation	CA
+Chapayevsk	RU
+Cahama	AO
+Chamrajnagar	IN
+Consolacion del Sur	CU	Consolación del Sur
+Ciro	ET
+Chaibasa	IN	Chāībāsa
+Chuhar Kana	PK
+Chicoutimi	CA
+Calauag	PH
+Cantaura	VE
+Chulucanas	PE
+Cordova	US
+Cabedelo	BR
+Conroe	US
+Chinchina	CO	Chinchiná
+Corby	GB
+Cadereyta Jimenez	MX	Cadereyta Jiménez
+Cumbum	IN
+Cadereyta	MX
+Chaihe	CN
+Calbayog City	PH
+Campina	ES	Campiña
+Conceicao do Coite	BR	Conceição do Coité
+Camarillo	US
+Chaguanas	TT
+Caohe	CN
+City of Isabela	PH
+Caicara del Orinoco	VE
+Casas Adobes	US
+Chiyoda	JP
+Chengyang	CN
+Camaqua	BR	Camaquã
+Castelldefels	ES
+Cataguases	BR
+Cheria	DZ
+Camucuio	AO
+Calapan	PH
+Cedar Park	US
+Chegutu	ZW
+Chengalpattu	IN
+Chivilcoy	AR
+Coroata	BR	Coroatá
+Colmar	FR
+Caoqiao	CN
+Craigieburn	AU
+Cheyenne	US
+Cricklewood	GB
+Conway	US
+Cair	MK	Čair
+Chacao	VE
+Crotone	IT
+Changli	CN
+Celina	US
+Chaumu	IN
+Chinnachowk	IN
+Camocim	BR
+Colon	CU	Colón
+Cosenza	IT
+Chokwe	MZ	Chokwé
+Chik Ballapur	IN	Chik Ballāpur
+Capao da Canoa	BR	Capão da Canoa
+Cajazeiras	BR
+Changcheng	CN
+Collado-Villalba	ES
+Carol City	US
+Campo Bom	BR
+Caltanissetta	IT
+Cubuk	TR	Çubuk
+Council Bluffs	US
+Colon	VE	Colón
+Carazinho	BR
+Coon Rapids	US
+Chidambaram	IN
+Carmichael	US
+Cortazar	MX
+Chambery	FR	Chambéry
+Cheruvannur	IN
+Cayenne	GF
+Castro Valley	US
+Chichibu	JP
+Caico	BR	Caicó
+Chicacao	GT
+Canoga Park	US
+Cupertino	US
+Ciudad Hidalgo	MX
+Cruz das Almas	BR
+Casper	US
+Chelm	PL	Chełm
+Cogan	PH
+Cristalina	BR
+Chelsea	GB
+Colonia Nativitas	MX
+Coney Island	US
+Chapel Hill	US
+Canyon Country	US
+Comitancillo	GT
+Chikuma	JP
+Cachoeiras de Macacu	BR
+Coconut Creek	US
+Craigavon	GB
+Chalkida	GR	Chalkída
+Camacupa	AO
+Cruz Alta	BR
+Cerro de Pasco	PE
+Comayagua	HN
+Carrara	IT
+Carson City	US
+Chonglong	CN
+Choshi	JP
+Chaiyaphum	TH
+Changbai	CN
+Colon	AR	Colón
+Clay	US
+Central City	US
+Caucasia	CO
+Chikhli	IN
+Cergy	FR
+Cupang	PH
+Clichy	FR
+Chongwe	ZM
+Cheremkhovo	RU
+Catacaos	PE
+Coruripe	BR
+Center City	US
+Chitral	PK
+Cristo Rey	DO
+Chhibramau	IN	Chhibrāmau
+Colegiales	AR
+Caacupe	PY	Caacupé
+Chicopee	US
+Castlereagh	GB
+Chakradharpur	IN
+Capitao Poco	BR	Capitão Poço
+Changleng	CN
+Chernaya Rechka	RU
+Chino	JP
+Cangucu	BR	Canguçu
+Charkhi Dadri	IN	Charkhi Dādri
+Chau Phong	VN	Châu Phong
+Caleta Olivia	AR
+Cuneo	IT
+Changling	CN
+Chumphon	TH
+Corvallis	US
+Castle Rock	US
+Chicago Lawn	US
+Challakere	IN
+Chiplun	IN	Chiplūn
+Can Gio	VN	Cần Giờ
+Canterbury	GB
+Cepu	ID
+Canoinhas	BR
+Caxito	AO
+Cuango-Luzamba	AO
+Cypress Hills	US
+Cuenca	ES
+Caaguazu	PY	Caaguazú
+Colton	US
+Chelghoum el Aid	DZ	Chelghoum el Aïd
+Cajica	CO	Cajicá
+Cerignola	IT
+Chilanga Township	ZM
+Chania	GR	Chaniá
+Chenaran	IR	Chenārān
+Cathedral City	US
+Commerce City	US
+Charikar	AF
+Coatepec	MX
+Chystyakove	UA
+Chortoq	UZ
+Chaozhou	TW
+Chaeryong-up	KP	Chaeryŏng-ŭp
+Chateauroux	FR	Châteauroux
+Consolacao	BR	Consolação
+Cholet	FR
+Cava De Tirreni	IT	Cava Dè Tirreni
+Choudwar	IN
+Congonhas	BR
+Cocorote	VE
+Cua Nam	VN	Cửa Nam
+Colcapirhua	BO
+Cuxhaven	DE
+Caucagueito	VE	Caucagüito
+Corroios	PT
+Ciudad Bolivia	VE
+Charleville-Mezieres	FR	Charleville-Mézières
+Campos do Jordao	BR	Campos do Jordão
+Chagni	ET
+Cangandala	AO
+Chake Chake	TZ
+Caetite	BR	Caetité
+Ciudad Piar	VE
+Corralillo	CU
+Calvia	ES	Calvià
+Caldwell	US
+Cardona	PH
+Casa Grande	US
+Changanacheri	IN	Changanācheri
+Clamart	FR
+Chautara	NP	Chautārā
+Coronel Oviedo	PY
+Chalons-en-Champagne	FR	Châlons-en-Champagne
+Coral Gables	US
+Comal	ID
+Cimitarra	CO
+Catalina Foothills	US
+Chinu	CO	Chinú
+Clacton-on-Sea	GB
+Cumbernauld	GB
+Can GJuoc	VN	Cần Đước
+Carsamba	TR	Çarşamba
+Chusovoy	RU
+Capivari	BR
+Chodov	CZ
+Ciudad Sandino	NI
+Chatra	IN	Chatrā
+Cabiao	PH
+Cerritos	US
+Chahar Dangeh	IR	Chahār Dangeh
+Changdian	CN
+Chachoengsao	TH
+Chilmari	BD	Chilmāri
+Carmen de Viboral	CO
+Coelho Neto	BR
+Carcassonne	FR
+Cha-am	TH
+Campobasso	IT
+Copacabana	CO
+Cuyahoga Falls	US
+Covina	US
+Collierville	US
+Chaharbagh	IR	Chahārbāgh
+Chikugo	JP
+Cornwall	CA
+Consolacion	PH
+Cwmbran	GB
+Cedar Hill	US
+Cojutepeque	SV
+Chenlou	CN
+Chong Nonsi	TH
+Catu	BR
+Concepcion	PY	Concepción
+Centenario	AR
+Colonia del Sol	MX
+Ceres	US
+Chesterfield	US
+Cornelio Procopio	BR	Cornélio Procópio
+Churachandpur	IN	Churāchāndpur
+Chhaya	IN
+Cuijiaji	CN
+Centenario	PE
+Colomba	GT
+Civitavecchia	IT
+Cutral-Co	AR	Cutral-Có
+Cono Norte	PE
+Candaba	PH
+Chabahar	IR
+Castres	FR
+Chalon-sur-Saone	FR	Chalon-sur-Saône
+Country Club	US
+Cabreuva	BR	Cabreúva
+Chioggia	IT
+Chelles	FR
+Cagnes-sur-Mer	FR
+Campo Maior	BR
+Chefchaouen	MA
+Charlottesville	US
+Chomutov	CZ
+Collegno	IT
+Corato	IT
+Chacabuco	AR
+Ciechanow	PL	Ciechanów
+Capao Bonito	BR	Capão Bonito
+Chum Phae	TH
+Curup	ID
+Casimiro de Abreu	BR
+Chefushan	CN
+Cherthala	IN
+Casalnuovo di Napoli	IT
+Coyhaique	CL
+Cologno Monzese	IT
+City of Sammamish	US
+Caranavi	BO
+Campo Verde	BR
+Cumra	TR	Çumra
+Chaidari	GR	Chaïdári
+Chirakkal	IN
+Carshalton	GB
+Chirkunda	IN
+Coonoor	IN
+Canela	BR
+Contumo	GW
+Cutler Bay	US
+Centar Zupa	MK	Centar Župa
+Chittaranjan	IN
+Chiquinquira	CO	Chiquinquirá
+Champa	IN	Chāmpa
+Cordovil	BR
+Chernyakhovsk	RU
+Cambuci	BR
+Castleford	GB
+Chiapa de Corzo	MX
+Cleveland Heights	US
+Candi Prambanan	ID
+Catford	GB
+Currais Novos	BR
+Canlaon	PH
+Choibalsan	MN
+Chone	EC
+Cerquilho	BR
+Coachella	US
+Cabaiguan	CU	Cabaiguán
+Chieti	IT
+Cuscatancingo	SV
+Compiegne	FR	Compiègne
+Caojie	CN
+Calulo	AO
+Chidawa	IN
+Coatbridge	GB
+Cradock	ZA
+Caijia	CN
+Cyangugu	RW
+Chartres	FR
+Colmenar Viejo	ES
+Cheshunt	GB
+Cove	BJ	Cové
+Chatham	CA
+Caripito	VE
+Choornikkara	IN
+Chateauguay	CA	Châteauguay
+Caluire-et-Cuire	FR
+Canning Town	GB
+Chavara	IN
+Cacocum	CU
+Come	BJ	Comé
+Compostela	PH
+Chinnamanur	IN	Chinnamanūr
+Civitanova Marche	IT
+Chilecito	AR
+Concon	CL	Concón
+Cantel	GT
+Canning	IN
+Chepen	PE	Chepén
+Coburg	DE
+Cuimba	AO	Cuímba
+Canuelas	AR	Cañuelas
+Castro	CL
+Cotui	DO	Cotuí
+Ceres	ZA
+Cariaco	VE
+Catonsville	US
+Campina	RO	Câmpina
+Comalcalco	MX
+Cuilapa	GT
+Coity	GB
+Chengxi	CN
+Colinas	BR
+Curuca	BR	Curuçá
+Cedar Falls	US
+Chatsworth	US
+Chongxing	CN
+Constitucion	CL	Constitución
+Coppell	US
+Campbell	US
+Capannori	IT
+Chakan	IN	Chākan
+Chunggang	KP
+Chisankane	ZM
+Centre City	CA
+Covington	US
+Carrollwood Village	US
+Ciudad Constitucion	MX	Ciudad Constitución
+Carcar	PH
+Chiaia	IT
+Cheorwon	KR
+Carrizal	VE
+Corbeil-Essonnes	FR
+Cascina	IT
+Crystal Lake	US
+Channarayapatna	IN	Channarāyapatna
+Carol Stream	US
+Capacho Nuevo	VE
+Cifuentes	CU
+Cihuatlan	MX	Cihuatlán
+Chiredzi	ZW
+Calexico	US
+Corfu	GR
+Curitibanos	BR
+Chak	PK
+Charikot	NP	Chari̇̄koṭ
+Charlottenlund	DK
+Choa Saidan Shah	PK
+Chrzanow	PL	Chrzanów
+Chascomus	AR	Chascomús
+Cantu	IT	Cantù
+Chenshi	CN
+Colniza	BR
+Corozal	CO
+Canillas	ES
+Chenghai	CN
+Culver City	US
+Catalca	TR	Çatalca
+Camiling	PH
+Capelinha	BR
+Custodia	BR	Custódia
+Chaklasi	IN	Chaklāsi
+Cape Girardeau	US
+Chelsea	US
+Changyon	KP	Changyŏn
+Chhagalnaiya	BD	Chhāgalnāiya
+Cacuso	AO
+Cegled	HU	Cegléd
+Castle Hill	AU
+Chhatak	BD	Chhātak
+Caibarien	CU	Caibarién
+Coram	US
+Cleethorpes	GB
+Chika	IN	Chīka
+Charlottetown	CA
+Chinsali	ZM
+Chojnice	PL
+Caete	BR	Caeté
+Cumanayagua	CU
+Cauquenes	CL
+Carpentersville	US
+Choi Wan	HK
+Caltagirone	IT
+Chikodi	IN
+Channelview	US
+Ciampino	IT
+Condado	CU
+Chorod	IN	Chōrōd
+Chak Azam Sahu	PK
+Canvey Island	GB
+Canaa dos Carajas	BR	Canaã dos Carajás
+Chan Kasem	TH
+Celje	SI
+Chetwayi	IN
+Columbia Heights	US
+Chiure	MZ	Chiúre
+Changshouhu	CN
+Caraballeda	VE
+Cheyyar	IN
+Coalville	GB
+Chettipalaiyam	IN	Chettipālaiyam
+Chadderton	GB
+Calaca	PH
+Cansancao	BR	Cansanção
+Chatellerault	FR	Châtellerault
+Calumet City	US
+Centar	HR
+Cidade Universitaria	PT	Cidade Universitária
+Cesano Maderno	IT
+Cibitoke	BI
+Campos Novos	BR
+Castelo	BR
+Chester-le-Street	GB
+Chetouane	DZ
+Chieri	IT
+Clifton Park	US
+Coesfeld	DE
+Chuhuyiv	UA
+Cambrai	FR
+Chunar	IN	Chunār
+Cai GJoi Vam	VN	Cái Đôi Vàm
+Cascais	PT
+Curuzu Cuatia	AR	Curuzú Cuatiá
+Citta Studi	IT	Città Studi
+Ceska Lipa	CZ	Česká Lípa
+Claremont	US
+Commack	US
+Core Neighbourhoods	CA
+Cenisia	IT
+Canada de Gomez	AR	Cañada de Gómez
+Clinton	US
+Colinas do Tocantins	BR
+Chernushka	RU
+Cottage Grove	US
+Calcutta	ZA
+Chippenham	GB
+Crailsheim	DE
+Coyotepec	MX
+Ciudad Mendoza	MX
+Choisy-le-Roi	FR
+Cieszyn	PL
+Caijiagang	CN
+Coventry	US
+Camajuani	CU	Camajuaní
+Chirundu	ZM
+Camamu	BR
+Chur	CH
+Cooper City	US
+Conceicao do Jacuipe	BR	Conceição do Jacuípe
+Chatelet	BE	Châtelet
+Carini	IT
+Charqueadas	BR
+Curralinho	BR
+Chipinge	ZW
+Cieza	ES
+Chambishi	ZM
+Cumberland	US
+Curumani	CO	Curumaní
+Chemancheri	IN	Chēmanchēri
+Cuatro Caminos	ES
+Czechowice-Dziedzice	PL
+Cartierville	CA
+Caivano	IT
+Curridabat	CR
+Capela	BR
+Canning Vale	AU
+Cahul	MD
+Central Islip	US
+Char Bhadrasan	BD	Char Bhadrāsan
+Cherchell	DZ
+Cottonwood Heights	US
+Chiswick	GB
+Chalinze	TZ
+Czeladz	PL	Czeladź
+Collinwood	US
+Cay	TR	Çay
+Curaca	BR	Curaçá
+Caja Seca	VE
+Chelambra	IN
+Chester	US
+Cullinan	ZA
+Coatzintla	MX
+Cazombo	AO
+Chelmsford	US
+Chorley	GB
+Ceerigaabo	SO
+Corinto	CO
+Casalecchio di Reno	IT
+Concordia do Para	BR	Concórdia do Pará
+Caracal	RO
+Chockli	IN
+Colgong	IN
+Corsico	IT
+Colider	BR	Colíder
+Cachoeira	BR
+Cacapava do Sul	BR	Caçapava do Sul
+Chilibre	PA
+Chillum	US
+Chamran	IR	Chamrān
+Castelo Branco	PT
+Chand Chaur	IN
+Chimbarongo	CL
+Chicago Loop	US
+Cibolo	US
+Chaksu	IN
+Campbell River	CA
+Ciudad Vieja	GT
+Cobbs Creek	US
+Carrollwood	US
+Cravinhos	BR
+Calpulalpan	MX
+Cesme	TR	Çeşme
+Chomphon	TH
+Capim Grosso	BR
+Casale Monferrato	IT
+Cramlington	GB
+Chichigalpa	NI
+Catende	BR
+Chanderi	IN
+Copperas Cove	US
+Calbuco	CL
+Canicatti	IT	Canicattì
+Cheb	CZ
+Campi Bisenzio	IT
+Chatenay-Malabry	FR	Châtenay-Malabry
+Casal Palocco	IT
+Canavieiras	BR
+Cicero Dantas	BR	Cícero Dantas
+Coronel Suarez	AR	Coronel Suárez
+Cendajuru	BI
+Correntina	BR
+Caucete	AR
+Careiro	BR
+Cambrils	ES
+Caicedonia	CO
+Clermont	US
+Chatillon	FR	Châtillon
+Chocope	PE
+Comalapa	GT
+College Park	US
+Chittur	IN	Chittūr
+Chhabra	IN
+Chalchuapa	SV
+Chestermere	CA
+Camara de Lobos	PT	Câmara de Lobos
+Cochrane	CA
+Curtea de Arges	RO	Curtea de Argeş
+Coxim	BR
+Cookeville	US
+Campo Alegre	BR
+Chachapoyas	PE
+Chindumbo	AO
+Ciudad Fernandez	MX	Ciudad Fernández
+Casilda	AR
+Curanilahue	CL
+Castro-Urdiales	ES
+Creil	FR
+Chhota Gobindpur	IN
+Canete	CL	Cañete
+Caucagua	VE
+Cabrobo	BR	Cabrobó
+Castelvetrano	IT
+Chichester	GB
+Centereach	US
+Cachoeira Paulista	BR
+Cananea	MX
+Cururupu	BR
+Confresa	BR
+Ceylanpinar	TR	Ceylanpınar
+Crema	IT
+Chemmumiahpet	IN
+Chilliwack-Downtown	CA
+Cote-Saint-Luc	CA	Côte-Saint-Luc
+Chatham	US
+Christchurch	GB
+Colomiers	FR
+Cheongsong gun	KR
+Chitapur	IN	Chītāpur
+Co To	VN	Cô Tô
+Carballo	ES
+Carangola	BR
+Cheriyamundam	IN
+Cloppenburg	DE
+Chilapa de Alvarez	MX	Chilapa de Álvarez
+Cabadbaran	PH
+Caerphilly	GB
+Caluquembe	AO
+Chapadao do Sul	BR	Chapadão do Sul
+Charenton-le-Pont	FR
+Chanika	TZ
+Champoton	MX	Champotón
+Careiro da Varzea	BR	Careiro da Várzea
+Cholargos	GR	Cholargós
+Cambuslang	GB
+Conegliano	IT
+Catole do Rocha	BR	Catolé do Rocha
+Coria del Rio	ES	Coria del Río
+Chajari	AR	Chajarí
+Clearfield	US
+Caarapo	BR	Caarapó
+Cheranellur	IN	Cheranellūr
+Cosamaloapan	MX
+Caetes	BR	Caetés
+Chemor	MY
+Chichaoua	MA
+Carlos Barbosa	BR
+Chimichagua	CO
+Chicago Heights	US
+Camargo	ES
+Culleredo	ES
+Cedar City	US
+Claudio	BR	Cláudio
+Camberley	GB
+Cherukavu	IN
+Cam Lo	VN	Cam Lộ
+Chahe	CN
+Chatou	FR
+Chalkidona	GR	Chalkidóna
+Cleburne	US
+Cat Ba	VN	Cát Bà
+Chato	TZ
+Cherpulassery	IN
+Chmistar	LB	Chmistâr
+Carney	US
+Canosa di Puglia	IT
+Charneca de Caparica	PT
+Campo Magro	BR
+Carpentras	FR
+Coyula	MX
+Canguaretama	BR
+Campanha	PT	Campanhã
+Caotang	CN
+Cativa	PA	Cativá
+Chengamanad	IN	Chengamanād
+Ciro Redondo	CU
+Cambui	BR	Cambuí
+Constanza	DO
+Courcelles	BE
+Candido Mota	BR	Cândido Mota
+Cheshire	US
+Chaotian	CN
+Collo	DZ
+Cheruthazham	IN
+Chendamangalam	IN
+Cordova	PH
+Colwyn Bay	GB
+Cocula	MX
+Carrickfergus	GB
+Codajas	BR	Codajás
+Ciutadella	ES
+Consett	GB
+Canillejas	ES
+Chongju-si	KP	Chŏngju-si
+Clichy-sous-Bois	FR
+Carmo do Paranaiba	BR	Carmo do Paranaíba
+Chinatown	IT
+Chodavaram	IN
+Chaumont	FR
+Crevillente	ES
+Cheadle Hulme	GB
+Candelaria	BR	Candelária
+Coromandel	BR
+Crown Point	US
+Carinhanha	BR
+Catabola	AO
+Czerwionka-Leszczyny	PL
+Chillan Viejo	CL	Chillán Viejo
+Cervia	IT
+Chaupimarca	PE
+Ceper	ID
+Chuk Yuen	HK
+Camas	ES
+Carmona	ES
+Cajati	BR
+Carauari	BR
+Courtenay	CA
+Chortkiv	UA
+Central	US
+Chamblee	US
+Cocal	BR
+Chatan	JP
+Cruz del Eje	AR
+Conchal	BR
+Cranberry Township	US
+Catano	PR	Cataño
+Cornelius	US
+Casa Branca	BR
+Chengjiang	CN
+Camiri	BO
+Cheraga	DZ
+Charata	AR
+Champs-sur-Marne	FR
+Chongkan	CN
+Charef	DZ
+Catemaco	MX
+Contla	MX
+Cabrero	CL
+Caransebes	RO	Caransebeş
+Campos Sales	BR
+Chorakhe Bua	TH
+Conceicao da Barra	BR	Conceição da Barra
+Chandrapura	IN
+Cleckheaton	GB
+Caldas da Rainha	PT
+Cisterna di Latina	IT
+Carlow	IE
+Crofton	US
+Chakapara	IN
+College Point	US
+Castillejos	PH
+Corrente	BR
+Conception Bay South	CA
+Circasia	CO
+Chanpatia	IN
+Capitan Bermudez	AR	Capitán Bermúdez
+Casselberry	US
+Catarroja	ES
+Cau Dien	VN	Cầu Diễn
+Chiriguana	CO	Chiriguaná
+Cyato	RW
+Caririacu	BR	Caririaçu
+Clairlea-Birchmount	CA
+Chengam	IN
+Chancay	PE
+Chawinda	PK
+Cutler Ridge	US
+Culemborg	NL
+Chinguar	AO
+Catanauan	PH
+Chandur	IN	Chāndur
+Camaiore	IT
+Coracao de Maria	BR	Coração de Maria
+Cavaillon	FR
+Cherbourg	FR
+Cartago	CR
+Cobija	BO
+Cayambe	EC
+Cuilo	AO
+Coburg	AU
+Chiavari	IT
+Ceeldheer	SO
+Cachan	FR
+Cueto	CU
+Croydon	AU
+Cantonment	US
+Changsu	KR
+Campia Turzii	RO	Câmpia Turzii
+Canidelo	PT
+Caravaca	ES
+Carbondale	US
+Cinco Saltos	AR
+Chacarita	CR
+Caboolture	AU
+Canarana	BR
+Comiso	IT
+Chinnalapatti	IN
+Colomadu	ID
+Can	TR	Çan
+Congleton	GB
+Camden Town	GB
+Craibas	BR	Craíbas
+Campos Gerais	BR
+Camanducaia	BR
+Ciudad de Allende	MX
+Costa Rica	BR
+Conde	BR
+Carmen de Patagones	AR
+Chipurupalle	IN	Chīpurupalle
+Chumukedima	IN
+Catandica	MZ
+Cumanacoa	VE
+Chhota Udepur	IN
+Cesky Tesin	CZ	Český Těšín
+Cangas do Morrazo	ES
+Centretown	CA
+Coleraine	GB
+Coquitlam West	CA
+Concepcion Ibaba	PH
+Clydebank	GB
+Cangkat Jong	MY
+Cabot	US
+Castelfranco Veneto	IT
+Coulsdon	GB
+Crowthorne	GB
+Colonelganj	IN
+Colleyville	US
+Capao do Leao	BR	Capão do Leão
+Chinahsen	ET
+Coracao de Jesus	BR	Coração de Jesus
+Coloncito	VE
+Chandor	IN	Chāndor
+Chanhassen	US
+Cabagan	PH
+Chitaguppa	IN
+Castlewood	US
+Candido Sales	BR	Cândido Sales
+Coudekerque-Branche	FR
+Chaska	US
+Chai Badan	TH
+Ciudad Altamirano	MX
+Coihueco	CL
+Chatswood	AU
+Chinna Salem	IN
+Cuautlancingo	MX
+Canhotinho	BR
+Changxin	CN
+Campechuela	CU
+Chengannur	IN	Chengannūr
+Chandauli	IN
+Christiana	ZA
+Chitembo	AO
+Citong	TW
+Chalk Farm	GB
+Cave Spring	US
+Cruces	CU
+Charkhari	IN	Charkhāri
+Cobly	BJ
+Churi	IN
+Costa Rica	MX
+Cliffside Park	US
+Chimala	TZ
+Coronado	US
+Calahorra	ES
+Collinsville	US
+Chenjiaba	CN
+Cugir	RO
+Castro Alves	BR
+Chilaw	LK
+Chentuan	CN
+Caledonia	US
+Cranbourne North	AU
+Cranbourne East	AU
+Casigua El Cubo	VE
+Cayeli	TR	Çayeli
+Casablanca	CL
+Chharra	IN
+Cordeiropolis	BR	Cordeirópolis
+Caroline Springs	AU
+Campsie	AU
+Coronel Brandsen	AR
+Carahue	CL
+Coral Terrace	US
+Candelaria	ES
+Cudahy	US
+Cupira	BR
+Chiknayakanhalli	IN	Chiknāyakanhalli
+Columbine	US
+Calafell	ES
+Citrus Park	US
+Chekkiad	IN	Chekkiād
+Carutapera	BR
+Carthage	TN
+Calliaqua	VC
+Colonia Caroya	AR
+Canelones	UY
+Carteret	US
+Carolina	BR
+Colorado	BR
+Carlingford	AU
+Cullera	ES
+Chambas	CU
+Cachoeira do Arari	BR
+Castellar del Valles	ES	Castellar del Vallès
+Chinatown	CA
+Chinobod	UZ
+Caazapa	PY	Caazapá
+Cheltenham	AU
+Cumaribo	CO
+Candelaria	CO
+Capivari de Baixo	BR
+Chios	GR
+Corsicana	US
+Chaves	BR
+Changdao	CN
+Champlin	US
+Centerville	US
+Casa Santa	IT
+Cruzeiro do Oeste	BR
+Cajuru	BR
+Carambei	BR	Carambeí
+Ciudad Serdan	MX	Ciudad Serdán
+Carandai	BR	Carandaí
+Castricum	NL
+Calw	DE
+Comanesti	RO	Comăneşti
+Chinoz	UZ
+Carnaxide	PT
+Comonfort	MX
+Castanos	MX	Castaños
+Chestnut Hill	US
+Caicara	VE
+Chinnur	IN	Chinnūr
+Chrudim	CZ
+Corinto	BR
+Copertino	IT
+Carmo do Cajuru	BR
+Chhatapur	IN	Chhātāpur
+Chiaiano	IT
+Canico	PT	Caniço
+Cesano Boscone	IT
+Ciudad Bolivar	CO	Ciudad Bolívar
+Chok Chai	TH
+Cahors	FR
+Calp	ES
+Collipulli	CL
+Chitrakoot Dham	IN
+Capinzal	BR
+Crestview	US
+Calimete	CU
+Coreau	BR	Coreaú
+Cambre	ES
+Colachel	IN
+Chiffa	DZ
+Culion	PH
+Cambara	BR	Cambará
+Cessnock	AU
+Calabasas	US
+Chapeltown	GB
+Chantilly	US
+Cabrican	GT	Cabricán
+Candler-McAfee	US
+Chivasso	IT
+Carmagnola	IT
+Cizhu	CN
+Copiague	US
+Crystal	US
+Cloverleaf	US
+Chrang Chamreh Muoy	KH
+Comrat	MD
+Capela do Alto	BR
+Chitarpur	IN
+Campo de la Cruz	CO
+Cariboo	CA
+Curchorem	IN
+Comillas	ES
+Chorwad	IN	Chorwād
+Ceadir-Lunga	MD	Ceadîr-Lunga
+Conversano	IT
+Cadca	SK	Čadca
+Cranford	US
+Carbonara di Bari	IT
+Chala	TZ
+Chieng Coi	VN	Chiềng Cơi
+Chambly	CA
+Camacan	BR
+Campoalegre	CO
+Chieti Scalo	IT
+Citta di Castello	IT	Città di Castello
+Cottage Lake	US
+Corcoran	US
+Cerny Most	CZ	Černý Most
+Cacule	BR	Caculé
+Cosoleacaque	MX
+Conil de la Frontera	ES
+Cenon	FR
+Chuka	KE
+Cumaru do Norte	BR
+Cedro	BR
+Combs-la-Ville	FR
+Candeias do Jamari	BR
+Coswig	DE
+Catete	BR
+Cerro Azul	MX
+Carira	BR
+Chebba	TN
+Campo De Ourique	PT
+Ciempozuelos	ES
+Cantanhede	BR
+Chapchal	CN
+Cunha	BR
+Charentsavan	AM
+Chhanera	IN	Chhanerā
+Ceres	BR
+Chhatrapur	IN
+Cecina	IT
+Carrizal	ES
+Chishmy	RU
+Converse	US
+Carrum Downs	AU
+Camberwell	AU
+Caapora	BR	Caaporã
+Christiansburg	US
+Costillares	ES
+Castel Volturno	IT
+Coin	ES	Coín
+Chachaura	IN	Chāchaura
+Chandrakona	IN
+Camas	US
+Chalthan	IN
+Collingwood	CA
+Caycuma	TR	Çaycuma
+Conceicao de Macabu	BR	Conceição de Macabu
+Camabatela	AO
+Cazin	BA
+Chiconcuac	MX
+Carcaixent	ES
+Chillicothe	US
+Causeni	MD	Căuşeni
+Crowborough	GB
+Carbonia	IT
+Cabramatta	AU
+Chapala	MX
+Chemini	DZ
+Clarines	VE
+Cuenca	PH
+Coronel Pringles	AR
+Chamba	IN
+Chaksawari	PK
+Cerqueira Cesar	BR	Cerqueira César
+Cardito	IT
+Cikcilli	TR
+Cordeiro	BR
+Concarneau	FR
+Chotila	IN
+Croix	FR
+Cabra	ES
+Cine	TR	Çine
+Cartama	ES	Cártama
+Channagiri	IN
+Cranbourne	AU
+Canyon Lake	US
+Capunda	AO
+Chhata	IN	Chhāta
+Conda	AO
+Conda	US
+Cha Grande	BR	Chã Grande
+Cowes	GB
+Cassano Magnago	IT
+Caia	MZ
+Chhor	PK
+Caparica	PT
+Crisopolis	BR	Crisópolis
+Cauto Cristo	CU
+Carrboro	US
+Crest Hill	US
+Cassino	IT
+Caxambu	BR
+Caohui	CN
+Clevedon	GB
+Corinth	US
+Cassilandia	BR	Cassilândia
+Cermik	TR	Çermik
+Chaudfontaine	BE
+Caracarai	BR	Caracaraí
+Caterham	GB
+Carmo do Rio Claro	BR
+Chelora	IN
+Concepcion	ES	Concepción
+Canacassala	AO
+Chelenko	ET
+Contamana	PE
+Chincholi	IN
+Catarina	BR
+Cognac	FR
+Cranston	CA
+Conselheiro Pena	BR
+Clement Town	IN
+Conceicao da Feira	BR	Conceição da Feira
+Camaguan	VE	Camaguán
+Clarence-Rockland	CA
+Cockeysville	US
+Carei	RO
+Colleferro	IT
+Calle Blancos	CR
+Coligny	ZA
+Cubuklu	TR	Çubuklu
+Campestre	BR
+Chambersburg	US
+Chakia	IN	Chākia
+Chek Chue	HK
+Chesham	GB
+Carepa	CO
+Casanay	VE
+Coralville	US
+Casal di Principe	IT
+Cuprija	RS	Ćuprija
+Coronel Vivida	BR
+Chelmno	PL	Chełmno
+Castillejos	ES
+Chorfa	DZ
+Codlea	RO
+Chillupar	IN	Chillupār
+Cocalzinho de Goias	BR	Cocalzinho de Goiás
+Chernogolovka	RU
+Chengjiao	CN
+Cota	CO
+Camborne	GB
+Camrose	CA
+Charlestown	US
+Cojimar	CU	Cojímar
+Carcavelos	PT
+Cofradia	HN	Cofradía
+Castrovillari	IT
+Cuite	BR	Cuité
+Chapar	IN	Chāpar
+Cartersville	US
+Canas	CR	Cañas
+Chamalieres	FR	Chamalières
+Celbridge	IE
+Cambria Heights	US
+Centro	IT
+Chorozinho	BR
+Cirencester	GB
+Carolina	ZA
+Camarate	PT
+Cherepanovo	RU
+Chevilly-Larue	FR
+Chinnavadampatti	IN	Chinnavādampatti
+Colne	GB
+Cornaredo	IT
+Colombia	CU
+Coconut Grove	US
+Croulebarbe	FR
+Chalfont Saint Peter	GB
+Cheppad	IN
+Corabia	RO
+Cranbrook	CA
+Calatayud	ES
+Cormano	IT
+Chitipa	MW
+Cassanguidi	AO
+Castries	LC
+Charlotte Amalie	VI
+Ciudad Miguel Aleman	MX	Ciudad Miguel Alemán
+Cantagalo	BR
+Cuemba	AO
+Chaparral	CO
+Castilho	BR
+Cranbourne West	AU
+Cranendonck	NL
+Colfontaine	BE
+Chunchupally	IN
+Charthawal	IN	Charthāwal
+Candido Mendes	BR	Cândido Mendes
+Cortlandt Manor	US
+Chebli	DZ
+Clemmons	US
+Chetput	IN
+Cunduacan	MX	Cunduacán
+Capesterre-Belle-Eau	GP
+Cinkanse	BF	Cinkansé
+Cluses	FR
+Chinna Andankovil	IN	Chinna Āndānkovil
+Chodziez	PL	Chodzież
+Cheung Chau	HK
+Chopera	ES
+Campamento	ES
+Chhapar	IN	Chhāpar
+Calvillo	MX
+Caraubas	BR	Caraúbas
+Castelo do Piaui	BR	Castelo do Piauí
+Corsica	IT
+Cachoeira do Piria	BR	Cachoeira do Piriá
+Chignahuapan	MX
+Charipara	IN
+Chubek	TJ
+Carai	BR	Caraí
+Carnaiba	BR	Carnaíba
+Chabet el Ameur	DZ
+Coueron	FR	Couëron
+Chessington	GB
+Charlottenburg-Nord	DE
+Custoias	PT
+Carlos Casares	AR
+Chipiona	ES
+Canto do Buriti	BR
+Chalatenango	SV
+Casarano	IT
+Chiroqchi	UZ
+Cran-Gevrier	FR
+Chunghwa	KP
+Carouge	CH
+Corner Brook	CA
+Cabildo	CL
+Clydach	GB
+Clayton	US
+Central Falls	US
+Chhaprauli	IN
+Corinto	NI
+Chopinzinho	BR
+Corquin	HN	Corquín
+Carlisle	US
+Contenda	BR
+Caiaponia	BR	Caiapônia
+Camp Springs	US
+Cole Harbour	CA
+Chautapal	IN	Chautāpal
+Cosquin	AR	Cosquín
+Cesario Lange	BR	Cesário Lange
+Castaic	US
+Conceicao	BR	Conceição
+Columbia City	US
+Claremore	US
+Clayton	AU
+Challans	FR
+Cesenatico	IT
+Cortland	US
+Cusano	IT
+Chavuma	ZM
+Capitol Riverfront	US
+Changloon	MY
+Chilly-Mazarin	FR
+Chicholi	IN
+Capoeiras	BR
+Chhipa Barod	IN
+Cuautepec	MX
+Centrale	IT
+Chhiri	IN
+Cocos	BR
+Citta Giardino	IT	Città Giardino
+Chandur Bazar	IN	Chāndūr Bāzār
+Chanod	IN
+Ciudad Nueva	DO
+Cruz Machado	BR
+Chaville	FR
+Calella	ES
+Chuhar Jamali	PK
+Choghadak	IR	Choghādak
+Carius	BR	Cariús
+Canta	BR	Cantá
+Casavatore	IT
+Calafat	RO
+Cuiyun	CN
+Carlos Chagas	BR
+Cherrybrook	AU
+Csongrad	HU	Csongrád
+Catamayo	EC
+Carvin	FR
+Chandili	IN
+Ciyun	CN
+Chigiri	RU
+Csepel-Csillagtelep	HU
+Cafarnaum	BR
+Ciudad Jardin	ES	Ciudad Jardín
+Chowchilla	US
+Cernavoda	RO	Cernavodă
+Cayey	PR
+Colina	BR
+Central Lonsdale	CA
+Colomoncagua	HN
+Comodoro	BR
+Cafelandia	BR	Cafelândia
+Cubal do Lumbo	AO
+Carey	CA
+Casamassima	IT
+Curacavi	CL	Curacaví
+Cluain Meala	IE
+Chhoti Sadri	IN	Chhoti Sādri
+Clydesdale	ZA
+Cotoca	BO
+Crocetta	IT
+Cheranmahadevi	IN
+Codru	MD
+Crespo	AR
+Creve Coeur	US
+Cinco Ranch	US
+Crimmitschau	DE
+Carrigaline	IE
+Cameron Park	US
+Chivolo	CO
+Chapel Allerton	GB
+Cento	IT
+Clark-Fulton	US
+Campo do Brito	BR
+Croata	BR	Croatá
+Charamaddi	BD	Charāmaddi
+Cutler	US
+Campos Belos	BR
+Cobourg	CA
+Carquefou	FR
+Carmelo	UY
+Cestas	FR
+Cristinapolis	BR	Cristinápolis
+Carnide	PT
+Camocim de Sao Felix	BR	Camocim de São Félix
+Campina Verde	BR
+Castelnau-le-Lez	FR
+Carmopolis de Minas	BR	Carmópolis de Minas
+Capalaba	AU
+Chegem	RU
+Chichen-Itza	MX	Chichén-Itzá
+Changuinola	PA
+Central Point	US
+Cartagena	CL
+Callosa de Segura	ES
+Carnegie	AU
+Cartaya	ES
+Changtan	CN
+Carmenes	ES	Cármenes
+Chortiatis	GR	Chortiátis
+Curionopolis	BR	Curionópolis
+Cerro Azul	BR
+Cercola	IT
+Colonial Heights	US
+Choi Hung Estate	HK
+Cerkes	TR	Çerkeş
+Colonia	US
+Capistrano	BR
+Cairu	BR
+Carmo	BR
+Chaguaramas	VE
+Calverton	US
+Cocoa	US
+Centre de Flacq	MU
+Cronulla	AU
+Chettinayakkanpatti	IN	Chettināyakkanpatti
+Correntes	BR
+Carire	BR	Cariré
+Candelaria	PR
+Cienaga de Oro	CO	Ciénaga de Oro
+Colbun	CL	Colbún
+Chaita	IN
+Covilha	PT	Covilhã
+Compostela	MX
+Chon Daen	TH
+Chinde	MZ
+Culpeper	US
+Chaves	PT
+Carigara	PH
+Ciudad de Huitzuco	MX
+Calangute	IN
+Cirie	IT	Ciriè
+Central Saanich	CA
+Chudovo	RU
+Coventry Hills	CA
+Chhala	IN
+Castelfranco Emilia	IT
+Cham	DE
+Cap-Rouge	CA
+Calceta	EC
+Calne	GB
+Canby	US
+Chiquinquira	VE	Chiquinquirá
+Casa Blanca	MX
+Chenini Nahal	TN
+Cocal do Sul	BR
+Cipo	BR	Cipó
+Cambundi	AO
+Cambundi Catembo	AO
+Carnaubal	BR
+Cacimba de Dentro	BR
+Condeuba	BR	Condeúba
+Chisasa	ZM
+Chatelineau	BE	Châtelineau
+Cassia	BR	Cássia
+Corbelia	BR	Corbélia
+Caconde	BR
+Chalakilakakara	IN	Chālakilakākara
+Chalala	IN	Chalāla
+Condeixa-a-Nova	PT
+Cidreira	BR
+Crixas	BR	Crixás
+Conglin	CN
+Castilla	ES
+Chisec	GT
+Colchester	US
+Coronda	AR
+Carmopolis	BR	Carmópolis
+Calamvale	AU
+Castellana	ES
+Caulfield North	AU
+Caldes de Montbui	ES
+Cariamanga	EC
+Colwood	CA
+Clarksdale	US
+Chelamartam	IN
+Challapalle	IN
+Cafayate	AR
+Country Club Hills	US
+Centralia	US
+Caledon	ZA
+Chalmette	US
+Chelak	UZ
+Cobham	GB
+Cham	CH
+Chanaje	IN
+Cabeceiras de Basto	PT
+Cucuyagua	HN
+Center Point	US
+Camoapa	NI
+Cuncolim	IN
+Changlong	CN
+Cardedeu	ES
+Cacahoatan	MX	Cacahoatán
+Coalinga	US
+Clayton Park West	CA
+Coaraci	BR
+Cabayangan	PH
+Cohoes	US
+Ceglie Messapica	IT
+Chicureo	CL
+Co Loa	VN	Cổ Lóa
+Cowley	GB
+Chandameta	IN	Chāndāmeta
+Chickasha	US
+Clanton Park	CA
+Clevelandia	BR	Clevelândia
+Camana	PE	Camaná
+Cajari	BR
+Chendrappini	IN
+Canon City	US	Cañon City
+Curti	IN
+Caridade	BR
+Caronno Pertusella	IT
+Ciudad Universitaria	ES
+Curundu	PA	Curundú
+Central	BR
+Calhoun	US
+Chakulia	IN	Chākuliā
+Casal Bertone	IT
+Chennimalai	IN
+Cumaru	BR
+Cesson-Sevigne	FR	Cesson-Sévigné
+Cotorra	CO
+Chunskiy	RU
+Cattolica	IT
+Coos Bay	US
+Cimarron Hills	US
+Clarksburg	US
+Caldera	CL
+Chengalam	IN
+Cherukunnu	IN
+Calatagan	PH
+Canudos	BR
+Concordia	CO
+Cage Mazumbo	AO
+Chevvoor	IN
+Castel Maggiore	IT
+Chongoyape	PE
+Carlton	AU
+Cajueiro	BR
+Crawfordsville	US
+Canovelles	ES
+Chateaudun	FR	Châteaudun
+Country Walk	US
+Chertsey	GB
+Coorparoo	AU
+Cordenons	IT
+Corvera de Asturias	ES
+Colonia Leopoldina	BR	Colônia Leopoldina
+Candiac	CA
+Chateau-Thierry	FR	Château-Thierry
+Campanha	BR
+Cliffcrest	CA
+Conisbrough	GB
+Chanasma	IN	Chānasma
+Ciudad de Armeria	MX	Ciudad de Armería
+Csepel-Kiralyerdo	HU	Csepel-Királyerdő
+Carmen de Areco	AR
+Chandia	IN
+Cerejeiras	BR
+Cerveteri	IT
+Colima	CR
+Conyers	US
+Carmarthen	GB
+Canutama	BR
+Conceicao do Almeida	BR	Conceição do Almeida
+Chenove	FR	Chenôve
+Cala	ZA
+Canteleu	FR
+Choszczno	PL
+Correia Pinto	BR
+Coronel Joao Sa	BR	Coronel João Sá
+Campinapolis	BR	Campinápolis
+Coelemu	CL
+Casula	AU
+Crepy-en-Valois	FR	Crépy-en-Valois
+Carterton	GB
+Colorado do Oeste	BR
+Cranebrook	AU
+Cunco	CL
+Chokkanathapuram	IN	Chokkanāthapuram
+Carcarana	AR	Carcarañá
+Calumpang	PH
+Chislehurst	GB
+Chengala	IN
+Chamgordan	IR	Chamgordān
+Correggio	IT
+Canapi	BR
+Cat	TR	Çat
+Chiari	IT
+Charqueada	BR
+Caglayancerit	TR	Çağlayancerit
+Colonia Wanda	AR
+Carlet	ES
+Campo Grande	PT
+Central Coquitlam	CA
+Casgyn	TM	Çaşgyn
+Chai Nat	TH
+Clive	US
+Clemson	US
+Condado	BR
+Coremas	BR
+Capua	IT
+Carindale	AU
+City One	HK
+Carate Brianza	IT
+Chelmza	PL	Chełmża
+Cugnaux	FR
+Carugate	IT
+Cruzilia	BR	Cruzília
+Cullman	US
+Clausthal-Zellerfeld	DE
+Coogee	AU
+Chimbel	IN
+Changba	CN
+Coulommiers	FR
+Corupa	BR	Corupá
+Chernyanka	RU
+Conchas	BR
+Charam	IR	Charām
+Corio	AU
+City Garden	HK
+Cambridge	NZ
+Clearlake	US
+Catriel	AR
+Chiengi	ZM
+Cienega de Flores	MX	Ciénega de Flores
+Chom Bueng	TH
+Cetinje	ME
+Corigliano Scalo	IT
+Crucecita	MX
+Cloverly	US
+Chirpan	BG
+Coishco	PE
+Cakovec	HR	Čakovec
+Capitol Hill	US
+Cisnadie	RO	Cisnădie
+Cehegin	ES	Cehegín
+Cesis	LV	Cēsis
+Campo de Criptana	ES
+Caconda	AO
+Cacongo	AO
+Calonamba	AO
+Calucinga	AO
+Cleveleys	GB
+Clorinda	AR
+Cuchi	AO
+CIM	GW
+Ceska Trebova	CZ	Česká Třebová
+Chingoli	IN
+Candoi	BR	Candói
+Cheung Sha Wan	HK
+Churhat	IN
+Crofton Park	GB
+Calkini	MX	Calkiní
+Chowwara	IN
+Chicama	PE
+Concorezzo	IT
+Carlentini	IT
+Castelfidardo	IT
+Canyon	US
+Capitan Sarmiento	AR	Capitán Sarmiento
+Chemax	MX
+Coto De Caza	US
+Cujubim	BR
+Coronango	MX
+Courcouronnes	FR
+Chegdomyn	RU
+Crowley	US
+Ciro Marina	IT	Cirò Marina
+Canalete	CO
+Ciney	BE
+Candido de Abreu	BR	Cândido de Abreu
+Comox	CA
+Ceccano	IT
+Cerritos	MX
+Campolide	PT
+Como	AU
+Cidelandia	BR	Cidelândia
+Choi Hung	HK
+Clitheroe	GB
+Che Ha	HK
+Cocorna	CO	Cocorná
+Cayiralan	TR	Çayıralan
+Castletroy	IE
+Cherryland	US
+Chaltyr	RU
+Chicoral	CO
+Chhawala	IN	Chhāwāla
+Celendin	PE	Celendín
+Cherang Ruku	MY
+Capinopolis	BR	Capinópolis
+Colesville	US
+Cinnaminson	US
+Chaparral	US
+Clark	US
+Caetanos	BR
+Coevorden	NL
+Chandapuram	IN	Chandāpuram
+Cangas del Narcea	ES
+Codogno	IT
+Cusset	FR
+Cedar Mill	US
+Caimbambo	AO
+Camboio	AO
+Cleveland	AU
+Claremont	ZA
+Clayton-le-Woods	GB
+Clondalkin	IE
+Chelsfield	GB
+Chiang Khong	TH
+Castellana	IT
+Croxteth	GB
+Chubbuck	US
+Cittadella	IT
+Canford Heath	GB
+Creutzwald	FR
+Chik Banavar	IN	Chik Bānavar
+Callaway	US
+Cahokia	US
+Caykara	TR	Çaykara
+Charlton	GB
+Chicago Ridge	US
+Cutlerville	US
+Candiba	BR
+Chinchani	IN
+Carlopolis	BR	Carlópolis
+Concord	AU
+Ckochas	BO
+Castellaneta	IT
+Carapebus	BR
+Canning	AR
+Chammanad	IN	Chammanād
+Carthage	US
+Chengbei	CN
+Chard	GB
+Cerrik	AL	Cërrik
+Chalette-sur-Loing	FR	Châlette-sur-Loing
+Canelas	PT
+Cheran	MX	Cherán
+Chota	PE
+Cholpon-Ata	KG
+Costa de Caparica	PT
+Cadaval	PT
+Castellanza	IT
+Caldas	BR
+Chebrolu	IN
+Chojnow	PL	Chojnów
+Chateaurenard	FR	Châteaurenard
+Camano	US
+Cherry Hill Mall	US
+Chiva	ES
+Coribe	BR
+Cobh	IE
+Chirgaon	IN
+Cameia	AO
+Cardano al Campo	IT
+Canet de Mar	ES
+Curua	BR	Curuá
+Capitao Eneas	BR	Capitão Enéas
+Copperfield	CA
+Chiang Kham	TH
+Ciudad Rodrigo	ES
+Calapor	IN
+Calarasi	MD	Călăraşi
+Chippewa Falls	US
+Campina da Lagoa	BR
+Carovigno	IT
+Candangolandia	BR	Candangolândia
+Chinkuli	ZM
+Civril	TR	Çivril
+Collingswood	US
+Concepcion	CR	Concepción
+Contumil	PT
+Cristopolis	BR	Cristópolis
+Canmore	CA
+Chernigovka	RU
+Costa da Caparica	PT
+Capurso	IT
+Cueramaro	MX	Cuerámaro
+Canals	ES
+Cossato	IT
+Chamkor	IN	Chāmkor
+Clarkson	AU
+Caudry	FR
+Circleville	US
+Corbera de Llobregat	ES
+Cheruthuruthi	IN
+Clemencia	CO
+Carluke	GB
+Cinq Avenues	FR
+Cengelkoey	TR	Çengelköy
+Corbetta	IT
+Carmo de Minas	BR
+Calolziocorte	IT
+Charxin	UZ
+Cihanbeyli	TR
+Cacu	BR	Caçu
+Chityal	IN	Chityāl
+Cromwell	US
+Charmahin	IR	Charmahīn
+Carpinteria	US
+Casisang	PH
+Cubelles	ES
+Cambados	ES
+Cerro Largo	BR
+Chai Wari	TH
+Chilongolo	ZM
+Casagiove	IT
+Canchungo	GW
+Cuitlahuac	MX	Cuitláhuac
+Curiuva	BR	Curiúva
+Copley	US
+Childwall	GB
+Carabalan	PH
+Columbia	CA
+Chittayankottai	IN
+Cayce	US
+Corralejo	ES
+Combarbala	CL	Combarbalá
+Canasgordas	CO	Cañasgordas
+Chopan	IN
+Camapua	BR	Camapuã
+Chkalovsk	RU
+Coyuca de Benitez	MX	Coyuca de Benítez
+Cotija de la Paz	MX
+Craigieburn	ZA
+Cesate	IT
+Couvin	BE
+Croxley Green	GB
+Cacolo	AO
+Chima	CO	Chimá
+Chaplygin	RU
+Cajabamba	PE
+Casinhas	BR
+Chafford Hundred	GB
+Chiaravalle	IT
+Cha de Alegria	BR	Chã de Alegria
+Cambridgeport	US
+Chesterton	US
+Chaddesden	GB
+Cardoso Moreira	BR
+Chamical	AR
+Cambita Garabitos	DO
+Clayton South	AU
+Campo Quijano	AR
+Corsham	GB
+Calle Larga	CL
+Coquimatlan	MX	Coquimatlán
+Chuguyevka	RU
+Czluchow	PL	Człuchów
+Cadereyta de Montes	MX
+Caravaggio	IT
+Ciudad Dario	NI	Ciudad Darío
+Capilla de Guadalupe	MX
+Churchdown	GB
+Catemu	CL
+Citrus Ridge	US
+Caapiranga	BR
+Chelmsley Wood	GB
+California City	US
+Crissiumal	BR
+Castelsarrasin	FR
+Colotlan	MX	Colotlán
+Chaiyo	TH
+Comarnic	RO
+Chiang Klang	TH
+Colonial Park	US
+Calera	US
+Carriere	US
+Campbelltown	AU
+Casandrino	IT
+Chauny	FR
+Coomera	AU
+Ceyu	CN
+Coatesville	US
+Con GJao	VN	Côn Đảo
+Chaval	BR
+Commerce	US
+Caldeirao Grande	BR	Caldeirão Grande
+Ceres	AR
+Cotegipe	BR
+Castlebar	IE
+Codcod	PH
+Cuevas del Almanzora	ES
+Chateaubriant	FR	Châteaubriant
+Choele Choel	AR
+Connersville	US
+Cey	TR	Çey
+Cherven Bryag	BG
+Champasak	LA
+Certaldo	IT
+Campos Altos	BR
+College	US
+Celikhan	TR	Çelikhan
+Chonchi	CL
+Chivhu	ZW
+Chaurai	IN
+Cinderford	GB
+Camanongue	AO
+Chama	ZM
+Chepo	PA
+Coria	ES
+Curtorim	IN
+Chapadao do Ceu	BR	Chapadão do Céu
+Cerea	IT
+Colares	BR
+Chilwell	GB
+Cam Xuyen	VN	Cẩm Xuyên
+Cheetham Hill	GB
+Chiquimulilla	GT
+Chandla	IN
+Curacautin	CL	Curacautín
+Constant Spring	JM
+Carrieres-sur-Seine	FR	Carrières-sur-Seine
+Canelinha	BR
+Codroipo	IT
+Cremlingen	DE
+Cidade Gaucha	BR	Cidade Gaúcha
+Chitila	RO
+Calan	RO	Călan
+Chiras	AF	Chīras
+Causeway Bay	HK
+Casa de Campo	ES
+Chester Hill	AU
+Campinorte	BR
+Charlton	US
+Chiungutwa	TZ
+Charcas	MX
+Chamber	PK
+Chasong	KP	Chasŏng
+Cangling	CN
+Conneaut	US
+Carnaubeira da Penha	BR
+Cape Horn	CA
+Candelaria	CU
+Casalpusterlengo	IT
+Chavakali	KE
+Cesky Krumlov	CZ	Český Krumlov
+Castelfiorentino	IT
+Central	CA
+Cicciano	IT
+Costa Marques	BR
+Calenzano	IT
+Channel Land	KY
+Caburan	PH
+Cedral	BR
+Channahon	US
+Comines	FR
+Cho Moi	VN	Chợ Mới
+Cegrane	MK
+Chuanwang	CN
+Chundal	IN	Chūndal
+Cit Turin	IT
+Chaparral	CA
+Chichiriviche	VE
+Camlidere	TR	Çamlıdere
+Celakovice	CZ	Čelákovice
+Chernyshevsk	RU
+Cimislia	MD	Cimişlia
+Cedar Grove	US
+Chemin Grenier	MU
+Castillo Grande	PE
+Canacona	IN
+Castelnaudary	FR
+Crispiano	IT
+Colesberg	ZA
+Chinnasekkadu	IN
+Choro	BR	Choró
+Chennithala	IN
+Cuilapam de Guerrero	MX	Cuilápam de Guerrero
+Chapada Gaucha	BR	Chapada Gaúcha
+Centro do Guilherme	BR
+Cranford	GB
+Caulfield South	AU
+Canegrate	IT
+Cassano delle Murge	IT
+Cambuquira	BR
+Cabral	DO
+Captainganj	IN
+Coolidge	US
+Chateau-Gontier	FR	Château-Gontier
+Cananeia	BR	Cananéia
+Cunit	ES
+Crystal Palace	GB
+Chasiv Yar	UA
+Chigwell	GB
+Chaiya	TH
+Cedarbrook	US
+Clarkston	US
+Chavantes	BR
+Cristais	BR
+Cap-aux-Meules	CA
+Choctaw	US
+Cherlak	RU
+Cide	TR
+Chandkapur	IN
+Cloquet	US
+Canonbury	GB
+Comendador	DO
+Crestmead	AU
+Capela de Santana	BR
+Chandwa	IN	Chandwā
+Cowdenbeath	GB
+Cerro Maggiore	IT
+Centerton	US
+Caringbah South	AU
+Clawson	US
+Capixaba	BR
+Cacalomacan	MX	Cacalomacán
+Churriana de la Vega	ES
+Cedar Lake	US
+Chaiky	UA
+Chongoroi	AO
+Colva	IN
+Colchani	BO
+Cakovice	CZ	Čakovice
+Cavelossim	IN
+Castellbisbal	ES
+Chulym	RU
+Campodarsego	IT
+Carrara	AU
+Crestwood	US
+Champlain Heights	CA
+Castelo dos Sonhos	BR
+Chiatura	GE
+Cimiez	FR
+Coamo	PR
+Cherdakly	RU
+Conceicao do Castelo	BR	Conceição do Castelo
+Chahar Burj	AF	Chahār Burj
+Chorleywood	GB
+Capdepera	ES
+Cudworth	GB
+Carleton Place	CA
+Chepstow	GB
+Cua Lo	VN	Cửa Lô
+Cachoeira de Minas	BR
+Codsall	GB
+Castelo Viegas	PT
+California	US
+Coronel Dorrego	AR
+Cypress Lake	US
+Cameron	CA
+Chaah	MY
+Caringbah	AU
+Ceu Azul	BR	Céu Azul
+Cottonwood	US
+Caselle Torinese	IT
+Cunhinga	AO
+Catterick Garrison	GB
+Chittapari	IN	Chittapāri
+Cruz Grande	MX
+Colorado Triangle	US
+Carroll Park	US
+Clayburn	CA
+Civita Castellana	IT
+Chilla Saroda Khadar	IN
+Cavan	IE
+Cross Hills	GB
+Charlestown	AU
+Cherrapunjee	IN
+Chos Malal	AR
+Carver	US
+Cinisi	IT
+Charlton Kings	GB
+Cambanugoy	PH
+Chechat	IN
+Church Street	GB
+Chajul	GT
+Curiti	CO	Curití
+Chikiti	IN
+Ciudad Quesada	ES
+Chit Tee Kone	MM
+Chiman	IN
+Cefalu	IT	Cefalù
+Cocoa Beach	US
+Cold Lake	CA
+Carpenedolo	IT
+Crispano	IT
+Czarnkow	PL	Czarnków
+Castanet-Tolosan	FR
+Chikkabidarakallu	IN
+Carmo da Cachoeira	BR
+Chinnakkampalaiyam	IN	Chinnakkāmpālaiyam
+Cheney	US
+Chakai	IN	Chākāi
+Condell Park	AU
+Cachoeira Alta	BR
+Chiautla de Tapia	MX
+Chitegaon	IN
+Claiborne	US
+Camminghaburen	NL
+Canatlan	MX	Canatlán
+Corriverton	GY
+Cedarburg	US
+Calintaan	PH
+Cedral	MX
+Cocentaina	ES
+Calcado	BR	Calçado
+Clute	US
+Caetanopolis	BR	Caetanópolis
+Ciudad Tecun Uman	GT	Ciudad Tecún Umán
+Celldomolk	HU	Celldömölk
+Crossville	US
+Cabo Verde	BR
+Cheadle	GB
+Campo do Meio	BR
+Capinzal do Norte	BR
+Carnot-Moon	US
+Couillet	BE
+Crumpsall	GB
+Calendario	PT	Calendário
+Cardoso	BR
+Camperdown	AU
+Charming Garden	HK
+Concepcion	PE	Concepción
+Calbe	DE
+Carnoustie	GB
+Castel San Giovanni	IT
+Calcoene	BR	Calçoene
+Corozal	PR
+Crumlin	IE
+Cheam	GB
+Curimata	BR	Curimatá
+Communications Hill	US
+Cusseta	US
+Cumaral	CO
+Concesio	IT
+Capoterra	IT
+Campbellsville	US
+Candon	PH
+Carnisse	NL
+Chekmagush	RU
+Cajapio	BR	Cajapió
+Chorrocho	BR	Chorrochó
+Calvizzano	IT
+Chamestan	IR	Chamestān
+Capilla del Senor	AR	Capilla del Señor
+Clyde	AU
+Coldstream	CA
+Corumba de Goias	BR	Corumbá de Goiás
+Caminauit	PH
+Cacequi	BR
+Camp Verde	US
+Canet-en-Roussillon	FR
+Cologno al Serio	IT
+Chino Valley	US
+Cernay	FR
+Chhutmalpur	IN
+Coshocton	US
+Cherry Creek	US
+Caballococha	PE
+Capitao de Campos	BR	Capitão de Campos
+Chinautla	MX
+Cucujaes	PT	Cucujães
+Chantilly	FR
+Congonhal	BR
+Cranleigh	GB
+Cookstown	GB
+Central	HK
+Camenca	MD
+Claye-Souilly	FR
+Cremorne	AU
+Cheyyur	IN
+Chiramanangad	IN	Chiramanangād
+Chela	CN
+Candelaria	AR
+Chornomorske	UA
+Coite do Noia	BR	Coité do Nóia
+Clermont	FR
+Carmo da Mata	BR
+Carranglan	PH
+Cacuia	BR
+Cerro Cora	BR	Cerro Corá
+Chertkovo	RU
+Condega	NI
+Chalco	US
+Covasna	RO
+Canecas	PT	Caneças
+Casa Loma	CA
+Cunha Pora	BR	Cunha Porã
+Chegem Vtoroy	RU
+Chaumont-Gistoux	BE
+Cordele	US
+Craigmore	AU
+Codicote	GB
+Canley Heights	AU
+Camp Hill	AU
+Consuegra	ES
+Caraz	PE
+Chawang	TH
+Chambray-les-Tours	FR	Chambray-lès-Tours
+Corning	US
+Cowansville	CA
+Coroaci	BR
+Carros	FR
+Conceicao dos Ouros	BR	Conceição dos Ouros
+Catacocha	EC
+Citrus	US
+Casino	AU
+Chiampo	IT
+Coldwater	US
+Cabo Rojo	PR
+Ciechocinek	PL
+Chapali Bhadrakali	NP	Chapali̇̄ Bhaḍrakāli̇̄
+Csorna	HU
+Cuyotenango	GT
+Camponogara	IT
+Chiang Saen	TH
+Cabinuangan	PH
+Crestline	US
+Centenario do Sul	BR	Centenário do Sul
+Chahuites	MX
+Choglamsar	IN
+Chhachhrauli	IN
+Croissy-sur-Seine	FR
+Csillaghegy	HU
+Campo Largo	AR
+Collegedale	US
+Chocaman	MX	Chocamán
+Castel Mella	IT
+Cheval	US
+Cumayeri	TR
+Chichihualco	MX
+Cubulco	GT
+Chakghat	IN
+Capim Branco	BR
+Caroebe	BR
+Chandarun	IN	Chāndarun
+Costesti	RO	Costeşti
+Calonge	ES
+Cantillana	ES
+Claveria	PH
+Cervien	BY	Červień
+Camp Pendleton South	US
+Chamonix-Mont-Blanc	FR
+Canapolis	BR	Canápolis
+Campi Salentina	IT
+Cekerek	TR	Çekerek
+Catanduvas	BR
+Chipeni	MW
+Camas	TR	Çamaş
+Cofimvaba	ZA
+Cortes	BR	Cortês
+Charneca	PT
+Cristino Castro	BR
+Cartaxo	PT
+Colac	AU
+Cacheu	GW
+Chene-Bougeries	CH	Chêne-Bougeries
+Cacimbinhas	BR
+Castano Primo	IT
+Carregado	PT
+Corzuela	AR
+Csepel-Belvaros	HU	Csepel-Belváros
+Calabazar de Sagua	CU
+Coal Harbour	CA
+Casalmaggiore	IT
+Centreville Chicopee	CA
+Choyr	MN
+Canandaigua	US
+Calinesti	RO	Călineşti
+Carmaux	FR
+Cantley	CA
+Cotriguacu	BR	Cotriguaçu
+Champua	IN	Chāmpua
+Ciudad del Maiz	MX	Ciudad del Maíz
+Coronel Freitas	BR
+Constantina	BR
+Capitolio	BR	Capitólio
+Catunda	BR
+Cristina	BR
+Cadillac	US
+Complexe	CI
+Castle Pines North	US
+Ciutat Meridiana	ES
+Chapada do Norte	BR
+Cameri	IT
+Caudete	ES
+Courrieres	FR	Courrières
+Castalla	ES
+Carlinda	BR
+Clayfield	AU
+Caracol	BR
+Chah Akrami	IR	Chāh Akramī
+Chapakhowa Town	IN
+Caparrapi	CO	Caparrapí
+Carterton	NZ
+Cockfosters	GB
+Chatteris	GB
+Corleone	IT
+Cuajinicuilapa	MX
+Coombabah	AU
+Cedar Hills	US
+Cormaia	RO
+Carmen	PH
+Caldas de Vizela	PT
+Cuitzeo del Porvenir	MX
+Cosham	GB
+Chichli	IN
+Calchaqui	AR	Calchaquí
+Crans-Montana	CH
+Campo Redondo	BR
+Chhatral INA	IN
+Cabeceiras do Piaui	BR	Cabeceiras do Piauí
+Centralina	BR
+Chittanur	IN	Chittanūr
+Chalimbana	ZM
+Capitola	US
+Citadel	CA
+Calasparra	ES
+Ceuti	ES
+Cagsiay	PH
+Cifteler	TR	Çifteler
+Cadolzburg	DE
+Canley Vale	AU
+Cervinara	IT
+Chhapra	IN
+Chiranellur	IN	Chiranellūr
+Colts Neck	US
+Carvoeiro	PT
+Christianshavn	DK
+Chermside	AU
+Creazzo	IT
+Ciurea	RO
+Caudebec-les-Elbeuf	FR	Caudebec-lès-Elbeuf
+Collier Row	GB
+Ciudad Arce	SV
+Chaguangcun	CN
+Casteldaccia	IT
+Campo Ramon	AR	Campo Ramón
+Comstock Park	US
+Crouch End	GB
+Countryside	US
+Canyon Rim	US
+Campobello di Licata	IT
+Ciudad Tula	MX
+Cabinteely	IE
+Changchuan	CN
+Caldas de Reis	ES
+Caslav	CZ	Čáslav
+Cap Negro II	MA
+Castle Vale	GB
+Chibia	AO
+Chipindo	AO
+Cockington	GB
+Cowra	AU
+Cross Lanes	US
+Csepel-Erdosor	HU	Csepel-Erdősor
+Cuesmes	BE
+Carabacel	FR
+Cuango Calumbo	AO
+Casaluce	IT
+Carroll	US
+Celano	IT
+Chilubi	ZM
+Caledonia-Fairbank	CA
+Colonia Anahuac	MX	Colonia Anáhuac
+Croydon	US
+Champerico	GT
+Caraibas	BR	Caraíbas
+Chadegan	IR	Chādegān
+Chandbali	IN	Chāndbāli
+Cape Canaveral	US
+Corte Madera	US
+Canar	EC	Cañar
+Catio	GW	Catió
+Condoto	CO
+Coral Hills	US
+Chima	IN	Chīma
+Csarnoknegyed	HU
+Coello	CO
+Campobello di Mazara	IT
+Corral de Bustos	AR
+Chupaca	PE
+Castel Goffredo	IT
+Chapel Hill	AU
+Chikhli Kalan	IN	Chikhli Kalān
+Chiautla	MX
+Cogolin	FR
+Chahuite	MX
+Cameron	US
+Christiana	US
+Corozal	BZ
+Caldicot	GB
+Chi Fu Fa Yuen	HK
+Candelaria	MX
+Chwele	KE
+Cataraqui Westbrook	CA
+Cody	US
+Cleveland Park	US
+Capaci	IT
+Campos	ES
+Cavinti	PH
+Corbas	FR
+Cairo	US
+Cedartown	US
+Ciudad Cuauhtemoc	MX	Ciudad Cuauhtémoc
+Chiloda	IN
+Cumpana	RO	Cumpăna
+Caernarfon	GB
+Catarama	EC
+Chimay	BE
+Carnaubais	BR
+Carmo do Rio Verde	BR
+Candiota	BR
+Charama	IN	Charāma
+Chausy	BY
+Chaplynka	UA
+Colon	CR	Colón
+Chui	UY
+Coffeyville	US
+Chinacota	CO	Chinácota
+Cocoyoc	MX
+Coutances	FR
+Capodrise	IT
+Cairnlea	AU
+Chadwell St Mary	GB
+Campo Ere	BR	Campo Erê
+Curtici	RO
+Cypress Village	US
+Ciftepinar	TR	Çiftepınar
+Campos de Julio	BR	Campos de Júlio
+Chadwell Heath	GB
+Czarna Bialostocka	PL	Czarna Białostocka
+Cuellar	ES	Cuéllar
+Cavalcante	BR
+Chirnside Park	AU
+Chenyuan	CN
+Canubing No 2	PH
+Carmen	MX
+Chuckey	US
+Coweta	US
+Cristuru Secuiesc	RO
+Chadstone	AU
+Chevy Chase	US
+Cunday	CO
+Chapada	BR
+Curillo	CO
+Cricova	MD
+Crystal Beach	CA
+Cernica	RO
+Chambly	FR
+Chamzinka	RU
+Crook	GB
+Chutes-Lavie	FR
+Calatrava	PH
+Carmiano	IT
+Casca	BR
+Cambira	BR
+Clarkston	GB
+Castelli Calepio	IT
+Comala	MX
+Claudia	BR	Cláudia
+Celtik	TR	Çeltik
+Chicomba	AO
+Carneirinho	BR
+Carseldine	AU
+Chassieu	FR
+Cantilan	PH
+Chahar Borj	IR	Chahār Borj
+Chinon	FR
+Czersk	PL
+Colimes	EC
+Cherepkivtsi	UA
+Cittanova	IT
+Cocotitlan	MX	Cocotitlán
+Court-Saint-Etienne	BE	Court-Saint-Étienne
+Cabaritan East	PH
+Coolum Beach	AU
+Chantada	ES
+Chupinguaia	BR
+Charter Oak	US
+Cajamarca	CO
+Chottanikkara	IN
+Choix	MX
+Cividale del Friuli	IT
+Coleford	GB
+Cristais Paulista	BR
+Cupar	GB
+Chanute	US
+Castellarano	IT
+Cannons Creek	NZ
+Chadan	RU
+Campo Grande	AR
+Champagnole	FR
+Curug	RS	Čurug
+Campo Viera	AR
+Cherniakhiv	UA
+Carneiros	BR
+Candolim	IN
+Clanwilliam	ZA
+Comber	GB
+Canela	CL
+Calamar	CO
+Calca	PE
+Collingwood	AU
+Cerro Grande do Sul	BR
+Carqueiranne	FR
+Carleton North	CA
+Cap-Acadie	CA
+Corumbaiba	BR	Corumbaíba
+Chenee	BE	Chênée
+Colmeia	BR	Colméia
+Cachoeira dos Indios	BR	Cachoeira dos Índios
+Cockermouth	GB
+Cecchina	IT
+Coronel Du Graty	AR
+Ciplakli	TR	Çıplaklı
+Cajobi	BR
+Carhuamayo	PE
+Capitan Bado	PY	Capitán Bado
+Cachoeira de Pajeu	BR	Cachoeira de Pajeú
+Cabestany	FR
+Coulounieix-Chamiers	FR
+Coatetelco	MX
+Calcot	GB
+Cardonal	MX
+Capilla del Monte	AR
+Cortalim	IN
+Chotebor	CZ	Chotěboř
+Chalastra	GR	Chalástra
+College Place	US
+Chelmek	PL	Chełmek
+Caem	BR	Caém
+Chandiman	IN	Chandīman
+Cayman Palms	KY
+Clodomira	AR
+Castanas	PH	Castañas
+Ceelbuur	SO
+Chekonidhara	IN
+Crolles	FR
+Corocotan	PH
+Coqueiral	BR
+Currumbin Waters	AU
+Crevalcore	IT
+Coppull	GB
+Caochuanpu	CN
+Caxias	PT
+Chanco	CL
+Calandula	AO
+Campo Pequeno	PT
+Chasetown	GB
+Chitcani	MD	Chiţcani
+China	MX
+Cislago	IT
+Cermenate	IT
+Calixtlahuaca	MX
+Cavarzere	IT
+Concepcion del Norte	HN	Concepción del Norte
+Chipping Norton	AU
+Cobadin	RO
+Clarendon Hills	US
+Chitre	PA	Chitré
+Chabua	IN	Chābua
+Castenaso	IT
+Chornobaivka	UA
+Campos Lindos	BR
+Campo Verde	PE
+Chitu	CN
+Caputira	BR
+Chelakara	IN	Chēlakara
+Chinnamudalippatti	IN
+Chachersk	BY
+Cairo Montenotte	IT
+Concepcion Huista	GT	Concepción Huista
+Chany	RU
+Canonsburg	US
+Cumnock	GB
+Cypress Gardens	US
+Campo	PT
+Clapham Junction	GB
+Caowei	CN
+Cavriago	IT
+Chandrapur	IN
+Copparo	IT
+Colonia Nicolich	UY
+Caister-on-Sea	GB
+Can Baro	ES	Can Baró
+Chrysoupolis	GR	Chrysoúpolis
+Colonia Segovia	AR
+Carousel View	ZA
+Cuers	FR
+Cauayan	PH
+Clanton	US
+Craig	US
+Cukurca	TR	Çukurca
+Caturama	BR
+Chamkhaleh	IR	Chamkhāleh
+Cathcart	ZA
+Capriolo	IT
+Cresskill	US
+Cloverdale	US
+Canelli	IT
+Cromer	GB
+Cocachacra	PE
+Chichkah	AF	Chīchkah
+Collingdale	US
+Conthey	CH
+Coruche	PT
+Cowplain	GB
+Conselve	IT
+Cape Saint Claire	US
+Calai	AO
+Ciudad Insurgentes	MX
+Capulin	MX	Capulín
+Cervera	ES
+Coron	PH
+Cruz	BR
+Camposampiero	IT
+Cosmorama	BR
+Cortez	US
+California	BR	Califórnia
+Castelginest	FR
+Costa Volpino	IT
+Chocen	CZ	Choceň
+Coronado	PT
+Chinnampalaiyam	IN	Chinnāmpālaiyam
+Concordia Sagittaria	IT
+Catuipe	BR	Catuípe
+Chyhyryn	UA
+Closter	US
+Cliza	BO
+Chinameca	SV
+Chucher-Sandevo	MK
+Chop	UA
+Corridonia	IT
+Citrus Springs	US
+Camalu	MX	Camalú
+Casiguran	PH
+Citrusdal	ZA
+Cuyapo	PH
+Crosne	FR
+Carcroft	GB
+Cuorgne	IT	Cuorgnè
+Carencro	US
+Chahor	UA
+Cavuslu	TR	Çavuşlu
+Chermen	RU
+Chittode	IN
+Country Club Estates	US
+Cold Springs	US
+Calimesa	US
+Colonia Rincon Viejo	MX	Colonia Rincón Viejo
+Crvenka	RS
+Cable Beach	AU
+Conel	PH
+Crest	FR
+Cuacnopalan	MX
+Carbonita	BR
+Crestview	CA
+Corvinnegyed	HU
+Charvieu-Chavagneux	FR
+Cassa de la Selva	ES	Cassà de la Selva
+Corrales	US
+Chhapera	IN
+Canggou	CN
+Cesa	IT
+Ciudad Barrios	SV
+Calimanesti	RO	Călimăneşti
+Clayton le Moors	GB
+Capoocan	PH
+Calcinato	IT
+Cul de Sac	SX
+Campo Florido	BR
+Chiantla	GT
+Craponne	FR
+Chernomorskiy	RU
+Cogliate	IT
+Cerveny Kostelec	CZ	Červený Kostelec
+Canovanas	PR
+Col San Martino	IT
+Casorate Primo	IT
+Clinton-Glenwood	CA
+Coyutla	MX
+Comacchio	IT
+Chail	IN
+Chinnatadagam	IN	Chinnatadāgam
+Colonia Aurora	AR
+Cunen	GT	Cunén
+Cuapiaxtla	MX
+Centobuchi	IT
+Chhapi	IN	Chhāpi
+Chantonnay	FR
+Cardeal da Silva	BR
+Congers	US
+Cassis	FR
+Chelsea	AU
+Canals	AR
+Castlegar	CA
+Concordia	MX
+Casteloes de Cepeda	PT	Castelões de Cepeda
+Center Line	US
+Congonhinhas	BR
+Cosolapa	MX
+Castleknock	IE
+Cheviot	US
+Cappelle-la-Grande	FR
+Churton Park	NZ
+Chaponost	FR
+Colyton	AU
+Carhaix-Plouguer	FR
+Campo Florido	CU
+Congaz	MD
+Croton-on-Hudson	US
+Charles Village	US
+Castenedolo	IT
+Corbii Mari	RO
+Cariati	IT
+Concord	CA
+Claymont	US
+Colditz	DE
+Conover	US
+Coolangatta	AU
+Camisano Vicentino	IT
+Chontaul	RU
+Chhurikala	IN
+Cotacachi	EC
+Campo Maior	PT
+Castle Shannon	US
+Chinniyampalaiyam	IN	Chinniyampālaiyam
+Chatibor Gaon	IN
+Chaboksar	IR	Chāboksar
+Coaldale	CA
+Cave	IT
+Clontarf	AU
+Cisneros	CO
+Coronel Murta	BR
+Castelleone	IT
+Crete	US
+Chainpur	IN
+Chocianow	PL	Chocianów
+Cambourne	GB
+Congress Heights	US
+Ceret	FR
+Chisineu-Cris	RO	Chişineu-Criş
+Colonial Acres	CA
+Coluna	BR
+Copoya	MX
+Chestnut Ridge	US
+Cayirhan	TR	Çayırhan
+Calvinia	ZA
+Chah-e Jamal	IR	Chāh-e Jamāl
+Chitalwana	IN	Chītalwāna
+Coccaglio	IT
+Claix	FR
+Covelong	IN
+Crozon	FR
+Cabries	FR	Cabriès
+Cebazat	FR	Cébazat
+Casapulla	IT
+Chennasamudram	IN
+Clyde North	AU
+Clayton West	GB
+Chiajna	RO
+Coronel Moldes	AR
+Carrara San Giorgio	IT
+Cordova Bay	CA
+Chinacla	HN
+Cezarina	BR
+Carnieres	BE	Carnières
+Chubin Dar	IR	Chūbīn Dar
+Campo Limpo de Goias	BR	Campo Limpo de Goiás
+Cedar Valley	CA
+City of London	GB
+Castro del Rio	ES	Castro del Río
+Castelnuovo Rangone	IT
+Caerleon	GB
+Chiasso	CH
+Cabezon de la Sal	ES	Cabezón de la Sal
+Cutrofiano	IT
+Cudalbi	RO
+Caspe	ES
+Chorvatsky Grob	SK	Chorvátsky Grob
+Chain Singh Patti	IN
+Charters Towers	AU
+Cazorla	ES
+Claremont	AU
+Clusone	IT
+Chazuta	PE
+Central Moncton	CA
+Chirnogi	RO
+Challapata	BO
+Campillos	ES
+Casamicciola Terme	IT
+Chyorny Yar	RU
+Cruzeta	BR
+Cepin	HR	Čepin
+Chelsea	CA
+Cunningham	GB
+Cuggiono	IT
+Cumhuriyet Mahallesi	TR
+Carnauba dos Dantas	BR	Carnaúba dos Dantas
+Camacha	PT
+Cheat Lake	US
+Collecchio	IT
+Cotnari	RO
+Ciudad Camargo	MX
+Chishang	TW
+Cutro	IT
+Camutanga	BR
+Chelas	PT
+Cavallino	IT
+Chene-Bourg	CH	Chêne-Bourg
+Chirkey	RU
+Caqueza	CO	Cáqueza
+Cajueiro da Praia	BR
+Chalfont St Giles	GB
+Conshohocken	US
+Casale sul Sile	IT
+Castelli	AR
+Cumberland Hill	US
+Campeni	RO	Câmpeni
+Carnegie	US
+Canterbury	AU
+Cloverdale	AU
+Cherry Orchard	IE
+Camp Hill	US
+Capljina	BA	Čapljina
+Carnforth	GB
+Chandler	CA
+Coulaines	FR
+Crestwood Village	US
+Colonie	US
+Colares	PT
+Coppenbruegge	DE	Coppenbrügge
+Comines	BE
+Chintapalle	IN
+Cushing	US
+Calumet Park	US
+Cherpu	IN
+Corod	RO
+Canto del Llano	PA
+Creston	US
+Crediton	GB
+Crewkerne	GB
+Camingawan	PH
+Cameron Park	AU
+Canal Winchester	US
+Caribou	US
+Castelu	RO
+Catmon	PH
+Cataingan	PH
+Chippendale	AU
+Cullompton	GB
+Carryduff	GB
+Concepcion de Ataco	SV	Concepción de Ataco
+Celaliye	TR	Celâliye
+Chicalim	IN
+Crookston	US
+Cachoeira Dourada	BR
+Candeal	BR
+Caoping	CN
+Ciekurkalns	LV	Čiekurkalns
+Campanilla	PR
+Calden	DE
+Cocorit	MX	Cócorit
+Ciudad Guerrero	MX
+Candelo	IT
+Chandrapada	IN
+Chonan	JP	Chōnan
+Changsheng	CN
+Condom	FR
+Collaroy	AU
+Carl Junction	US
+Changlingpi	CN
+Comana	RO
+Castellet	ES
+Cernosice	CZ	Černošice
+Cherikov	BY
+Cobena	ES	Cobeña
+Casillas	GT
+Centennial Place	CA
+Cuichapa	MX
+Cabras	IT
+Coutras	FR
+Colipapa	PH
+Chissamba	AO
+Coristanco	ES
+Chilchota	MX
+Castegnato	IT
+Cicuco	CO
+Checy	FR	Chécy
+Cornedo Vicentino	IT
+Colenso	ZA
+Croydon North	AU
+Cfi-Baroko	CI
+Clarens	ZA
+Colinton	GB
+Cinarcik	TR	Çınarcık
+Costa Teguise	ES
+Corralejos	ES
+Cornesti	RO	Corneşti
+Chogoria	KE
+Cerro de Ortega	MX
+Ciudad Coahuila	MX
+Cristo	IT
+Cheswolde	US
+Choconta	CO	Chocontá
+Clear Lake	US
+Clowne	GB
+Cartagena del Chaira	CO	Cartagena del Chairá
+Center Moriches	US
+Cubati	BR
+Cee	ES
+Corella	ES
+Ciudad de Jocotitlan	MX	Ciudad de Jocotitlán
+Coronel Vidal	AR
+Curno	IT
+Chashniki	BY
+Cornillon	HT
+Confederation Park	CA
+Catalina	US
+Culianin	PH
+Chibougamau	CA
+Coburg North	AU
+Cabeceiras	BR
+Chantepie	FR
+Cesson	FR
+Ct 0014	CA
+Cuautlapan	MX	Cuautlapán
+Cuyo	PH
+Chinameca	MX
+Cordisburgo	BR
+Cordeiros	BR
+Csomor	HU	Csömör
+Castillos	UY
+Castel Bolognese	IT
+Charhoi	PK
+Chantongia	IN
+Cumbal	CO
+Canyon Springs	CA
+Chauvigny	FR
+Chester Springs	US
+Corumbiara	BR
+Connellsville	US
+Cromer	AU
+Coxen Hole	HN
+Caorle	IT
+Camlachie	CA
+Castlemaine	AU
+Clewiston	US
+Crystal City	US
+Csepel-Szabotelep	HU	Csepel-Szabótelep
+Citrus Hills	US
+Chahal	GT
+Collado Mediano	ES
+Commentry	FR
+Castanheira	BR
+Castelbuono	IT
+Cedeira	ES
+Charles City	US
+Casalgrande	IT
+Cascade Heights	CA
+Calera de Tango	CL
+Cotati	US
+Clarinda	AU
+Canyon Meadows	CA
+Celebration	US
+Carignan	CA
+Calipatria	US
+Capacuaro	MX	Capácuaro
+Centelles	ES
+Coracora	PE
+Campo Largo do Piaui	BR	Campo Largo do Piauí
+Crucero	PE
+Camias	PH
+Curral de Dentro	BR
+Castelnovo di Sotto	IT
+Chojna	PL
+College Park	CA
+Collie	AU
+Cabiate	IT
+Caraa	BR	Caraá
+Chehalis	US
+Corbin	US
+Cohasset	US
+Capbreton	FR
+Carneys Point	US
+Calenberger Neustadt	DE
+Capitol Gateway	US
+Colonia	FM
+Cerese	IT
+Chilon	MX	Chilón
+Canfield	US
+Cesky Brod	CZ	Český Brod
+Chinchinim	IN
+Casteltermini	IT
+Confins	BR
+Cabrils	ES
+Cantanhede	PT
+Chinchilla	AU
+Cairns North	AU
+Chontalpa	MX
+Canalicchio	IT
+Carignano	IT
+Cagnano Varano	IT
+Chuhal	IN
+Chinarli	AZ
+Cristal	BR
+Codegua	CL
+Chagoda	RU
+Cornu Luncii	RO
+Camira	AU
+Cajaruro	PE
+Churapcha	RU
+Clane	IE
+Crieff	GB
+Cheremukhovo	RU	Cherëmukhovo
+Caranan	PH
+Clifton Springs	AU
+Cascade	SC
+Chittarkonda	IN
+Campo Belo do Sul	BR
+Can Picafort	ES
+Cheste	ES
+Cathedral	CA
+Coatepec Harinas	MX
+Caccamo	IT
+Caudan	FR
+Chiavenna	IT
+Conego Marinho	BR	Cônego Marinho
+Cajvana	RO
+Coronation Park	CA
+Cacimbas	BR
+Corte	FR
+Castel di Lama	IT
+Castellamonte	IT
+Chi Lang	VN	Chi Lăng
+Chipoka	MW
+Concepcion del Oro	MX	Concepción del Oro
+Calimera	IT
+Ciacova	RO
+Cojasca	RO
+Chiconi	YT
+Colico Piano	IT
+Cotgrave	GB
+Cabacungan	PH
+Carboneras	ES
+Cabanillas del Campo	ES
+Candas	ES	Candás
+Colakli	TR	Çolaklı
+Castello di Cisterna	IT
+Claudelands	NZ
+Campagnano di Roma	IT
+Colindres	ES
+Colmenarejo	ES
+Conkal	MX
+Cornubia	AU
+Castellane	FR
+Ciudad Cerralvo	MX
+Claro dos Pocoes	BR	Claro dos Poções
+Carnate	IT
+Chornobay	UA
+Cervello	ES	Cervelló
+Cougar Ridge	CA
+Chuarrancho	GT
+Catoosa	US
+Cut-cut Primero	PH
+Chikola	RU
+Cuapiaxtla de Madero	MX
+Cabramatta West	AU
+Commercy	FR
+Cottesloe	AU
+Chechen-Aul	RU
+Clarin	PH
+Columbia Hills	CA
+Cordun	RO
+Castiglione Olona	IT
+Coimbra	BR
+Cuero	US
+Caerano di San Marco	IT
+Colorno	IT
+Central do Maranhao	BR	Central do Maranhão
+Chhuikhadan	IN	Chhuīkhadān
+Chichicapa	MX
+Copalau	RO	Copălău
+Cimitile	IT
+Corredor	CR
+Carusucan	PH
+Coelbe	DE	Cölbe
+Chelbasskaya	RU
+Chartres-de-Bretagne	FR
+Curti	IT
+Chaadayevka	RU
+Carpinis	RO	Cărpiniş
+Chennamukkapalle	IN
+Char Lakkhipur	BD
+Cove	GB
+Campo do Tenente	BR
+Cerro de San Antonio	CO
+Cuincy	FR
+Cogealac	RO
+Coteau-du-Lac	CA
+Carnoux-en-Provence	FR
+Colombia	CO
+Castel San Giorgio	IT
+Cioranii de Jos	RO
+Cologne	IT
+Chizu	JP
+Catuji	BR
+Canyelles	ES
+Collingwood Park	AU
+Coaticook	CA
+Charnay-les-Macon	FR	Charnay-lès-Mâcon
+Colon	MX	Colón
+Chanal	MX
+Catigua	BR	Catiguá
+Carramar	AU
+Carpenders Park	GB
+Can-asujan	PH
+Caucel	MX
+Chittilapilli	IN
+Chikwawa	MW
+Clementina	BR
+Chealea	KH
+Cabarroguis	PH
+Capim	BR
+Colmenar de Oreja	ES
+Cameron Park Colonia	US
+Chiepo	CI	Chiépo
+Cosereni	RO	Coşereni
+Carentan	FR
+Chatrapatti	IN
+Champigneulles	FR
+Couzeix	FR
+Cashmere	NZ
+Chatillon-sur-Seine	FR	Châtillon-sur-Seine
+Cleator Moor	GB
+Czaplinek	PL
+Criuleni	MD
+Central York	CA
+Cecil Hills	AU
+Constantia	ZA
+Chentian	CN
+Costa del Este	AR
+Copalillo	MX
+Concepcion	BO	Concepción
+Canicattini Bagni	IT
+Casserengue	BR
+Cagayancillo	PH
+Campbellton	CA
+Chinnamanali	IN
+Carinaro	IT
+Cabugao	PH
+Cantagallo	CO
+Camasca	HN
+Coacotla	MX
+Calverton	GB
+Contes	FR
+Cruz Alta	AR
+Cavenago di Brianza	IT
+Coyuca de Catalan	MX	Coyuca de Catalán
+Cammeray	AU
+Coronon	PH
+Charhi	IN
+Cairns City	AU
+Cookhouse	ZA
+Cumhuriyet	TR
+Coacoatzintla	MX
+Cacia	PT
+Carmel Hamlet	US
+Careacu	BR	Careaçu
+Cleja	RO
+Ciboure	FR
+Celestun	MX	Celestún
+Choozhal	IN
+Cubas	ES
+Cholapuram	IN
+Con Son	VN	Côn Sơn
+Cernobbio	IT
+Cacalchen	MX
+Cot	CR
+Chandan Hola	IN
+Ciudad Ayala	MX
+Chalford	GB
+Curuan	PH
+Crescent City	US
+Currambine	AU
+Capri	IT
+Cos Cob	US
+Clackamas	US
+Chynadiyovo	UA
+Carbon-Blanc	FR
+Constantina	ES
+Codigoro	IT
+Cercedilla	ES
+Carosino	IT
+Cuitegi	BR
+Carina Heights	AU
+Chakvi	GE
+Chaleshtar	IR	Chāleshtar
+Church Hill	US
+Campo Real	ES
+Ct 0012	CA
+Cintruenigo	ES	Cintruénigo
+Culcheth	GB
+Casano-Dogana-Isola	IT
+Clarenville	CA
+Chiswell Green	GB
+Cellino San Marco	IT
+Cayyolu	TR	Çayyolu
+Conquista	BR
+Cernovice	CZ	Černovice
+Calarasi	RO	Călăraşi
+Clifton Heights	US
+Chemille-Melay	FR	Chemillé-Melay
+Cedarhurst	US
+Clairton	US
+Crevedia	RO
+Cassolnovo	IT
+Casatenovo	IT
+Carlos Tejedor	AR
+Celinac	BA	Čelinac
+Cooloongup	AU
+Combani	YT
+Comercinho	BR
+Cambridge Park	AU
+Casabianca	CO
+Colombia	BR	Colômbia
+Cabeceira Grande	BR
+Cateel	PH
+Curarrehue	CL
+Cangas de Onis	ES	Cangas de Onís
+Copala	MX
+Cootamundra	AU
+Cologny	CH
+Country Hills West	CA
+Crissier	CH
+Courtry	FR
+Canicado	MZ	Caniçado
+Champagne-sur-Seine	FR
+Clifton Hill	AU
+Chui	BR	Chuí
+Caicara	BR	Caiçara
+Ct 0003	CA
+Chapel en le Frith	GB
+Cordoba	CO	Córdoba
+Cinkota	HU
+Chengappalli	IN
+Cimice	CZ	Čimice
+Cognin	FR
+Cosala	MX	Cosalá
+Ceiba	PR
+Chanari	IN	Chanāri
+Cochituate	US
+Colina	ES
+Corlim	IN
+Chhloung	KH
+Currimundi	AU
+Capetinga	BR
+Campamento	HN
+Chapelhall	GB
+Cooma	AU
+Crockett	US
+Copainala	MX	Copainalá
+Cesano	IT
+Chautla	MX
+Cherry Hills Village	US
+Cerano	MX
+Cosmesti	RO	Cosmeşti
+Catasauqua	US
+Caramutan	PH
+Carapelle	IT
+Corni	RO
+Cents	LU
+Cinarli	AZ	Çinarlı
+Constancia	MX
+Currie	GB
+Cerano	IT
+Champion Heights	US
+Cofradia	MX	Cofradía
+Cacilhas	PT
+Colombelles	FR
+Castrezzato	IT
+Corbie	FR
+Cheverly	US
+Chadoora	IN
+Castroville	US
+Clisson	FR
+Cormontreuil	FR
+Caloto	CO
+Chakari	ZW
+Caibiran	PH
+Covedale	US
+Calugareni	RO	Călugăreni
+City Beach	AU
+Camarinas	ES	Camariñas
+Ct 0011	CA
+Cristalandia	BR	Cristalândia
+Carry-le-Rouet	FR
+Copceac	MD
+Cambuga	PH
+Cocalinho	BR
+Corrimal	AU
+Cynthiana	US
+Chlorakas	CY	Chlórakas
+Corry	US
+Castle Donington	GB
+Cox	ES
+Cumberland	CA
+Condor	BR
+Ciprian Porumbescu	RO
+Chirilagua	SV
+Cala Rajada	ES
+Cocal dos Alves	BR
+Chermside West	AU
+Camp Swift	US
+Cuambog	PH
+Cherryville	IE
+Carapan	MX
+Concord West	AU
+Countesthorpe	GB
+Cori	IT
+Carrazeda de Anciaes	PT	Carrazeda de Anciães
+Chidiga	IN
+Conde-sur-Noireau	FR	Condé-sur-Noireau
+Cherry Valley	US
+Cambara do Sul	BR	Cambará do Sul
+Capayan	AR	Capayán
+Chorbogh	TJ
+Cayang	PH
+Casteggio	IT
+Carine	AU
+Copan Ruinas	HN	Copán Ruinas
+Caussade	FR
+Ciudad General Teran	MX	Ciudad General Terán
+Capitol Hill	CA
+Castillo	DO
+Coalisland	GB
+Chaat	LB
+Canutillo	US
+Chota Haibor	IN
+Ciaculli	IT
+Caibi	BR
+Chabeuil	FR
+Coxcatlan	MX	Coxcatlán
+Carlisle	AU
+Carmignano di Brenta	IT
+Casapesenna	IT
+Cenes de la Vega	ES
+Candido Godoi	BR	Cândido Godói
+Caicara do Norte	BR	Caiçara do Norte
+Columbiana	US
+Calderara di Reno	IT
+Canitar	BR
+Corte Franca	IT
+Carlstadt	US
+Cappeln	DE
+Chateaugiron	FR	Châteaugiron
+Chervonohryhorivka	UA
+Clyde	US
+Cabadiangan	PH
+Courdimanche	FR
+Calodyne	MU
+Cuite de Mamanguape	BR	Cuité de Mamanguape
+Chavinda	MX
+Crescent Heights	CA
+Crikvenica	HR
+Chepica	CL	Chépica
+Changlang	IN
+Chikjajur	IN	Chikjājūr
+Campogalliano	IT
+Crasna	RO
+Culaba	PH
+Conley	US
+Cullowhee	US
+Chakkarappalli	IN	Chakkārappalli
+Cilaos	RE
+Caneva	IT
+Castelcovati	IT
+Cefa	RO
+Caatiba	BR
+Courcelles-les-Lens	FR	Courcelles-lès-Lens
+Chiwan	CN
+Cofradia de Juarez	MX	Cofradía de Juárez
+Candoni	PH
+Caloundra West	AU
+Collepasso	IT
+Carlton North	AU
+Chirongui	YT
+Central de Minas	BR
+Cold Spring	US
+Cabezas	MX
+Cleon	FR	Cléon
+Cadelbosco di Sopra	IT
+Chianciano Terme	IT
+Chikhlakasa	IN	Chikhlākasa
+Chatillon-sur-Seiche	FR	Châtillon-sur-Seiche
+Colonia do Gurgueia	BR	Colônia do Gurguéia
+Cobram	AU
+Catral	ES
+Camp Flora	PH
+Clair Hills	CA
+Coronel Bicaco	BR
+Cherlopalle	IN
+Carolina Beach	US
+Corrego Fundo	BR	Córrego Fundo
+Castleridge	CA
+Chai Buri	TH
+Cagdas	TR	Çağdaş
+Cuatro Vientos	ES
+Calamonte	ES
+Cao Thuong	VN	Cao Thượng
+Cana	SK	Čaňa
+Cosrou	CI
+Cannonvale	AU
+Cabatuan	PH
+Concordia	MF
+Childress	US
+Caluula	SO
+Calonne-Ricouart	FR
+Choiseul	LC
+Cospicua	MT
+Chhura	IN
+Corund	RO
+Clarion	US
+Camalau	BR	Camalaú
+Chutove	UA
+Chippawa	CA
+Chale	BR	Chalé
+Camucia-Monsigliolo	IT
+Camyuva	TR	Çamyuva
+Chatelaillon-Plage	FR	Châtelaillon-Plage
+Chatenoy-le-Royal	FR	Châtenoy-le-Royal
+Chrastava	CZ
+Chievres	BE	Chièvres
+Castel Madama	IT
+Czarne	PL
+Cambria	US
+Chelno-Vershiny	RU
+Cha Preta	BR	Chã Preta
+Chicxulub Puerto	MX
+Concepcion Tutuapa	GT	Concepción Tutuapa
+Chapultepec	MX
+Crescentino	IT
+CPF	YE
+Cedar Cove	CA
+Chapayev	KZ
+Cherepanova Hora	UA
+Copacabana	BO
+Cova da Moura	PT
+Castelsardo	IT
+Cinquefrondi	IT
+Cisterniga	ES	Cistérniga
+Calabugao	PH
+Centenary Heights	AU
+Coulogne	FR
+China	JP
+Cut Off	US
+Cherryville	US
+Chaka	KE
+Ciudad de Cuetzalan	MX
+Cogoleto	IT
+Chickasaw	US
+Ceparana-Carpena	IT
+Camaligan	PH
+Chalonnes-sur-Loire	FR
+Cabcaben	PH
+Ciorescu	MD
+Ciupercenii Noi	RO
+Crumlin	GB
+Corcova	RO
+Chicomuselo	MX
+Chittanda	IN
+Cedarbrae	CA
+Colusa	US
+Caruthersville	US
+Can-Avid	PH
+Collombey	CH
+Cesmeli	TR	Çeşmeli
+Cocoa West	US
+Castuera	ES
+Chintalavalasa	IN
+Capraia e Limite	IT
+Culianan	PH
+Chelur	IN	Chelūr
+Cetate	RO
+Cannington	AU
+Claver	PH
+Cles	IT
+Cottenham	GB
+Charles Town	US
+Carrizo Springs	US
+Cabanas	CU	Cabañas
+Castel di Sangro	IT
+Campina das Missoes	BR	Campina das Missões
+Ceyrat	FR
+Cholul	MX
+Coronel Juan Sola	AR	Coronel Juan Solá
+Crafton	US
+Cha de Alecrim	CV	Chã de Alecrim
+Chesapeake Beach	US
+Capiovi	AR	Capioví
+Chatrud	IR	Chatrūd
+Candelaria Arenas	PR
+Country Homes	US
+Contulmo	CL
+Chavar	IR	Chavār
+Colinas del Roble	MX
+Cranbrook	AU
+Castro	ES
+Carterville	US
+Chhnok Tru	KH
+Chernihivka	UA
+Cabano	PH
+Chela	AO
+Cerrito	BR
+Coco	PR
+Cormons	IT
+Castries	FR
+Chateau-Renault	FR	Château-Renault
+Chesma	RU
+Clinton	AU
+Crnici	BA	Crnići
+Corcolle	IT
+Cestepe	TR	Çeştepe
+Callington	GB
+Cheshire Village	US
+Carnarvon	ZA
+Cuetzalan	MX
+Cambiano	IT
+Carapegua	PY	Carapeguá
+Cheraw	US
+Condon	AU
+Chadron	US
+Coatepeque	SV
+Carrick-on-Suir	IE
+Cellole	IT
+Calafindesti	RO	Calafindeşti
+Callenberg	DE
+Concepcion Jolalpan	MX	Concepción Jolalpan
+Coltauco	CL
+Caldas Brandao	BR	Caldas Brandão
+Cancale	FR
+Ciftlikkoey	TR	Çiftlikköy
+Chegunta	IN
+Copalnic Manastur	RO	Copalnic Mănăştur
+Cisternino	IT
+Csepel-Kertvaros	HU	Csepel-Kertváros
+Chalantapara Pt IV	IN
+Clover	US
+Caldiero	IT
+Corral de Almaguer	ES
+Caselle	IT
+Ceprano	IT
+Campbell Bay	IN
+Citra	US
+Caulfield	AU
+Cuanala	MX	Cuanalá
+Center	US
+Chietla	MX
+Caldelas	PT
+Coedpoeth	GB
+Colovale	IN
+Courthezon	FR	Courthézon
+Chipping Norton	GB
+Citluk	BA	Čitluk
+Cumming	US
+Craigie	AU
+Cochirleanca	RO
+Chorbane	TN
+Chornukhyne	UA
+Coqueiro Seco	BR
+Cornuda	IT
+Casorate Sempione	IT
+Ct 0013	CA
+Chevreuse	FR
+Corunna	CA
+Castro de Rei	ES
+Chagny	FR
+Cournonterral	FR
+Csurgo	HU	Csurgó
+Chatel-Guyon	FR	Châtel-Guyon
+Claxton Bay	TT
+Corona de Tucson	US
+Cavalaire-sur-Mer	FR
+Chadiza	ZM
+Chinchon	ES	Chinchón
+Costa Calma	ES
+Ciserano	IT
+Carlinville	US
+Casey	AU
+Cockenzie	GB
+Comandante Fontana	AR
+Ct 0007	CA
+Cammarata	IT
+Chelm Slaski	PL	Chełm Śląski
+Cheremshan	RU
+Chandra	KM
+Csorvas	HU	Csorvás
+Carmen de Apicala	CO	Carmen de Apicalá
+Cavaria Con Premezzo	IT
+Chanar Ladeado	AR	Chañar Ladeado
+Chinnachintakunta	IN
+Cataraqui North	CA
+Coursan	FR
+Caraubas do Piaui	BR	Caraúbas do Piauí
+Corujeira de Dentro	PT
+Colonia Menno	PY
+Corbeni	RO
+Cenxi	CN
+Coral Springs	CA
+Cankuzo	BI
+Chlumec nad Cidlinou	CZ
+Cunewalde	DE
+Calwell	AU
+Carregal do Sal	PT
+Chartersville	CA
+Chumbicha	AR
+Constanti	ES	Constantí
+Chak Three Ten Left	PK
+Chitkul	IN
+Coopers Plains	AU
+Charlemagne	CA
+Cabeza del Buey	ES
+Coraopolis	US
+Cilavegna	IT
+Creston	CA
+Callingwood South	CA
+Cipotanea	BR	Cipotânea
+Convoy Place	CA
+Cessole	FR
+Chenar Village	IN
+Combee Settlement	US
+Carapur	IN
+Chateau-du-Loir	FR	Château-du-Loir
+Crozet	US
+Carloforte	IT
+Chubar	IR	Chūbar
+Calinog	PH
+Cawayan	PH
+Change	FR	Changé
+Colorines	MX
+Capena	IT
+Carcare	IT
+Czaniec	PL
+Celanova	ES
+Chichimila	MX
+Colnbrook	GB
+Corsano	IT
+Carral	ES
+Campanario	ES
+Columbio	PH
+Couto Magalhaes	BR	Couto Magalhães
+Caleta de Carquin	PE	Caleta de Carquín
+Canejan	FR	Canéjan
+Century City	US
+Chocznia	PL
+Chaah Bahru	MY
+Centerport	US
+Campo Marzio	IT
+Cristesti	RO	Cristeşti
+Chipping Sodbury	GB
+Calvi Risorta	IT
+Celica	EC
+Cumiana	IT
+Caxingo	BR	Caxingó
+Crnomelj	SI	Črnomelj
+Ceggia	IT
+Coal City	US
+Canal Fulton	US
+Cullar-Vega	ES	Cúllar-Vega
+Cannon Hill	AU
+Chambarak	AM
+Chepelare	BG
+Calvi	FR
+College Heights	CA
+Ceska Kamenice	CZ	Česká Kamenice
+Catas Altas	BR
+Chinnor	GB
+Colceag	RO
+Canta	TR	Çanta
+Chak Hundred One	PK
+Caiua	BR	Caiuá
+Carugo	IT
+Cavezzo	IT
+Cairima	CN
+Cerro Gordo	MX
+Chernyshkovskiy	RU
+Chamberlayne	US
+Campo Gallo	AR
+Comstock Northwest	US
+Chavannes	CH
+Candiolo	IT
+Choroszcz	PL
+Chudniv	UA
+Cham Golak	IR
+Connell	US
+Chong Kal	KH	Chŏng Kal
+Chulissheri	IN	Chulisshēri
+Casarza Ligure	IT
+Chamaz Koti	IR	Chamāz Kotī
+Chiuduno	IT
+Crucilandia	BR	Crucilândia
+Czerwonak	PL
+Cebuano	PH
+Chukhloma	RU
+Cabanglasan	PH
+Cookham	GB
+Chicoana	AR
+Clarinda	US
+Canberra City	AU
+Colby	US
+Creswell	GB
+Chuganwan	IN	Chugānwān
+Cosesti	RO	Coşeşti
+Conceicao do Para	BR	Conceição do Pará
+Coka	RS	Čoka
+Carta	RO	Cârţa
+Christies Beach	AU
+Caimancito	AR
+Ceska Skalice	CZ	Česká Skalice
+Corigliano Calabro	IT
+Comisani	RO	Comişani
+Coroados	BR
+Cuntis	ES
+Ceroux-Mousty	BE	Céroux-Mousty
+Chisasibi	CA
+Chelsea Heights	AU
+Calera Chica	MX
+Cedro de Sao Joao	BR	Cedro de São João
+Can Pastilla	ES
+Casariche	ES
+Confey	IE
+Chernolesskoye	RU
+Cadale	SO
+Chateaulin	FR	Châteaulin
+Cooranbong	AU
+Chambourcy	FR
+Chadibe	BW
+Cranfield	GB
+Crepaja	RS
+Camerano	IT
+Calumbi	BR
+Cheerful Garden	HK
+Contra Costa Centre	US
+Chateaubourg	FR	Châteaubourg
+Combourg	FR
+Chauparan	IN	Chaupāran
+Chathirareddipatti	IN
+Chapulco	MX
+Caiuti-Sat	RO	Căiuţi-Sat
+Candola	IN
+Carnago	IT
+Changsari	IN	Chāngsāri
+Ciocanesti	RO	Ciocăneşti
+Cabixi	BR
+Copsa Mica	RO	Copşa Mică
+Carpenter Hill	PH
+Castiglione del Lago	IT
+Cookshire-Eaton	CA
+Caesarea	IL
+Cave Creek	US
+Caianu Mic	RO	Căianu Mic
+Cape May Court House	US
+Chennagiri	IN
+Cwmafan	GB
+Cabaceiras	BR
+Cotusca	RO	Coţuşca
+Chistoozernoye	RU	Chistoozërnoye
+Calistoga	US
+Certeze	RO
+Corbasca	RO
+Calderitas	MX
+Celaru	RO
+Cheylus	TN
+Cajititlan	MX	Cajititlán
+Cerro Azul	AR
+Corowa	AU
+Cercado Abajo	DO
+Camposano	IT
+Comblain-au-Pont	BE
+Costa de Araujo	AR
+Cross Country	US
+Caiana	BR
+Cabo Ruivo	PT
+Cardigan	GB
+Carpenter	US
+Chapelizod	IE
+Chiscani	RO
+Coevering	NL
+Cahaba Heights	US
+Collegeville	US
+Cedarville	ZA
+Campinas do Sul	BR
+Cambiago	IT
+Calibutbut	PH
+Cherra	IN
+Caboolture South	AU
+Cullinan West	HK
+Cana Verde	BR
+Capranica	IT
+Chudei	UA
+Crisolita	BR	Crisólita
+Casebrook	NZ
+Charlestown	ZA
+Csakvar	HU	Csákvár
+Crofton	GB
+Casas Grandes	MX
+Cornebarrieu	FR
+Caturite	BR	Caturité
+Curral de Cima	BR
+Currans Hill	AU
+Caranguejeira	PT
+Capel Sound	AU
+Chak Nur	IN
+Clapiers	FR
+Chiba	CN
+Chasse-sur-Rhone	FR	Chasse-sur-Rhône
+Castro Pretorio	IT
+Christie Downs	AU
+Cardona	ES
+Csenger	HU
+Coralici	BA	Ćoralići
+Crossett	US
+Concordia	US
+Cochem	DE
+Cellamare	IT
+Coolbellup	AU
+Charo	MX
+Ceptura de Sus	RO
+Caluso	IT
+Cumadcad	PH
+Clayton Park	CA
+Camp Pendleton North	US
+Chemerivtsi	UA
+Cheddar	GB
+Creswell	US
+Calcinelli	IT
+Cala Millor	ES
+Coolidge Corner	US
+Capellades	ES
+Caturai	BR	Caturaí
+Caversham	AU
+Corbu	RO
+Casorezzo	IT
+Couva	TT
+Chackbay	US
+Calilegua	AR
+Cervantes	AR
+Chropyne	CZ	Chropyně
+Carnota	ES
+Cato Ridge	ZA
+Chyne	CZ	Chýně
+Curcani	RO
+Charles Hill	BW
+Conduaga	PH
+Cromwell	NZ
+Curtin	AU
+Chikhaldara	IN
+Capinota	BO
+Calcinate	IT
+Ceriale	IT
+Ceriano Laghetto	IT
+Chardon	US
+Chimore	BO	Chimoré
+Corlette	AU
+Chernyshevskiy	RU
+Caltzontzin	MX
+Chiri-Yurt	RU
+Canturay	PH
+Cosio Valtellino	IT
+Calitzdorp	ZA
+Castiglione Torinese	IT
+Craon	FR
+Cerda	IT
+Cruz	PT
+Cotronei	IT
+Cristalia	BR	Cristália
+Cacabelos	ES
+Chehimet Nord	TN
+Carmi	US
+Coronel Ezequiel	BR
+Chabana	JP
+Champdore	CA	Champdoré
+Cessange	LU
+Canzo	IT
+Chandrapur Baghicha	IN
+Cerasu	RO	Ceraşu
+Chistyye Bory	RU
+Cuengues	TR	Çüngüş
+Chentian Village	CN
+Camindangan	PH
+Chabany	UA
+Chad	RU
+Colona	US
+Chene Feuillu	FR	Chêne Feuillu
+Cumbitara	CO
+Cagli	IT
+Charingia Gaon	IN
+Chatel-Saint-Denis	CH	Châtel-Saint-Denis
+Chik	RU
+Chestertown	US
+Columbia Falls	US
+Czempin	PL	Czempiń
+Catablan	PH
+Camilla	US
+Castro Marim	PT
+Capula	MX
+Churchill Park	CA
+Corral	CL
+Camp Diable	MU
+Carrigtwohill	IE
+Cudillero	ES
+Cavnic	RO
+Cold Spring Harbor	US
+Cace	TM	Çaçe
+Cidra	PR
+Cornetu	RO
+Candeleda	ES
+Chalchihuapan	MX
+Calliope	AU
+Casteljaloux	FR
+Castillo de Locubin	ES	Castillo de Locubín
+Campbell	AU
+Cucq	FR
+Caparao	BR	Caparaó
+Childersburg	US
+Chisholm	AU
+Carhuaz	PE
+Cobquecura	CL
+Cosmopolitan Estate	HK
+Carrickmacross	IE
+Champion	BE
+Cherokee	US
+Contwig	DE
+Chembagaramanpudur	IN	Chembagarāmanpudūr
+Caponago	IT
+Creel	MX
+Cosoveni	RO	Coşoveni
+Cerceda	ES
+Cuyamel	HN
+Calubcub Dos	PH
+Ceglie del Campo	IT
+Celarevo	RS	Čelarevo
+Caseara	BR
+Comoapan	MX
+Conklin	US
+Calolbon	PH
+Citlaltepec	MX	Citlaltépec
+Chemodanovka	RU
+Carey Park	AU
+Cradley Heath	GB
+Chak Pindi	PK
+College Park	CN
+Copthorne	GB
+Corrego Grande	BR
+Cockburn Town	TC
+Ciudad de la Paz	GQ

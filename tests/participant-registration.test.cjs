@@ -120,7 +120,7 @@ test("update API only edits recovery-authenticated participant, no insert or his
   }}
   const module={exports:{}},env={VERCEL_ENV:"preview",TF_PARTICIPANT_REGISTRATION_ENABLED:"1",DATABASE_URL:"mock"};
   const source=fs.readFileSync(path.join(__dirname,"../api/participant-register.js"),"utf8");
-  vm.runInNewContext(source,{module,process:{env},console,require:x=>x==="pg"?{Client}:x.includes("compete-sync")?require("../lib/compete-sync.cjs"):require("../lib/participant-registration.cjs")});
+  vm.runInNewContext(source,{module,process:{env},console,require:x=>x==="pg"?{Client}:x.includes("compete-sync")?require("../lib/compete-sync.cjs"):x.includes("profile-connect")?require("../lib/profile-connect.cjs"):require("../lib/participant-registration.cjs")});
   async function send(body,origin="https://preview.example"){const out={setHeader(){},status(s){this.code=s;return this;},json(v){this.body=v;return this;}};
     await module.exports({method:"POST",headers:{host:"preview.example",origin,"content-type":"application/json"},body},out);return out;}
   const update={action:"update",token,profile:{...profile,age:32}};

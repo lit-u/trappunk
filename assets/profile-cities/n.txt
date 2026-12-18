@@ -1,0 +1,2531 @@
+Nanjing	CN
+New York City	US
+Nanning	CN
+Nairobi	KE
+New Taipei City	TW
+New Territories	HK
+Ningbo	CN
+Nanhai	CN
+Navi Mumbai	IN
+Nagpur	IN
+Nanchang	CN
+Nagoya	JP
+Nantong	CN
+Nanchong	CN
+Nanyang	CN
+Novosibirsk	RU
+Nashik	IN
+Najafgarh	IN
+Niamey	NE
+Nizhniy Novgorod	RU
+Neijiang	CN
+Nowrangapur	IN
+Nouakchott	MR
+Nay Pyi Taw	MM
+Naples	IT
+Natal	BR
+Nova Iguacu	BR	Nova Iguaçu
+Naucalpan de Juarez	MX	Naucalpan de Juárez
+Narela	IN
+Niigata	JP
+Nampula	MZ
+Namangan	UZ
+Nashville	US
+New South Memphis	US
+Ndola	ZM
+New Kingston	JM
+Nha Trang	VN
+Nakuru	KE
+Nyala	SD
+Nasiriyah	IQ
+Nanded	IN
+Nellore	IN
+Novokuznetsk	RU
+Niluefer	TR	Nilüfer
+Nansana	UG
+Nuremberg	DE
+Niteroi	BR	Niterói
+Naberezhnyye Chelny	RU
+Newcastle	AU
+Najran	SA	Najrān
+Nishinomiya	JP
+Najaf	IQ
+Nanping	CN
+Nova Vida	AO
+Nazret	ET	Nazrēt
+Nam GJinh	VN	Nam Định
+Ningde	CN
+Nuevo Laredo	MX
+Nagasaki	JP
+Newcastle	ZA
+Nizhny Tagil	RU
+Nagano	JP
+Natore	BD
+Nara-shi	JP
+Nawabshah	PK
+New Orleans	US
+Nanqiao	CN
+Neiva	CO
+Nakano	JP
+Nice	FR
+Nukus	UZ
+Nantes	FR
+Nottingham	GB
+New Delhi	IN
+Naha	JP
+New Cairo	EG
+Nizamabad	IN	Nizāmābād
+Nghi Son	VN	Nghi Sơn
+Newcastle upon Tyne	GB
+Noida	IN
+Newark	US
+Narsingdi	BD
+Neihu	TW
+Nagar Naluakot	BD	Nagar Naluākot
+Nagaoka	JP
+Nogales	MX
+Nianbo	CN
+North Shore	NZ
+Nada	CN
+Nunoa	CL	Ñuñoa
+Novo Hamburgo	BR
+Naihati	IN	Naihāti
+Nis	RS	Niš
+Navotas	PH
+Northampton	GB
+Nizhnevartovsk	RU
+Novorossiysk	RU
+Navegantes	AO
+Nacala	MZ
+Nalchik	RU
+Neyagawa	JP
+Nagarpur	BD	Nāgarpur
+Ngaoundere	CM	Ngaoundéré
+Norfolk	US
+Najafabad	IR	Najafābād
+North Las Vegas	US
+Nizhnekamsk	RU
+Neuquen	AR	Neuquén
+Ninh Hoa	VN	Ninh Hòa
+Netanya	IL
+Nassau	BS
+Neue Neustadt	DE
+Nzerekore	GN	Nzérékoré
+Nadiad	IN	Nadiād
+Nagercoil	IN	Nāgercoil
+Narayanganj	BD
+NIA Valencia	PH
+Neyshabur	IR	Neyshābūr
+Novi Sad	RS
+Nazarabad	IR	Naz̧arābād
+Nandyal	IN	Nandyāl
+Novi Beograd	RS
+Nishi-Tokyo-shi	JP
+Nangloi Jat	IN	Nāngloi Jāt
+Nanchuan	CN
+Njeru	UG
+Nawabganj	BD	Nawābganj
+Nicosia	CY
+Nasim Shahr	IR	Nasīm Shahr
+Nasimshahr	IR
+Nagareyama	JP
+Nyingchi	CN
+Naivasha	KE
+Nnewi	NG
+Nova Friburgo	BR
+Numazu	JP
+Newport News	US
+Nepean	CA
+Novozavodskyi	UA
+Neyveli	IN
+Nijmegen	NL
+Nador	MA
+Narashino	JP
+Naga	PH
+Navsari	IN
+Nishio	JP
+Novocherkassk	RU
+Nou Barris	ES
+Nepalgunj	NP
+Niiza	JP
+Neukoelln	DE	Neukölln
+Nazran	RU
+Nkongsamba	CM
+Newport	GB
+Nyzhnodniprovsk	UA
+Newton	CA
+Nong Chok	TH
+Nanpiao	CN
+Nilopolis	BR	Nilópolis
+Nalgonda	IN
+Noda	JP
+Neuss	DE
+Nong Khaem	TH
+Nimes	FR	Nîmes
+Nusantara	ID
+Naperville	US
+Nakhodka	RU
+Nouadhibou	MR
+Nemyshlyanskyi	UA
+Navoiy	UZ
+Nanjin	CN
+Norwich	GB
+Norilsk	RU
+Norzagaray	PH
+Nigel	ZA
+Nor Nork	AM
+Negombo	LK
+Nevinnomyssk	RU
+Narita	JP
+Novomoskovsk	RU
+Narowal	PK
+Nantou	CN
+Nablus	PS
+New Haven	US
+Nankana Sahib	PK
+Nimach	IN
+Novocheboksarsk	RU
+Norman	US
+Newcastle under Lyme	GB
+Neftekamsk	RU
+Nakhon Ratchasima	TH
+Ntuzuma	ZA
+Nzega	TZ
+New Mirpur City	PK
+Nancun	CN
+Niihama	JP
+Nagaon	IN
+North Stamford	US
+Nova Lima	BR
+Nabatiye et Tahta	LB	Nabatîyé et Tahta
+Nobeoka	JP
+Nazilli	TR
+Nanbin	CN
+Narmadapuram	IN
+Nakhon Pathom	TH
+Nyiregyhaza	HU	Nyíregyháza
+Narasaraopet	IN
+Noord	NL
+Noginsk	RU
+Nasushiobara	JP
+Novo-Peredelkino	RU
+Nova Serrana	BR
+Navojoa	MX
+Nagahama	JP
+Nippes	DE
+North Peoria	US
+Neili	TW
+Nefteyugansk	RU
+Novokuybyshevsk	RU
+Navadwip	IN	Navadwīp
+Nandurbar	IN
+Nsukka	NG
+Nguru	NG
+Namur	BE
+Noyabrsk	RU
+North Charleston	US
+Nehe	CN
+Novobavarskyi	UA
+Novo Gama	BR
+Norwalk	US
+Novotroitsk	RU
+Nantou	TW
+Nagaur	IN	Nāgaur
+Nikopol	UA
+Nancy	FR
+Nkpor	NG
+Nagda	IN
+Nkayi	CG
+Nagapattinam	IN
+Ngong	KE
+Nakhon Si Thammarat	TH
+Novara	IT
+Nga Bay	VN	Ngã Bảy
+New Bedford	US
+Novyye Cheremushki	RU	Novyye Cherëmushki
+Negara	ID
+Nyagatare	RW
+Nabire	ID
+Niagara Falls	CA
+Novoshakhtinsk	RU
+Nawada	IN	Nawāda
+Namalombwe	ZM
+Naxcivan	AZ	Naxçıvan
+Nghia GJo	VN	Nghĩa Đô
+Nanxi	CN
+Novopolotsk	BY
+Novogireyevo	RU
+Nemby	PY
+Novyy Urengoy	RU
+Norrkoeping	SE	Norrköping
+Noumea	NC	Nouméa
+Negage	AO
+Njombe	TZ
+Nasinu	FJ
+Nisshin	JP
+Nakonde	ZM
+Nigde	TR	Niğde
+Newmarket	CA
+Namyangju	KR
+Nanaimo	CA
+New Plymouth	NZ
+Nampa	US
+Nyaunglebin	MM
+Nikaia	GR	Níkaia
+Nusaybin	TR
+Nandajie	CN
+Newton	US
+Nuneaton	GB
+Nirmal	IN
+North Vancouver	CA
+Neyyattinkara	IN	Neyyāttinkara
+Nowshera Kalan	PK
+Nashua	US
+Nenjiang	CN
+Newport Beach	US
+Norton	ZW
+Nanterre	FR
+Navegantes	BR
+Nitra	SK
+Nanfeng	CN
+Novi Pazar	RS
+Near North Side	US
+Nanding	CN
+Nakatsu	JP
+Nowy Sacz	PL	Nowy Sącz
+Najibabad	IN	Najībābād
+Ningyang	CN
+Norderstedt	DE
+Nangong	CN
+Nizip	TR
+Nakhon Sawan	TH
+Naqadeh	IR
+Nangen	KR
+Naeso	KR	Naesŏ
+Nianzhuang	CN
+Napa	US
+Neumuenster	DE	Neumünster
+Nyeri	KE
+New Rochelle	US
+Nong Prue	TH
+Nawabganj	IN	Nawābganj
+Netrakona	BD
+Nakatsugawa	JP
+New Westminster	CA
+Natori-shi	JP
+Nchelenge	ZM
+Nikko	JP	Nikkō
+Numan	NG
+Nazareth	IL
+Nabari	JP
+Neelankarai	IN
+Nagina	IN	Nagīna
+Nahavand	IR	Nahāvand
+Nagornyy	RU
+Nevsehir	TR	Nevşehir
+Nam Cheong	HK
+Narnaul	IN
+Nanma	CN
+Necochea	AR
+Negele	ET	Negēlē
+Nea Smyrni	GR	Néa Smýrni
+Nanyuki	KE
+New Britain	US
+Naro-Fominsk	RU
+Nutana Sector	CA
+Nizwa	OM	Nizwá
+Nyvky	UA
+New Braunfels	US
+Nungua	GH
+Nabeul	TN
+Nallur	IN	Nallūr
+Nui Thanh	VN	Núi Thành
+North Richland Hills	US
+Nganjuk	ID
+Northridge	US
+Ninghai	CN
+Nghia Lo	VN	Nghĩa Lộ
+Notre-Dame-de-Grace	CA	Notre-Dame-de-Grâce
+Neubrandenburg	DE
+Nabha	IN	Nābha
+Nahariyya	IL
+Nea Ionia	GR	Néa Ionía
+Nunukan	ID
+Nizhyn	UA
+Neuwied	DE
+North Little Rock	US
+Napier	NZ
+Neryungri	RU
+Nikki	BJ
+Namyang-nodongjagu	KP
+Niitsu-honcho	JP	Niitsu-honchō
+Nurabad	IR	Nūrābād
+Narok	KE
+Nioko I	BF
+North Hollywood	US
+Narutocho-mitsuishi	JP	Narutochō-mitsuishi
+Nawalgarh	IN
+Newtownabbey	GB
+Nong Khai	TH
+New Halfa	SD
+Nago	JP
+North Bergen	US
+Nanlong	CN
+Novaya Balakhna	RU
+Nkwerre	NG
+Nipani	IN	Nipāni
+Nasugbu	PH
+Nokha	IN
+Nyunzu	CD
+Ntoum	GA
+North Miami	US
+Noisy-le-Grand	FR
+North Port	US
+Nagari	IN
+Nioki	CD
+Nianzishan	CN
+Narwana	IN	Narwāna
+Nova Odessa	BR
+Nani Daman	IN
+Nimbahera	IN	Nīmbāhera
+Nandu	CN
+Ngozi	BI
+Nieuwegein	NL
+Neuilly-sur-Seine	FR
+National City	US
+Novoaltaysk	RU
+Nanhu	CN
+Neka	IR	Nekā
+Norfolk County	CA
+North Delta	CA
+Novo Repartimento	BR
+Nagakute	JP
+Nedumangad	IN	Nedumangād
+Nema	MR	Néma
+Nzagi	AO
+Narsimhapur	IN
+North Lakhimpur	IN
+Nerkunram	IN
+Nag Hammadi	EG	Nag Hammâdi
+Narasapur	IN
+Nabaruh	EG	Nabarūh
+Noblesville	US
+Novi	US
+Nuzvid	IN	Nūzvīd
+Nga Nam	VN	Ngã Năm
+Niksic	ME	Nikšić
+Na Di	TH
+Naksalbari	IN	Naksalbāri
+Nonoichi	JP
+New Brunswick	US
+North Hills	US
+Nogata	JP	Nōgata
+Nantai	CN
+Netivot	IL
+Namakkal	IN	Nāmakkal
+Navirai	BR	Naviraí
+Nuevo Casas Grandes	MX
+Novato	US
+Nazarovo	RU
+Naic	PH
+North Chicopee	US
+Narail	BD
+Niort	FR
+Nanzhou	CN
+Narva	EE
+Nelson	NZ
+Normal	US
+Nirgua	VE
+Nuevitas	CU
+Nerupperichchal	IN
+Nihommatsu	JP
+Natitingou	BJ
+Novena	SG
+Naka	JP
+Nayf	AE	Nāyf
+Nueva Guinea	NI
+Nordhorn	DE
+Niono	ML
+Nametil	MZ
+Noshiro	JP
+Nyagan	RU
+Nioro	ML
+Nasirabad	IN	Nasīrābād
+Neu-Ulm	DE
+Nkowakowa	ZA
+Nichinan	JP
+Neubrueck	DE	Neubrück
+Naya Gaon	IN
+Narbonne	FR
+Nanjangud	IN	Nanjangūd
+North La Crosse	US
+Nithari	IN
+Nova Venecia	BR	Nova Venécia
+North Bay	CA
+Ness Ziona	IL
+Nanao	JP
+Nanjian	CN
+Naxi	CN
+Novokhovrino	RU
+Novovladykino	RU
+Nettuno	IT
+Niksar	TR
+Neunkirchen	DE
+Nohar	IN
+Novovolynsk	UA
+Narkatiaganj	IN	Narkatiāganj
+Nageswari	BD
+Naugachhia	IN
+Nova Zabudova	UA
+Niagara Falls	US
+Nsawam	GH
+Niah	MY
+Numancia	ES
+Ningdong	CN
+Nushki	PK
+Nova Andradina	BR
+Nyaung-U	MM
+Nomimachi	JP
+Norala	PH
+Nangal	IN
+Nihtaur	IN
+Nihammatsu	JP
+Nanto	JP
+Nanto-shi	JP
+Nkawkaw	GH
+Nguekhokh	SN	Nguékhokh
+New Brighton	ZA
+Narathiwat	TH
+Nichelino	IT
+Northwich	GB
+Nagykanizsa	HU
+Nysa	PL
+Nga Son	VN	Nga Sơn
+Nawa	SY	Nawá
+Numata	JP
+Nova Mutum	BR
+Nanpeng	CN
+Nakama	JP
+Nellikkuppam	IN
+Nankoku	JP
+Noboribetsu	JP
+Nilambur	IN	Nilambūr
+Nadym	RU
+Nanpara	IN	Nānpāra
+Noveleta	PH
+Neath	GB
+Nawanshahr	IN
+Nayudupet	IN	Nāyudupet
+Nova Darnytsya	UA
+Nocera Inferiore	IT
+Neyriz	IR	Neyrīz
+Nurmijaervi	FI	Nurmijärvi
+Nandikotkur	IN	Nandikotkūr
+Nongzhang	CN
+Nova Kakhovka	UA
+Nandura	IN	Nāndūra
+Naestved	DK	Næstved
+Nidadavole	IN
+Nanjo	JP	Nanjō
+Nansio	TZ
+Nevers	FR
+Natanz	IR	Naţanz
+North Miami Beach	US
+Nordhausen	DE
+North Brunswick	US
+Nonsan	KR
+North Bethesda	US
+Nyaung	MM
+Nova Vicosa	BR	Nova Viçosa
+North Lauderdale	US
+Nilithi	IN
+Newark on Trent	GB
+Nakatogari	JP
+Nogoya	AR	Nogoyá
+Nishifukuma	JP
+Novodvinsk	RU
+North Highlands	US
+Novozybkov	RU
+Naju	KR
+Nettetal	DE
+Naini Tal	IN	Naini Tāl
+Nadi	FJ
+Njoro	KE
+Nueve de Julio	AR
+Nathdwara	IN	Nāthdwāra
+Ndera	RW
+Narayanpet	IN	Nārāyanpet
+Naliang	CN
+Niakoul Rab	SN
+Nebbi	UG
+Naze	JP
+Newburn	GB
+Naryn	KG
+Nong Khae	TH
+New City	US
+Nanmen	CN
+Niendorf	DE
+Naushahra Virkan	PK
+Nowgong	IN
+Naila	IN	Nailā
+Nannambra	IN
+Nowa Sol	PL	Nowa Sól
+Ngaoundal	CM
+Nadapuram	IN	Nādāpuram
+Nurtingen	DE	Nürtingen
+Nanshu	CN
+Ndop	CM
+Nyaungdon	MM
+Nibong Tebal	MY
+Namanyere	TZ
+Nicastro	IT
+Njala	SL
+Novyi Lviv	UA
+Nowshahr	IR
+Norwich	US
+New Berlin	US
+North Shields	GB
+Nalayh	MN
+Nuevo San Carlos	GT
+Nomme	EE	Nõmme
+North Fort Myers	US
+Nejo	ET
+Northglenn	US
+Nguruka	TZ
+Nurpur	IN	Nūrpur
+Noisy-le-Sec	FR
+New Badah	PK
+Ngororero	RW
+Nykoeping	SE	Nyköping
+Nizhneudinsk	RU
+Nalchiti	BD	Nālchiti
+Nishiwaki	JP
+Nattakam	IN
+Nijkerk	NL
+Novo Horizonte	BR
+Nandigama	IN	Nandigāma
+Nueva Rosita	MX
+Nildoh	IN
+Newala Kisimani	TZ
+Nova Olinda do Norte	BR
+Nongthymmai	IN
+Namlea	ID
+Niwai	IN
+Naron	ES	Narón
+Nangli Sakrawat	IN
+Nyahururu	KE
+Novovoronezh	RU
+Newnan	US
+Nelamangala	IN
+Namialo	MZ
+Nosy Varika	MG
+New Achimota	GH
+Nakodar	IN
+Naujoji Vilnia	LT
+Nove Zamky	SK	Nové Zámky
+New Albany	US
+Netishyn	UA
+Nokia	FI
+Niederkassel	DE
+Newton Abbot	GB
+Novokubansk	RU
+Nargund	IN
+Neem ka Thana	IN
+Nilanga	IN
+Naharlagun	IN
+Neduva	IN
+Nishishinminato	JP
+Nuoro	IT
+Novokazalinsk	KZ
+Nesttun	NO
+Nkoranza	GH
+Neu-Isenburg	DE
+North Lawndale	US
+Nusle	CZ
+Ndouci	CI
+New Amsterdam	GY
+Notse	TG	Notsé
+Nanuque	BR
+Nishihara	JP
+Niquelandia	BR	Niquelândia
+Newala	TZ
+Ninove	BE
+Narang Mandi	PK
+Namerikawa	JP
+North Center	US
+Nakhon Phanom	TH
+Nakamura	JP
+Neuilly-sur-Marne	FR
+Nurlat	RU
+Norristown	US
+Nong Bua Lamphu	TH
+Nema Kunku	GM
+Nova Cruz	BR
+Navapur	IN	Navāpur
+Naranjito	EC
+Nagalapuram	IN
+Neefkuceliye	ET
+North Bel Air	US
+Nacogdoches	US
+Navan	IE
+Nagua	DO
+North Providence	US
+Nzega	RW
+Nowy Targ	PL
+Narsipatnam	IN	Narsīpatnam
+Nakaloke	UG
+Northbrook	US
+Naujininkai	LT
+Neuchatel	CH	Neuchâtel
+Naudero	PK
+Nartkala	RU
+Namhkam	MM
+Niangoloko	BF
+Navodari	RO	Năvodari
+Newbury	GB
+North Watford	GB
+Ndibene Dahra	SN	Ndibène Dahra
+Ngur	IN	Ngūr
+Nanjikkottai	IN	Nānjikkottai
+Nienburg	DE
+Nepanagar	IN	Nepānagar
+Nautanwa	IN
+Nagato	JP
+North Ridgeville	US
+Nueva Italia de Ruiz	MX
+Ngudu	TZ
+Nouna	BF
+Nova Russas	BR
+Nuevo Imperial	PE
+Narsinghgarh	IN
+Nurota	UZ
+Natick	US
+Nazare da Mata	BR	Nazaré da Mata
+Namegata	JP
+Neugraben-Fischbek	DE
+Naranjal	EC
+Niederschoenhausen	DE	Niederschönhausen
+Nguigmi	NE
+Nyanza	RW
+North Olmsted	US
+Nkhotakota	MW
+Nisia Floresta	BR	Nísia Floresta
+Nola	CF
+Neuruppin	DE
+Nieuw-Vennep	NL
+Nakhabino	RU
+Nabinagar	BD	Nabīnagar
+Nantan	JP
+Naugatuck	US
+Neubau	AT
+Nova Mamore	BR	Nova Mamoré
+Navarre	US
+Naspur	IN	Nāspur
+Nogent-sur-Marne	FR
+Nemuro	JP
+Niagara	CA
+Nagai	JP
+Na Klang	TH
+Narsampet	IN
+Nasarawa	NG
+Noble Park	AU
+Nahiyat Ghammas	IQ
+Narre Warren South	AU
+Northeim	DE
+Nsoatre	GH
+North Tonawanda	US
+Nungwi	TZ
+New Iberia	US
+Nok Kundi	PK
+Nowshera Cantonment	PK
+Niimi	JP
+Newington	US
+Nyachera	UG
+Nagavaram	IN	Nāgāvaram
+Nanyo	JP	Nanyō
+Neropolis	BR	Nerópolis
+New Tafo	GH
+North Royalton	US
+Nsanje	MW
+Narimasu	JP
+Nam Can	VN	Năm Căn
+Nhamatanda	MZ
+New Bern	US
+Nili	AF	Nīlī
+Nagqu	CN
+Nikulino	RU
+Nyemo	CN	Nyêmo
+Niles	US
+Nicholasville	US
+Naumburg	DE
+Nedumbassery	IN
+Nuozhadu	CN
+North Cowichan	CA
+Nardo	IT	Nardò
+Nalong	CN
+North Chicago	US
+Nirasaki	JP
+Nedumpana	IN
+Nagar Karnul	IN	Nāgar Karnūl
+Nueva Imperial	CL
+Newtownards	GB
+Nelson	GB
+Nawapara	IN	Nawāpāra
+Ner	IN
+Nyabitekeli	RW
+Navolato	MX
+Nakrekal	IN
+New Bani Sewif City	EG
+Nova Santa Rita	BR
+Nahan	IN	Nāhan
+Needham	US
+Nongstoin	IN
+Nasir Abaad	IR
+Nasirshahr	IR
+Norwood	US
+Nazare	BR	Nazaré
+Northampton	US
+Nanga Eboko	CM
+Novobilychi	UA
+Nalut	LY	Nālūt
+Nanya	CN
+Neuburg an der Donau	DE
+Narra	PH
+Novyi Rozdil	UA
+Newburgh	US
+Nhlazatje	ZA
+North Andover	US
+Newton Mearns	GB
+Naujamiestis	LT
+Nuevo Mexico	MX	Nuevo México
+Neukirchen-Vluyn	DE
+North Kingstown	US
+Nalbari	IN	Nalbāri
+Nasirabad	PK
+Newry	GB
+Nong Phai	TH
+Nedroma	DZ
+Neftekumsk	RU
+Nahuala	GT	Nahualá
+Narre Warren	AU
+Nkoteng	CM
+Nova Prata	BR
+Nowy Dwor Mazowiecki	PL	Nowy Dwór Mazowiecki
+Novogrudok	BY
+Novoaleksandrovsk	RU
+Nutley	US
+Ninomiya	JP
+Novo Oriente	BR
+Nuwara Eliya	LK
+Nanminda	IN
+Nayoro	JP
+Naranjito	CU
+New London	US
+Nikolayevsk-on-Amure	RU
+Novelda	ES
+Njombe	CM	Njombé
+Nove Mesto	CZ	Nové Město
+Ndele	CF	Ndélé
+Niederrad	DE
+Nova Soure	BR
+Novo Cruzeiro	BR
+Nur	IR	Nūr
+Niscemi	IT
+Nocchad	IN	Nocchād
+Nkambe	CM
+Naqadah	EG	Naqādah
+Nova Esperanca	BR	Nova Esperança
+Nacimiento	CL
+Nijar	ES	Níjar
+Nizza Millefonti	IT
+Nantuo	CN
+Neckarsulm	DE
+Newton Aycliffe	GB
+Nadbai	IN	Nādbai
+North Creek	US
+Namapa-erati	MZ
+Ngunut	ID
+Norco	US
+Narasannapeta	IN
+Nagarote	NI
+Novo Aripuana	BR	Novo Aripuanã
+Nggosi	SB
+Northolt	GB
+Naduvannur	IN	Naduvannūr
+Novi Ligure	IT
+Nordenham	DE
+Nalhati	IN	Nalhāti
+Neapoli	GR
+New Lenox	US
+Neenah	US
+Novo Progresso	BR
+Nea Filadelfeia	GR	Néa Filadélfeia
+Naruto	JP	Narutō
+Nabua	PH
+Noborito	JP
+Nui Sap	VN	Núi Sập
+Nagar	IN
+New Milton	GB
+Nubl	SY
+Ninohe	JP
+Nakatsukuma	JP
+Navrongo	GH
+Neietsu	KR
+Nileshwar	IN	Nīlēshwar
+Nerekhta	RU
+Nelidovo	RU
+Northcote	AU
+Nacka	SE
+Netphen	DE
+Nepomuceno	BR
+Naubatpur	IN
+Nyuzen	JP	Nyūzen
+Nijverdal	NL
+North Tustin	US
+Nainpur	IN
+Nogi	JP
+Nasukarasuyama	JP
+Norresundby	DK	Nørresundby
+Nielle	CI	Niellé
+Northport	US
+Norden	DE
+Nowa Ruda	PL
+Naphegy	HU
+New Yekepa	LR
+Nan	TH
+Nyalikungu	TZ
+Newton-le-Willows	GB
+Navalgund	IN
+Nieder-Ingelheim	DE
+Nagcarlan	PH
+Nyamira	KE
+Nueva Espana	ES	Nueva España
+Novo Mesto	SI
+North Potomac	US
+Novopavlovsk	RU
+Noordwijk-Binnen	NL
+Nishinippori	JP
+New Smyrna Beach	US
+Newport	US
+Nueva Loja	EC
+Nandgaon	IN	Nāndgaon
+Norton Shores	US
+North Platte	US
+Noord	AW
+Nivelles	BE
+Nola	IT
+North Haven	US
+Nechi	CO	Nechí
+Nanling	CN
+Nuevo Belen	PA	Nuevo Belén
+Nakashibetsu	JP
+Nabinagar	IN	Nabīnagar
+Nasu	JP
+Ntcheu	MW
+Nha Bich	VN	Nha Bích
+Nizhniy Lomov	RU
+Newtonbrook West	CA
+Nasriganj	IN	Nāsriganj
+New Malden	GB
+New Lynn	NZ
+Nansang	MM
+Nasrullahganj	IN	Nasrullāhganj
+Narakal	IN
+Ngemplak	ID
+Nivari	IN	Nivāri
+Natham	IN
+Nova Zagora	BG
+Neuehrenfeld	DE
+Norland	US
+Nara	ML
+Namsa	KR
+Nazca	PE
+Nagykoroes	HU	Nagykőrös
+Nocera Superiore	IT
+Nikaho	JP
+Northwest One	US
+Nebaj	GT
+Nova Petropolis	BR	Nova Petrópolis
+Nayanakulam	IN	Nāyanakulam
+Ndali	BJ
+Niamtougou	TG
+Nuenen	NL
+Nadodrze	PL
+Nakur	IN	Nakūr
+Narasingapuram	IN
+Nangomba	TZ
+Neheim	DE
+Nafada	NG
+Nagold	DE
+Narian-Mar	RU
+Neusaess	DE	Neusäß
+Nesher	IL
+Noe Valley	US
+Ngoro	ID
+Naraingarh	IN
+Newberg	US
+Nefta	TN
+Novy Jicin	CZ	Nový Jičín
+Namacurra	MZ
+Novotitarovskaya	RU
+Namutumba	UG
+Nizhnyaya Tura	RU
+Nagod	IN	Nāgod
+North Augusta	US
+Nambol	IN
+Namasuba	UG
+Nadvirna	UA
+Natagaima	CO
+New Fes	MA
+Naraura	IN
+Ngawi	ID
+Near South Side	US
+New Castle	US
+Nahrin	AF	Nahrīn
+New Brighton	US
+Nova Milanese	IT
+Neustrelitz	DE
+Namyang	KP
+Northwood	US
+Nilakottai	IN
+Nava	MX
+Nyandoma	RU
+Nakagusuku	JP
+North Plainfield	US
+Narayanpur	IN
+Namayumba	UG
+Namagiripettai	IN	Nāmagiripettai
+Nawa	IN	Nāwa
+Naukot	PK
+Northdale	US
+Navas	ES
+Noicattaro	IT
+Nalambur	IN	Nalambūr
+Nang Rong	TH
+Naka-niida	JP
+Nishiarai	JP
+Nowrozabad	IN
+Namie	JP
+Nova Alvorada do Sul	BR
+Nerja	ES
+Niakaramandougou	CI
+Napasar	IN	Napāsar
+Nucleo Bandeirante	BR	Núcleo Bandeirante
+Navalcarnero	ES
+Nahiyat al Fuhud	IQ	Nāḩiyat al Fuhūd
+Namrole	ID
+Naples	US
+Nyamata	RW
+Nhamunda	BR	Nhamundá
+Nakhon Nayok	TH
+Naduvattam	IN
+Nachod	CZ	Náchod
+North Lakes	AU
+Narkher	IN
+Novy Oskol	RU
+New Hope	US
+Nachingwea	TZ
+Notting Hill	GB
+Nixa	US
+Naravarikuppam	IN	Nāravārikuppam
+Nova Xavantina	BR
+Narangba	AU
+Ntungamo	UG
+New Jeshwang	GM
+Nandri	IN
+Novomichurinsk	RU
+Nandaime	NI
+Nijlen	BE
+Nioro du Rip	SN
+New Springville	US
+Naas	IE
+NoMa	US
+Namioka	JP
+Ndiyona	NA
+New Corella	PH
+Nailsea	GB
+Nytva	RU
+Nellimarla	IN
+Neira	CO
+Nangli	IN
+Nottuln	DE
+Nimaj	IN	Nīmāj
+Niable	CI	Niablé
+Newmarket	GB
+Northfield	US
+Noerdlingen	DE	Nördlingen
+Naantali	FI
+Ndioum	SN
+Nueva Gerona	CU
+Ntandabale	ZM
+Nogales	US
+Newquay	GB
+Nirmali	IN	Nirmāli
+Najafshahr	IR
+Neu Wulmstorf	DE
+Nidderau	DE
+Nova Hartz	BR
+Naranjos	MX
+Nsunga	TZ
+Natahoyo	ES
+New Caney	US
+Novaya Derevnya	RU
+Nykobing Falster	DK	Nykøbing Falster
+Newburg	US
+North Bellmore	US
+Novo Airao	BR	Novo Airão
+Naousa	GR	Náousa
+Nueva Bolivia	VE
+Nattappettai	IN
+Nshamba	TZ
+Norton	US
+North Salt Lake	US
+Nukui	JP
+Novate Milanese	IT
+New Canaan	US
+Natona	BD
+Nogent-sur-Oise	FR
+Nalco	IN
+Norris Green	GB
+Nyahuka	UG
+Naklo nad Notecia	PL	Nakło nad Notecią
+Ncotshane	ZA
+Nanyamba	TZ
+Neftegorsk	RU
+Negotino	MK
+Nunspeet	NL
+Nainwa	IN
+North Battleford	CA
+Nova Granada	BR
+Narwar	IN
+Nishitawara	JP
+Norrtaelje	SE	Norrtälje
+Novopokrovskaya	RU
+Nove Mesto nad Vahom	SK	Nové Mesto nad Váhom
+Nam Som	TH
+Nimaparha	IN	Nimāparha
+Nyimba	ZM
+Niu Valley	US
+Novoanninskiy	RU
+Nesterovskaya	RU
+Nallihan	TR	Nallıhan
+Nootdorp	NL
+Nghen	VN	Nghèn
+North Druid Hills	US
+North Bay Shore	US
+Nahorkatiya	IN
+Nether Edge	GB
+Nakhl-e Taqi	IR	Nakhl-e Taqī
+Nunungan	PH
+Niquero	CU
+Nanauta	IN
+Neuilly-Plaisance	FR
+Neiba	DO
+New Glasgow	CA
+Neftcala	AZ	Neftçala
+Nea Erythraia	GR	Néa Erythraía
+Nangwa	TZ
+Nadim Tiruvuru	IN
+Nuofu	CN
+Naarden	NL
+North Ogden	US
+Narlica	TR	Narlıca
+Namrup	IN	Nāmrup
+Neral	IN
+Nyakabindi	TZ
+Noto	IT
+Nezlobnaya	RU
+Non Sung	TH
+Natchitoches	US
+Naldurg	IN
+Niapidou	CI
+Nehbandan	IR	Nehbandān
+Nidda	DE
+Nookat	KG
+Nazare Paulista	BR	Nazaré Paulista
+Ndevana	ZA
+Norak	TJ
+Nea Makri	GR	Néa Mákri
+Namminikara	IN
+Nigran	ES	Nigrán
+Nharea	AO	Nharêa
+Nalloor	IN
+Newburyport	US
+New Mills	GB
+Noamundi	IN	Noāmundi
+Narauli	IN
+Nilokheri	IN	Nīlokheri
+Nateputa	IN	Nāteputa
+Nao-Me-Toque	BR	Não-Me-Toque
+North Massapequa	US
+Nanuet	US
+North Amityville	US
+Nishinoomote	JP
+Nima	CN
+Nagamangala	IN	Nāgamangala
+Naaldwijk	NL
+Naessjoe	SE	Nässjö
+Ngora	UG
+Naushahro Firoz	PK
+Nangavaram	IN
+Nova Bavariya	UA
+Negotin	RS
+Nichlaul	IN
+Nyborg	DK
+North Guwahati	IN	North Guwāhāti
+Niagara-on-the-Lake	CA
+North Babylon	US
+New Philadelphia	US
+Nizhnyaya Salda	RU
+Nueva Granada	CO
+Nanganga	TZ
+North Aurora	US
+North Canton	US
+Nalerigu	GH
+Nisang	IN	Nīsang
+Nova Era	BR
+Nordstadt	DE
+Nuembrecht	DE	Nümbrecht
+Naregal	IN
+Nicetown-Tioga	US
+Narsala	IN	Nārsala
+Namavundu	UG
+Nha Be	VN	Nhà Bè
+Nilagiri	IN
+Narnaund	IN	Nārnaund
+Nantwich	GB
+Nehram	AZ
+Nederland	US
+Ngerengere	TZ
+Naranammalpuram	IN	Nāranammālpuram
+Nongpoh	IN
+Naraina	IN
+Navigli	IT
+Nayagarh	IN	Nayāgarh
+Nerviano	IT
+Nong Kung Si	TH
+Nikshahr	IR	Nīkshahr
+Nyzhnya Telychka	UA
+Novouzensk	RU
+Ngara	TZ
+Nova Ipixuna	BR
+Northallerton	GB
+Nanaku	JP
+New Milford	US
+Nyamunuka	UG
+Nyon	CH
+Navalpattu	IN
+Nerang	AU
+Nipomo	US
+Nowogard	PL
+North Decatur	US
+Nal Khera	IN
+Nohsa	IN
+Nambingue	CI	Nambingué
+Nabunturan	PH
+Navarro	AR
+Natiaboani	BF
+Norcross	US
+North Valley Stream	US
+Nauen	DE
+Nazareth	IN
+Nochistlan de Mejia	MX	Nochistlán de Mejía
+Nyamuswa	TZ
+Novoukrayinka	UA
+Norbury	GB
+Neopolis	BR	Neópolis
+Namponkore	BF	Namponkoré
+Nigg	GB
+Nampundwe	ZM
+Nova Resende	BR
+Nambiyur	IN	Nambiyūr
+Namyslow	PL	Namysłów
+Nyangao	TZ
+Nzianouan	CI
+Nova Olimpia	BR	Nova Olímpia
+Neratovice	CZ
+Naroli	IN
+Nuh	IN	Nūh
+Nuuanu - Punchbowl	US
+Neelagiri	IN
+Neuenhagen	DE
+Nallavila	IN
+Nagasu	JP
+Neerpelt	BE
+Nkhata Bay	MW
+Newtonbrook East	CA
+Novaliches Proper	PH
+Nikolayevsk	RU
+Nakaiburi	JP
+North Liberty	US
+Neustadt in Holstein	DE
+Nakanobu	JP
+North Arlington	US
+Nesvizh	BY
+Narragansett	US
+New Port Richey	US
+Nymburk	CZ
+New Cross	GB
+Nobres	BR
+Neb Sarai	IN
+Namwala	ZM
+Narayankher	IN	Nārāyankher
+Northam	ZA
+Nikel	RU
+North Myrtle Beach	US
+Nisko	PL
+Nakanojo	JP	Nakanojō
+Natividade	BR
+Nova Timboteua	BR
+Nova Pazova	RS
+Niederkruchten	DE	Niederkrüchten
+Nova Olinda	BR
+North Melbourne	AU
+Naciria	DZ
+Noci	IT
+Noisiel	FR
+Nerchinsk	RU
+Neston	GB
+Nicoya	CR
+Nizahon II	CI
+Neu-Anspach	DE
+Novosilikatnyy	RU
+Nizhnesortymskiy	RU
+Niz-Hajo	IN
+New Territory	US
+Nowy Tomysl	PL	Nowy Tomyśl
+Novhorod-Siverskyi	UA
+Noyon	FR
+Natchez	US
+Nino Jesus	ES	Niño Jesús
+Naraini	IN
+Newport Pagnell	GB
+Nakhon Luang	TH
+Novi Kodaky	UA
+Novyi Buh	UA
+Nongoa	GN
+New River	US
+Nakameguro	JP
+Namanga	TZ
+Nuevo Arraijan	PA	Nuevo Arraiján
+Nastola	FI
+North New Hyde Park	US
+Naxxar	MT
+Nowy Dwor	PL	Nowy Dwór
+Navashino	RU
+Neustadt bei Coburg	DE
+Newtown	AU
+Nuuk	GL
+Nirsa	IN	Nirsā
+Neqab	IR	Neqāb
+Namaacha	MZ
+New Visayas	PH
+Nkoaranga	TZ
+Nidzica	PL
+Niceville	US
+North Fair Oaks	US
+Nilaiyur	IN	Nilaiyūr
+Nauta	PE
+Naama	DZ
+Nea Alikarnassos	GR	Néa Alikarnassós
+Norridge	US
+Novosineglazovskiy	RU
+Nyakahanga	TZ
+Ngo	CG
+Nova Ponte	BR
+Namakgale	ZA
+Nafplio	GR	Náfplio
+Nurmahal	IN	Nūrmahal
+Ndungu	TZ
+Northview	US
+Nynaeshamn	SE	Nynäshamn
+Novyy Gorodok	RU
+Niedernhausen	DE
+North Branford	US
+Northumberland Park	GB
+Nkoma	UG
+Nganda	SN
+Niederzier	DE
+Neckargemund	DE	Neckargemünd
+Nazira	IN	Nāzirā
+Nagongera	UG
+New Franklin	US
+Nyzhnya Krynka	UA
+Namsai	IN
+Novaya Lyalya	RU
+Narayanapuram	IN	Nārāyanapuram
+Nina Rodrigues	BR
+Nong Bua	TH
+Nova Bandeirantes	BR
+Nwe Khway	MM
+Narvik	NO
+New Fairfield	US
+North Reading	US
+Nilo Pecanha	BR	Nilo Peçanha
+Northbridge	US
+New Cassel	US
+Novohrodivka	UA
+Ngala	NG
+Northwood	CA
+New Barnet	GB
+Nahf	IL	Naḥf
+Normandia	BR
+Neuenkirchen	DE
+Nemours	FR
+Nacaome	HN
+Nork-Marash	AM
+Nagrota	IN
+Nov	TJ
+Numabukuro	JP
+Nishimonai	JP
+Negril	JM
+Nova Aurora	BR
+Navlya	RU
+Nova Trento	BR
+Nonoai	BR
+Nova Canaa	BR	Nova Canaã
+Nova Veneza	BR
+Namin	IR	Namīn
+Newport	AU
+Nibaliw Central	PH
+New Hamburg	CA
+Nong Ki	TH
+Nadd al Humr	AE	Nadd al Ḩumr
+Nandelav	IN
+Nova Odesa	UA
+North Mankato	US
+Nanhyanga	TZ
+Naranja	US
+Naberera	TZ
+Nules	ES
+Negresti-Oas	RO	Negreşti-Oaş
+Ngoc Hoi	VN	Ngọc Hồi
+Nyirbator	HU	Nyírbátor
+Nishida	JP
+Nafpaktos	GR	Náfpaktos
+Nyambunwa	KE
+North Parramatta	AU
+Nesconset	US
+Nesebar	BG
+New Ulm	US
+Nagykata	HU	Nagykáta
+Nagri	IN
+Namtu	MM
+Niyang	CN
+Novi Pazar	BG
+North Adams	US
+Nioaque	BR
+Novosergiyevka	RU
+Nordestina	BR
+Nordstemmen	DE
+Nako	LS
+North Perth	CA
+Nogent-le-Rotrou	FR
+Narath	IN
+Nosratabad	IR	Noşratābād
+Ngama	TD
+Ningthoukhong	IN
+Nybro	SE
+Nova Gorica	SI
+North Auburn	US
+Ndago	TZ
+North Walsham	GB
+Niederschoeneweide	DE	Niederschöneweide
+Na Wa	TH
+Nova Crixas	BR	Nova Crixás
+Nova Londrina	BR
+Neyyur	IN	Neyyūr
+Nosivka	UA
+Ndofane	SN
+New Brighton	CA
+Newhaven	GB
+Nurdagi	TR	Nurdağı
+Nieuw Nickerie	SR
+Nomathamasanqa	ZA
+New Carrollton	US
+Nollamara	AU
+Neubiberg	DE
+Nueva Esperanza	PY
+Nyazepetrovsk	RU
+New Kensington	US
+Nova Prata do Iguacu	BR	Nova Prata do Iguaçu
+Nartan	RU
+Neustadt	DE
+Nanakuli	US	Nānākuli
+Neutraubling	DE
+Nannilam	IN
+Neuenrade	DE
+Nagothana	IN	Nāgothana
+Neman	RU
+Nachnapara	BD	Nachnapāra
+Navelim	IN
+New Providence	US
+Notre-Dame Limite	FR
+North Madison	US
+Nunawading	AU
+Nedumpura	IN
+Nobeji	JP
+Notodden	NO
+New Baltimore	US
+Nakhon Thai	TH
+Nha Bang	VN	Nhà Bàng
+Niefern-Oschelbronn	DE	Niefern-Öschelbronn
+Nagireddipalli	IN	Nāgireddipalli
+Newman	AU
+Northlake	US
+Nant Thar Kone	MM
+North Castle	US
+Numakunai	JP
+Nazyvayevsk	RU
+North Merrick	US
+New Farm	AU
+Naval	PH
+Nuea Khlong	TH
+Noe	CI	Noé
+Namchi	IN
+Nanyaojie	CN
+Neosho	US
+New Kingman-Butler	US
+Nalvadi	IN	Nālvādi
+Nova Ubirata	BR	Nova Ubiratã
+Neykkarappatti	IN	Neykkārappatti
+Nizhniye Sergi	RU
+Nishiya	JP
+Novominskaya	RU
+Nagyteteny	HU	Nagytétény
+North Palm Beach	US
+Novyi Melitopol	UA
+Noeux-les-Mines	FR	Nœux-les-Mines
+Nakskov	DK
+Natathara	IN
+North Wantagh	US
+Non Thai	TH
+Naujoji Akmene	LT
+North Riverdale	CA
+Narimanov	RU
+Noordwijkerhout	NL
+Nacozari Viejo	MX
+Nattapian	PH
+Naranjo	CR
+Nainggolan	ID
+Nushabad	IR	Nūshābād
+Nundah	AU
+Non Sang	TH
+Novo Selo	MK
+Neustadt in Sachsen	DE
+Northwood Hills	GB
+Nagapur	IN
+Nahira	IN
+Ngcobo	ZA
+Nova Canaa do Norte	BR	Nova Canaã do Norte
+Newport East	US
+Nizhneye Kazanishche	RU
+Nekrasovskiy	RU
+Namikupa	TZ
+Nisporeni	MD
+Nachane	IN
+Neuenburg am Rhein	DE
+Naranapuram	IN
+Nemyriv	UA
+North Lindenhurst	US
+Nikolassee	DE
+Nadisal	IN	Nadisāl
+Nawab Char	BD	Nawāb Char
+Neunkirchen	AT
+North Bellport	US
+Nantianhu	CN
+Nealtican	MX
+Nova Laranjeiras	BR
+Nacozari de Garcia	MX	Nacozari de García
+Nowa Deba	PL	Nowa Dęba
+Nambour	AU
+Norvenich	DE	Nörvenich
+Nogir	RU
+New Toronto	CA
+North Saint Paul	US
+Narayanavanam	IN	Nārāyanavanam
+Neuhof	DE
+Nong Chik	TH
+Nanshan	CN
+Newcastle	US
+Newtown	GB
+Nehoiu	RO
+Niakoblonyoa	CI
+North Valley	US
+Northwood	GB
+Nacajuca	MX
+Novy Bor	CZ	Nový Bor
+Newtonville	US
+North Sound Estates	KY
+North Smithfield	US
+Novoorsk	RU
+Namalenga	TZ
+Nubarashen	AM
+North Scituate	US
+Nizhniy Odes	RU
+Nevele	BE
+Neya	RU
+Nueva Concepcion	GT	Nueva Concepción
+Niesky	DE
+North Saanich	CA
+Noeykkioe	FI	Nöykkiö
+Northmead	AU
+New Grove	MU
+Ngapali	MM
+North Kamloops	CA
+Novoye Devyatkino	RU
+Nasiyanur	IN	Nasiyanūr
+Ngunnawal	AU
+Navoloki	RU
+Nedlands	AU
+Novospasskoye	RU
+Natrona Heights	US
+Nesoddtangen	NO
+Newman	US
+Nazareth	BE
+Nuevo Ideal	MX
+Nonantola	IT
+Nave	IT
+Nanoro	BF
+Niedobczyce	PL
+Nieuwpoort	BE
+Ngorongoro	TZ
+Necocli	CO	Necoclí
+North Ryde	AU
+Nussloch	DE	Nußloch
+Nangavalli	IN
+Nemili	IN
+Nagykallo	HU	Nagykálló
+Nea Michaniona	GR	Néa Michanióna
+Nadvoitsy	RU
+Nizhnyaya Ala-Archa	KG
+Nyanguge	TZ
+Neuenhaus	DE
+Nideggen	DE
+Novomyrhorod	UA
+Nalagarh	IN	Nālāgarh
+Nohfelden	DE
+Novaya Igirma	RU
+Neo Psychiko	GR	Néo Psychikó
+Nelson	CA
+Novo Triunfo	BR
+Novotroyitske	UA
+Nizhnyaya Maktama	RU
+Novodnistrovsk	UA
+Ninheira	BR
+Nueva Palestina	MX
+Naliya	IN
+Norwell	US
+North Versailles	US
+Nishon Tumani	UZ
+Nilo	CO
+Nawagarh	IN
+Nauheim	DE
+Noale	IT
+Ngouri	TD
+Nervi	IT
+Nguinou	CI
+Nor Hachn	AM
+Nova Vodolaha	UA
+Nguidjlone	SN
+Nakambala	ZM
+Nova Dubnica	SK	Nová Dubnica
+Naushahra	IN	Nāushahra
+Naigarhi	IN	Naīgarhi
+Nivala	FI
+North Ward	KY
+Novellara	IT
+Nattarampalli	IN	Nāttarampalli
+Nasaud	RO	Năsăud
+Nukan	IR	Nūkān
+Novomikhaylovskiy	RU
+Nijoni	TJ	Nijoní
+Nagyatad	HU	Nagyatád
+Nyamti	IN	Nyāmti
+Newberry	US
+Niwari	IN	Niwāri
+Nea Artaki	GR	Néa Artáki
+Novo Lino	BR
+Naganuma	JP
+Nahuatzen	MX
+Nolinsk	RU
+Nuevo Progreso	MX
+Novopodrezkovo	RU
+Nazaria	BR	Nazária
+Nanticoke	US
+Novonikolayevskiy	RU
+Neutral Bay	AU
+Narayangarh	IN	Nārāyangarh
+Nordkirchen	DE
+Neon Karlovasion	GR	Néon Karlovásion
+North Branch	US
+Nairn	GB
+North Logan	US
+Nicosia	IT
+Nanakwada	IN
+Nekede	CI	Nékédé
+Novooleksiyivka	UA
+Nea Kallikrateia	GR	Néa Kallikráteia
+Nicolae Balcescu	RO	Nicolae Bălcescu
+North End	US
+Newtown	NZ
+Nueva Santa Rosa	GT
+Norbiton	GB
+Narman	TR
+Nogliki	RU
+Nhamayabue	MZ	Nhamayabué
+Nguyen Du	VN	Nguyễn Du
+Nueva Helvecia	UY
+Negresti	RO	Negreşti
+Nea Moudhania	GR	Néa Moudhaniá
+New Port Richey East	US
+Neuhausen	CH
+New Lambton	AU
+Novi Travnik	BA
+Nazaret	ES
+Nkourani	KM
+Noginsk-9	RU
+Nuevo Leon	GT	Nuevo León
+Nueva Concepcion	SV	Nueva Concepción
+Norman Gardens	AU
+Newton Highlands	US
+Nyurba	RU
+Nagojanahalli	IN	Nāgojanahalli
+Naqneh	IR
+Novomyshastovskaya	RU
+Novoagansk	RU
+Nenagh	IE
+Nadarzyn	PL
+Naka-kawabe	JP
+Nagram	IN	Nagrām
+Nueva Palmira	UY
+Nhandeara	BR
+Nakamatsu	JP
+Nashwaaksis	CA
+North East Valley	NZ
+Nowy Dwor Gdanski	PL	Nowy Dwór Gdański
+Nova Gradiska	HR	Nova Gradiška
+New Hyde Park	US
+Noosaville	AU
+Namli	IN
+Nea Chalkidona	GR	Néa Chalkidóna
+Neeroeteren	BE
+Nyu-York	UA
+Nova Floresta	BR
+Naenae	NZ
+Nove Mesto na Morave	CZ	Nové Město na Moravě
+Nalbach	DE
+Nangka	PH
+Neves Paulista	BR
+Novaya Ladoga	RU
+Nalundan	PH
+New Romney	GB
+North Bend	US
+Noria	IN	Norīa
+Nakasato	JP
+Nova Bassano	BR
+Novosemeykino	RU
+Novy Liskovec	CZ	Nový Lískovec
+Nembro	IT
+Naryshkino	RU
+Nonantum	US
+Nowra	AU
+Nizhnyaya Poyma	RU
+Naerpes	FI	Närpes
+Nieuw-Lekkerland	NL
+Ngaparou	SN
+Nikel	AL	Nikël
+North Kensington	US
+North Gates	US
+Nanandy	CI
+Novyi Svit	UA
+Nari	IN
+Nordwalde	DE
+Narsingi	IN	Nārsingi
+Nohan	IN
+Nurpur Kalan	IN	Nūrpur Kalān
+Nianba	CN
+Neuville-en-Ferrain	FR
+Nonnweiler	DE
+Nagri Kalan	IN
+Nerkin Getashen	AM
+Newlands	KY
+Nasipit	PH
+Negrete	CL
+Novokruchininskiy	RU
+Niepolomice	PL	Niepołomice
+Nanda	IN	Nānda
+Nanyuan Residential	CN
+North Bath	US
+Nag	IN	Nāg
+Nagaoda	JP
+Nueva Esperanza	PA
+Needamangalam	IN
+North College Hill	US
+Neuenstadt am Kocher	DE
+Nova Europa	BR
+Nuvem	IN
+Nalua	BD
+Naolinco de Victoria	MX
+Nittendorf	DE
+Nova Paka	CZ	Nová Paka
+New Mill	GB
+Nersingen	DE
+Nandej	IN
+Nekrasovka	RU
+Naser od Din	IR	Nāşer od Dīn
+Nongoma	ZA
+Nadudvar	HU	Nádudvar
+Noventa	IT
+North Central	CA
+Neu-Guntramsdorf	AT
+Nakara	CI
+Neklyudovo	RU
+Novyye Lyady	RU
+Nykobing Mors	DK	Nykøbing Mors
+Naro Moru	KE
+Nhlangano	SZ
+Nancagua	CL
+Navia	ES
+Nazare	PT	Nazaré
+Natuba	BR
+Niittykumpu	FI
+North Bondi	AU
+Nurmes	FI
+New Windsor	US
+Novi Grad	BA
+Nathampannai	IN
+Nakijin	JP
+Narot Mehra	IN
+New Batu Batu	PH
+Newlands	NZ
+Neusiedl am See	AT
+Nandgad	IN
+Nagadoukou	CI
+New Richmond	US
+Naya Baradwar	IN
+Nokou	TD
+Nueva Ocotepeque	HN
+Novovelichkovskaya	RU
+Nor Kharberd	AM
+Novyye Atagi	RU
+Nagykovacsi	HU	Nagykovácsi
+Nolan Hill	CA
+Naunhof	DE
+Niebuell	DE	Niebüll
+Neuotting	DE	Neuötting
+Nizhnegorskiy	UA
+New Windsor	NZ
+Nadaikavu	IN
+Novoselitskoye	RU
+Ntossoni	ML
+Nazarathpettai	IN
+Niel	BE
+Nizza Monferrato	IT
+Newbury Park	GB
+Nieves	PH
+Naftalan	AZ
+Napoleon	US
+Nurhak	TR
+Nzassi	CG
+Nejdek	CZ
+Novo-Talitsy	RU
+Naguilian	PH
+Nerubayske	UA
+Naurskaya	RU
+Novobureyskiy	RU
+North Haledon	US
+Nogales	CL
+Nandambakkam	IN
+Nangal Chaudhri	IN	Nāngal Chaudhri
+Nove	UA
+Nuwerus NC	ZA
+North Weeki Wachee	US
+Noerten-Hardenberg	DE	Nörten-Hardenberg
+Nieder-Olm	DE
+North Perth	AU
+Ngaruawahia	NZ
+New Horizons	CA
+Nova Campina	BR
+Nittenau	DE
+North Elba	US
+Nowy Port	PL
+Nha Nam	VN	Nhã Nam
+Nizhniy Ingash	RU
+Nova Monte Verde	BR
+Naila	DE
+Ndiago	MR
+Nadezhda	RU
+Namsos	NO
+Neves	ST
+Nilpur	IN	Nīlpur
+Narovlya	BY
+Nushin	IR	Nūshīn
+Necaxa	MX
+New Basford	GB
+Nthrowane	ZA
+Nova Santa Rosa	BR
+Nova Gloria	BR	Nova Glória
+North Bay Village	US
+Nandesari INA	IN
+Nizhniye Vyazovyye	RU
+Nangis	FR
+Neresheim	DE
+Ndjole	GA	Ndjolé
+Newton	SG
+Nishino	JP
+Nevada	US
+Niwas	IN
+Ndikinimeki	CM	Ndikiniméki
+Njinikom	CM
+Neunkirchen am Brand	DE
+Noshio	JP
+Nagasao	JP
+Nandong	CN
+Noisy-le-Roi	FR
+Norlane	AU
+Novosele	AL	Novoselë
+Nuevo Necaxa	MX
+Nazario	BR	Nazário
+Nazareno	BR
+Novi Sanzhary	UA
+Neunburg vorm Wald	DE
+Novi Knezevac	RS	Novi Kneževac
+Nallamadu	IN
+Ngurore	NG
+Neginshahr	IR	Negīnshahr
+Novogornyy	RU
+Naginimora	IN
+Nuevo Progreso	GT
+Novoshakhtinskiy	RU
+Nuevo Celilac	HN
+Nakami	JP
+Nasvadi	IN
+Noceto	IT
+Netherley	GB
+Nadlac	RO	Nădlac
+Namane	CI
+New Square	US
+Nuapatna	IN
+North Sydney	AU
+Narrabeen	AU
+Neufchateau	FR	Neufchâteau
+New Ross	IE
+Nandi Hills	KE
+Niva	DK	Nivå
+Nyaung Waing	MM
+Namtsy	RU
+North Star	US
+Niederwerrn	DE
+Nova Fatima	BR	Nova Fátima
+Negbatchi	CI	Négbatchi
+Neuenhof	CH
+Nidanpur Pt-II	IN
+Ngabu	MW
+Ntchisi	MW
+Nambutalai	IN
+Novyy Khushet	RU
+Novotroitskaya	RU
+Nettersheim	DE
+North Rocks	AU
+Novoli	IT
+Nemyshlya	UA
+Nadterechnoje	RU
+Narrabri	AU
+Noranda	AU
+Narara	AU
+North Berwick	GB
+Neuendettelsau	DE
+Nordenstadt	DE
+Nyiradony	HU	Nyíradony
+Naro	IT
+Nangan	TW
+Nanliang Nongchang	CN
+Novo Milosevo	RS	Novo Miloševo
+Narikombu	IN
+North Adelaide	AU
+Najera	ES	Nájera
+Neunkirchen am Main	DE
+Neuenburg	DE	Neuenbürg
+Nova Itarana	BR
+Nata	BW
+Narasimharajapura	IN	Narasimharājapura
+Novoaidar	UA
+Niquinohomo	NI
+Narynkol	KZ
+Neede	NL
+Nierstein	DE
+Nero	CI	Néro
+Nardaran	AZ
+Novi Petrivtsi	UA
+Nizampur	IN	Nizāmpur
+Nerac	FR	Nérac
+Nakazawa	JP
+Nkubu	KE
+Nattalam	IN
+Namayan	PH
+Northam	GB
+Nyergesujfalu	HU	Nyergesújfalu
+Nanzhushan	CN
+Namborn	DE
+Novozavidovskiy	RU
+Nieppe	FR
+Napie	CI	Napié
+Neukirchen	DE
+Nordholz	DE
+Navalur	IN	Nāvalūr
+Nilombot	PH
+Nakkapalle	IN	Nakkāpalle
+Nadigaon	IN	Nadīgaon
+Nossen	DE
+Noventa Vicentina	IT
+Novoselytsya	UA
+Narre Warren North	AU
+New Prague	US
+Novyye Lapsary	RU
+Newton Upper Falls	US
+Novyy Rogachik	RU
+Nambezaria	CI	Nambézaria
+Ngou	CM
+Novyy Chirkey	RU
+Naters	CH
+Nokan	JP	Nōkan
+Nova Redencao	BR	Nova Redenção
+Na Mom	TH
+Nouvelle Matmata	TN
+Nazareno	MX
+Nimvar	IR	Nīmvar
+None	IT
+Nachiyar Koil	IN
+Nong Wua So	TH
+Namestovo	SK	Námestovo
+Nimbhora Budrukh	IN
+Ndiagne	SN
+Nova Zburivka	UA
+Nagsaing	PH
+Norton Canes	GB
+Navasota	US
+Neuried	DE
+Noyelles-sous-Lens	FR
+Nykarleby	FI
+Nasrabad	IR	Naşrābād
+Neuville-sur-Saone	FR	Neuville-sur-Saône
+Nisa	PT
+Nizhniy Dzhengutay	RU
+Nantucket	US
+Nasielsk	PL
+Newcastle	GB
+Nordheim	DE
+Napanee	CA
+Narendrapur	IN
+North Ferriby	GB
+Narsingarh	IN
+Noble Park North	AU
+Novoozerne	UA
+Nuporanga	BR
+Numaligarh	IN	Numāligarh
+Nongumlong	IN
+Northgate	US
+Nagam	IN
+Nahuizalco	SV
+New Shagunnu	NG
+Nebraska City	US
+Nyons	FR
+Nykvarn	SE
+Neuhofen	DE
+Nanshan Residential	CN
+Nyrob	RU
+Nevesinje	BA
+Nasice	HR	Našice
+Novi Basy	UA
+New Cumberland	US
+Nyyazow	TM
+Neustadt an der Orla	DE
+Nidrou	CI
+Nalang	CN
+North Springfield	US
+Naerbo	NO	Nærbø
+Neptune Beach	US
+Napili-Honokowai	US
+Nea Peramos	GR	Néa Péramos
+Northeast Regina	CA
+New Dorp	US
+North Patchogue	US
+Ndende	GA	Ndendé
+Nouvelle France	MU
+Nyzhnia Apsha	UA
+Nambu	JP
+Niuwan	CN
+Nederweert	NL
+Noro	SB
+Nazarezinho	BR
+Niedergorsdorf	DE	Niedergörsdorf
+Ndiamakouta	SN
+Neykuppai	IN
+Narellan Vale	AU
+Novo Sao Joaquim	BR	Novo São Joaquim
+Novy Bydzov	CZ	Nový Bydžov
+Neemrana	IN
+Natun Pallanpara	BD	Natun Pallānpāra
+Nyirtelek	HU	Nyírtelek
+Nuevo Baztan	ES	Nuevo Baztán
+Nienstedten	DE
+Nakazato	JP
+Nishina	JP
+Nindiri	NI	Nindirí
+Naxos	GR	Náxos
+New Paltz	US
+Nicolosi	IT
+Novyy Urgal	RU
+Nabulao	PH
+Nor Geghi	AM
+Nikolina Gora	RU
+Noosa Heads	AU
+Nura	KZ
+Notre-Dame du Mont	FR
+Neudorf-Weimershof	LU
+Nummi	FI
+Nyack	US
+Nogara	IT
+North Portland	US
+Norton	GB
+Novokhopersk	RU	Novokhopërsk
+Nzodji	CI
+Natividade da Serra	BR
+Nyrany	CZ	Nýřany
+North Sarasota	US
+Napajedla	CZ
+Nougoua	CI
+Neuves-Maisons	FR
+Nanguneri	IN
+Nanga Medamit	MY
+Nouvel-Ousrou	CI
+Nova Lacerda	BR
+Nieheim	DE
+Neustadt-Glewe	DE
+Nolensville	US
+Niorouhio	CI
+Nandasmo	NI
+Natukhayevskaya	RU
+Nakasongola	UG
+Nagyecsed	HU
+Nea Penteli	GR	Néa Pentéli
+Negenmanneke	BE
+Nicholls	AU
+Niafunke	ML	Niafunké
+Nova Bana	SK	Nová Baňa
+Nam Fung Sun Chuen	HK
+Negreira	ES
+Nawu	CN
+North Syracuse	US
+Novoleushkovskaya	RU
+Nova Tebas	BR
+Nunchritz	DE	Nünchritz
+Nagatoro	JP
+North Baddesley	GB
+North Amherst	US
+Nouzonville	FR
+Nova Mayachka	UA
+Nizhniy Kuranakh	RU
+Nerinjippettai	IN
+Nova Cantu	BR
+Nopalucan	MX	Nopalucán
+Nappanee	US
+Narli	TR	Narlı
+Newtown Trim	IE
+Novorozhdestvenskaya	RU
+Nitro	US
+Nazir Town	PK
+Nandy	FR
+New Waterford	CA
+Nagadomi	JP
+Novo Brdo	XK
+Novoderevyankovskaya	RU
+Nizhnyaya Tavda	RU
+Nova Porteirinha	BR
+Novodruzhesk	UA
+Nafoungolo	CI
+Nidau	CH
+Ndjemin	CI
+Nova Alianca	BR	Nova Aliança
+Nondweni	ZA
+Nenagh Bridge	IE
+Normandy Park	US
+Noble	US
+Nazare do Piaui	BR	Nazaré do Piauí
+North Riverside	US
+Negrelos	PT
+North Caldwell	US
+Nonouan	CI
+Now Kandeh	IR
+Narsapuram	IN	Narsāpuram
+Nanhe	CN
+Newcastle West	IE
+North Vernon	US
+Nakayama	JP
+Nagata	JP
+North Anston	GB
+Naoghar	IN
+Newborough	AU
+Nora	SE
+Nova Praha	UA
+Na Lay	VN
+Nanoose Bay	CA
+Nqutu	ZA
+North Brighton	US
+Nizao	DO
+Nambucca Heads	AU
+Naurhiya	IN
+Nezu	JP
+Northam	AU
+Newbridge	GB
+Nova Ibia	BR	Nova Ibiá
+Narharpur	IN
+Narraweena	AU
+Neulussheim	DE	Neulußheim
+Novovarshavka	RU
+Neuhaus am Rennweg	DE
+Nejime-kawaminan	JP
+Newnham	AU
+New Brighton	NZ
+Newarthill	GB
+Nilsiae	FI	Nilsiä
+Novyye Burasy	RU
+Nuevo Cuscatlan	SV	Nuevo Cuscatlán
+Nattheim	DE
+Nieuwerkerken	BE
+Negrar	IT
+Nishimagome	JP
+Nort-sur-Erdre	FR
+Nibley	US
+Novaya Mayna	RU
+Nuevo	US
+Novo Mundo	BR
+Nikolayevka	RU
+Neufchateau	BE	Neufchâteau
+Novoshcherbinovskaya	RU
+Ngambe	CM	Ngambé
+Nepszinhaznegyed	HU	Népszínháznegyed
+Nortorf	DE
+Neuffen	DE
+Nette	DE
+Nekrasovskoye	RU
+Netley	GB
+Na Tau	VN	Nà Tấu
+Narborough	GB
+Nizhnedevitsk	RU
+Niemodlin	PL
+Neckartenzlingen	DE
+Newbiggin-by-the-Sea	GB
+Naque	BR
+Nutana	CA
+Nat Sin Kone	MM
+Nemsova	SK	Nemšová
+Neugersdorf	DE
+Nohur	TM
+Nabisar	PK
+Nowa Sarzyna	PL
+Novovorontsovka	UA
+Nikologory	RU
+Neuenstein	DE
+Neumarkt-Sankt Veit	DE
+Nahhalin	PS	Naḩḩālīn
+Nuriootpa	AU
+Nam Shan Estate	HK
+Nassian	CI
+New Dorp Beach	US
+Nova Uniao	BR	Nova União
+Nepi	IT
+Ntui	CM
+Northbridge	AU
+Nemishayeve	UA
+Northborough	US
+Narrabundah	AU
+Northgate	AU
+Nicoresti	RO	Nicoreşti
+Nambucca	AU
+Nakajima	JP
+Naghan	IR	Nāghān
+Novoarkhanhelsk	UA
+Nguessankro	CI
+Norman Park	AU
+Noratus	AM
+Nowe	PL
+Noeda	PT
+Nelson Bay	AU
+Niyor	MY
+Nistelrode	NL
+Nagawa	JP
+Noord-Scharwoude	NL
+Nieuwkerken-Waas	BE
+Noormarkku	FI
+Ningchegu	CN
+Nogent-sur-Seine	FR
+Naco	MX
+Nakatunguru	TZ
+Novoishimskiy	KZ
+Nampicuan	PH
+Nieul-sur-Mer	FR
+Neuhaus	DE
+Nua	IN	Nūa
+Nanhera	IN
+Novaya Bukhtarma	KZ
+Northville	US
+Nerva	ES
+New Town	AU
+Niedereschach	DE
+Naryanpur	IN
+Nabburg	DE
+Nelluvayi	IN	Nelluvāyi
+Nyansiongo	KE
+Novokayakent	RU
+Nikolo-Berezovka	RU	Nikolo-Berëzovka
+Norcasia	CO
+Notre Dame	US
+Narasingam	IN
+North Manchester	US
+Nieuw-Loosdrecht	NL
+Novyy	RU
+Nthabalala	ZA
+Naples Park	US
+Northern Liberties	US
+Neuenkirch	CH
+Narwanwala	PK
+Norderney	DE
+Nortelandia	BR	Nortelândia
+Novoukrainskoye	RU
+Nagyhalasz	HU	Nagyhalász
+Niz - Mankata	IN
+Novobelokatay	RU
+Novska	HR
+Nattarasankottai	IN	Nāttarasankottai
+Nuahata	IN	Nūāhatā
+North Albury	AU
+Ntokou-Raymondville	CG
+New Whiteland	US
+Niddrie	AU
+Nagrota Bagwan	IN	Nagrota Bagwān
+Novodonetske	UA
+Noumousseria I	CI	Noumousséria I
+Novoivanovskoye	RU
+Neoi Epivates	GR	Néoi Epivátes
+Nea Anchialos	GR	Néa Anchiálos
+Naracoorte	AU
+Nir	IR	Nīr
+Novomalorossiyskaya	RU
+Nunkini	MX	Nunkiní
+North Narrabeen	AU
+Nashtarud	IR	Nashtārūd
+Natividad	PH
+Navua	FJ
+Norwood	AU
+Nueva Guadalupe	SV
+Nagamangalam	IN	Nāgamangalam
+Nalinnes	BE
+Nova Maringa	BR	Nova Maringá
+Naremburn	AU
+Nozawa	JP
+Norway House	CA
+North Mackay	AU
+Newington	AU
+New Washington	PH
+Nandibo Un	CI
+Narandiba	BR
+Newmains	GB
+Nibe	DK
+Niedenstein	DE
+North Sydney	CA
+Niikappu	JP
+New Carlisle	US
+Niz Katigorah Pt III	IN
+Nishitokorozawa	JP
+Nove Straseci	CZ	Nové Strašecí
+Nagtipunan	PH
+Nova Mokosica	HR	Nova Mokošica
+Nazareth	US
+Novi di Modena	IT
+Negur	IR	Negūr
+Nicolet	CA
+Naie	JP
+Nordborg	DK
+Ngaio	NZ
+Nieves	MX
+Novofedorovka	UA
+Naintre	FR	Naintré
+Narwee	AU
+Navkawada	IN
+Nowangabra	IN
+Nanpur	IN	Nānpur
+Novyy Toryal	RU
+Noyelles-Godault	FR
+Novofedorivka	UA
+Nagyszenas	HU	Nagyszénás
+Neder Holluf	DK
+Neuzeug	AT
+Novovyazniki	RU
+North Nowra	AU
+Narjeh	IR
+Nerokouros	GR	Nerokoúros
+Ngema Tribal Trust	ZA
+Nanawa	PY
+Nova Palma	BR
+Negru Voda	RO	Negru Vodă
+Nato	PH
+Nagi	JP
+Naples Manor	US
+Nowdezh	IR
+Nueva-Carteya	ES
+Nephi	US
+Navarcles	ES
+Nurillo	US
+North Ward	AU
+Neubulach	DE
+Neersen	DE
+Niederaula	DE
+Novallas	PH
+Novoutkinsk	RU
+Niramargar	IN	Nīramārgar
+Nanteuil-les-Meaux	FR	Nanteuil-lès-Meaux
+Ndom	CM
+Nguti	CM
+Niederstetten	DE
+Naganohara	JP
+Nova Borova	UA
+Nizhneangarsk	RU
+Nuevo  Sullana	PE	Nuevo Sullana
+Neuhausen	DE
+Nikfer	TR
+Nogueira	PT
+Nata	PA	Natá
+Nemocon	CO	Nemocón
+Nagbukel	PH
+Nimigea de Sus	RO
+North Haven	AU
+Novyy Sulak	RU
+New Stevenston	GB
+Nienberge	DE
+Nakanokami	JP
+Noord-Hofland	NL
+Napoles	PH
+Nusfalau	RO	Nuşfalău
+New Alresford	GB
+Novaci	RO
+New Holland	US
+Nilvange	FR
+Neufchatel-en-Bray	FR	Neufchâtel-en-Bray
+Nailsworth	GB
+Narra	IN
+Nederhorst den Berg	NL
+New Gloucester	US
+Nkove	TZ
+North End	CA
+Nailong	PH
+Nababeep	ZA
+Naroda	IN
+New Norfolk	AU
+Navoor	IN
+Novodzhereliyevskaya	RU
+North River Heights	CA
+Novobod	TJ
+Newlands	ZA
+Novozavedennoye	RU
+Neder-Hardinxveld	NL
+Nai-Ledri	IN
+Nedryhailiv	UA
+Novosilky	UA
+New Hempstead	US
+Neilston	GB
+Nombre de Dios	MX
+New Ferry	GB
+Nuits-Saint-Georges	FR
+Nole	IT
+Newmarket	US
+New Ipswich	US
+Narni	IT
+North Tamworth	AU
+Nieuw-Bergen	NL
+Ninhue	CL
+Nukabad	IR	Nūkābād
+Niba	CN
+Nufringen	DE
+Nizhniye Achaluki	RU
+Nizhnyaya Omka	RU
+Ngongotaha	NZ
+Novohuivynske	UA
+Novomykolayivka	UA
+Novodmitriyevskaya	RU
+Narmashir	IR	Narmāshīr
+Niederwiesa	DE
+New Martinsville	US
+Normanhurst	AU
+Niederwenigern	DE
+Nelsonville	US
+Nueil-les-Aubiers	FR
+Novopetrovskoye	RU
+Niz-Bahjani	IN
+Neviano	IT
+North Horr	KE
+Novodolinskiy	KZ
+Noorderwijk	BE
+Northumberland	US
+Nova Erechim	BR
+Noventa di Piave	IT
+Novokorsunskaya	RU
+Nong Truong Tran Phu	VN	Nông Trường Trần Phú
+Novosmolinskiy	RU
+Neguepie	CI	Néguépié
+Nowogrod Bobrzanski	PL	Nowogród Bobrzański
+Nagbalaye	PH
+Neverkino	RU
+Neudenau	DE
+Nezhinka	RU
+Novobataysk	RU
+Navas de San Juan	ES
+Nassogne	BE
+Nane	CI	Nané
+Nallippalaiyam	IN	Nallippālaiyam
+Niseko	JP
+Nozhay-Yurt	RU
+Nesterov	RU
+New Burlington	US
+North Harford Road	US
+Ningchang	CN
+Nackenheim	DE
+Nemencine	LT	Nemenčinė
+Nogamerzin-Yurt	RU
+Novaya Tavolzhanka	RU
+Napier	ZA
+Naifaru	MV
+Nandlstadt	DE
+Nerul	IN
+Newton Corner	US
+Ndelele	CM
+Nesvady	SK
+Nghia GJan	VN	Nghĩa Đàn
+Ndroq	AL
+Niederfischbach	DE
+Nyrsko	CZ	Nýrsko
+Nova Colinas	BR
+Nevogilde	PT
+Nedelino	BG
+Neudoerfl	AT	Neudörfl
+Nassau	DE
+Naubaisa Goan	IN
+Nasrallah	TN
+Narni Scalo	IT
+Nueziders	AT	Nüziders
+Nanbonkaha	CI
+North Fond du Lac	US
+Nykobing Sjaelland	DK	Nykøbing Sjælland
+Nai Chung	HK
+Ngong Ping	HK
+Nine	PT
+Nandihizana	MG
+Nao Mian Sahib	PK
+Nezhdaninskoe	RU
+Novi Zagreb	HR
+Nida	LT
+Neringa	LT
+Nemezis	LT	Nemėžis
+Noreikiskes	LT	Noreikiškės
+Ngerulmud	PW

@@ -1,0 +1,1080 @@
+Johannesburg	ZA
+Jakarta	ID
+Jinan	CN
+Jeddah	SA
+Jaipur	IN
+Jieyang	CN
+Jilin	CN
+Jiading	CN
+Jiangmen	CN
+Jiangyin	CN
+Jinzhou	CN
+Jinhua	CN
+Jinjiang	CN
+Jamshedpur	IN
+Jepara	ID
+Jining	CN
+Jinzhong	CN
+Jiaxing	CN
+Jiujiang	CN
+Jabalpur	IN
+Jodhpur	IN
+Jingzhou	CN
+Jos	NG
+Jacksonville	US
+Jerusalem	IL
+Jalandhar	IN
+Jiaozuo	CN
+Johor Bahru	MY
+Jiaojiang	CN
+Jinshan	CN
+Joao Pessoa	BR	João Pessoa
+Joinville	BR
+Jajmau	IN	Jājmau
+Jeonju	KR
+Jambi City	ID
+Jingmen	CN
+Jiaozhou	CN
+Jhang Sadr	PK
+Jamnagar	IN
+Jammu	IN
+Jiamusi	CN
+Juiz de Fora	BR
+Jalalpur Pirwala	PK
+Jianshui	CN
+Jeju City	KR
+Jijiga	ET
+Jincheng	CN
+Jingdezhen	CN
+Jalgaon	IN
+Juba	SS
+Jundiai	BR	Jundiaí
+Jiuquan	CN
+Jhansi	IN	Jhānsi
+Jayapura	ID
+Jixi	CN
+Jizhou	CN
+Junagadh	IN	Jūnāgadh
+Jardim Angela	BR
+Juazeiro do Norte	BR
+Jember	ID
+Jalna	IN	Jālna
+Jalalabad	AF	Jalālābād
+Jersey City	US
+Jurong Town	SG
+Jardim Sao Luis	BR
+Juazeiro	BR
+Jurong West	SG
+Jacarei	BR	Jacareí
+Jimma	ET
+Jimeta	NG
+Juliaca	PE
+Jessore	BD
+Jiyuan	CN
+Jiayuguan	CN
+Jinchang	CN
+Jingling	CN
+Jiexiu	CN
+Jacobabad	PK
+Jamaica	US
+Jiutepec	MX
+Jabaquara	BR
+Jerez de la Frontera	ES
+Jaragua	BR	Jaraguá
+Jebel Ali	AE
+Jaragua do Sul	BR	Jaraguá do Sul
+Jijiang	CN
+Janakpur	NP
+Jhelum	PK
+Jinshanlu	CN
+Joetsu	JP	Jōetsu
+Jizzax	UZ
+Jiutai	CN
+Jaunpur	IN
+Jaffna	LK
+Jabalya	PS	Jabālyā
+Jamalpur	BD	Jamālpur
+Jind	IN	Jīnd
+Jomvu	KE
+Jamuria	IN	Jāmuria
+Jalapa	GT
+Jaigaon	IN
+Juja	KE
+Jampur	PK
+Janzur	LY	Janzūr
+Jackson	US
+Jaranwala	PK
+Jyvaeskylae	FI	Jyväskylä
+Joliet	US
+Jalalpur Jattan	PK
+Jutiapa	GT
+Jieshou	CN
+Jahrom	IR
+Ji Parana	BR	Ji Paraná
+Jeongeup	KR
+Jacmel	HT
+Jieshi	CN
+Jiashan	CN
+Jiagedaqi	CN
+Jiawang	CN
+Jau	BR	Jaú
+Jijel	DZ
+Jiroft	IR	Jīroft
+Jiazi	CN
+Jardim Helena	BR
+Jose Bonifacio	BR
+Jequie	BR	Jequié
+Jiangyou	CN
+Jinfeng	CN
+Jorhat	IN
+Jingzhi	CN
+Jombang	ID
+Jagdalpur	IN
+Jagadhri	IN	Jagādhri
+Jiupu	CN
+Jiaohe	CN
+Jhunjhunun	IN	Jhunjhunūn
+Jetpur	IN
+Jandira	BR
+Jalingo	NG
+Jaen	ES	Jaén
+Jauharabad	PK
+Joenkoeping	SE	Jönköping
+Jianchang	CN
+Jalpaiguri	IN	Jalpāiguri
+Jalai Nur	CN
+Jatai	BR	Jataí
+Jamalpur	IN	Jamālpur
+Jizan	SA
+Jena	DE
+Jishu	CN
+Jagtial	IN	Jagtiāl
+Jahanabad	IN	Jahānābād
+Jishou	CN
+Japeri	BR
+Jolo	PH
+Juan Diaz	PA	Juan Díaz
+Jaffa	IL
+Jaramana	SY	Jaramānā
+Jharsuguda	IN
+Jiudian	CN
+Jeremie	HT	Jérémie
+Jinniu	CN
+Jaworzno	PL
+Jounieh	LB
+Japekrom	GH
+Jastrzebie Zdroj	PL	Jastrzębie Zdrój
+Jinsha	CN
+Jacana	BR	Jaçanã
+Jiayue	CN
+Jinja	UG
+Jirapa	GH
+Jhumri Telaiya	IN
+Junin	AR	Junín
+Jamui	IN	Jamūī
+Jharia	IN
+Jiangshan	CN
+Jeypore	IN
+Jinxiang	CN
+Jardim Paulista	BR
+Joao Monlevade	BR	João Monlevade
+Johns Creek	US
+Jinshi	CN
+Jacobina	BR
+Jangipur	IN
+Junlian	CN
+Jamirdia	BD	Jāmirdia
+Joensuu	FI
+Jardim Botanico	BR	Jardim Botânico
+Jaboticabal	BR
+Jishui	CN
+Jelenia Gora	PL	Jelenia Góra
+Jozsefvaros	HU	Józsefváros
+Juhaynah	EG
+Jaora	IN
+Joyo	JP	Jōyō
+Jonesboro	US
+Jega	NG
+Juegang	CN
+Joypur Hat	BD	Joypur Hāt
+Jatibarang	ID
+Jurong East	SG
+Jiangzhuang	CN
+Jimo	CN
+Janauba	BR	Janaúba
+Jiangyan	CN
+Jiehu	CN
+Jamkhandi	IN
+Jaisalmer	IN
+Jackson Heights	US
+Jhalawar	IN	Jhālāwār
+Jidd Hafs	BH	Jidd Ḩafş
+Jesus Maria	PE
+Johnson City	US
+Johor Jaya	MY
+Jablah	SY
+Jietou	CN
+Jagraon	IN
+Januaria	BR	Januária
+Janesville	US
+Jatani	IN
+Jelutong	MY
+Jitra	MY
+Jinggou	CN
+Jupiter	US
+Jianguang	CN
+Joso	JP	Jōsō
+Jiangbei	CN
+Juan-les-Pins	FR
+Jiangkou	CN
+Jacunda	BR	Jacundá
+Jaitpur	IN
+Jixian	CN
+Jose Rizal	PH
+Juruti	BR
+Jaguariuna	BR	Jaguariúna
+Jidong	CN
+Juye	CN
+Jatiwangi	ID
+Jhargram	IN	Jhārgrām
+Jahangirabad	IN	Jahāngīrābād
+Jahangira	PK
+Jinji	CN
+Jamrud	PK
+Jaguare	BR
+Jalaun	IN	Jālaun
+Jinotega	NI
+Jonquiere	CA	Jonquière
+Jelgava	LV
+Jaguaquara	BR
+Jafarabad	IN	Jāfarābād
+Jinka	ET
+Jagueey Grande	CU	Jagüey Grande
+Javanrud	IR	Javānrūd
+Jalor	IN
+Jacona de Plancarte	MX
+Jardines de la Silla	MX
+Jinding	CN
+Jaggaiahpet	IN
+Jaen	PE	Jaén
+Jette	BE
+Jangaon	IN
+Jitai	CN
+Jurmala	LV	Jūrmala
+Joplin	US
+Jendouba	TN
+Jesus Menendez	CU	Jesús Menéndez
+Jaru	BR
+Jahanian	PK
+Jihlava	CZ
+Jatiroto	ID
+Juigalpa	NI
+Jugsalai	IN	Jugsālai
+Jobabo	CU
+Jiawang Zhen	CN
+Jales	BR
+Jaisingpur	IN
+Jasdan	IN
+Jhajjar	IN
+Jielong	CN
+Jalandhar Cantonment	IN
+Jerada	MA
+Jovellanos	CU
+Jatoi Shimali	PK
+Jawhar	SO
+Jeffersonville	US
+Jaervenpaeae	FI	Järvenpää
+Joao Pinheiro	BR	João Pinheiro
+Jamner	IN	Jāmner
+Joda	IN
+Jablonec nad Nisou	CZ
+Jacobo Hunter	PE
+Jammalamadugu	IN
+Joal	SN
+Jardinopolis	BR	Jardinópolis
+Jedeida	TN	Jedeïda
+Jamundi	CO	Jamundí
+Jawaharnagar	IN
+Jiushan	CN
+Jintur	IN	Jintūr
+Jilib	SO
+Jingguan	CN
+Juexi	CN
+Jambusar	IN
+Jiwanpur	IN	Jīwanpur
+Jesus Maria	MX	Jesús María
+Jiangping	CN
+Jefferson City	US
+Jamjamal	IQ	Jamjamāl
+Jaspur	IN
+Jamaame	SO
+Juventino Rosas	MX
+Jajpur	IN	Jājpur
+Jora	IN
+Jangseong	KR
+Jhingergacha	BD	Jhingergācha
+Jordan	HK
+Jaggayyapeta	IN
+Jiguani	CU	Jiguaní
+Juina	BR	Juína
+Jalarpet	IN	Jalārpet
+Jhajha	IN
+Jacarezinho	BR
+Juwana	ID
+Jaen	PH
+Jalalabad	IN	Jalālābād
+Jose de Freitas	BR	José de Freitas
+Jisr ash Shughur	SY	Jisr ash Shughūr
+Jogbani	IN
+Jumayra	AE	Jumayrā
+Jinzhongzi	CN
+Jalesar	IN
+Jiachuan	CN
+Jaslo	PL	Jasło
+Juanjui	PE	Juanjuí
+Jaiba	BR	Jaíba
+Jeremoabo	BR
+Jarinu	BR
+Jekulo	ID
+Jincheng	TW
+Jhalrapatan	IN	Jhālrapātan
+Jamaica Plain	US
+Joue-les-Tours	FR	Joué-lès-Tours
+Jaito	IN
+Jelilyuezi	CN	Jelilyüzi
+Jungpyong	KR
+Jacaltenango	GT
+Jesi	IT
+Jawi	MY
+Juan Jose Castelli	AR	Juan José Castelli
+Jesus Maria	AR	Jesús María
+Jalilabad	AZ
+Jipijapa	EC
+Jhabua	IN	Jhābua
+Jagodina	RS
+Jaroslaw	PL	Jarosław
+Juara	BR
+Jaguariaiva	BR	Jaguariaíva
+Jalajala	PH
+Jamadoba	IN	Jāmadoba
+Joliette	CA
+Janin	PS	Janīn
+Jangheung	KR
+Jose Mariano Jimenez	MX	José Mariano Jiménez
+Jamkhed	IN	Jāmkhed
+Jayamkondacholapuram	IN
+Juelich	DE	Jülich
+Jaguarari	BR
+Jaguaribe	BR
+Juticalpa	HN
+Jagatsinghapur	IN
+Jerantut	MY
+Jetafe	PH
+Joao Camara	BR	João Câmara
+Jukui	CN
+Juybar	IR	Jūybār
+Jakomini	AT
+Janjgir	IN	Jānjgīr
+Jaltipan de Morelos	MX	Jáltipan de Morelos
+Jiulongshan	CN
+Jagna	PH
+Jeffreys Bay	ZA
+Jujuvadi	IN	Jūjūvādi
+Jagdispur	IN	Jagdīspur
+Jaten	ID
+Jayrud	SY	Jayrūd
+Ja Ela	LK
+Jora Khurd	IN
+Jaridih	IN	Jāridih
+Jaguaruana	BR
+Juneau	US
+Jiuxian	CN
+Jam	IR
+Jalalpur	IN	Jalālpur
+Jhanjharpur	IN	Jhanjhārpur
+Jinan-gun	KR
+Jagdishpur	IN	Jagdīshpur
+Justiniskes	LT	Justiniškės
+Jubayt	SD
+Jinhu	TW
+Juatuba	BR
+Jasim	SY	Jāsim
+Joacaba	BR	Joaçaba
+Jamestown	US
+Jarabacoa	DO
+Jelebu	SG
+Jingui	CN
+Jinotepe	NI
+Jarrow	GB
+Jamtara	IN	Jāmtāra
+Jewar	IN
+Johnston	US
+Jandiala Guru	IN	Jandiāla Gurū
+Jahanian Shah	PK
+Jalpatagua	GT
+Jhalod	IN	Jhālod
+Jowai	IN
+Jammu Cantonment	IN
+Jashpur Nagar	IN
+Jalgaon Jamod	IN
+Juan Griego	VE
+Jhadeshwar	IN
+Jogonalan	ID
+Javea	ES
+Jinqiao	CN
+Jhawarian	PK
+Jaciara	BR
+Jaswantnagar	IN
+Joao Alfredo	BR	João Alfredo
+Jiladiguda	IN	Jilādiguda
+Jaszbereny	HU	Jászberény
+Jardim	BR
+Juquitiba	BR
+Jiasi	CN
+Jiangxi	CN
+Jarash	JO
+Jaglot	PK
+Jeffersontown	US
+Jaguarao	BR	Jaguarão
+Jonava	LT
+Junnar	IN
+Jaynagar Majilpur	IN
+Jamjodhpur	IN
+Jamul	IN	Jāmul
+Jaleshwar	IN
+Jais	IN
+Jevargi	IN
+Jumilla	ES
+Jandiala	IN	Jandiāla
+Jarocin	PL
+Jacutinga	BR
+Jiwani	PK
+Jarabulus	SY	Jarābulus
+Jardin America	AR	Jardín América
+Jucas	BR	Jucás
+Jenjarum	MY
+Joao Dourado	BR	João Dourado
+Jaguara	BR
+Joao Lisboa	BR	João Lisboa
+Junction City	US
+Jiahanbage	CN
+Jumet	BE
+Josefstadt	AT
+Jalostotitlan	MX	Jalostotitlán
+Jiagao	CN
+Junqueiro	BR
+Jiquilpan de Juarez	MX	Jiquilpan de Juárez
+Jakobsberg	SE
+Jacareacanga	BR
+Jalapa	NI
+Jequitinhonha	BR
+Jalolquduq	UZ
+Jawor	PL
+Jiuhe	CN
+Jaleshwar	NP
+Juan Jose Rios	MX	Juan José Ríos
+Jhinjhak	IN	Jhīnjhak
+Jiaoshi	CN
+Judibana	VE
+Jesus del Monte	MX	Jesús del Monte
+Jacksonville Beach	US
+Jurm	AF
+Jharoda Mazra Burari	IN	Jharoda Mazra Burāri
+Jaitaran	IN	Jaitāran
+Jamai	IN	Jāmai
+Juchen	DE	Jüchen
+Jafaro	MG
+Jurupa Valley	US
+Jainagar	IN
+Jirapur	IN
+Jinlong	CN
+Jiangnan	CN
+Juma Shahri	UZ
+Jebba	NG
+Judian	CN
+Jose Panganiban	PH	Jose Pañganiban
+Jimaguayu	CU	Jimaguayú
+Jandaia do Sul	BR
+Jauja	PE
+Jekabpils	LV	Jēkabpils
+Jenks	US
+Jining	IN
+Jenzan	KR
+Jumunjin	KR
+Jahazpur	IN	Jahāzpur
+Jaral del Progreso	MX
+Junqueiropolis	BR	Junqueirópolis
+Jarajus	EG	Jarājūs
+Jaboticatubas	BR
+Jaguaruna	BR
+Jindrichuv Hradec	CZ	Jindřichův Hradec
+Jhalu	IN	Jhālu
+Judeida Makr	IL
+Jaruco	CU
+Judita	JO
+Johnstown	US
+Johannisthal	DE
+Jericho	PS
+Jhinjhana	IN	Jhinjhāna
+Jakobstad	FI
+Jambes	BE
+Junagarh	IN	Jūnāgarh
+Jatibonico	CU
+Jajarm	IR	Jājarm
+Jharoda Kalan	IN	Jharoda Kalān
+Jordaan	NL
+Jansath	IN	Jānsath
+Jhol	PK
+Jalochi	IN
+Jaemsae	FI	Jämsä
+Jiangluo	CN
+Jaicos	BR	Jaicós
+Jalladiampet	IN
+Jose Cardel	MX	José Cardel
+Jouy-le-Moutier	FR
+Jiaogong	CN
+Jirkov	CZ
+Jasmine Estates	US
+Jaguaripe	BR
+Japaratuba	BR
+Jiaping	CN
+Jessore Cantonment	BD
+Jojutla	MX
+Jocotepec	MX
+Juan de Acosta	CO
+Jwaneng	BW
+Juan Aldama	MX
+Jadugora	IN
+Jorat	AZ
+Janub as Surrah	KW	Janūb as Surrah
+Jogipet	IN
+Jussara	BR
+Jiuchao	CN
+Julio de Castilhos	BR	Júlio de Castilhos
+Justicia	ES
+Jalali	IN	Jalālī
+Jand	PK
+Joinville-le-Pont	FR
+Jianlong	CN
+Jaguaretama	BR
+Jalq	IR	Jālq
+Jhalida	IN	Jhalidā
+Jadcherla	IN
+Jocotenango	GT
+Jozefow	PL	Józefów
+Jucurutu	BR
+Jagiroad	IN
+Jiuchi	CN
+Jona	CH
+Juniata Park	US
+Jiayi	CN
+Jarwal	IN
+Jatara	IN	Jatāra
+Joaquim Gomes	BR
+Jianshan	CN
+Jalalpore	IN
+Jagalur	IN	Jagalūr
+Jamay	MX
+Jiraba	BD	Jirāba
+Juquia	BR	Juquiá
+Jawad	IN	Jāwad
+Jenipapo dos Vieiras	BR
+Jigani	IN
+Jattial	PK
+Janeng	BW
+Jedrzejow	PL	Jędrzejów
+Jask	IR
+Jhusi	IN	Jhūsi
+Jenison	US
+Jambai	IN	Jāmbai
+Jiangjia	CN
+Jasaan	PH
+Jutou	CN
+Jasidih	IN
+Jatauba	BR	Jataúba
+Johi	PK
+Jifeng	CN
+Jalakandapuram	IN
+Jollyville	US
+Jacupiranga	BR
+Jicin	CZ	Jičín
+Janakkala	FI
+Johnstone	GB
+Jisr ez Zarqa	IL	Jisr ez Zarqā
+Jalda	IN
+Jodiya Bandar	IN
+Jalpa de Mendez	MX	Jalpa de Méndez
+Jasper	US
+Julianadorp	NL
+Jelcz Laskowice	PL
+Julau	MY
+Jupi	BR
+Junin	PE	Junín
+Jelcz	PL
+Jugial	IN	Jugiāl
+Jurua	BR	Juruá
+Jebel	TM
+Jabal os Saraj	AF
+Jamaica	CU
+Joselandia	BR	Joselândia
+Jacaraci	BR
+Jennings	US
+Jetalsar	IN
+Jaetkaesaari	FI	Jätkäsaari
+Juan Rodriguez Clara	MX	Juan Rodríguez Clara
+Jejuri	IN	Jejūri
+Jatoba	BR	Jatobá
+Jacarau	BR	Jacaraú
+Junqan	IR	Jūnqān
+Jomboy Shahri	UZ
+Jibia	NG
+Jandli	IN	Jāndli
+Jacqueville	CI
+Junction Area	CA
+Jalpa	MX
+Jawf al Maqbabah	YE	Jawf al Maqbābah
+Jaleshwar	BD
+Joao Neiva	BR	João Neiva
+Jardim de Piranhas	BR
+Jever	DE
+Joaima	BR	Joaíma
+Joaquim Pires	BR
+Joshimath	IN	Joshīmath
+Jindaoxia	CN
+Jaguapita	BR	Jaguapitã
+Jiujing	CN
+Julfa	AZ
+Jindayris	SY
+Jurema	BR
+Jiquirica	BR	Jiquiriça
+Jibek joly	KZ	Jıbek joly
+Jannat Shahr	IR
+Jericho	US
+Jertih	MY
+Jabbeke	BE
+Jan Kempdorp	ZA
+Jorf	MA
+Japoata	BR	Japoatã
+Joaquim Nabuco	BR
+Jalu	LY	Jālū
+Jaca	ES
+Jalacingo	MX
+Juriquilla	MX
+Jueterbog	DE	Jüterbog
+Jesenice	SI
+Joyabaj	GT
+Joure	NL
+Jhinkpani	IN
+James Bay	CA
+Jinjang	MY
+Jimboomba	AU
+Justice	US
+Janiuay	PH
+Joanopolis	BR	Joanópolis
+Juvignac	FR
+Juan Morales	MX
+Joppatowne	US
+Jadu	LY	Jādū
+Jaromer	CZ	Jaroměř
+Jequeri	BR
+Jabicunda	GW
+Juvisy-sur-Orge	FR
+Jessheim	NO
+Jamaat Shaim	MA
+Juru	MY
+Jodar	ES	Jódar
+Johnsonville	NZ
+Jiangchi	CN
+Jatt	IL
+Jawhar	IN	Jawhār
+Jilava	RO
+Jucati	BR
+Jork	DE
+Joaquim Tavora	BR	Joaquim Távora
+Jamba	AO
+Jataizinho	BR
+Jobat	IN
+Jodoigne	BE
+Janow Lubelski	PL	Janów Lubelski
+Jose Maria Morelos	MX	José María Morelos
+Jensen Beach	US
+Jainpur	IN
+Jardim do Serido	BR	Jardim do Seridó
+Jindai	CN
+Juscimeira	BR
+Jeronimo Monteiro	BR	Jerônimo Monteiro
+Joigny	FR
+Jiran	IN	Jīran
+Jaguaribara	BR
+Jefferson Hills	US
+Jobner	IN
+Jemeppe-sur-Meuse	BE
+Johin	CI
+Jardim Alegre	BR
+Jefferson	US
+Jerome	US
+Jibou	RO
+Junin	CO	Junín
+Joniskis	LT	Joniškis
+Jaltenco	MX
+Juruaia	BR
+Jessen	DE
+Jacinto	BR
+Jalpan de Serra	MX
+Jandiala Sher Khan	PK
+Jeumont	FR
+Jijia	CN
+Jyllinge	DK
+Jimbolia	RO
+Jobstown	IE
+Jemappes	BE
+Jitauna	BR	Jitaúna
+Jali	IN	Jāli
+Juripiranga	BR
+Jacinto City	US
+Jordbro	SE
+Jahri	AZ
+Jona Pur	IN
+Jawa	JO	Jāwā
+Jesenice	CZ
+Jacinto Machado	BR
+Janpur	IN	Jānpur
+Jupille-sur-Meuse	BE
+Joutseno	FI
+Jucuapa	SV
+Junin de los Andes	AR	Junín de los Andes
+Jaguari	BR
+Jitwarpur Nizamat	IN	Jitwārpur Nizāmat
+Jacobsdal	ZA
+Jianping	CN
+Jaltenango de la Paz	MX
+Jesenik	CZ	Jeseník
+Jordania	BR	Jordânia
+Jaqueira	BR
+Jurbarkas	LT
+Juruena	BR
+Jaljulya	IL	Jaljūlya
+Johvi	EE	Jõhvi
+Jamgah	PK
+Jahangirpur	IN	Jahāngīrpur
+Jagnair	IN
+Jadder Cemetery	YE
+Jiangzi	CN
+Jamisa	GM
+Jialing	CN
+Juayua	SV	Juayúa
+Jiquipilas	MX
+Jasrana	IN	Jasrāna
+Jamsing	BD	Jāmsing
+Jerissa	TN
+Jaszapati	HU	Jászapáti
+Jhundpura	IN
+Jajce	BA
+Janoshalma	HU	Jánoshalma
+Jalalaqsi	SO
+Jaitwari	IN	Jaitwāri
+Justo Daract	AR
+Jocon	HN	Jocón
+Jucurucu	BR	Jucuruçu
+Jaclupan	PH
+Jesup	US
+Jequia da Praia	BR	Jequiá da Praia
+Jabrayil	AZ
+Jeyranbatan	AZ
+Jurbise	BE
+Jorge Jimenez Cantu	MX	Jorge Jiménez Cantú
+Jalqani	SD
+Japaratinga	BR
+Juana Diaz	PR	Juana Díaz
+Jiraun Kasba	IN	Jiraūn Kasba
+Jat Min Chuen	HK
+Japura	BR	Japurá
+Jagodno	PL
+Jeannette	US
+Jallaram	IN
+Joka	IN
+Joondalup	AU
+Jandaira	BR	Jandaíra
+Jaborandi	BR
+Joghtay	IR	Joghtāy
+Jitwarpur Chauth	IN	Jitwārpur Chauth
+Jerrabomberra	AU
+Juraqan	IR	Jūraqān
+Juru	BR
+Jordao	BR	Jordão
+Japan	ID
+Janikowo	PL
+Jati	PK
+Juanacatlan	MX	Juanacatlán
+Jiquilisco	SV
+Junin	EC	Junín
+Jiajinlong	CN
+Jumla	NP
+Jorethang	IN
+Jinxi	CN
+Juncos	PR
+Jeffries Point	US
+Julfa	IR
+Jalukie	IN
+Jarny	FR
+Jalasjaervi	FI	Jalasjärvi
+Joita	RO	Joiţa
+Jesus Gomez Portugal	MX	Jesús Gómez Portugal
+Juli	PE
+Jilotzingo	MX
+Jilong	CN
+Jerseyville	US
+Jastrowie	PL
+Jaithari	IN
+Jocotan	GT	Jocotán
+Jouy-en-Josas	FR
+Jamkaran	IR	Jamkarān
+Juprelle	BE
+Jacarandas	MX
+Jesuitas	BR	Jesuítas
+Jiahe	CN
+Jordan	PH
+Jalapilla	MX
+Jasai	IN
+Jaisinghnagar	IN
+Japora	BR	Japorã
+Jena	IN
+Japonvar	BR
+Jaffrabad	IN
+Jaszarokszallas	HU	Jászárokszállás
+Jauru	BR
+Juyom	IR	Jūyom
+Jasrasar	IN	Jasrāsar
+Jhulasan	IN
+Jaijepur	IN
+Jaro	PH
+Jersey Village	US
+Judenburg	AT
+Joane	PT
+Jati	BR
+Juarez Tavora	BR	Juarez Távora
+Jhakal Mandi	IN
+Juranda	BR
+Jerico	CO	Jericó
+Jerecuaro	MX	Jerécuaro
+Jardin	CO	Jardín
+Jalhay	BE
+Jhagrakhand	IN
+Jenbach	AT
+Jamwa Ramgarh	IN	Jamwa Rāmgarh
+Jieshoucun	TW
+Jaci	BR
+Jangalpur	IN
+Jalalgarh	IN	Jalālgarh
+Jinonice	CZ
+Johannesvorstadt	DE
+Jerico	BR	Jericó
+Jiyugaoka	JP	Jiyūgaoka
+Jacui	BR	Jacuí
+Jajang	IN	Jājang
+Joubertina	ZA
+Jean-Medecin	FR	Jean-Médecin
+Jangada	BR
+Jaemsaenkoski	FI	Jämsänkoski
+Jelin	IR	Jelīn
+Joshua Tree	US
+Jakhal	IN	Jākhal
+Justiniano Posse	AR
+Jussiape	BR
+Jamunamukh	IN	Jamunāmukh
+Jiribam	IN
+Jumelles	FR
+Jennings Lodge	US
+Jegunovce	MK
+Jagannathpur	IN	Jagannāthpur
+Juarez	MX	Juárez
+Jar	NO
+Jarovnice	SK
+Jorpeland	NO	Jørpeland
+Jarhi	IN
+Jemna	TN
+Jarod	IN
+Joia	BR	Jóia
+Joviania	BR	Joviânia
+Jepelacio	PE
+Jaraguari	BR
+Jessup	US
+Jagatballabhpur	IN
+Jiangtai	CN
+Jindong	CN
+Jovim	PT
+Jesteburg	DE
+Joeuf	FR	Jœuf
+Jurancon	FR	Jurançon
+Jolalpan	MX
+Juigne	FR	Juigné
+Jowzdan	IR	Jowzdān
+Jinjing	CN
+Jesus de Otoro	HN	Jesús de Otoro
+Jrvezh	AM
+Jockgrim	DE
+Jiazhou	CN
+Jikamshi	NG
+Jenah	IR	Jenāḩ
+Jonuta	MX
+Jam Sahib	PK	Jām Sāhib
+Jagersfontein	ZA
+Jettingen-Scheppach	DE
+Jeronimos	ES	Jerónimos
+Jabera	IN
+Junco do Serido	BR	Junco do Seridó
+Jimbaran	ID
+Juti	BR
+Jesus Maria Garza	MX	Jesús María Garza
+Jansenville	ZA
+Jaworze	PL
+Jaraiz de la Vera	ES	Jaraíz de la Vera
+Jimenez	PH
+Jiegan	CN
+Jafarpur Kalan	IN	Jāfarpur Kalān
+Joaquin Suarez	UY	Joaquín Suárez
+Jimani	DO	Jimaní
+Jablonna	PL	Jabłonna
+Jindabyne	AU
+Jokela	FI
+Johnson Lane	US
+Jequitai	BR	Jequitaí
+Jalah	IN
+Julis	IL	Jūlis
+Jaltepec	MX
+Jam	IN	Jām
+Jambeiro	BR
+Jogeva	EE	Jõgeva
+Jokiniemi	FI
+Jambanjali	GM
+Jainur	IN
+Jujil	IR	Jūjīl
+Johnsburg	US
+Jima Abajo	DO
+Janossomorja	HU	Jánossomorja
+Jagadapatnam	IN	Jagadāpatnam
+Jandaia	BR
+Jakar	BT
+Justicia	ZA
+Jaszladany	HU	Jászladány
+Jua dos Vieiras	BR	Juá dos Vieiras
+Jablanica	BA
+Jaltocan	MX	Jaltocán
+Jeceaba	BR
+Javier Rojo Gomez	MX	Javier Rojo Gómez
+Jamul	US
+Jemeppe-sur-Sambre	BE
+Jayanca	PE
+Jahnsdorf	DE
+Jenipapo de Minas	BR
+Jaunay-Clan	FR
+Jannali	AU
+Jordan	US
+Joshua	US
+Jhompra	IN
+Jaerna	SE	Järna
+Juchipila	MX
+Jamesburg	US
+Jujo-nakahara	JP	Jūjō-nakahara
+James Island	US
+Jose Boiteux	BR	José Boiteux
+Jarikaba	SR
+Jade	DE
+Janze	FR	Janzé
+James City	US
+Jussari	BR
+Jilma	TN
+Jequitiba	BR	Jequitibá
+Jetiba	BR	Jetibá
+Janiopolis	BR	Janiópolis
+Jutai	BR	Jutaí
+Jassans-Riottier	FR
+Jose da Penha	BR	José da Penha
+Juvenilia	BR	Juvenília
+Jilemnice	CZ
+Jijila	RO
+Jarjapupeta	IN
+Jonage	FR
+Jaszkiser	HU	Jászkisér
+Jhagarwas	IN
+Jiushixia	CN
+Joseni	RO
+Jaumave	MX
+Jedlicze	PL
+Juva	FI
+Jakomaeki	FI	Jakomäki
+James Calata	ZA
+Jala	MX
+Jan-Phyl Village	US
+Johanngeorgenstadt	DE
+Janja	BA
+Juan de Herrera	DO
+Jianjiang	CN
+Jeanerette	US
+Jaydasht	IR	Jāydasht
+Juankoski	FI
+Jordanstown	GB
+Jamisontown	AU
+Jua	IN
+Jilikul	TJ	Jilikŭl
+Jacuipe	BR	Jacuípe
+Jaboti	BR
+Jean-Rabel	HT
+Joca Marques	BR
+Julio Borges	BR	Júlio Borges
+Jebilat	KE
+Jawala Mukhi	IN	Jawāla Mukhi
+Jannat Makan	IR	Jannat Makān
+Julayjilah	SA
+Jezowe	PL	Jeżowe
+Jannatah	PS	Jannātah
+Joehlingen	DE	Jöhlingen
+Jogindarnagar	IN
+Jastrebarsko	HR
+Jilove	CZ	Jílové
+Jebel	RO
+Janopol	PH
+Jelah	BA
+Jonesborough	US
+Jubilee	CA
+Jaba	SY	Jabā
+Jakiri	CM
+Jilove u Prahy	CZ	Jílové u Prahy
+Jaworzyna Slaska	PL	Jaworzyna Śląska
+Jicaltepec Autopan	MX
+Jones	PH
+Jablunkov	CZ
+Juazeiro do Piaui	BR	Juazeiro do Piauí
+Jindalee	AU
+Jordanow	PL	Jordanów
+Jacare dos Homens	BR	Jacaré dos Homens
+Janagdong	PH
+Jam Khaneh	IR	Jām Khāneh
+Jestetten	DE
+Jiangpan	CN
+Junco do Maranhao	BR	Junco do Maranhão
+Jesuania	BR	Jesuânia
+Jargalant	MN
+Judendorf	AT
+Jurilovca	RO
+Jose Pedro Varela	UY	José Pedro Varela
+Japi	BR
+Jardin Exotique	MC
+Jacou	FR
+Jaswantpura	IN
+Jordan Springs	AU
+Joshipur	IN
+Jaramataia	BR
+Jungapeo de Juarez	MX	Jungapeo de Juárez
+Jedlina-Zdroj	PL	Jedlina-Zdrój
+Jaeaeli	FI	Jääli
+Jouars-Pontchartrain	FR
+Josenii Bargaului	RO	Josenii Bârgăului
+Jiuxiangling	CN
+Jankomir	HR
+Jinniyah	SY	Jinnīyah
+Juodupe	LT	Juodupė
+Jieznas	LT
+Juodkrante	LT	Juodkrantė
+Jamestown	SH
+Juragiai	LT

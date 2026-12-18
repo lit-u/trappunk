@@ -1,0 +1,1649 @@
+Vadodara	IN
+Vienna	AT
+Valencia	VE
+Virar	IN	Virār
+Varanasi	IN
+Vijayawada	IN
+Visakhapatnam	IN
+Voronezh	RU
+Volgograd	RU
+Victoria	HK
+Viana	AO
+Vientiane	LA
+Valencia	ES
+Vinh	VN
+Valenzuela	PH
+Vancouver	CA
+Villa Nueva	GT
+Vladivostok	RU
+Vilnius	LT
+Van	TR
+Victoria de Durango	MX
+Valledupar	CO
+Vellore	IN
+Vereeniging	ZA
+Vung Tau	VN	Vũng Tàu
+Virginia Beach	US
+Venustiano Carranza	MX
+Vinnytsya	UA
+Veracruz	MX
+Viet Tri	VN	Việt Trì
+Vitoria da Conquista	BR	Vitória da Conquista
+Vila Velha	BR
+Viciebsk	BY
+Vladimir	RU
+Villahermosa	MX
+Vina del Mar	CL	Viña del Mar
+Vijayapura	IN
+Volzhsky	RU
+Vaughan	CA
+Villavicencio	CO
+Varna	BG
+Vitoria	BR	Vitória
+Vologda	RU
+Vladikavkaz	RU
+Valladolid	ES
+Varzea Grande	BR	Várzea Grande
+Vigo	ES
+Victoria	CA
+Valparaiso	CL	Valparaíso
+Villa Nicolas Romero	MX	Villa Nicolás Romero
+Volta Redonda	BR
+Verona	IT
+Vila Flor	AO
+Vantaa	FI
+Vanderbijlpark	ZA
+Valera	VE
+Viamao	BR	Viamão
+Vizianagaram	IN
+Varamin	IR	Varāmīn
+Velikiy Novgorod	RU
+Valparaiso de Goias	BR	Valparaíso de Goiás
+Vykhino-Zhulebino	RU
+Viet Yen	VN	Việt Yên
+Vancouver	US
+Verhunskyi	UA
+Vinh Chau	VN	Vĩnh Châu
+Veraval	IN	Verāval
+Vila Andrade	BR
+Volgodonsk	RU
+Vapi	IN
+Vidisha	IN
+Villa Canales	GT
+Viransehir	TR	Viranşehir
+Valle de La Pascua	VE
+Vryheid	ZA
+Valencia	US
+Vila Curuca	BR
+Valsad	IN	Valsād
+Vespasiano	BR
+Vinh Long	VN	Vĩnh Long
+Varginha	BR
+Van Nuys	US
+Vila Jacui	BR
+Votorantim	BR
+Valdivia	CL
+Valinhos	BR
+Villa Mercedes	CL
+Villeurbanne	FR
+Visalia	US
+Vaesteras	SE	Västerås
+Vila Mariana	BR
+Villaverde	ES
+Vilkhivskyi	UA
+Virginia	ZA
+Victorville	US
+Veshnyaki	RU
+Vallejo	US
+Vejalpur	IN
+Vinh Yen	VN	Vĩnh Yên
+Varzea Paulista	BR	Várzea Paulista
+Vacoas	MU
+Vlore	AL	Vlorë
+Vila Medeiros	BR
+Villa Lugano	AR
+Vihari	PK
+Vicenza	IT
+Vilhena	BR
+Vila Maria	BR
+Vedado	CU
+Vila Prudente	BR
+Ville-Marie	CA
+Vila Matilde	BR
+Viseu	PT
+Velikiye Luki	RU
+Venlo	NL
+Vista	US
+Votuporanga	BR
+Vasco da Gama	IN
+Villa de Cura	VE
+Votkinsk	RU
+Vinh Thanh	VN	Vĩnh Thạnh
+Valenca	BR	Valença
+Villupuram	IN
+Villa Alemana	CL
+Vicente Pires	BR
+Vacaville	US
+Villa Mercedes	AR
+Ventura	US
+Vaniyambadi	IN
+Vostochnoe Degunino	RU
+Villa Maria	AR	Villa María
+Vila Formosa	BR
+Valparai	IN
+Val Dor	MY
+Velbert	DE
+Velampalaiyam	IN	Velampālaiyam
+Vavoua	CI
+Vinh Tuy	VN	Vĩnh Tuy
+Victorias	PH
+Viacha	BO
+Volos	GR
+Versailles	FR
+Voznesenskyi	UA
+Vwawa	TZ
+Virappanchathiram	IN	Vīrappanchathiram
+Voskresenka	UA
+Vijalpor	IN
+Vitry-sur-Seine	FR
+Varese	IT
+Vorkuta	RU
+Vyborg	RU
+Valvedditturai	LK
+Vanadzor	AM
+Voskresensk	RU
+Visnagar	IN
+Vinhedo	BR
+Vicosa	BR	Viçosa
+Viersen	DE
+Virac	PH
+Valdemoro	ES
+Vedado del Cotorro	CU
+Velez-Malaga	ES	Vélez-Málaga
+Vlaardingen	NL
+Virudhachalam	IN
+Viana	BR
+Virudunagar	IN
+Venado Tuerto	AR
+Vaexjoe	SE	Växjö
+Vila Nova de Gaia	PT
+Vikindu	TZ
+Vaasa	FI
+Vidradnyi	UA
+Villa Carlos Paz	AR
+Verdun	CA
+Valdefuentes	ES
+Venancio Aires	BR	Venâncio Aires
+Valle de Santiago	MX
+Victoria	US
+Vicalvaro	ES	Vicálvaro
+Viladecans	ES
+Vilanova i la Geltru	ES	Vilanova i la Geltrú
+Villa de Vallecas	ES
+Villasis	PH
+Villa del Rosario	CO
+Valverde	ES
+Viraraghavapuram	IN	Vīrarāghavapuram
+Vacaria	BR
+Villa Elisa	PY
+Valence	FR
+Vaslui	RO
+Vinukonda	IN
+Viareggio	IT
+Vyksa	RU
+Vriddhachalam	IN	Vriddhāchalam
+Vicosa do Ceara	BR	Viçosa do Ceará
+Vyronas	GR	Výronas
+Veenendaal	NL
+Valjevo	RS
+Vineland	US
+Vejle	DK
+Vrindavan	IN	Vrindāvan
+Vavuniya	LK
+Valley Glen	US
+Vinhomes Ocean Park	VN
+Veliko Turnovo	BG	Veliko Tŭrnovo
+Verkhnyaya Pyshma	RU
+Villach	AT
+Vinto	BO
+Viseu	BR
+Vasastaden	SE
+Volzhsk	RU
+Vigevano	IT
+Veles	MK
+Venissieux	FR	Vénissieux
+Vynohradar	UA
+Villa Hayes	PY
+Vargem Grande	BR
+Veszprem	HU	Veszprém
+Vranje	RS
+Vryburg	ZA
+Viramgam	IN	Viramgām
+Valdosta	US
+Videira	BR
+Villa Bruzual	VE
+Viljoenskroon	ZA
+Vannes	FR
+Vyshniy Volochek	RU	Vyshniy Volochëk
+Voi	KE
+Vallecas	ES
+Vikarabad	IN	Vikārābād
+Velletri	IT
+Verviers	BE
+Venkatagiri	IN
+Vila Guilherme	BR
+Victoria	PH
+Vidnoye	RU
+Venice	IT
+Vazhakkala	IN
+Vittoria	IT
+Vigia	BR
+Vila-real	ES
+Virapandi	IN	Vīrapāndi
+Ventas	ES
+Villa Francisca	DO
+Vagonoremont	RU
+Vatutino	RU
+Vinhomes Smart City	VN
+Vinhomes Times City	VN
+Vratsa	BG
+Villarrica	CL
+Verkhnyaya Salda	RU
+Valladolid	MX
+Viedma	AR
+Valle Hermoso	MX
+Verrettes	HT
+Vengara	IN
+Vigan	PH
+Vite	IN
+Vsevolozhsk	RU
+Villejuif	FR
+Vagharshapat	AM
+Vermont Square	US
+Vista Alegre	ES
+Valasaravakkam	IN
+Vikramasingapuram	IN
+Vattiyurkavu	IN	Vattiyūrkāvu
+Viterbo	IT
+Vitina	XK
+Vila Leopoldina	BR
+Victoria-Downtown	CA
+Valby	DK
+Vredenburg	ZA
+Vincennes	FR
+Vercelli	IT
+Vahdat	TJ
+Volkhov	RU
+Velingara	SN	Vélingara
+Vlissingen	NL
+Vinzons	PH
+Vallenar	CL
+Valenciennes	FR
+Vomero	IT
+Visharam	IN	Vishāram
+Veroia	GR	Véroia
+Villa Constitucion	AR	Villa Constitución
+Varangaon	IN
+Vera Cruz	BR
+Villa Angela	AR	Villa Ángela
+Villa de Mayo	AR
+Volksrust	ZA
+Varkala	IN
+Vilankulo	MZ
+Vyshneve	UA
+Virei	AO
+Varash	UA
+Vasto	IT
+Vaijapur	IN	Vaijāpur
+Viborg	DK
+Villarrica	PY
+Valentin Alsina	AR	Valentín Alsina
+Vaukavysk	BY
+Val-des-Arbres	CA
+Voelklingen	DE	Völklingen
+Varzea Alegre	BR	Várzea Alegre
+Venice	US
+Vadgaon	IN
+Vangaindrano	MG
+Vellakkovil	IN
+Vargem Grande do Sul	BR
+Vernon	CA
+Villa Altagracia	DO
+Vadavalli	IN
+Vic	ES
+Villamontes	BO
+Vyara	IN	Vyāra
+Vallette	IT
+Vyatskiye Polyany	RU
+Vadasinor	IN	Vādāsinor
+Vyazniki	RU
+Vichuga	RU
+Venray	NL
+Vuosaari	FI
+Vetapalem	IN	Vetapālem
+Vitrolles	FR
+Voghera	IT
+Ventanas	EC
+Voorburg	NL
+Valley Stream	US
+Volodymyr-Volynskyi	UA
+Vavatenina	MG
+Vakfikebir	TR	Vakfıkebir
+Vilagarcia de Arousa	ES	Vilagarcía de Arousa
+Vaulx-en-Velin	FR
+Villaflores	MX
+Vettur	IN	Vettūr
+Vanlose	DK	Vanløse
+Villepinte	FR
+Vasylkiv	UA
+Villeta	PY
+Vilvoorde	BE
+Vazhayur	IN
+Vrsovice	CZ	Vršovice
+Vuyyuru	IN	Vuyyūru
+Vrsac	RS	Vršac
+Vilappil	IN
+Varazdin	HR	Varaždin
+Viana do Castelo	PT
+Venganoor	IN
+Vassouras	BR
+Valuyki	RU
+Voerde	DE
+Valrico	US
+Villamaria	CO	Villamaría
+Villena	ES
+Victoria Falls	ZW
+Vyshhorodskyi Masyv	UA
+Vijapur	IN	Vijāpur
+Vidin	BG
+Vegesack	DE
+Villiappally	IN
+Victoriaville	CA
+Villianur	IN
+Vedaraniyam	IN
+Varberg	SE
+Victoria	HN
+Vestavia Hills	US
+Vapi INA	IN
+Villa Santa Rita	AR
+Villajoyosa	ES
+Varzea da Palma	BR	Várzea da Palma
+Vemalwada	IN	Vemalwāda
+Venaria Reale	IT
+Vagholi	IN
+Vac	HU	Vác
+Voznesensk	UA
+Vahidiyeh	IR	Vaḩīdīyeh
+Verkhniy Ufaley	RU
+Villa Bisono	DO	Villa Bisonó
+Vyshhorod	UA
+Vitoria do Mearim	BR	Vitória do Mearim
+Ventspils	LV
+Victor Rosales	MX	Víctor Rosales
+Velikiy Ustyug	RU
+Valparaiso	US
+Viernheim	DE
+Vallabh Vidyanagar	IN
+Vinces	EC
+Victoria	CL
+Villa de San Antonio	HN
+Vienne	FR
+Villaguay	AR
+Vallentuna	SE
+Vandoeuvre-les-Nancy	FR	Vandœuvre-lès-Nancy
+Vilavoorkkal	IN
+Viby	DK
+Villanueva	CO
+Villanueva	HN
+Vandavasi	IN	Vandavāsi
+Vitorino Freire	BR
+Villa Regina	AR
+Valdepenas	ES	Valdepeñas
+Viry-Chatillon	FR	Viry-Châtillon
+Valkenswaard	NL
+Verbania	IT
+Victoria-Fraserview	CA
+Vilangudi	IN	Vilāngudi
+Vrilissia	GR
+Vadanappally	IN
+Vushtrri	XK
+Valdezarza	ES
+Ville-Emard	CA	Ville-Émard
+Voluntari	RO
+Villazon	BO	Villazón
+Villiers-sur-Marne	FR
+Vartiokylae	FI	Vartiokylä
+Vernier	CH
+Velika Gorica	HR
+Vostryakovo	RU
+Vila Galvao	BR	Vila Galvão
+Vierzon	FR
+Vechta	DE
+Vertientes	CU
+Vyanda	BI
+Vadakku Valliyur	IN	Vadakku Valliyūr
+Vega Baja	PR
+Vijayapuram	IN
+Vanchiglia	IT
+Vihti	FI
+Valente	BR
+Vaihingen an der Enz	DE
+Vandiyur	IN	Vandiyūr
+Villa Consuelo	DO
+Voula	GR	Voúla
+Vinaros	ES	Vinaròs
+Veendam	NL
+Vinkovci	HR
+Vestal	US
+Villa Dolores	AR
+Villemomble	FR
+Vadnagar	IN
+Vicuna	CL	Vicuña
+Vila do Conde	PT
+Villaviciosa de Odon	ES	Villaviciosa de Odón
+Vallauris	FR
+Vicencia	BR	Vicência
+Vettanad	IN	Vettanād
+Vinales	CU	Viñales
+Villagran	MX	Villagrán
+Villiers-le-Bel	FR
+Vichy	FR
+Vohipaho	MG
+Verden	DE
+Vepagunta	IN
+Vadipatti	IN
+Varappuzha	IN
+Vigneux-sur-Seine	FR
+Villarrobledo	ES
+Valdeacederas	ES
+Veranopolis	BR	Veranópolis
+Ventersdorp	ZA
+Vernon Hills	US
+Vanves	FR
+Vernon	FR
+Vileyka	BY
+Villa Nueva	AR
+Vrbas	RS
+Villeneuve-sur-Lot	FR
+Vaudreuil-Dorion	CA
+Valente Diaz	MX
+Viswanatham	IN
+Valle de Bravo	MX
+Veghel	NL
+Vynohradiv	UA
+Vohibinany	MG
+Varel	DE
+Vilyuchinsk	RU
+Vezirkoeprue	TR	Vezirköprü
+Victoria	AR
+Vayalar	IN	Vayalār
+Valls	ES
+Villaricca	IT
+Vught	NL
+Velur	IN
+Vang Vieng	LA
+Volokolamsk	RU
+Vsetin	CZ	Vsetín
+Vellalur	IN	Vellalūr
+Vineyard	US
+Vittorio Veneto	IT
+Vincentown	US
+Vale of Leven	GB
+Vi Thanh	VN	Vị Thanh
+Velenje	SI
+Valparaiso	BR	Valparaíso
+Vilankurichi	IN
+Ventimiglia	IT
+Verl	DE
+Villeparisis	FR
+Virakeralam	IN	Vīrakeralam
+Veinticinco de Mayo	AR
+Vypin	IN	Vypīn
+Van Nest	US
+Visby	SE
+Vengattur	IN	Vengattūr
+Villa Gesell	AR
+Vaikam	IN
+Vicksburg	US
+Vaenersborg	SE	Vänersborg
+Vibora	CU	Víbora
+Vero Beach South	US
+Van Buren	US
+Voinjama	LR
+Vadakkanandal	IN
+Vibora Park	CU	Víbora Park
+Vattalkundu	IN
+Vertou	FR
+Volla	IT
+Victoria	SC
+Vicar	ES	Vícar
+Valinda	US
+Vellur	IN	Vellūr
+Valmiera	LV
+Valley Station	US
+Vimercate	IT
+Vedder Crossing	CA
+Valasske Mezirici	CZ	Valašské Meziříčí
+Valdagno	IT
+Visitacion Valley	US
+Vikhorevka	RU
+Villa Ortuzar	AR	Villa Ortúzar
+Vilcun	CL	Vilcún
+Voorschoten	NL
+Vereshchagino	RU
+Vreden	DE
+Vignola	IT
+Valadares	PT
+Vukovar	HR
+Voiron	FR
+Vilnohirsk	UA
+Volendam	NL
+Villa Park	US
+Vertentes	BR
+Verdun	FR
+Vredendal	ZA
+Velizy-Villacoublay	FR	Vélizy-Villacoublay
+Villa Allende	AR
+Virugambakkam	IN
+Vasudevanallur	IN	Vāsudevanallūr
+Vilkpede	LT	Vilkpėdė
+Valongo	PT
+Varpalota	HU	Várpalota
+Verena	ZA
+Vilar	PT
+Vrede	ZA
+Vaestervik	SE	Västervik
+Volnovakha	UA
+Vaterstetten	DE
+Vakarai	LK
+Versmold	DE
+Varennes	CA
+Valenca do Piaui	BR	Valença do Piauí
+Vinnamala	IN	Vinnamāla
+Vila-seca	ES
+Valkeakoski	FI
+Viru	PE	Virú
+Vilassar de Mar	ES
+Villiers	ZA
+Vrakuna	SK	Vrakuňa
+Vaureal	FR	Vauréal
+Villeta	CO
+Volksdorf	DE
+Vyskov	CZ	Vyškov
+Vadali	IN	Vadāli
+Vranov nad Toplou	SK	Vranov nad Topľou
+Vadakakarai	IN
+Vogan	TG
+Viratnagar	IN
+Vasind	IN
+Velingrad	BG
+Vlotho	DE
+Viadana	IT
+Varadero	CU
+Vinhomes Royal City	VN
+Vnukovo	RU
+Vazante	BR
+Vondrozo	MG
+Vianen	NL
+Vesoul	FR
+Vevey	CH
+Vallehermoso	ES
+Vila Rica	BR
+Vera	AR
+Vulcan	RO
+Villefontaine	FR
+Verukulambu	IN
+Vaalwater	ZA
+Vadakku Viravanallur	IN
+Varkaus	FI
+Vargem Alta	BR
+Vaalbank	ZA
+Visavadar	IN	Vīsāvadar
+Velez	CO	Vélez
+Velika Kladusa	BA	Velika Kladuša
+Vecses	HU	Vecsés
+Vakkam	IN
+Vibo Valentia	IT
+Vendome	FR	Vendôme
+Villa Ocampo	AR
+Vaernamo	SE	Värnamo
+Vynnyky	UA
+Villabate	IT
+Vorgashor	RU
+Vilar de Andorinho	PT
+Valencia	EC
+Varzelandia	BR	Varzelândia
+Villa Rica	CO
+Vura	SB
+Vyselki	RU
+Varnamkhvast	IR	Varnāmkhvāst
+Varto	TR
+Vence	FR
+Valabhipur	IN	Valabhīpur
+Vellmar	DE
+Vanino	RU
+Valday	RU
+Volochysk	UA
+Vazhakulam	IN	Vāzhakulam
+Vila Franca de Xira	PT
+Vanchiglietta	IT
+Vengikkal	IN
+Vinica	MK
+Vitryani Hory	UA
+Villa Yapacani	BO	Villa Yapacaní
+Vettaikkaranpudur	IN
+Veresegyhaz	HU	Veresegyház
+Veruela	PH
+Varjota	BR
+Visaginas	LT
+Vadamadurai	IN
+Vincennes	US
+Visoko	BA
+Vadlapudi	IN	Vadlapūdi
+Vordingborg	DK
+Vobkent Shahri	UZ
+Vrouo	CI
+Volgorechensk	RU
+Velp	NL
+Vittal	IN
+Villeneuve-le-Roi	FR
+Vazhapadi	IN
+Vredefort	ZA
+Victoria Village	CA
+Villa del Rosario	AR
+Villa Sarmiento	AR
+Valdebernardo	ES
+Vysocany	CZ	Vysočany
+Vovchansk	UA
+Valley East	CA
+Viradouro	BR
+Viljandi	EE
+Valenza	IT
+Vitre	FR	Vitré
+Venturosa	BR
+Vitry-le-Francois	FR	Vitry-le-François
+Virajpet	IN
+Veracruz	PA
+Vimodrone	IT
+Vise	BE	Visé
+Villaquilambre	ES
+Varam	IN
+Vila Real	PT
+Vanier	CA
+Valvachatottam	IN
+Vinateros	ES
+Vandalur	IN	Vandalūr
+Verneuil-sur-Seine	FR
+Verrieres-le-Buisson	FR	Verrières-le-Buisson
+Vathirairuppu	IN
+Vatomandry	MG
+Vallam	IN
+Vada	IN	Vāda
+Valavanur	IN
+Vari	GR	Vári
+Vilshofen	DE
+Virnur	IN	Vīrnūr
+Vammala	FI
+Vaghodia	IN	Vāghodia
+Venezuela	CU
+Vienna	US
+Vallensbaek	DK	Vallensbæk
+Vero Beach	US
+Viveiro	ES
+Vechelde	DE
+Viroflay	FR
+Valenzano	IT
+Vialonga	PT
+Vaniyamkulam	IN	Vāniyamkulam
+Vatra Dornei	RO
+Viewpark	GB
+Venilale	TL
+Vellakkinar	IN
+Vicente Guerrero	MX
+Vaso	IN
+Vaestra Froelunda	SE	Västra Frölunda
+Vincent	US
+Villers-les-Nancy	FR	Villers-lès-Nancy
+Vijayapuri North	IN
+Vadakkekkad	IN	Vadakkēkkād
+Vermoim	PT
+Venev	RU	Venëv
+Vadakancheri	IN	Vadakāncheri
+Vidyavihar	IN
+Vohipeno	MG
+Vitoria do Xingu	BR	Vitória do Xingu
+Vallcarca	ES
+Venceremos	MX
+Vettavalam	IN
+Vaestaboland	FI	Väståboland
+Verkhnodniprovsk	UA
+Velserbroek	NL
+Viseu de Sus	RO	Vişeu de Sus
+Velsen-Noord	NL
+Veys	IR
+Villukuri	IN
+Villa Independencia	MX
+Vilattikulam	IN
+Vyazemskiy	RU
+Voznesenivka	UA
+Vakhsh	TJ
+Virum	DK
+Villa Hidalgo	MX
+Viikki	FI
+Villanova	IT
+Vidigal	BR
+Vandalia	US
+Vicaria	IT
+Vilnyansk	UA
+Verkhnya Telychka	UA
+Vagator	IN
+Valle de Guanape	VE
+Vecindario	ES
+Villa Rica	US
+Villa Unida	PA
+Varsity Lakes	AU
+Vilar do Paraiso	PT	Vilar do Paraíso
+Villa Alegre	CL
+Victoria Point	AU
+Varnsdorf	CZ
+Vire	FR
+Veldhuizen	NL
+Valle Vista	US
+Vennandur	IN
+Vanthli	IN
+Villa La Tesoriera	IT
+Veal Sbov	KH
+Valbom	PT
+Villaviciosa	ES
+Varenikovskaya	RU
+Volpiano	IT
+Villeneuve-Loubet	FR
+Valayam	IN
+Vilavur	IN	Vilavūr
+Vilalba	ES
+Valenza	PT
+Vuhledar	UA
+Valentim Gentil	BR
+Vicovu de Sus	RO
+Vansada	IN	Vānsada
+Vallirana	ES
+Varde	DK
+Vera	ES
+Vianopolis	BR	Vianópolis
+Veglie	IT
+Villa de Zaachila	MX
+Villa del Campo	MX
+Verkhnedneprovskiy	RU
+Velykodolynske	UA
+Val-de-Reuil	FR
+Verin	ES	Verín
+Varzea da Roca	BR	Várzea da Roça
+Vigonza	IT
+Villa Juarez	MX	Villa Juárez
+Villa San Giovanni	IT
+Vreewijk	NL
+Vila Valerio	BR	Vila Valério
+Vuktyl	RU
+Vigentina	IT
+Vengavasal	IN
+Verona	US
+Valdes	ES	Valdés
+Victoria Park	HK
+Ventersburg	ZA
+Virovitica	HR
+Vetlanda	SE
+Villasanta	IT
+Villa Union	MX	Villa Unión
+Vera	BR
+Varzea Nova	BR	Várzea Nova
+Verwood	GB
+Vadnais Heights	US
+Vetluzhskiy	RU
+Vohringen	DE	Vöhringen
+Vadugappatti	IN
+Velddrif	ZA
+Vaerlose	DK	Værløse
+Veillyachi	IN	Veillyāchi
+Velen	DE
+Vikasnagar	IN	Vikāsnagar
+Veintidos de Febrero	MX	Veintidós de Febrero
+Vostochnyy	RU
+Valmontone	IT
+Vejer de la Frontera	ES
+Vallachira	IN
+Vychegodskiy	RU
+Valparaiso	MX	Valparaíso
+Vice	PE
+Vysoke Myto	CZ	Vysoké Mýto
+Vasyurinskaya	RU
+Vico Equense	IT
+Vennesla	NO
+Valverde del Camino	ES
+Villacidro	IT
+Varedo	IT
+Vaassen	NL
+Varzaneh	IR
+Valtierrilla	MX
+Vaghapur	IN	Vāghāpur
+Vardenis	AM
+Vilanova del Cami	ES	Vilanova del Camí
+Valbonne	FR
+Vangani	IN
+Vavol	IN
+Valentigney	FR
+Viota	CO	Viotá
+Vasylivka	UA
+Vaires-sur-Marne	FR
+Villamartin	ES	Villamartín
+Vengurla	IN
+Vedasandur	IN	Vedasandūr
+Vaddu	IN
+Viterbo	CO
+Volokonovka	RU
+Vaskelovo	RU
+Vasilevo	MK
+Villa Tulumaya	AR
+Voru	EE	Võru
+Vorsma	RU
+Verkhniy Tagil	RU
+Vinchia	IN
+Vaou	CI
+Vriezenveen	NL
+Verdun	ES
+Villanueva	MX
+Varsak	TR
+Vipingo	KE
+Volosovo	RU
+Vedi	AM
+Valenii de Munte	RO	Vălenii de Munte
+Varsity	CA
+Vega Alta	PR
+Vav	IN	Vāv
+Villa Berthet	AR
+Vasylkivka	UA
+Vrchlabi	CZ	Vrchlabí
+Villetaneuse	FR
+Vikravandi	IN	Vikravāndi
+Villa Adriana	IT
+Vitka	UA
+Vom	NG
+Villiersdorp	ZA
+Veurne	BE
+Valenton	FR
+Vermont South	AU
+Videle	RO
+Virgem da Lapa	BR
+Valga	EE
+Vernouillet	FR
+Vaux-le-Penil	FR	Vaux-le-Pénil
+Valangaiman	IN
+Vadakkumbagam	IN	Vadakkumbāgam
+Velke Mezirici	CZ	Velké Meziříčí
+Vedappatti	IN
+Villa Vasquez	DO	Villa Vásquez
+Veeraganur	IN
+Valmadrera-Caserta	IT
+Verde Village	US
+Veluthur	IN	Veluthūr
+Velloorkunnam	IN
+View Royal	CA
+Vadapadam	IN	Vadapādam
+Villas	US
+Valley Falls	US
+Varazze	IT
+Valdivia	CO
+Velten	DE
+Versoix	CH
+Valdez	EC
+Vienenburg	DE
+Vilsbiburg	DE
+Vale do Anari	BR
+Vartej	IN
+Venkidanga	IN
+Vlasim	CZ	Vlašim
+Venosa	IT
+Venadillo	CO
+Villacarrillo	ES
+Vitoria do Jari	BR	Vitória do Jari
+Virton	BE
+Vendas Novas	PT
+Villa Cuauhtemoc	MX	Villa Cuauhtémoc
+Vetralla	IT
+Vieste	IT
+Vahdattiyeh	IR	Vaḩdattīyeh
+Vinzili	RU
+Volchikha	RU
+Vanimo	PG
+Vinohrady	CZ
+Vernal	US
+Villa Media Agua	AR
+Varshava	UA
+Velankanni	IN
+Vyritsa	RU
+Village Park	US
+Vytegra	RU
+Vokovice	CZ
+Vicente Noble	DO
+Valdemorillo	ES
+Varsoli	IN
+Vize	TR
+Vermont	AU
+Vysokyi	UA
+Vassala	MR
+Vorotynsk	RU
+Vidor	US
+Viralimalai	IN	Virālimalai
+Volodarsk	RU
+Viraganur	IN	Vīraganūr
+Vubatalai	IN
+Valavilcheleri	IN
+Villa Corzo	MX
+Vale da Amoreira	PT
+Vurnary	RU
+Vavaea	SB
+Volda	NO
+Visselhoevede	DE	Visselhövede
+Van Wert	US
+Vauvert	FR
+Vieux-Conde	FR	Vieux-Condé
+Vysokovsk	RU
+Viera East	US
+Vulcanesti	MD	Vulcăneşti
+Van Ness	US
+Vermillion	US
+Vilanova de Arousa	ES
+Villa Carcina	IT
+Vidalia	US
+Valencia	CO
+Villacanas	ES	Villacañas
+Vashon	US
+Verkhnyaya Tura	RU
+Veseli nad Moravou	CZ	Veselí nad Moravou
+Vernon	US
+Varre-Sai	BR
+Velky Krtis	SK	Veľký Krtíš
+Victoria Hills	CA
+Vargem	BR
+Ventnor City	US
+Varennes-Vauzelles	FR
+Vladimirescu	RO
+Vernier	FR
+Vermilion	US
+Vadakkumkara	IN
+Volchansk	RU
+Villa de Reyes	MX
+Valky	UA
+Valea Calugareasca	RO	Valea Călugărească
+Vallila	FI
+Vakhrushi	RU
+Vincent Square	GB
+Vosselaar	BE
+Virginopolis	BR	Virginópolis
+Vayilathur	IN	Vayilathūr
+Volcan	PA	Volcán
+Venecia	CO
+Veitshochheim	DE	Veitshöchheim
+Verkhivtseve	UA
+Victoria	RO
+Valea lui Mihai	RO
+Virpur	IN
+Veternik	RS
+Voreppe	FR
+Valreas	FR	Valréas
+Vail	US
+Vrnjacka Banja	RS	Vrnjačka Banja
+Vallehermoso	PH
+Villa Gonzalez	DO	Villa González
+Vinovo	IT
+Varby	SE	Vårby
+Voskresenskyi-2	UA
+Valaiyampattu	IN	Valaiyāmpattu
+Villers-Cotterets	FR	Villers-Cotterêts
+Villa Literno	IT
+Villars-sur-Glane	CH	Villars-sur-Glâne
+Venda do Pinheiro	PT
+vadlamuru	IN
+Veradale	US
+Villebon-sur-Yvette	FR
+Valle del Guamuez	CO
+Valle Dorado Inn	MX
+Vilyuysk	RU
+Villa Zaragoza	MX
+Varzedo	BR
+Varna	RU
+Vale do Sol	BR
+Villepreux	FR
+Vetschau	DE
+Volozhin	BY
+Vahrenheide	DE
+Veyrier	CH
+Villerupt	FR
+Vinings	US
+Vargashi	RU
+Vesele	UA
+Voorthuizen	NL
+Vitorino	BR
+Ventania	BR
+Vitali	PH
+Velyki Luchky	UA
+Vale Parish	GG
+Visrampuree	IN
+Vegachi	CO	Vegachí
+Velyka Dymerka	UA
+Vinogradovo	RU
+Voskresenskyi-1	UA
+Vedia	AR
+Villers-la-Ville	BE
+Vatakemuri	IN
+Volkach	DE
+Vasilika	GR	Vasiliká
+Venkatachalapuram	IN
+Val-des-Monts	CA
+Vaittilingapuram	IN
+Vedene	FR	Vedène
+Voitsberg	AT
+Villa Guerrero	MX
+Volodarskiy	RU
+Vatutinki	RU
+Vu Ban	VN	Vụ Bản
+Valley	US
+Vilkaviskis	LT
+Veliki Preslav	BG
+Viktring	AT
+Verkhniye Achaluki	RU
+Venafro	IT
+Verkhneyarkeyevo	RU
+Valencia West	US
+Villa Elisa	AR
+Vegarai	IN
+Villa Canas	AR	Villa Cañás
+Volodymyrets	UA
+Vasarosnameny	HU	Vásárosnamény
+Veshenskaya	RU	Vëshenskaya
+Vanha munkkiniemi	FI
+Valley Center	US
+Villeneuve-Tolosane	FR
+Velykyy Bychkiv	UA
+Villa Zempoala	MX
+Villa Jaragua	DO
+Vadakkankulam	IN
+Vaucluse	AU
+Valavandankottai	IN	Vālavandānkottai
+Verdejante	BR
+Visbek	DE
+Versailles	US
+Vettweiss	DE	Vettweiß
+Valley Cottage	US
+Vavdi Bujarg	IN
+Vrcin	RS	Vrčin
+Vinhais	PT
+Vadu Pasii	RO	Vadu Paşii
+Vareli	IN
+Vilar	IN	Vilār
+Verano Brianza	IT
+Venturina	IT
+Vicuna Mackenna	AR	Vicuña Mackenna
+Velyka Znamianka	UA
+Villecresnes	FR
+Vallendar	DE
+Vinsady	RU
+Viale	AR
+Villablino	ES
+Vila Pavao	BR	Vila Pavão
+Virginia	BR	Virgínia
+Veltheim	CH	Veltheim (Kreis 5)
+Vallee des Colons	NC	Vallée des Colons
+Vuong Loc	VN	Vượng Lộc
+Verduron	FR
+Vicam	MX
+Villalba	IT
+Veselyy	RU	Vesëlyy
+Vignate	IT
+Villa Avila Camacho	MX
+Villa del Carbon	MX	Villa del Carbón
+Vicentinopolis	BR	Vicentinópolis
+Varissuo	FI
+Verkhniy Baskunchak	RU
+Valu lui Traian	RO
+Villars	FR
+Vaucresson	FR
+Vaafla	CI
+Vista Alegre	PA
+Viechtach	DE
+Vrapciste	MK	Vrapčište
+Velesta	MK
+Valeggio sul Mincio	IT
+Varjao	BR	Varjão
+Vernesti	RO	Verneşti
+Villach-Innere Stadt	AT
+Virginia	US
+Vyetka	BY
+Valpoi	IN
+Velke Kapusany	SK	Veľké Kapušany
+Vejen	DK
+Vattuniemi	FI
+Victoria Park	AU
+Vroomshoop	NL
+Vetluga	RU
+Velabisht	AL
+Vrable	SK	Vráble
+Vallegrande	BO
+Villacher Vorstadt	AT
+Vrhnika	SI
+Velyka Berezovytsya	UA
+Vanmenad	IN	Vanmēnād
+Victor Raul	PE
+Victoria West	CA
+Vavarai	IN
+Vallalappatti	IN	Vallālappatti
+Vidra	RO
+Vila Vicosa	PT	Vila Viçosa
+Verdal	NO
+Velky Meder	SK	Veľký Meder
+Verkhniy Mamon	RU
+Vilavancode	IN
+Vert-Saint-Denis	FR
+Van Tung	VN	Vân Tùng
+Varadarajampettai	IN	Varadarājampettai
+Victoria West	ZA
+Vaiano	IT
+Vyshkovo	UA
+Vinton	US
+Vera Cruz do Oeste	BR
+Villanova	US
+Veauche	FR
+Vieille Chapelle	FR
+Vogosca	BA	Vogošća
+Velappakkam	IN	Velāppākkam
+Velizh	RU
+Vellookkara	IN
+Vittuone	IT
+Vitez	BA
+Villafranca Tirrena	IT
+Vern-sur-Seiche	FR
+Vista Alegre do Alto	BR
+Varzea do Poco	BR	Várzea do Poço
+Villalbilla	ES
+Velyka Lepetykha	UA
+Vijaypur	IN
+Vimperk	CZ
+Vimmerby	SE
+Vysokaya Gora	RU
+Vorona Teodoru	RO
+Vado Ligure	IT
+Viertola	FI
+Vaitele	WS
+Velaux	FR
+Vizille	FR
+Vradiyivka	UA
+Veppathur	IN
+Visp	CH
+Vere	BR	Verê
+Vidauban	FR
+Venelles	FR
+Vigliano Biellese	IT
+Velimese	TR	Velimeşe
+Varena	LT	Varėna
+Vorchdorf	AT
+Vniissok	RU
+Valognes	FR
+Verkhnyaya Khava	RU
+Volya	RU
+Vyyezdnoye	RU
+Vasilati	RO	Vasilaţi
+Vkhodnoy	RU
+Vacaresti	RO	Văcăreşti
+Villa Sandino	NI
+Vilachcheri	IN	Vilāchcheri
+Vardenik	AM
+Vieux-Habitants	GP
+Velykyy Bereznyy	UA
+Vylkove	UA
+Virinchipuram	IN	Virinchīpuram
+Varva	UA
+Vega de San Mateo	ES
+Vaithisvarankoil	IN	Vaithīsvarankoil
+Vypasne	UA
+Verdelandia	BR	Verdelândia
+Valle de Banderas	MX
+Voesendorf	AT	Vösendorf
+Virudampattu	IN
+Velykyi Dalnyk	UA
+Vega de Alatorre	MX
+Vale de Cambra	PT
+Verdellino	IT
+Vellavadanparappu	IN	Vellavādanparappu
+Villa Corona	MX
+Vlasivka	UA
+Villa de Arista	MX
+Vertente do Lerio	BR	Vertente do Lério
+Vohenstrauss	DE	Vohenstrauß
+Villa Luvianos	MX
+Vesala	FI
+Vigerslev	DK
+Villa La Angostura	AR
+Vanrhynsdorp	ZA
+Varshets	BG
+Valantaravai	IN	Vālāntaravai
+Veszto	HU	Vésztő
+Vallet	FR
+Villa Guardia	IT
+Vottem	BE
+VI kaupunginosa	FI
+Vojens	DK
+Vratimov	CZ
+Villa Hills	US
+Vodnany	CZ	Vodňany
+Valguarnera Caropepe	IT
+Vuores	FI
+Villa Rica	PE
+Vengambur	IN	Vengambūr
+Villongo	IT
+Venkatapuram	IN	Venkatāpuram
+Vedano al Lambro	IT
+Vrutky	SK	Vrútky
+Villanueva	PH
+Villa del Rio	ES	Villa del Río
+Verdello	IT
+Villard-Bonnot	FR
+Voels	AT	Völs
+Volodarka	UA
+Vadghar	IN
+Villmar	DE
+Vembadithalam	IN
+Vadu Moldovei	RO
+Vaqueros	AR
+Vapnyarka	UA
+Vila Nova de Foz Coa	PT	Vila Nova de Foz Côa
+Vedrin	BE
+Villa de Soto	AR
+Vuhlehirsk	UA
+Vielsalm	BE
+Villa de Etla	MX
+Vico del Gargano	IT
+Veydelevka	RU
+Vladimirskaya	RU
+Vanatori-Neamt	RO	Vânători-Neamţ
+Ville Platte	US
+Vanzago	IT
+Villa del Prado	ES
+Verneuil-sur-Avre	FR
+Vijayapuri	IN
+Villa Comaltitlan	MX	Villa Comaltitlán
+Vares	BA	Vareš
+Vicente Camalote	MX
+Valdemarin	ES	Valdemarín
+Valbo	SE
+Vanavasi	IN
+Villa del Totoral	AR
+Vokhtoga	RU
+Villefranche-sur-Mer	FR
+Venice Gardens	US
+Village Saint George	US
+Vozdvizhenka	RU
+Vohburg an der Donau	DE
+Veresti	RO	Vereşti
+Val-des-Sources	CA
+Veshkayma	RU
+Varbilau	RO	Vărbilău
+Vengerovo	RU
+Vidyayevo	RU
+Volzhskiy	RU
+Ville-la-Grand	FR
+Villagarzon	CO	Villagarzón
+Voznesenskaya	RU
+Valega	PT	Válega
+Vishnyeva	BY
+Volovat	RO	Volovăţ
+Valdragone	SM
+Villa Castelli	IT
+Velky Saris	SK	Veľký Šariš
+Valley Park	US
+Vaals	NL
+Varjao de Minas	BR	Varjão de Minas
+Vilino	UA
+Volkmarsen	DE
+Vikulovo	RU
+Vineuil	FR
+Vleuten	NL
+Vif	FR
+Venkatapura	IN
+Vlahita	RO	Vlăhiţa
+Vigasio	IT
+Vallo della Lucania	IT
+Verkhniye Kigi	RU
+Viagrande	IT
+Viola	US
+Volterra	IT
+Vrnograc	BA	Vrnograč
+Vysokiy	RU
+Vorzel	UA
+Villa Borjas	AR
+Valdovino	ES	Valdoviño
+Valderice	IT
+Vorst	BE
+Vedano Olona	IT
+Varamballi	IN
+Vorozhba	UA
+Vilholi	IN
+Vaihingen-Mitte	DE
+Valletta	MT
+Vizinga	RU
+Velyki Komiaty	UA
+Verkhnedvinsk	BY
+Vinnytski Khutory	UA
+Viewbank	AU
+Villa Azueta	MX
+Verkhnebakanskiy	RU
+Vanju-Mare	RO	Vânju-Mare
+Vilamarxant	ES
+Valeni	RO	Văleni
+Verolanuova	IT
+Vendin-le-Vieil	FR
+Veparala	IN	Veparāla
+Verbilki	RU
+Villaverde del Rio	ES	Villaverde del Río
+Vozhega	RU
+Vad	RU
+Vilshany	UA
+Valley City	US
+Velyka Oleksandrivka	UA
+Viera West	US
+Villadossola	IT
+Verna	IN
+Velez Rubio	ES
+Vacha	RU
+Veleslavin	CZ	Veleslavín
+Visina	RO	Vişina
+Villasor	IT
+Victoria	MT
+Vodice	HR
+Vanganur	IN	Vanganūr
+Vinca	RS	Vinča
+Villa Madero	MX
+Villa Verucchio	IT
+Varoska Rijeka	BA	Varoška Rijeka
+Vasilikon	GR	Vasilikón
+Victorica	AR
+Vilseck	DE
+Voronizh	UA
+Vitulazio	IT
+Villa Garcia	MX	Villa García
+Veseli nad Luznici	CZ	Veselí nad Lužnicí
+Vysokiy Mys	RU
+Verkhniye Sergi	RU
+Voronovytsya	UA
+Vaux-sous-Chevremont	BE	Vaux-sous-Chèvremont
+Villemandeur	FR
+Vandenberg Village	US
+Vellinge	SE
+Velden	DE
+Vale do Paraiso	BR	Vale do Paraíso
+Vida Mejor I	MX
+Vershino-Darasunskiy	RU
+Varasti	RO	Vărăşti
+Villa di Serio	IT
+Vieille Ville	FR
+Venegono Superiore	IT
+Viganello	CH
+Vista Hermosa	MX
+Verkhnevilyuysk	RU
+Verkhniye Tatyshly	RU
+Vicentina	BR
+Valpovo	HR
+Villa Santa Rosa	AR
+Vecchiano-Nodica	IT
+Valdobbiadene	IT
+Vodnyy	RU
+Viziru	RO
+Vohl	DE	Vöhl
+Velyki Mosty	UA
+Vinga	RO
+Vigodarzere	IT
+Vaddeswaram	IN
+Valea Stanciului	RO
+Voera	FI	Vörå
+Voznesenskoye	RU
+Vegueta	PE	Végueta
+Villers-Saint-Paul	FR
+Vaison-la-Romaine	FR
+Vitkov	CZ	Vítkov
+Velyka Bilozerka	UA
+Veitsbronn	DE
+Villaseta	IT
+Vidal Ramos	BR
+Vuokatti	FI
+Vellanikkara	IN
+Virrat	FI
+Voinesti	RO	Voineşti
+Villatora	IT
+Vorotynets	RU
+Vartholomio	GR	Vartholomió
+Villa Cortese	IT
+Valga	ES
+Vito	PH
+Vogeltown	NZ
+Vinkivtsi	UA
+Veggia-Villalunga	IT
+Verstatobud	UA
+Vityazevo	RU
+Villa El Salvador	AR
+Varphalia	IN
+Visegrad	BA	Višegrad
+Valparaiso	CO	Valparaíso
+Vila Cova	PT
+Vellanur	IN	Vellānūr
+Vijayanagar	IN
+Viqueque	TL
+Vahibe	YT	Vahibé
+Villawood	AU
+Venegono Inferiore	IT
+Villers-le-Bouillet	BE
+Vale Real	BR
+Varias	RO	Variaş
+Volodymyrivka	UA
+Villa de Maria	AR	Villa de María
+Voskresenskoye	RU
+Valerik	RU
+Vallecrosia	IT
+Villa Minetti	AR
+Vartioharju	FI
+Virapandiyanpattanam	IN	Vīrapāndiyanpattanam
+Valley View	AU
+Vila Nova da Telha	PT
+Vereda	BR
+Velyka Verhunka	UA
+Vila da Lixa	PT
+Vinh Tuong	VN	Vĩnh Tường
+Vohimanitra	MG
+Vrutok	MK
+Vama	RO
+Vetraz-Monthoux	FR	Vétraz-Monthoux
+Vikramgad	IN
+Villalonga	AR
+Venterstad	ZA
+Ventnor	GB
+Villa Alta	MX
+Valashahr	IR	Vālāshāhr
+Vizzini	IT
+Vaileka	FJ
+Vicovu de Jos	RO
+Vaitoare	PF
+Vidigueira	PT
+Vaujours	FR
+Venta de Banos	ES	Venta de Baños
+Vancleave	US
+Villapinzon	CO	Villapinzón
+Visnjevac	HR	Višnjevac
+Vasyshcheve	UA
+Veragua Arriba	DO
+Viriat	FR
+Vendargues	FR
+Vi	SE
+Villa Ojo de Agua	AR
+Verkhovyna	UA
+Villa di Briano	IT
+Villabona	ES
+Vila Propicio	BR	Vila Propício
+Valea Moldovei	RO
+Vergiate	IT
+Vieira de Leiria	PT
+Volney	US
+Vishnevogorsk	RU	Vishnëvogorsk
+Vitinia	IT
+Viitasaari	FI
+Viisoara	RO	Viişoara
+Vedea	RO
+Veselynove	UA
+Vargem Alegre	BR
+Veigne	FR	Veigné
+Velikovechnoye	RU
+Vine Grove	US
+Valle de Lincoln	MX
+Villa de Cos	MX
+Vendenheim	FR
+Veerle	BE
+Venado	MX
+Vittel	FR
+Vila do Bispo	PT
+Vegreville	CA
+Villa Riva	DO
+Vogtsburg	DE
+Vodiane	UA
+Villa San Agustin	AR	Villa San Agustín
+Vadstena	SE
+Vorst	DE
+Volvera	IT
+Vinita	US
+Vrbove	SK	Vrbové
+Villeneuve-sur-Yonne	FR
+Verkh-Tula	RU
+Vigia del Fuerte	CO	Vigía del Fuerte
+Velka Lomnica	SK	Veľká Lomnica
+Viken	SE
+Velyka Dobron	UA
+Villa Progreso	MX
+Vicopisano	IT
+Vatukoula	FJ
+Villemur-sur-Tarn	FR
+Voss	NO
+Vavozh	RU
+Vieux-Montreal	CA	Vieux-Montréal
+Vilela	PT
+Velden	NL
+Vernio	IT
+Venginissery	IN
+Voronovo	BY
+Valathoor	IN
+Vanatori	RO	Vânători
+Varzea	CV	Várzea
+Villmergen	CH
+Velyka Bahachka	UA
+Valle Hermoso	AR
+Velka Bites	CZ	Velká Bíteš
+Vellakkalpatty	IN
+Voelkendorf	AT	Völkendorf
+Viiala	FI
+Velyki Kopani	UA
+Vayk	AM
+Vamospercs	HU	Vámospércs
+Varsseveld	NL
+Varca	IN
+Vilne	UA
+Varallo	IT
+Villa de Arriaga	MX
+Vilppula	FI
+Valentine	AU
+Villas de Alcala	MX	Villas de Alcalá
+Verkhniy Rohachyk	UA
+Vobarno	IT
+Vielha	ES
+Vargarda	SE	Vårgårda
+Vic-en-Bigorre	FR
+Villa Hernandarias	AR
+Velburg	DE
+Vitor Meireles	BR
+Valley Ridge	CA
+Vipiteno	IT
+Varazqan	IR	Varazqān
+Veldhoven	NL
+Vanapadi	IN	Vānāpādi
+Vestby	NO
+Vashkivtsi	UA
+Valoua	CI
+Vanzaghello	IT
+Velyka Mykhaylivka	UA
+Vidago	PT
+Vydrino	RU
+Vazzola	IT
+Vado Centro	IT
+Verkhnye Vodyane	UA
+Vrontados	GR	Vrontádos
+Vintar	PH
+Velyka Novosilka	UA
+Velyka Pysarivka	UA
+Varzea	BR	Várzea
+Veseloyarsk	RU
+Verkh-Chebula	RU
+Villa El Carmen	NI
+Vallejuelo	DO
+Ventosa	PT
+Vurpar	RO	Vurpăr
+Val-David	CA
+Valchedram	BG
+Viherlaakso	FI
+Viseu de Jos	RO	Vişeu de Jos
+Vaartbroek	NL
+Villas de Irapuato	MX
+Vaduz	LI
+Veldegem	BE
+Veredinha	BR
+Vila Nova de Paiva	PT
+Vetovo	BG
+Verkh-Neyvinskiy	RU
+Villa Huidobro	AR
+Vogelwijk	NL
+Volovets	UA
+Vaggeryd	SE
+Vladimirovac	RS
+Villa de Leyva	CO
+Vanhatulli	FI
+Vigneux-de-Bretagne	FR
+Velke Ulany	SK	Veľké Úľany
+Veneux-les-Sablons	FR
+Villabe	FR	Villabé
+Villadose	IT
+Vygonichi	RU
+Varsenare	BE
+Valdahon	FR
+Villa Pigna	IT
+Vellarivalli	IN
+Villennes-sur-Seine	FR
+Vedra	ES
+Villanuova sul Clisi	IT
+Vorontsovka	RU
+Vosketap	AM
+Valdoie	FR
+Villa Raspa	IT
+Varzea Branca	BR	Várzea Branca
+Vila Franca do Campo	PT
+Vandergrift	US
+Vathi	GR	Vathí
+Valencia	PH
+Vardane	RU
+Velyka Danylivka	UA
+Vila Mea	PT	Vila Meã
+Villa Berna	AR
+Vincendo	RE
+Voleykiv	UA
+Vievis	LT
+Venta	LT
+Vilkija	LT
+Vieksniai	LT	Viekšniai
+Vieciunai	LT	Viečiūnai
+Veisiejai	LT
+Varniai	LT
+Virbalis	LT
+Vabalninkas	LT
+Vatican City	VA
+Vepriai	LT

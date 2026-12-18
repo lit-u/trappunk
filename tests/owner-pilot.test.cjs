@@ -42,6 +42,7 @@ test("result API denies unauthenticated storage, public projection and public/mi
   assert.equal((await call(api,null,{method:"GET",query:{handle:"benino"}})).code,404);
   assert.equal((await call(api,{action:"updateProfile",recoveryToken:token,isPublic:true})).code,403);
   assert.equal((await call(api,{action:"updateProfile",recoveryToken:token,isPublic:false,card:{age:17}})).code,403);
+  assert.equal((await call(api,{action:"updateProfile",recoveryToken:token,isPublic:false,card:{ageGroup:"15+"}})).code,403);
   assert.equal(connections,0);
 });
 test("registration UI disables form without invite and unlocks only authorized not-yet-registered credential",async()=>{

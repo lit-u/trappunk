@@ -1278,5 +1278,40 @@ var cache={};
 function require(id){if(cache[id])return cache[id].exports;var m={exports:{}};cache[id]=m;modules[id](m,m.exports,require);return m.exports;}
 var QR=require('./index'), M=require('./QRErrorCorrectLevel').M;
 function matrix(id){if(!/^TF-[0-9]{6}$/.test(id))throw Error('Invalid ID');var qr=new QR(1,M);qr.addData(id);qr.make();return Array.from({length:qr.getModuleCount()},function(_,r){return Array.from({length:qr.getModuleCount()},function(_,c){return qr.isDark(r,c);});});}
+// Separate, explicitly displayed offline competition QR. The legacy ID-only
+// function remains unchanged. This is profile data, not an identity signature.
+matrix.profilePayload=function(p){
+  if(!p||typeof p.id!=="string"||!/^TF-[0-9]{6}$/.test(p.id)||
+     typeof p.name!=="string"||!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(p.name))throw Error("Invalid profile");
+  const city=p.city??"",age=p.age??"",gun=p.gunSerial??"";
+  const grouped=Object.hasOwn(p,"ageGroup"),group=p.ageGroup??"";
+  // Wire allowlist: checked against profile-age-groups.js by regression test.
+  if(grouped&&(!["","2+","5+","10+","15+","18+","22+","60+"].includes(group)||age!==""))throw Error("Invalid age group");
+  if(typeof city!=="string"||(city&&!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(city))||
+     (age!==""&&(!Number.isInteger(age)||age<0||age>120))||
+     typeof gun!=="string"||(gun&&!/^[0-9]{1,3}$/.test(gun)))throw Error("Invalid profile fields");
+  const avatars=["silhouette","punk","goth","emo","ghost","neon","diva","witch","rockabilly","grandpa","professor","alien","robot","vampire"];
+  const avatar=p.avatar==null||p.avatar===""?0:avatars.indexOf(p.avatar)+1;
+  if(p.avatar!=null&&p.avatar!==""&&!avatar)throw Error("Invalid avatar");
+  const sex=p.gender==null||p.gender===""?"":p.gender==="male"||p.gender==="M"?"M":p.gender==="female"||p.gender==="F"?"F":null;
+  if(sex===null)throw Error("Invalid gender");
+  const clubId=p.clubId??"",clubName=p.clubName??"";
+  if(typeof clubId!=="string"||typeof clubName!=="string"||
+     (!!clubId!==!!clubName)||(clubId&&(!/^[a-f0-9]{16}$/.test(clubId)||/^0+$/.test(clubId)))||
+     (clubName&&!/^[A-Z0-9][A-Z0-9 -]{0,19}$/.test(clubName)))throw Error("Invalid club");
+  if(Object.hasOwn(p,"country")){
+    const country=p.country??"";
+    if(!grouped||typeof country!=="string"||(country&&!"AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW".split(" ").includes(country)))throw Error("Invalid country");
+    return ["TFP4",p.id,p.name,city,group,gun,avatar?String(avatar):"",sex,clubId,clubName,country].join("|");
+  }
+  if(grouped)return ["TFP3",p.id,p.name,city,group,gun,avatar?String(avatar):"",sex,clubId,clubName].join("|");
+  if(!avatar&&!sex&&!clubId)return ["TFP1",p.id,p.name,city,String(age),gun].join("|");
+  return ["TFP2",p.id,p.name,city,String(age),gun,avatar?String(avatar):"",sex,clubId,clubName].join("|");
+};
+matrix.profile=function(p){
+  const payload=matrix.profilePayload(p),qr=new QR(payload.length<=84?5:7,M);
+  qr.addData(payload);qr.make();
+  return Array.from({length:qr.getModuleCount()},(_,r)=>Array.from({length:qr.getModuleCount()},(_,c)=>qr.isDark(r,c)));
+};
 if(typeof module==='object'&&module.exports)module.exports=matrix;else root.trapfanQR=matrix;
 })(globalThis);

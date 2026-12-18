@@ -1,0 +1,1471 @@
+Ecatepec de Morelos	MX
+Erbil	IQ
+Edmonton	CA
+Esenyurt	TR
+Enugu	NG
+Eskisehir	TR	Eskişehir
+Erzurum	TR
+Evaton	ZA
+Edogawe	JP
+El Paso	US
+Essen	DE
+Ebute Ikorodu	NG
+Erode	IN
+Esenler	TR
+Edinburgh	GB
+East London	ZA
+Eldoret	KE
+Esna	EG
+Eslamshahr	IR
+Ensenada	MX
+Elazig	TR	Elazığ
+East Jerusalem	PS
+El Obeid	SD
+Emalahleni	ZA
+Etobicoke	CA
+Espoo	FI
+Eloy Alfaro	EC
+Efon-Alaaye	NG
+Enshi	CN
+Eimsbuettel	DE	Eimsbüttel
+Eixample	ES
+El Daein	SD
+Embu das Artes	BR
+Etawah	IN	Etāwah
+El Fasher	SD
+Eindhoven	NL
+Elche	ES
+El Tigre	VE
+Erfurt	DE
+Esmeraldas	EC
+Eluru	IN
+El Jadida	MA
+Epworth	ZW
+El Dibir	SO
+Engels	RU
+Ezhou	CN
+El Oued	DZ
+Edirne	TR
+East Flatbush	US
+Eugene	US
+East New York	US
+East Helsinki	FI
+Elk Grove	US
+Envigado	CO
+El Vigia	VE	El Vigía
+Ede	NG
+El Achir	DZ
+Enfield Town	GB
+Escuintla	GT
+Eregli	TR	Ereğli
+East Chattanooga	US
+Enschede	NL
+Etwatwa	ZA
+Escondido	US
+Erzincan	TR
+Eminabad	PK
+El Limon	VE	El Limón
+East Hampton	US
+El Eulma	DZ
+eMbalenhle	ZA
+Ejigbo	NG
+Ebina	JP
+El Geneina Fort	SD
+Ebetsu	JP
+Etah	IN
+Exeter	GB
+Erebuni	AM
+Elizabeth	US
+Elblag	PL	Elbląg
+East Los Angeles	US
+Ekibastuz	KZ
+Eunapolis	BR	Eunápolis
+Ejido	VE
+El Mourouj	TN
+Evansville	US
+El Monte	US
+East Harlem	US
+Ezeiza	AR
+Elmhurst	US
+Ermelino Matarazzo	BR
+Elgin	US
+Esuk Oron	NG
+Encheng	CN
+East Independence	US
+Enterprise	US
+Everett	US
+Elista	RU
+El Kelaa des Srarhna	MA
+Edea	CM	Edéa
+El Cajon	US
+Erlangen	DE
+Entebbe	UG
+Edison	US
+Eastbourne	GB
+Ebolowa	CM	Ébolowa
+Elbasan	AL
+Errachidia	MA
+El Progreso	HN
+Ermelo	ZA
+Erie	US
+Erdenet	MN
+Escalante	PH
+Esteli	NI	Estelí
+Erechim	BR
+Emmiganur	IN	Emmiganūr
+Esslingen	DE
+Ercis	TR	Erciş
+El Shorouk	EG
+Emure-Ekiti	NG
+Eslamabad-e Gharb	IR	Eslāmābād-e Gharb
+El Khroub	DZ
+Edmond	US
+Enchanted Hills	US
+Ende	ID
+Effium	NG
+Esmeraldas	BR
+El Bayadh	DZ
+Essaouira	MA
+Epe	NG
+El Ejido	ES
+East Norwalk	US
+Edinburg	US
+Ettadhamen	TN
+Echizen	JP
+Ecunna	AO
+Edmonton	GB
+East Hastings	CA
+Elbistan	TR
+El Cafetal	VE
+Edfu	EG
+Edattala	IN
+Esteio	BR
+Evanston	US
+Ekpe	BJ	Ekpé
+East Kilbride	GB
+Encarnacion	PY	Encarnación
+El Tocuyo	VE
+Evosmos	GR	Évosmos
+Eusebio	BR	Eusébio
+Esbjerg	DK
+El Pueblito	MX
+Ejura	GH
+Eha Amufu	NG
+Eniwa	JP
+Enugu-Ukwu	NG
+Eau Claire	US
+Ede	NL
+Ezza-Ohu	NG
+Eskilstuna	SE
+Estepona	ES
+Embu-Guacu	BR	Embu-Guaçu
+Eagan	US
+Ellicott City	US
+Ellesmere Port Town	GB
+Estancia	BR	Estância
+Embu	KE
+East Orange	US
+Ensenada	AR
+El Mgarsa	TN
+Eden Prairie	US
+El Prat de Llobregat	ES
+Encinitas	US
+East Village	US
+Erd	HU	Érd
+Escada	BR
+Erzsebetvaros	HU	Erzsébetváros
+Extremoz	BR
+Euclides da Cunha	BR
+Erdaojiang	CN
+El Wak	KE
+Ech Chettia	DZ
+Ekpoma	NG
+Esfarayen	IR	Esfarāyen
+Eastvale	US
+El Palomar	AR
+Er Roseires	SD
+Ekangala	ZA
+Evreux	FR	Évreux
+Emin	CN
+El Hatillo	VE
+El Menia	DZ
+Emmen	NL
+Espinal	CO
+Eisen	KR
+Eilat	IL
+Ezhva	RU
+Eschweiler	DE
+Elk	PL	Ełk
+Eminoenue	TR	Eminönü
+Etawa	IN	Etāwa
+Elda	ES
+Eqbaliyeh	IR	Eqbāliyeh
+Euskirchen	DE
+Estancia	PH
+Edgewater	US
+Encanto	US
+El Banco	CO
+Eastleigh	GB
+Euless	US
+Eldorado	AR
+Eger	HU
+Elyria	US
+El Kef	TN
+Evora	PT	Évora
+Ercolano	IT
+El Viejo	NI
+Extrema	BR
+Enerhodar	UA
+Ergani	TR
+Esher	GB
+Elkhart	US
+Erbaa	TR
+Evry	FR	Évry
+Enid	US
+En Nedjma	DZ
+Emden	DE
+El Nido	PH
+East Hartford	US
+Erftstadt	DE
+El Bagre	CO
+Estancia Velha	BR	Estância Velha
+El Negrito	HN
+Edina	US
+East Honolulu	US
+Edenvale	ZA
+eSikhaleni	ZA
+Emiliano Zapata	MX
+Eltham	GB
+Ena	JP
+El Empalme	EC
+Elmshorn	DE
+East Brunswick	US
+East Lansing	US
+Etterbeek	BE
+El Carmen de Bolivar	CO	El Carmen de Bolívar
+Erkrath	DE
+Euclid	US
+East Providence	US
+El Hamma	TN
+Et Taiyiba	IL	Eṭ Ṭaiyiba
+Erdemli	TR
+Emmeloord	NL
+Embajadores	ES
+Epinay-sur-Seine	FR	Épinay-sur-Seine
+El Milia	DZ
+El Aioun	MA	El Aïoun
+el Raval	ES
+Enfield	US
+Elmina	MY
+Erkelenz	DE
+Encino	US
+Eqlid	IR	Eqlīd
+El Centro	US
+Etten-Leur	NL
+Echo Park	US
+Erlin	TW
+El Ain	TN
+East Boston	US
+East Concord	US
+Empalme	MX
+Esperanza	DO
+El Dorado Hills	US
+Eberswalde	DE
+Eldorado do Sul	BR
+Evere	BE
+Edmonds	US
+Esperantina	BR
+Edremit	TR
+Eisenach	DE
+Eiguliai	LT
+Ettumanur	IN	Ettumānūr
+Ewell	GB
+Ecija	ES	Écija
+El Hadjira	DZ
+Epinal	FR	Épinal
+Ermesinde	PT
+Essex	US
+El Meghaier	DZ	El Meghaïer
+Es Senia	DZ
+Esperanza	MX
+Errenteria	ES
+Ettlingen	DE
+El Hajeb	MA
+El Cerrito	CO
+El-Tor	EG
+East Meadow	US
+Entre Rios	BR
+Ellenabad	IN
+Esplanada	BR
+Eccles	GB
+Elixku	CN
+Esch-sur-Alzette	LU
+Ewing	US
+Estahban	IR	Estahbān
+Exmouth	GB
+el Guinardo	ES	el Guinardó
+Esperanza	AR
+El Vendrell	ES
+East Florence	US
+Eirunepe	BR	Eirunepé
+Emsdetten	DE
+Esim	GH
+East Point	US
+El Kala	DZ
+Entrevias	ES	Entrevías
+Egypt Lake-Leto	US
+Eidelstedt	DE
+El Affroun	DZ
+Ez Zahra	TN
+Erattupetta	IN	Erāttupetta
+Eruwa	NG
+Eramala	IN	Erāmala
+Esposende	PT
+Elmina	GH
+Empoli	IT
+el Poblenou	ES
+Elampalloor	IN
+Eldorado dos Carajas	BR	Eldorado dos Carajás
+El Mirage	US
+Elayavur	IN
+El Ksar	TN
+Erding	DE
+Epping	AU
+Exu	BR
+Epe	NL
+El Attaf	DZ
+Estreito	BR
+Elk Grove Village	US
+Elmont	US
+Echirolles	FR	Échirolles
+El Arrouch	DZ
+Englewood	US
+Empangeni	ZA
+Ebbw Vale	GB
+Esik	KZ
+El Aouinet	DZ
+Egra	IN
+Eunos	SG
+Espinho	PT
+Eastpointe	US
+Ennepetal	DE
+Erraguntla	IN
+Edappal	IN	Edappāl
+El Triunfo	EC
+Estrela	BR
+Etlik	TR
+Eisenhuettenstadt	DE	Eisenhüttenstadt
+el hed	DZ
+Emmerich	DE
+El Sombrero	VE
+Evergem	BE
+Epsom	GB
+Elur	IN	Elūr
+El Carmel	ES
+Eyvan	IR	Eyvān
+Esperanca	BR	Esperança
+Erandol	IN
+East Lake	US
+Emmen	CH
+Elancourt	FR	Élancourt
+Estero	US
+Escuinapa de Hidalgo	MX
+Eldersburg	US
+Effiduase	GH
+Espinosa	BR
+El Rosario	HN
+Eagle Foothills	US
+Eshtehard	IR	Eshtehārd
+East Hill-Meridian	US
+El Idrissia	DZ
+Einbeck	DE
+Elizabethtown	US
+Egham	GB
+East Palo Alto	US
+Escarcega	MX	Escárcega
+Espigao dOeste	BR	Espigão dOeste
+el Putxet i el Farro	ES	el Putxet i el Farró
+East Haven	US
+Evans	US
+El Marsa	EH
+Esztergom	HU
+Eagle Pass	US
+East Chicago	US
+El Charco	CO
+El Copey	CO
+Esquel	AR
+Elburgon	KE
+Elmira	US
+Ermont	FR
+Eseka	CM	Eséka
+Ennis	IE
+El Campello	ES
+Elorza	VE
+Ehingen	DE
+El Dabaa	EG
+Evesham	GB
+Et Tira	IL	Eṭ Ṭīra
+Ezhupunna	IN
+Eibar	ES
+Emmendingen	DE
+Eagle Mountain	US
+El Viso	ES
+Elamanchili	IN
+El Abadia	DZ
+Epernay	FR	Épernay
+Eureka	US
+East Saint Louis	US
+Elamkunnapuzha	IN
+Ettumanoor	IN
+el Clot	ES
+Easton	US
+Edaccheri	IN	Edacchēri
+Echemmaia Est	MA
+East Grinstead	GB
+El Monte	CL
+East End	CA
+Estcourt	ZA
+El Amria	DZ
+Esquina	AR
+Espelkamp	DE
+Eloi Mendes	BR	Elói Mendes
+Erzin	TR
+Eboli	IT
+Encrucijada	CU
+Encontrados	VE
+El Hadjar	DZ
+El Kseur	DZ
+El Zulia	CO
+Edavai	IN
+Encruzilhada do Sul	BR
+Ellendale	US
+Erannoli	IN
+Eket	NG
+el Baix Guinardo	ES	el Baix Guinardó
+Edgewood	US
+Ekazhevo	RU
+Elmadag	TR	Elmadağ
+Edaicode	IN
+Erlun	TW
+Enzan	JP
+El Fahs	TN
+Elgin	GB
+Encarnacion de Diaz	MX	Encarnación de Díaz
+Ellwangen	DE
+Ecopark	VN
+Edwardsville	US
+East Amherst	US
+Elefsina	GR	Elefsína
+En Naqoura	LB	En Nâqoûra
+Eissendorf	DE	Eißendorf
+Elmwood Park	US
+Ebebiyin	GQ
+Eppendorf	DE
+Eagle River	US
+Ellenbrook	AU
+Ezhudesam	IN
+Emporia	US
+Etajima	JP
+Espargos	CV
+Endeavour Hills	AU
+Ebano	MX	Ébano
+Erandio	ES
+El Salto	MX
+Espera Feliz	BR
+Eaubonne	FR
+East Gwillimbury	CA
+Ekondo Titi	CM
+Elk River	US
+Embarcacion	AR	Embarcación
+Elubo	GH
+Emet	TR
+Estoril	PT
+Eagle	US
+El Cerrito	US
+Eloise	US
+El Palmar	ES
+El Masnou	ES
+Ekeren	BE
+Estacio	BR	Estácio
+East Elmhurst	US
+East Peoria	US
+Etampes	FR	Étampes
+El Bahay	ET
+Enna	IT
+Eravur Town	LK
+Encantado	BR
+East Naples	US
+East Tremont	US
+Edinet	MD	Edineţ
+El Calafate	AR
+Eglinton East	CA
+El Gara	MA
+Etmadpur	IN
+Erdek	TR
+Estrella	ES
+Enkoeping	SE	Enköping
+Eisleben Lutherstadt	DE
+East Patchogue	US
+Eving	DE
+Eschborn	DE
+Englemount-Lawrence	CA
+Eislingen	DE
+Edmonds	CA
+El Hermel	LB
+Eilbek	DE
+Ecoporanga	BR
+Elsdorf	DE
+Esparreguera	ES
+Elburg	NL
+El Ksiba	MA
+Edegem	BE
+El Mansouria	MA
+Eckernfoerde	DE	Eckernförde
+El Jem	TN
+Eysines	FR
+Eldama Ravine	KE
+East End-Danforth	CA
+East Moline	US
+El Bolson	AR	El Bolsón
+Esquilino	IT
+Essendon	AU
+Ebara	JP
+Essling	AT
+Eschwege	DE
+Eppingen	DE
+Esquias	HN	Esquías
+East Ridge	US
+El Grullo	MX
+Echigawa	JP
+East Millcreek	US
+Edosaki	JP
+Engelskirchen	DE
+Evergreen	CA
+Easley	US
+Elektrogorsk	RU
+Ennigerloh	DE
+Esquipulas	GT
+Edewecht	DE
+East Garfield Park	US
+Elele	NG
+Ensley	US
+Ea Drang	VN	Ea Drăng
+Evka-UEc	TR	Evka-Üç
+Ely	GB
+Eggenberg	AT
+Egkomi	CY	Égkomi
+El Estor	GT
+Elst	NL
+eMkhomazi	ZA
+Edavilangu	IN
+Elko	US
+Esmeralda	CU
+Ervalia	BR	Ervália
+East Northport	US
+Epsom	NZ
+Eastmont	US
+El Pedregal	PE
+Emirdag	TR	Emirdağ
+Elektrougli	RU
+Evaz	IR
+Eustis	US
+Entroncamento	PT
+Enger	DE
+Evergreen Park	US
+Eitorf	DE
+Earl Shilton	GB
+El Soberbio	AR
+Engenheiro Coelho	BR
+El Arahal	ES
+Eastchester	US
+Ecully	FR	Écully
+El Malah	DZ
+eMuziwezinto	ZA
+El Reten	CO	El Retén
+Ezhome	IN
+East Dereham	GB
+El Dividive	VE
+Engaru	JP
+El Viso del Alcor	ES
+El Bauga	SD
+Eeklo	BE
+Encruzilhada	BR
+Eselsberg	DE
+East Massapequa	US
+El Goloso	ES
+Ennis	US
+Ellensburg	US
+Enugu-Ezike	NG
+Eyl	SO
+Eltham	AU
+Erlanger	US
+El Paraiso	HN	El Paraíso
+Emsworth	GB
+Embi	KZ
+Epitaciolandia	BR	Epitaciolândia
+Enkhuizen	NL
+Evanston	CA
+Edessa	GR	Édessa
+Eastwood	GB
+Esloev	SE	Eslöv
+East Molesey	GB
+Ebilassokro	CI
+El Pao	VE
+East Mount Airy	US
+El Reno	US
+Eremankono	CI	Erémankono
+El Alia	TN
+El Dorado	US
+Emali	KE
+Esperantinopolis	BR	Esperantinópolis
+El Chorrillo	PA
+Erong	CN
+Eastlake	US
+Eersel	NL
+Escuque	VE
+El Astillero	ES
+East Barnet	GB
+Eslam Qaleh	AF
+Eppelborn	DE
+Eruvadi	IN	Eruvādi
+Eupen	BE
+Elizabeth City	US
+Eastwood	AU
+El Doncello	CO
+Elias Fausto	BR
+Espoonlahti	FI
+Enem	RU
+Eshowe	ZA
+Esquimalt	CA
+Ebino	JP
+El Carmen de Chucuri	CO	El Carmen de Chucurí
+Egbe	NG
+Earlwood	AU
+Esperanza	PH
+East Hemet	US
+El Asintal	GT
+Ezzouhour	TN
+East Cleveland	US
+Edakkazhiyur	IN	Edakkazhiyūr
+Eman	CN
+Erlang	CN
+Evington	GB
+Elbeuf	FR
+Ermitagana	ES	Ermitagaña
+Eiras	PT
+Engadine	AU
+Elmschenhagen	DE
+Eloy	US
+El Segundo	US
+Eravattur	IN	Eravattūr
+East Setauket	US
+Elmwood	US
+Ermenek	TR
+Eutin	DE
+El Quisco	CL
+Este	IT
+Eruvatti	IN
+Egirdir	TR	Eğirdir
+Eltville	DE
+Ehen Hudag	CN
+El Harhoura	MA
+Elliniko	GR	Ellinikó
+Easthampton	US
+Elmali	TR	Elmalı
+Edmundston	CA
+Eilenburg	DE
+Eibergen	NL
+El Crucero	NI
+Enfield Lock	GB
+Ersheng	CN
+Erba	IT
+Erenhot	CN
+Estelle	US
+Ermua	ES
+Ellakkudi	IN
+Elandakuttai	IN
+El Dorado	VE
+Erwitte	DE
+Ea Poc	VN	Ea Pốc
+El Grao	ES
+El Rosario	MX
+El Camino Real	US
+Ealing Common	GB
+Embalse	AR
+Einsiedeln	CH
+El Escorial	ES
+Elkton	US
+Elumalai	IN
+Eifuku	JP
+Estrela de Alagoas	BR
+Ezine	TR
+El Tejar	GT
+Erandique	HN
+Elland	GB
+Eberbach	DE
+Espumoso	BR
+Elkridge	US
+Esparza	CR
+Earlsfield	GB
+el Turo de la Peira	ES	el Turó de la Peira
+El Torno	BO
+Erskine	GB
+East Riverdale	US
+Elghabra	MR
+Efkarpia	GR	Efkarpía
+Emerson Hill	US
+Eden	US
+Eragny	FR	Éragny
+Even Yehuda	IL
+Eight Mile Plains	AU
+Edgemont	CA
+El Palmar	GT
+Elwood	AU
+Erawan	TH
+East Brainerd	US
+Ebisu	JP
+East Longmeadow	US
+Eppan	IT
+Espiye	TR
+Echuca	AU
+Engkilili	MY
+Eggertsville	US
+Empuluzu	ZA
+East Clayton	CA
+Ebaye	MH
+El Gouna	EG
+Emerald	AU
+East San Gabriel	US
+East Highland Park	US
+El Maknassi	TN
+Entre Rios de Minas	BR
+Etu-Toeoeloe	FI	Etu-Töölö
+Ellington	US
+Endasak	TZ
+El Llano	MX
+East Islip	US
+Enniskillen	GB
+Erriadh	TN
+Eustaquio Lopez	PH
+Ekenaes	FI	Ekenäs
+Eghezee	BE	Éghezée
+Ekuvukeni	ZA
+Estella-Lizarra	ES
+English Bay	CA
+Elk Plain	US
+Eppelheim	DE
+El Guetar	TN
+Ershui	TW
+Ezequiel Montes	MX
+East Bridgewater	US
+Edingen-Neckarhausen	DE
+Elfers	US
+Engenheiro Beltrao	BR	Engenheiro Beltrão
+Esperance	AU
+Ephrata	US
+eManzimtoti	ZA
+El Menzel	MA
+Elizabethton	US
+Erbach	DE
+Eten	PE
+East Greenwich	US
+East Wenatchee	US
+Engenheiro Caldas	BR
+Elesbao Veloso	BR	Elesbão Veloso
+East Norriton	US
+Etzatlan	MX	Etzatlán
+Esil	KZ
+Elektrenai	LT	Elektrėnai
+Esneux	BE
+El Guerdane	MA
+Esgueira	PT
+Empalme Escobedo	MX
+Eppstein	DE
+El Tarf	DZ
+Eagleby	AU
+Eldorado	MX
+Eynesil	TR
+Eichstaett	DE	Eichstätt
+El Carril	AR
+East Cambridge	US
+Eldorado	BR
+Endicott	US
+Edakkode	IN
+El Playon	CO	El Playón
+Ettaiyapuram	IN
+Edattirutti	IN
+Esenguly	TM
+Eggenfelden	DE
+Epinay-sous-Senart	FR	Épinay-sous-Sénart
+Elavalli	IN
+Eching	DE
+Ewarton	JM
+Ea Na	VN
+El Colorado	AR
+el Bon Pastor	ES
+Elk City	US
+Evka-Bes	TR	Evka-Beş
+El Sobrante	US
+Erlensee	DE
+Endenich	DE
+Espartinas	ES
+Estepa	ES
+Effingham	US
+Eufaula	US
+Embhojeni	ZA
+El Fuerte	MX
+Etelae-Haaga	FI	Etelä-Haaga
+Elliot Lake	CA
+Etrek	TM
+Elverum	NO
+El Tambo	CO
+Ea Kar	VN
+Escanaba	US
+East Dulwich	GB
+Eatontown	US
+El Carmen	CL
+Eldas	KE
+Ea Hiao	VN
+East Hanover	US
+Evander	ZA
+Erembodegem	BE
+El Quetzal	GT
+Elandacheri	IN
+Edgwarebury	GB
+Erumaippatti	IN
+Estacion Manuel	MX	Estación Manuel
+El Bordo	CO
+Escazu	CR	Escazú
+Elanora	AU
+Elm Park	GB
+El Carmen	CO
+Etikoppaka	IN	Etikoppāka
+Ettenheim	DE
+Erin	CA
+Emerson Park	GB
+El Coco	PA
+El Sauce	NI
+Etobicoke West Mall	CA
+Egarkunr	IN
+Eijsden	NL
+Essau	GM
+Ewo	CG
+Edeia	BR	Edéia
+Erkner	DE
+Eastern Passage	CA
+Emeryville	US
+East Bethel	US
+East Perth	AU
+Ebie	JP
+Eichenau	DE
+El Arenal	MX
+Enumclaw	US
+El Campo	US
+Ea Po	VN	Ea Pô
+East Maitland	AU
+Espita	MX
+Egota	JP
+Espergaerde	DK	Espergærde
+Ekeroe	SE	Ekerö
+Estiva	BR
+Excelsior Springs	US
+Ebikon	CH
+Endwell	US
+Eisenberg	DE
+Ergolding	DE
+Egersund	NO
+Er Regueb	TN
+Etaples	FR	Étaples
+Esmoriz	PT
+Emmaus	US
+Enghien	BE
+El Matama	SD
+Ermoupolis	GR	Ermoúpolis
+El Retorno	CO
+Emtfuntini	ZA
+East Grand Rapids	US
+Estiva Gerbi	BR
+Edd	ER
+Estevan	CA
+Etiler	TR
+Emstek	DE
+Encamp	AD
+Elgoibar	ES
+eNduli	ZA
+Elwood	US
+El Tejar	MX
+Etoumbi	CG
+Enfidha	TN
+Eura	FI
+East Milton	US
+Essenbach	DE
+Eichenzell	DE
+Ebersberg	DE
+Edeleny	HU	Edelény
+El Empalme	PA
+Etropole	BG
+Eagle Ridge	CA
+Esme	TR	Eşme
+Ettapur	IN	Ettāpur
+Enghien-les-Bains	FR
+Elsternwick	AU
+El Trebol	AR	El Trébol
+El Parral	MX
+East Liverpool	US
+Eugenopolis	BR	Eugenópolis
+Elmira	CA
+Esquipulas del Norte	HN
+East Cambie	CA
+El Baul	VE	El Baúl
+Echelon	US
+Ertvelde	BE
+Eningen unter Achalm	DE
+Epping	GB
+Edmonton	AU
+Espirito Santo	BR	Espírito Santo
+Erico Cardoso	BR	Érico Cardoso
+Eltingville	US
+El Naranjo	MX
+Ermington	AU
+Exeter	US
+Eisenstadt	AT
+Esperanza	CU
+Elhovo	BG
+Eraniel	IN
+East Sheen	GB
+Ebejico	CO	Ebéjico
+Etinan	NG
+Eunice	US
+Edwards	US
+Ecublens	CH
+El Colomo	MX
+Ermelo	NL
+El Quebrachal	AR
+Espanola	US	Española
+Erumapalaiyam	IN	Erumāpālaiyam
+Eybens	FR
+Eksjoe	SE	Eksjö
+Eisden	BE
+El Ouatia	MA
+East Stroudsburg	US
+Eduardo Castex	AR
+Effretikon	CH
+Essex Junction	US
+Eerbeek	NL
+Efrata	PS
+Ekma	IN
+Ellon	GB
+El Casar	ES
+Elon	US
+Ebo	AO
+Emek	TR
+Ensjo	NO	Ensjø
+Essen	BE
+Eslamabad	IR	Eslāmābād
+Envira	BR
+East Oak Lane	US
+Epanomi	GR	Epanomí
+Elvas	PT
+Elkhorn	US
+East Rockaway	US
+East Victoria Park	AU
+Ekhtiarabad	IR	Ekhtīārābād
+Edgware	GB
+Elivala	IN	Elivāla
+Ellerslie	NZ
+Erith	GB
+Ete	NG
+Eleskirt	TR	Eleşkirt
+East La Mirada	US
+Edensor Park	AU
+Erlenbach am Main	DE
+Etchojoa	MX
+Enniscorthy	IE
+Elsterwerda	DE
+Enrile	PH
+Erstein	FR
+Edgemere	US
+Egelsbach	DE
+Eight Mile Rock	BS
+East Falls	US
+Emsburen	DE	Emsbüren
+Enns	AT
+Enkakad	IN	Enkakād
+Elze	DE
+Everswinkel	DE
+Escuintla	MX
+El Haouaria	TN
+Epinay-sur-Orge	FR	Épinay-sur-Orge
+Ehringshausen	DE
+Eforie Sud	RO
+El Transito	SV	El Tránsito
+Escaudain	FR
+Eral	IN
+Elms-Old Rexdale	CA
+Eft	DE
+Erquelinnes	BE
+Eklahare	IN
+Economy	US
+El Alamo	ES	El Álamo
+Ettimadai	IN
+Estremoz	PT
+Estaimpuis	BE
+Elsfleth	DE
+Eslohe	DE
+El Alto	PE
+Ellisville	US
+Ecorse	US
+Ejirin	NG
+Etelae-Hervanta	FI	Etelä-Hervanta
+Ehrang	DE
+Eschenbach	CH
+East Rutherford	US
+Entre-Ijuis	BR	Entre-Ijuís
+Energetik	RU
+El Tabo	CL
+Eshkanan	IR	Eshkanān
+Ex-Hacienda de Xalpa	MX
+Earls Court	GB
+East Haddam	US
+Evergreen	US
+Endingen	DE
+Eurajoki	FI
+El Nino	MX	El Niño
+Eidson Road	US
+Ebersbach	DE
+Ezanville	FR	Ézanville
+Estanzuela	GT
+El Congo	SV
+Eagle Point	US
+Eriyodu	IN
+Eranapuram	IN	Eranāpuram
+East Wenatchee Bench	US
+El Tumbador	GT
+Eil	DE
+Egg	CH
+Entrerrios	CO	Entrerríos
+Eskiarab	UZ
+East York	US
+Elimaeki	FI	Elimäki
+Everton Park	AU
+Elsenfeld	DE
+Enyelle	CG	Enyellé
+Embrun	CA
+East Franklin	US
+El Molar	ES
+Eleftheres	GR	Eleftherés
+East Grand Forks	US
+Estombar	PT	Estômbar
+Echi	CN
+Esashi	JP
+Ensanche Luperon	DO	Ensanche Luperón
+Earlimart	US
+Elsmere	US
+Erchie	IT
+Emirgazi	TR
+Ercilla	CL
+Evinayong	GQ
+El Higo	MX
+El Quebachal	AR
+East Cowes	GB
+Eu	FR
+Emu Plains	AU
+Ercsi	HU
+Es Molinar	ES
+Ex-Rancho San Dimas	MX
+El Galpon	AR	El Galpón
+East Gore	NZ
+El Pino	MX
+Estoi	PT	Estói
+eManzana	ZA
+East Foothills	US
+Eusebio Ayala	PY
+Efringen-Kirchen	DE
+Essex	CA
+Eaton	US
+Evian-les-Bains	FR	Évian-les-Bains
+Edenbridge	GB
+East Somerville	US
+Eichlinghofen	DE
+Eaton	AU
+Emmer-Compascuum	NL
+Enderby	GB
+eMvelo	ZA
+Egekent	TR
+Essey-les-Nancy	FR	Essey-lès-Nancy
+Echague	PH
+Edakkalathur	IN
+El Maamoura	TN
+Elmas	IT
+Empuriabrava	ES
+Edson	CA
+Eklahra	IN
+Elz	DE
+Egestorf	DE
+El Dovio	CO
+El Golaa	TN
+Eaglescliffe	GB
+Erei	IN
+Erseke	AL	Ersekë
+East Newton South	CA
+Eruh	TR
+Euxton	GB
+Ellsworth	US
+Erskineville	AU
+Elattur	IN	Elattūr
+El Espinal	MX
+Elisio Medrado	BR	Elísio Medrado
+Evron	FR	Évron
+Erping	CN
+Eatons Hill	AU
+Easton	GB
+Elora	CA
+Echt	NL
+El Cuervo	ES
+Edenburg	ZA
+Epalinges	CH
+Emerson	US
+Erndtebrueck	DE	Erndtebrück
+Ehningen	DE
+Elhayi	IR	Elhāyī
+Eratap	VU
+Elandskraal	ZA
+El Paujil	CO	El Paujíl
+Ellwood City	US
+Ellibou	CI
+Eiterfeld	DE
+Excelsior	ZA
+Ecouen	FR	Écouen
+El Naranjito	MX
+Estinnes-au-Val	BE
+Enter	NL
+El Paso	ES
+Edenville	ZA
+Ericeira	PT
+Escalon	US
+El Plan	ES
+Ea Sup	VN	Ea Súp
+Ergoldsbach	DE
+El Pinon	CO	El Piñón
+Eguilles	FR	Éguilles
+Es Castell	ES
+Ebeltoft	DK
+El Bahira	TN
+Emgwenya	ZA
+El Aguila	CO	El Águila
+Edgewater Park	US
+Edam	NL
+Emmerhout	NL
+Elin Pelin	BG
+Edenderry	IE
+El Progreso	GT
+Eden Glen	ZA
+el Coll	ES
+East Newton North	CA
+Ergue-Gaberic	FR	Ergué-Gabéric
+Eastern Charlotte	CA
+East Hespeler	CA
+Edinburgh A	ZA
+Erzhausen	DE
+El Ghayra	MR
+El Penon	CO	El Peñón
+Elkins	US
+Elsloo	NL
+El Bordo	AR
+East Fremantle	AU
+Elin-Yurt	RU
+El Rio	US
+Easington	GB
+Enkenbach-Alsenborn	DE
+El Triunfo	HN
+Eugendorf	AT
+Enying	HU
+East Perrine	US
+East Hills	US
+Eslamiyeh	IR	Eslāmīyeh
+Entre-Deux	RE
+Elzach	DE
+Embrach	CH
+Embrun	FR
+Elassona	GR	Elassóna
+Ecatzingo de Hidalgo	MX
+Eden Isle	US
+Elorrio	ES
+Eernegem	BE
+Etchujima	JP	Etchūjima
+Es Somaa	TN
+El Factor	DO
+Elne	FR
+Eston	GB
+Emerainville	FR	Émerainville
+Eglin Village	US
+East End	US
+Eastleigh	ZA
+Ebikro-Ndakro	CI
+El Suchil	MX	El Súchil
+Etowah	US
+Ensisheim	FR
+Epuni	NZ
+El Diez	MX
+Endirey	RU
+El Salvador	PH
+Elkins Park	US
+Eno	FI
+Encs	HU
+Eastlakes	AU
+Ebermannstadt	DE
+Ephraim	US
+Esens	DE
+El Coacoyul	MX
+Eastbridge	CA
+Estrela do Sul	BR
+Emlichheim	DE
+Elayirampannai	IN	Elāyirampannai
+Erin Woods	CA
+Engen	DE
+Erval Seco	BR
+Epone	FR	Épône
+East Porterville	US
+Esqueda	MX
+Estacion Bamoa	MX	Estación Bamoa
+Eyyal	IN	Eyyāl
+Eltham North	AU
+Eibenstock	DE
+Ettrick	US
+Elavagnon	TG
+Ekangar Sarai	IN
+Edenkoben	DE
+East Rochester	US
+East Shoreham	US
+Elsa	US
+Ensdorf	DE
+Eichendorf	DE
+East Glenville	US
+Emmett	US
+Enfield	CA
+El Sauz	MX
+Eenhana	NA
+Ellettsville	US
+Eliot	US
+Eatonton	US
+Eberdingen	DE
+El Rosario	CO
+East Farmingdale	US
+Eyguieres	FR	Eyguières
+Erere	BR	Ereré
+El-Hamma-Djerid	TN
+Etrechy	FR	Étréchy
+El Battan	TN
+Eelde	NL
+Ellrich	DE
+Esparragal	ES
+Eldivan	TR
+Erskine Park	AU
+Essingen	DE
+Ebersdorf	DE
+Eudora	US
+El Paso	CO
+Ettelbruck	LU
+Engenheiro Navarro	BR
+Everman	US
+Eastwood	US
+East Leake	GB
+Edinboro	US
+Eggolsheim	DE
+Estacion Naranjo	MX	Estación Naranjo
+Ekinoezue	TR	Ekinözü
+Enoch	US
+El Refugio	MX
+Estes Park	US
+Eckbolsheim	FR
+East Aurora	US
+Eldridge	US
+Esentepe	TR
+Edertal	DE
+Egremont	GB
+Erps-Kwerps	BE
+East Garden City	US
+El Realejo	NI
+Echapora	BR	Echaporã
+Emskirchen	DE
+East Melbourne	AU
+Eirol	PT
+East Alton	US
+Elm Grove	US
+Europa	IT
+Escalquens	FR
+East Pasadena	US
+Edgeworth	AU
+Eldorado at Santa Fe	US
+Ernee	FR	Ernée
+Embourg	BE
+eMakhazeni B	ZA
+Einfeld	DE
+Enola	US
+Exaplatanos	GR	Exaplátanos
+Enrique Villanueva	PH
+Emmering	DE
+El Coporo	MX	El Cóporo
+El Porvenir	MX
+Elena	BG
+East Falmouth	US
+Encanto	BR
+Estherville	US
+Eksaarde	BE
+Ehringsdorf	DE
+Eneas Marques	BR	Enéas Marques
+Erdokertes	HU	Erdőkertes
+Emmermeer	NL
+Erwin	US
+Estaires	FR
+Eixo	PT
+Estancias de Florida	PR
+East Toowoomba	AU
+Ecroignard	MU
+Echzell	DE
+Elelim	ID
+East Albury	AU
+Einhausen	DE
+East Port Orchard	US
+Emboscada	PY
+East Horsley	GB
+Eisfeld	DE
+Eichwalde	DE
+Eppertshausen	DE
+Everton Hills	AU
+Eco Sanctuary	MY
+Eksel	BE
+Emam Shahr	IR	Emām Shahr
+Edna	US
+Eagle Vale	AU
+Ejido Benito Juarez	MX	Ejido Benito Juárez
+El Oro de Hidalgo	MX
+Edissiya	RU
+Ehuasso	CI
+Elburn	US
+Echallens	CH
+Engis	BE
+East Brisbane	AU
+Ebensfeld	DE
+Eaton Socon	GB
+Elderslie	GB
+Edithvale	AU
+Elexalde	ES
+Edgemoor	US
+El Valle	DO
+Erbiceni	RO
+East Wittering	GB
+Evansdale	CA
+Erdweg	DE
+El Triunfo	MX
+El Rosario	SV
+Elva	EE
+Eltmann	DE
+Esbly	FR
+Ebreichsdorf	AT
+Eggesin	DE
+Estebania	DO	Estebanía
+East Ballina	AU
+Eutingen an der Enz	DE
+Estacao	BR	Estação
+El Ksour	TN
+Ekali	GR	Ekáli
+Egyek	HU
+Ellezelles	BE
+El Rosal	CO
+Ellerslie	CA
+Eastham	US
+Eleebana	AU
+Edgerton	US
+Ertingen	DE
+Eaglehawk	AU
+Efpalio	GR	Efpálio
+Emba	CY
+Ellerau	DE
+Eden Glen Ext 60	ZA
+Elverta	US
+Enguera	ES
+East Tilbury	GB
+Ebstorf	DE
+El Granada	US
+Elek	HU
+Esperalvillo	DO
+Enriquillo	DO
+Elermore Vale	AU
+Ekulindeni	ZA
+Englewood Cliffs	US
+Eastwick	US
+Earls Barton	GB
+Emod	HU	Emőd
+Erbendorf	DE
+Ehrenfriedersdorf	DE
+Equador	BR
+Espoonlahden keskus	FI
+Eskhar	UA
+Eadestown	IE
+East Cannington	AU
+Engineer	KE
+El Altet	ES
+Egletons	FR	Égletons
+Eucalyptus Hills	US
+Emei	TW
+Elmpt	DE
+East Kapolei	US
+Eboue	CI	Eboué
+Ecka	RS	Ečka
+Enfield	AU
+eMkhuze	ZA
+Eastman	US
+East Tamworth	AU
+Elizabeth Bay	AU
+Epernon	FR	Épernon
+El Molino	CO
+Eraan	PH
+Egly	FR	Égly
+East Moriches	US
+Estacion Camet	AR	Estación Camet
+Eremo	IT
+Etalle	BE	Étalle
+Eaton Rapids	US
+Esterwegen	DE
+Entablado	PH
+Edwinstowe	GB
+Evatt	AU
+Entre Folhas	BR
+Empire Park	CA
+Elewijt	BE
+Eke	BE
+Elenzue	CI	Elenzué
+El Bosque	MX
+El Castillo	MX
+Elsterberg	DE
+Ernei	RO
+Enoggera	AU
+Eceabat	TR
+Ebimpe	CI
+Eggendorf	AT
+Eibau	DE
+Ejido Hermosillo	MX
+El Cerrito Corona	US
+Enchanted Lake	US
+Eleanor Roosevelt	PR
+Eckersdorf	DE
+Egling	DE
+Estavayer-le-Lac	CH
+Erpe	BE
+El Burgo de Osma	ES
+Eagleton Village	US
+Earlswood	GB
+Ermineskin	CA
+Edens Landing	AU
+Elizabeth Downs	AU
+East Lismore	AU
+El Aargub	EH
+El Coronil	ES
+East Boldon	GB
+Ella Town	LK
+Enebyberg	SE
+Estacion de Cartama	ES	Estación de Cártama
+Eisiskes	LT	Eišiškės
+Ezerelis	LT	Ežerėlis
+Eigirdziai	LT	Eigirdžiai
