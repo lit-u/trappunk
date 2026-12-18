@@ -8,10 +8,10 @@
   $("club-access-list").textContent=data?.listed?T("Slėpti iš WORLD","Hide from WORLD"):T("Rodyti WORLD","Show in WORLD");
   $("club-access-note").textContent=data?.listed?T("Klubas matomas viešame kataloge. Narių duomenys neskelbiami.","Your club appears in the public directory. Member data is not listed."):T("Klubas privatus. Į WORLD pateks tik tau leidus.","Your club is private. Listing requires your approval.");
   $("club-access-invite").textContent=T("+ Pakviesti narį","+ Invite member");$("club-access-revoke").textContent=T("Atšaukti kvietimus","Revoke invitations");
-  $("club-access-pending").textContent=T("Galiojantys nepanaudoti kvietimai: ","Unused active invitations: ")+(data?.pending||0);
+  $("club-access-pending").textContent=T("Galiojantys nepanaudoti kvietimai: ","Unused active invitations: ")+(data?.pending||0)+(data?.admissions===true&&data?.onboarding===true?"":T(" · Naujų narių priėmimas uždarytas."," · New member admission closed."));
   $("club-access-link-wrap").hidden=!link;$("club-access-link").value=link;$("club-access-copy").textContent=T("Kopijuoti","Copy");
   for(const id of ["club-access-list","club-access-invite","club-access-revoke","club-access-copy"])$(id).disabled=busy;
-  $("club-access-revoke").disabled=busy||!data?.pending;$("club-access-invite").disabled=busy||(data?.pending>=10);
+  $("club-access-revoke").disabled=busy||!data?.pending;$("club-access-invite").disabled=busy||data?.admissions!==true||data?.onboarding!==true||(data?.pending>=10);
  }
  function status(a,b){$("club-access-status").textContent=T(a,b);}
  async function run(b){if(busy||!data||!token)return;const g=epoch,credential=token;busy=true;render();try{const r=await request(b,credential);if(g!==epoch)return;data=r;if(b.action==="issue"){link=location.origin+"/club-join.html?lang="+lang+"#invite="+r.invite;status("Vienkartinis kvietimas galioja 7 dienas. Gavėjas gali sukurti savo privatų profilį, kai kvietimų registracija įjungta.","Single-use invitation is valid for 7 days. The recipient can create a private profile when invitation registration is enabled.");}else{if(b.action==="revokeAll")link="";status("Išsaugota.","Saved.");}}catch{if(g===epoch)status("Nepavyko. Bandyk dar kartą.","Could not save. Try again.");}finally{if(g===epoch){busy=false;render();}}}
