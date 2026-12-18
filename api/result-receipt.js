@@ -56,7 +56,7 @@ module.exports=async function handler(req,res){
     }
     // Both the registration API and the QR claim path honor closed enrollment.
     // Existing authenticated profiles may still claim signed receipts.
-    if(body.action==="claim"&&(!signup&&(restricted||!pilotEnabled(process.env,"TF_PARTICIPANT_REGISTRATION_ENABLED")))){
+    if(body.action==="claim"&&!restricted&&!pilotEnabled(process.env,"TF_PARTICIPANT_REGISTRATION_ENABLED")){
       delete body.nickname;delete body.consent;
     }
     const {Client}=require("pg");
@@ -82,6 +82,7 @@ module.exports=async function handler(req,res){
       if(body.action==="updateProfile")return updateProfile(tx,body);
       if(body.action==="publicProfile")return loadPublicProfile(tx,body.handle);
       if(body.action==="publicResults")return loadPublicResults(tx,body.country);
+      if(restricted){delete body.nickname;delete body.consent;delete body.ageGroup;}
       return claim(tx,body);
     },{restricted,connect:connectEnabled(process.env),previewScoped:process.env.VERCEL_ENV==="preview"&&process.env.TF_TRAINING_ENABLED==="1"});
     if(restricted&&body.action==="inspect"&&!response.profile&&!response.signupPilot)return res.status(404).json({error:"profile_required"});

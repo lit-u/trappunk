@@ -1,0 +1,53 @@
+// Real HTTP, cryptographic signatures and actual limited PostgreSQL role. Disposable CI only.
+"use strict";
+const http=require("node:http"),assert=require("node:assert/strict"),{Client}=require("pg"),{generateKeyPairSync,sign}=require("node:crypto");
+const {hashToken}=require("../lib/participant-registration.cjs");
+const owner="a".repeat(64),alice="b".repeat(64),bob="c".repeat(64),other="d".repeat(64),newer="e".repeat(64);
+const device="010203040506",school="010203040507",keys=generateKeyPairSync("ec",{namedCurve:"prime256v1"}),wrong=generateKeyPairSync("ec",{namedCurve:"prime256v1"});
+function proof(attempt,{key=keys.privateKey,dev=device,keyId=1}={}){
+ const p=Buffer.alloc(34);p.write("TR");p[2]=1;p[3]=0x32;p[4]=1;Buffer.from(dev,"hex").copy(p,5);p.writeUInt32BE(keyId,11);p.writeUInt32BE(attempt,15);p.writeUInt32BE(1796200300,19);p.writeUInt32BE(1796200397,23);
+ for(let i=0;i<25;i++)p[27+(i>>2)]|=(i<18?1:i<21?2:3)<<(6-2*(i%4));
+ return Buffer.concat([p,sign("sha256",p,{key,dsaEncoding:"ieee-p1363"})]).toString("base64url");
+}
+async function main(){
+ assert.equal(process.env.PGDATABASE,"trapfan_qa");const admin=new Client({connectionString:"postgresql://qa:local-test-only@127.0.0.1:5432/trapfan_qa"});await admin.connect();let server;
+ try{
+  await admin.query("INSERT INTO public.tf_participants(recovery_hash,name,city,age_group,owns_tfgun,consent_version) VALUES($1,'QA OWNER','','22+',true,1)",[hashToken(owner)]);
+  await admin.query("INSERT INTO tf_community.owner_club_pilot(participant_id) SELECT id FROM public.tf_participants WHERE recovery_hash=$1",[hashToken(owner)]);
+  await admin.query("INSERT INTO public.tf_result_devices(device,school_id,enabled) VALUES($1,NULL,true),($2,'qa-school',true)",[device,school]);
+  await admin.query("INSERT INTO public.tf_result_keys(device,key_id,public_der,enabled) VALUES($1,1,$3,true),($2,1,$3,true)",[device,school,keys.publicKey.export({format:"der",type:"spki"})]);
+  Object.assign(process.env,{VERCEL_ENV:"production",DATABASE_URL:"postgresql://tf_owner_pilot_app:local-role-only@127.0.0.1:5432/trapfan_qa",TF_OWNER_PILOT_ENABLED:"1",TF_OWNER_PILOT_RECOVERY_HASH:hashToken(owner),TF_QR_PROFILE_ACCESS_ENABLED:"1",TF_QR_SIGNUP_ENABLED:"0",TF_CLUB_ACCESS_ENABLED:"0",TF_CLUB_ONBOARDING_ENABLED:"0"});
+  const handler=require("../api/result-receipt.js"),recover=require("../api/participant-register.js");
+  server=http.createServer(async(req,res)=>{try{let raw="";for await(const chunk of req)raw+=chunk;req.body=raw?JSON.parse(raw):null;res.status=n=>{res.statusCode=n;return res;};res.json=d=>{res.setHeader("Content-Type","application/json");res.end(JSON.stringify(d));return res;};await (req.url==="/api/participant-register"?recover:handler)(req,res);}catch(e){res.statusCode=500;res.end("{}");}});
+  await new Promise(r=>server.listen(0,"127.0.0.1",r));const origin="http://127.0.0.1:"+server.address().port;
+  async function call(body,status=200,path="/api/result-receipt",extra={}){const r=await fetch(origin+path,{method:body?"POST":"GET",headers:{"Content-Type":"application/json",Origin:"https://127.0.0.1:"+server.address().port,...extra},...(body?{body:JSON.stringify(body)}:{})});const d=await r.json();if(status!==null)assert.equal(r.status,status,JSON.stringify({action:body?.action,status:r.status,error:d.error}));assert.equal(r.headers.get("cache-control"),"private, no-store");return status===null?{status:r.status,data:d}:d;}
+  const token=proof(1),signup=(recoveryToken,nickname,t=token,ageGroup="22+",consent=true)=>({action:"claim",token:t,recoveryToken,nickname,ageGroup,consent});
+  const counts=async()=>{const {rows}=await admin.query("SELECT (SELECT count(*)::int FROM public.tf_participants) AS profiles,(SELECT count(*)::int FROM public.tf_attempt_owners) AS receipts,(SELECT count(*)::int FROM tf_community.qr_profiles) AS qr,(SELECT count(*)::int FROM tf_community.club_members) AS clubs");return rows[0];};
+  await call({action:"inspect",token,recoveryToken:null},403);await call(signup(alice,"QA ALICE"),403);assert.deepEqual(await counts(),{profiles:1,receipts:0,qr:0,clubs:0});
+  process.env.TF_QR_SIGNUP_ENABLED="1";assert.equal((await call(null)).qrSignup,true);
+  const inspected=await call({action:"inspect",token,recoveryToken:null});assert.equal(inspected.verified,true);assert.equal(inspected.signupAvailable,true);assert.equal(inspected.profile,null);assert.equal(inspected.result.score,21);
+  await call({action:"inspect",token:proof(2,{key:wrong.privateKey}),recoveryToken:null},403);
+  await call(signup(alice,"QA ALICE",proof(2,{key:wrong.privateKey})),403);await call(signup(alice,"QA ALICE",proof(2,{dev:school})),403);
+  await call(signup(alice,"QA ALICE",proof(2,{keyId:0xffffffff})),403);
+  await call(signup(alice,"QA ALICE",token,"15+"),403);await call(signup(alice,"QA ALICE",token,"22+",false),400);
+  await call(signup(alice,"ADMIN"),409);assert.deepEqual(await counts(),{profiles:1,receipts:0,qr:0,clubs:0});
+  const first=await call(signup(alice,"QA ALICE"));assert.equal(first.created,true);assert.equal(first.profile.name,"QA ALICE");assert.equal(first.profile.settings.isPublic,false);assert.equal(first.profile.card.ageGroup,"22+");assert.equal(first.profile.history.length,1);assert.equal(first.profile.clubMemberPilot,true);
+  const retry=await call(signup(alice,"QA ALICE"));assert.equal(retry.created,false);assert.equal(retry.profile.id,first.profile.id);
+  const replay=await call(signup(bob,"QA BOB"),409);assert.equal(replay.error,"already_claimed");assert.deepEqual(await counts(),{profiles:2,receipts:1,qr:1,clubs:0});
+  const seen=await call({action:"inspect",token,recoveryToken:null});assert.equal(seen.alreadyClaimed,true);assert.equal(seen.signupAvailable,false);assert.equal(seen.profile,null);
+  await call({action:"profile",recoveryToken:bob},403);await call({action:"publicProfile",handle:"qa-alice"},404);
+  await call({action:"recover",token:alice},200,"/api/participant-register");await call({action:"register",token:bob,profile:{name:"QA BOB",city:"",age:22,ownsTfgun:false,consent:true}},403,"/api/participant-register");
+  const second=await call({action:"claim",token:proof(3),recoveryToken:alice});assert.equal(second.profile.id,first.profile.id);assert.equal(second.profile.history.length,2);
+  // Distinct concurrent accounts for the SAME result: only one persists.
+  const concurrent=proof(4);const race=await Promise.all([call(signup(bob,"QA BOB",concurrent),null),call(signup(other,"QA OTHER",concurrent),null)]);assert.deepEqual(race.map(r=>r.status).sort(),[200,409]);assert.deepEqual(await counts(),{profiles:3,receipts:3,qr:2,clubs:0});
+  // Closing signup is independent of accessing existing accounts and future results.
+  process.env.TF_QR_SIGNUP_ENABLED="0";await call(signup(newer,"QA NEW",proof(5)),403);await call({action:"inspect",token:proof(5),recoveryToken:null},403);
+  assert.equal((await call({action:"profile",recoveryToken:alice})).profile.id,first.profile.id);
+  assert.equal((await call({action:"claim",token:proof(5),recoveryToken:alice})).profile.history.length,3);
+  assert.equal((await call({action:"profile",recoveryToken:owner})).profile.name,"QA OWNER");
+  const limited=new Client({connectionString:process.env.DATABASE_URL});await limited.connect();try{await assert.rejects(limited.query("SELECT * FROM tf_community.qr_profiles"),e=>e.code==="42501");await assert.rejects(limited.query("SELECT * FROM public.tf_result_keys"),e=>e.code==="42501");}finally{await limited.end();}
+  assert.deepEqual(await counts(),{profiles:3,receipts:4,qr:2,clubs:0});
+  console.log("PASS real signed QR HTTP + PostgreSQL: anonymous inspect, atomic signup + receipt, invalid/TEST/school/minor/consent/reserved rejection, retry, replay and concurrent claim, private recovery, shutdown, no automatic membership");
+ }finally{if(server)await new Promise(r=>server.close(r));await admin.end();}
+}
+main().catch(e=>{console.error(e);process.exit(1);});
