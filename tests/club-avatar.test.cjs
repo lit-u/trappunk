@@ -1,0 +1,12 @@
+"use strict";
+const {test}=require("node:test"),assert=require("node:assert/strict"),jpeg=require("jpeg-js");
+const {hashToken}=require("../lib/participant-registration.cjs"),{enabled,validate,handler}=require("../lib/club-avatar.cjs");
+const token="a".repeat(64),env={VERCEL_ENV:"production",DATABASE_URL:"mock",TF_OWNER_PILOT_ENABLED:"1",TF_OWNER_PILOT_RECOVERY_HASH:hashToken(token),TF_OWNER_CLUB_ENABLED:"1",TF_CLUB_AVATAR_ENABLED:"1"};
+const make=(width,height)=>Buffer.from(jpeg.encode({width,height,data:Buffer.alloc(width*height*4,170)},80).data);
+const photo=make(320,320).toString("base64"),add={action:"save",recoveryToken:token,image:photo};
+const headers={host:"trapfan.com",origin:"https://trapfan.com","content-type":"application/json"};
+const call=async(api,body,h=headers)=>{const r={headers:{},setHeader(k,v){this.headers[k]=v;},status(n){this.code=n;return this;},json(v){this.body=v;return this;}};await api({method:"POST",headers:h,body},r);return r;};
+test("avatar requires owner pilot and explicit gate",()=>{assert.equal(enabled(env),true);for(const patch of [{TF_CLUB_AVATAR_ENABLED:"0"},{TF_OWNER_CLUB_ENABLED:"0"},{VERCEL_ENV:"preview"}])assert.equal(enabled({...env,...patch}),false);});
+test("square avatar re-encoded within 320x320 and 40KB, reject invalid shape",()=>{const out=validate(add)[2];assert.ok(out.length<=40000);assert.equal(jpeg.decode(out).width,320);for(const size of [[320,319],[321,321],[600,400]])assert.throws(()=>validate({...add,image:make(...size).toString("base64")}));assert.throws(()=>validate({...add,clubId:"x"}));});
+test("foreign and cross-origin requests denied before image decoding or DB",async()=>{let n=0;const api=handler(env,()=>{n++;throw Error("unexpected db");});assert.equal((await call(api,{...add,recoveryToken:"b".repeat(64)})).code,403);assert.equal((await call(api,add,{...headers,origin:"https://other.invalid"})).code,403);assert.equal((await call(api,{...add,image:"bad"})).code,400);assert.equal(n,0);});
+test("only owner hash and sanitized image reach scoped function, no caching",async()=>{const api=handler(env,()=>({connect:async()=>{},end:async()=>{},query:async(sql,args)=>{assert.match(sql,/tf_community.club_avatar/);assert.deepEqual(args,validate(add));return {rows:[{data:{image:args[2].toString("base64")}}]};}}));const r=await call(api,add);assert.equal(r.code,200);assert.equal(r.headers["Cache-Control"],"private, no-store");assert.ok(r.body.image);});
