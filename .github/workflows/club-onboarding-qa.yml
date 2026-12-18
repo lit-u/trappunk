@@ -1,0 +1,23 @@
+name: Club onboarding QA
+on:
+  push:
+    branches:
+      - qa/club-onboarding-final-20261218
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node --check assets/club-join.js && node --check assets/member-club.js && node --check result.js && node --test tests/club-onboarding.test.cjs tests/owner-pilot.test.cjs tests/result-receipt.test.cjs tests/owner-club.test.cjs tests/private-gallery.test.cjs tests/family.test.cjs tests/suns.test.cjs
+      - run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/club-onboarding-browser.cjs
