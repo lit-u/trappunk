@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api/clubhome",
+      "destination": "/api/suns?module=clubhome"
+    },
+    {
       "source": "/api/club-avatar",
       "destination": "/api/suns?module=club-avatar"
     },
@@ -183,6 +187,23 @@
         {
           "key": "Cache-Control",
           "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/clubhouse-preview.html",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
         }
       ]
     }
