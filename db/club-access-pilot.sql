@@ -22,14 +22,14 @@ CREATE TABLE tf_community.club_invites (
 CREATE INDEX club_invites_scope ON tf_community.club_invites(club_id,issued_at);
 REVOKE ALL ON tf_community.club_directory,tf_community.club_join_pilot,tf_community.club_invites FROM PUBLIC;
 CREATE FUNCTION tf_community.reset_listing_on_edit() RETURNS trigger
- LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $
+ LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
 BEGIN
  IF (OLD.name,OLD.city,OLD.country,OLD.emblem,OLD.theme,OLD.state,OLD.founder_id)
  IS DISTINCT FROM (NEW.name,NEW.city,NEW.country,NEW.emblem,NEW.theme,NEW.state,NEW.founder_id) THEN
   UPDATE tf_community.club_directory SET listed=false WHERE club_id=NEW.id;
  END IF;
  RETURN NEW;
-END $;
+END $$;
 REVOKE ALL ON FUNCTION tf_community.reset_listing_on_edit() FROM PUBLIC;
 CREATE TRIGGER club_directory_reset AFTER UPDATE OF name,city,country,emblem,theme,state,founder_id ON tf_community.clubs FOR EACH ROW EXECUTE FUNCTION tf_community.reset_listing_on_edit();
 CREATE FUNCTION tf_community.public_clubs() RETURNS jsonb
@@ -48,7 +48,7 @@ DECLARE who integer; club uuid; inv tf_community.club_invites%ROWTYPE; info json
 BEGIN
  IF p_hash IS NULL OR p_hash !~ '^[0-9a-f]{64}$' OR p_action IS NULL OR p_action NOT IN ('load','listClub','issue','revokeAll','redeem','memberships') THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
  PERFORM pg_advisory_xact_lock(827341,20261207);
- SELECT m.id,((m.age IS NULL OR m.age>=18) AND m.age_group IN ('18+','22+','60+')) INTO who,age_ok FROM public.tf_participants m WHERE m.recovery_hash=p_hash;
+ SELECT m.id,((m.age IS NULL OR m.age>=18) AND m.age_group IN ('18+','22+','60+')) INTO who,age_ok FROM public.tf_participants m WHERE m.recovery_hash=p_hash FOR UPDATE OF m;
  IF NOT FOUND THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
  IF p_action IN ('redeem','memberships') THEN
   IF age_ok IS DISTINCT FROM true OR NOT EXISTS(SELECT 1 FROM tf_community.club_join_pilot p WHERE p.participant_id=who AND p.active) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
