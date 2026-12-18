@@ -2,7 +2,7 @@
 const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,loadPublicResults,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
 const {connectEnabled}=require("../lib/profile-connect.cjs");
 const {withTransaction}=require("../lib/result-receipt-db.cjs");
-const {restrictedPilot,pilotEnabled,pilotAuthorized}=require("../lib/participant-registration.cjs");
+const {restrictedPilot,pilotEnabled,pilotAuthorized,hashToken}=require("../lib/participant-registration.cjs");
 function enabled(){return pilotEnabled(process.env,"TF_RESULT_RECEIPTS_ENABLED");}
 function sameOrigin(req){
   const origin=req.headers.origin,host=req.headers.host;
@@ -27,7 +27,7 @@ module.exports=async function handler(req,res){
       throw Error("body");
     if(!["inspect","claim","profile","updateProfile","publicProfile","publicResults"].includes(body.action))throw Error("action");
   }catch{return res.status(400).json({error:"invalid_request"});}
-  let db;
+  let db,invited=false;
   try{
     // Current physical pilot keys cannot be authenticated by the site. Show
     // decoded TEST data only; never let a reserved test proof reach any DB.
@@ -41,7 +41,10 @@ module.exports=async function handler(req,res){
     if(!enabled())return res.status(503).json({error:"pilot_closed"});
     if(restricted){
       if(["publicProfile","publicResults"].includes(body.action))return res.status(404).json({error:"public_not_found"});
-      if(!pilotAuthorized(process.env,body.recoveryToken))return res.status(403).json({error:"pilot_invite"});
+      if(!pilotAuthorized(process.env,body.recoveryToken)){
+        if(process.env.TF_CLUB_ACCESS_ENABLED!=="1"||process.env.TF_CLUB_ONBOARDING_ENABLED!=="1")return res.status(403).json({error:"pilot_invite"});
+        try{hashToken(body.recoveryToken);invited=true;}catch{return res.status(403).json({error:"pilot_invite"});}
+      }
       if(body.action==="updateProfile"&&(body.isPublic!==false ||
           (body.card?.ageGroup!=null && !require("../assets/profile-age-groups.js").adult(body.card.ageGroup)) ||
           (body.card?.age!=null && body.card.age!=="" && Number(body.card.age)<18)))
@@ -55,7 +58,9 @@ module.exports=async function handler(req,res){
     const {Client}=require("pg");
     db=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});
     await db.connect();
-    const response=await withTransaction(db,tx=>{
+    const response=await withTransaction(db,async tx=>{
+      if(invited&&!await tx.invitedAllowed(hashToken(body.recoveryToken)))throw new ReceiptError("pilot_invite",403);
+      if(invited&&body.action==="updateProfile"&&body.card&&Object.hasOwn(body.card,"ageGroup")&&!require("../assets/profile-age-groups.js").adult(body.card.ageGroup))throw new ReceiptError("pilot_private",403);
       if(body.action==="inspect")return inspect(tx,body.token,body.recoveryToken);
       if(body.action==="profile")return loadProfile(tx,body.recoveryToken);
       if(body.action==="updateProfile")return updateProfile(tx,body);
@@ -64,7 +69,7 @@ module.exports=async function handler(req,res){
       return claim(tx,body);
     },{restricted,connect:connectEnabled(process.env),previewScoped:process.env.VERCEL_ENV==="preview"&&process.env.TF_TRAINING_ENABLED==="1"});
     if(restricted&&body.action==="inspect"&&!response.profile)return res.status(404).json({error:"profile_required"});
-    if(restricted&&response.profile)response.profile.restrictedPilot=true;
+    if(restricted&&response.profile){response.profile.restrictedPilot=true;if(invited)response.profile.clubMemberPilot=true;}
     return res.status(200).json(response);
   }catch(e){
     if(e instanceof ReceiptError)return res.status(e.status).json({error:e.code});

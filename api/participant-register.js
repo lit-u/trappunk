@@ -19,7 +19,7 @@ module.exports = async function handler(req, res) {
   if (!enabled) return res.status(503).json({error:"Pilot not open"});
   if (!String(req.headers["content-type"] || "").toLowerCase().startsWith("application/json"))
     return res.status(415).json({error:"JSON required"});
-  let body, hash, profile, ids;
+  let body, hash, profile, ids, invitedRecovery=false;
   try {
     if (Number(req.headers["content-length"] || 0) > 4096) return res.status(413).json({error:"Payload too large"});
     body = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
@@ -43,8 +43,12 @@ module.exports = async function handler(req, res) {
     }
     if (restricted) {
       if (typeof req.headers.host !== "string" || req.headers.origin !== "https://"+req.headers.host ||
-          !["register","recover","update"].includes(body.action) || !pilotAuthorized(process.env,body.token))
+          !["register","recover","update"].includes(body.action))
         return res.status(403).json({error:"Pilot invitation required"});
+      if(!pilotAuthorized(process.env,body.token)){
+        if(body.action!=="recover"||process.env.TF_CLUB_ACCESS_ENABLED!=="1"||process.env.TF_CLUB_ONBOARDING_ENABLED!=="1"||Object.keys(body).some(k=>!["action","token"].includes(k)))return res.status(403).json({error:"Pilot invitation required"});
+        hashToken(body.token);invitedRecovery=true;
+      }
     }
     if (body.action === "lookup") {
       if (!authorized(req.headers.authorization, process.env.TF_COMPETE_SYNC_TOKEN))
@@ -70,6 +74,15 @@ module.exports = async function handler(req, res) {
   const fields = "id, name, city, age, owns_tfgun, gun_serial";
   try {
     await db.connect();
+    if(invitedRecovery){
+      await db.query("BEGIN");
+      const a=await db.query("SELECT tf_community.invited_profile_allowed($1) AS allowed",[hash]);
+      if(a.rows[0]?.allowed!==true){await db.query("ROLLBACK");return res.status(403).json({error:"Pilot invitation required"});}
+      const r=await db.query("SELECT "+fields+" FROM public.tf_participants WHERE recovery_hash=$1",[hash]);
+      await db.query("COMMIT");
+      if(r.rowCount!==1)return res.status(404).json({error:"Card not found"});
+      return res.status(200).json({participant:publicProfile(r.rows[0])});
+    }
     if (ids) {
       const r = await db.query("SELECT "+fields+" FROM public.tf_participants WHERE id = ANY($1::integer[])", [ids]);
       return res.status(200).json({participants:r.rows.map(publicProfile)});

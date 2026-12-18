@@ -67,5 +67,5 @@
   if(changed){ownerKey=key;token=nextToken;remote=nextRemote;epoch++;items=[];liked=false;expanded=false;editing=null;pending=null;busy=false;loaded=!remote;form.reset();status.textContent="";}
   enabled=!!key;demoMode=!!c.demo;lt=c.lang!=="en";render();if(changed&&enabled&&remote)void load();
  }};
- globalThis.TrapPhotoDemo.sync({enabled:!publicView&&(profileDemo||canEditProfile()),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
+ globalThis.TrapPhotoDemo.sync({enabled:!publicView&&(profileDemo||canEditProfile()&&!profile?.clubMemberPilot),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
 })();
