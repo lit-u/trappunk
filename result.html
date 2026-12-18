@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="theme-color" content="#37216d">
 <title>Olympic Trap – Mano pasiekimai</title>
-<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/assets/training-import.js"></script><script defer src="/result.js"></script>
+<link rel="stylesheet" href="/assets/result-profile.css"><script defer src="/assets/participant-qr.js"></script><script defer src="/assets/training-import.js"></script><link rel="stylesheet" href="/assets/owner-club.css"><script defer src="/assets/owner-club-profile.js"></script><script defer src="/result.js"></script>
 </head>
 <body>
 <main>
@@ -87,6 +87,7 @@
     <p class="small" id="settings-status" role="status" aria-live="polite"></p>
     <a class="profile-link-text" id="public-link" hidden></a>
   </form>
+<section id="owner-club-panel" hidden><h3>MY CLUB</h3><div id="owner-club-card"></div><p id="owner-club-note" class="small"></p><button class="secondary" type="button" id="owner-club-open" hidden></button><form id="owner-club-form" hidden><label id="owner-club-name-label" for="owner-club-name">Club name</label><input id="owner-club-name" required minlength="2" maxlength="40" autocomplete="off"><label id="owner-club-city-label" for="owner-club-city">City (optional)</label><input id="owner-club-city" maxlength="40" autocomplete="off"><label id="owner-club-emblem-label">Emblem</label><div id="owner-club-emblems" class="club-pick"></div><label id="owner-club-theme-label">Color</label><div id="owner-club-themes" class="club-pick"></div><label id="owner-club-consent-row" class="agreement"><input type="checkbox" id="owner-club-consent"><span id="owner-club-consent-label"></span></label><div class="club-pick"><button type="submit" class="primary" id="owner-club-save">Save</button><button type="button" class="secondary" id="owner-club-cancel">Cancel</button></div></form><p id="owner-club-status" class="small" role="status"></p></section>
   <details class="player-card" id="member-card" hidden><summary data-msg="register">Dalyvio QR kortelė</summary>
     <div class="qr-card"><canvas id="member-qr" width="348" height="348" aria-label="Player QR code"></canvas><strong id="member-qr-id"></strong><p id="member-qr-name"></p></div>
     <details class="card-extras"><summary data-msg="extraActions">Papildomi veiksmai</summary><button class="text-action" type="button" id="download-qr" data-msg="downloadQr">Atsisiųsti QR (PNG)</button><button class="text-action" type="button" id="backup-recovery" data-msg="backupRecovery">Išsisaugoti privačią atkūrimo nuorodą</button><p class="small" data-msg="backupHint">Atkūrimo nuoroda lyg slaptažodis. Nesidalink ja.</p><p id="backup-status" class="small" role="status"></p></details>

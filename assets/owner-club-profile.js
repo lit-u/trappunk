@@ -1,0 +1,38 @@
+"use strict";
+(()=>{
+ const $=id=>document.getElementById(id),emblems={clay:"🎯",fox:"🦊",owl:"🦉",rocket:"🚀",wave:"🌊",bolt:"⚡",crown:"👑",star:"⭐"},themes={violet:"#634c9a",ocean:"#185b78",forest:"#276949",sunset:"#a95d39"};
+ let state=null,ref=null,token=null,generation=0,data=null,busy=false,emblem="clay",theme="violet";
+ const T=(a,b)=>state?.lang==="lt"?a:b;
+ const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
+ async function request(b){const r=await fetch("/api/owner-club",{method:"POST",headers:{"Content-Type":"application/json"},cache:"no-store",body:JSON.stringify({...b,recoveryToken:token})});if(!r.ok)throw Error("unavailable");return r.json();}
+ function status(a,b){$("owner-club-status").textContent=T(a,b);}
+ function picks(){
+  for(const [id,items,selected,change] of [["owner-club-emblems",emblems,emblem,k=>emblem=k],["owner-club-themes",themes,theme,k=>theme=k]]){const box=$(id);box.replaceChildren();for(const [k,v] of Object.entries(items)){const b=node("button",id.endsWith("emblems")?v:"●","club-option");b.type="button";b.setAttribute("aria-label",k);b.setAttribute("aria-pressed",String(k===selected));b.dataset.value=k;if(id.endsWith("themes"))b.style.color=v;b.onclick=()=>{change(k);picks();};box.append(b);}}
+ }
+ function render(){
+  const panel=$("owner-club-panel");panel.hidden=!data;if(!data)return;
+  const club=data.club,card=$("owner-club-card");card.replaceChildren();
+  if(club){const box=node("div",null,"owner-club-display");box.dataset.theme=club.theme;const face=node("span",emblems[club.emblem]||"🎯","owner-club-emblem"),info=node("div");info.append(node("strong",club.name),node("p",club.city||""),node("small",club.members+" "+T("narys / nariai","member(s)")+" · "+club.mySeries+" "+T("mano QR serijų","my QR series")));box.append(face,info);card.append(box);}
+  else card.append(node("p",T("Vienas TFGUN. Vienas žmogus. Vienas klubas.","One TFGUN. One person. One club.")));
+  $("owner-club-note").textContent=T("Privatus pirmojo klubo pilotas. Kvietimai ir viešas katalogas dar uždaryti.","Private first-club pilot. Invitations and the public directory are not open yet.");
+  $("owner-club-open").hidden=!club&&!data.canCreate;$("owner-club-open").textContent=club?T("Keisti klubą","Edit club"):T("+ Sukurti klubą","+ Create club");
+  $("owner-club-name-label").textContent=T("Klubo pavadinimas","Club name");$("owner-club-city-label").textContent=T("Miestas (neprivalomas)","City (optional)");$("owner-club-emblem-label").textContent=T("Emblema","Emblem");$("owner-club-theme-label").textContent=T("Spalva","Color");$("owner-club-consent-label").textContent=T("Esu pilnametis ir kuriu privatų klubą.","I am an adult and am creating a private club.");$("owner-club-save").textContent=T("Išsaugoti","Save");$("owner-club-cancel").textContent=T("Atšaukti","Cancel");
+ }
+ $("owner-club-open").onclick=()=>{if(busy||!data)return;const c=data.club;$("owner-club-name").value=c?.name||"TrapFan Club";$("owner-club-city").value=c?.city||"";emblem=c?.emblem||"clay";theme=c?.theme||"violet";$("owner-club-consent-row").hidden=!!c;$("owner-club-consent").required=!c;$("owner-club-consent").checked=false;$("owner-club-form").hidden=false;picks();};
+ $("owner-club-cancel").onclick=()=>{$("owner-club-form").hidden=true;};
+ $("owner-club-form").onsubmit=async e=>{e.preventDefault();if(busy||!data||!token)return;busy=true;$("owner-club-save").disabled=true;const g=generation;
+  try{const b={action:data.club?"edit":"create",name:$("owner-club-name").value,city:$("owner-club-city").value,country:data.club?.country||"",emblem,theme};if(b.action==="create")b.adult=$("owner-club-consent").checked;const r=await request(b);if(g!==generation)return;data=r;$("owner-club-form").hidden=true;status("Išsaugota.","Saved.");render();}
+  catch{if(g===generation)status("Nepavyko išsaugoti. Bandyk dar kartą.","Could not save. Try again.");}
+  finally{busy=false;$("owner-club-save").disabled=false;}
+ };
+ async function sync(next){
+  state=next;
+  if(!next.profile?.restrictedPilot||!next.credential||next.publicView||next.demo){generation++;ref=null;token=null;data=null;$("owner-club-form").hidden=true;render();return;}
+  if(ref===next.profile&&token===next.credential){render();return;}
+  if(token!==next.credential){data=null;$("owner-club-form").hidden=true;render();}
+  ref=next.profile;token=next.credential;const g=++generation;
+  try{const cap=await fetch("/api/owner-club",{cache:"no-store"}).then(r=>r.ok?r.json():null);if(g!==generation)return;if(!cap?.enabled){data=null;render();return;}const r=await request({action:"load"});if(g!==generation)return;data=r;render();}
+  catch{if(g===generation){data=null;render();}}
+ }
+ window.TrapOwnerClub={sync};
+})();

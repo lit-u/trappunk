@@ -410,6 +410,7 @@ function render(){
     $("saved").hidden=!saved; if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
   }
   renderProfile();
+  globalThis.TrapOwnerClub?.sync({profile,credential,publicView,demo,lang});
 }
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
 const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
