@@ -124,3 +124,62 @@
 .path-connector:not(.invite){color:#ace8b4}
 @media(max-width:980px){.map-layout{grid-template-columns:1fr}.map-info{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:center}.map-info h3{margin:0}.map-info-value{grid-row:span 2}.map-info .map-note{grid-column:1/-1}}
 @media(max-width:580px){.map-filters>.challenge-field{max-width:none;flex:1 1 100%}.map-zoom{width:100%}.map-zoom button{flex:1}.map-frame{min-height:190px}#connectionsSvg{min-height:210px}.map-key{left:5px;right:5px;bottom:5px;gap:7px;font-size:.63rem;justify-content:space-evenly;padding:5px}.map-key .map-line{width:15px}.map-info{display:block}.map-info h3{margin:10px 0 4px}.map-info-value{font-size:2.6rem}}
+
+/* World landing: keep the original interactive forest map, move marketing below it. */
+.world-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:24px 0 12px}
+.world-heading h1{font-size:clamp(2rem,4.2vw,3.8rem);margin:0;line-height:1.04}
+.world-heading p{margin:4px 0}.world-heading .btn{flex:none}
+.world-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:6px 0 15px}
+.world-nav button{min-width:0;padding:14px 5px;border:1px solid #365365;border-radius:9px;color:#c9dce3;background:#132b38;font:inherit;font-weight:850;font-size:clamp(.65rem,1.8vw,.9rem);cursor:pointer}
+.world-nav button[aria-pressed=true]{color:#ffc47b;border-color:#ff9848;background:#25343b}
+#world-forest #explorer{padding:10px 0 22px;border-top:0}
+#world-forest #explorer .challenge-section-head{margin-bottom:8px}
+#world-forest #explorer .challenge-section-head h2{font-size:clamp(1.3rem,3vw,2rem);margin:0}
+#world-forest #explorer .challenge-stat-row{margin:10px 0;gap:6px}
+#world-forest #explorer .challenge-stat-row>div{padding:9px 12px}
+#world-forest #explorer .challenge-stat-row strong{font-size:clamp(1.25rem,2.4vw,2rem)}
+#world-forest .challenge-hero{min-height:0;padding:32px 0}
+#world-forest[hidden],.world-panel[hidden]{display:none!important}
+.world-panel{padding:16px 0 36px}
+.world-directory{display:grid;gap:10px;margin:16px 0}
+.world-country{margin-top:12px;color:#b6d3de;font-size:.95rem;font-weight:800}
+.world-entry{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px;border:1px solid #365365;border-radius:12px;background:#142b36}
+.world-entry>div{min-width:0;flex:1}.world-entry strong{display:block;color:#f1f7f5;font-size:1.05rem;overflow-wrap:anywhere}
+.world-entry p{margin:3px 0;color:#b7cbd4;font-size:.85rem}
+.world-entry .challenge-soft-btn{flex:none}
+.world-challenge-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border:1px solid #365365;border-radius:12px;background:#142b36;padding:16px}
+.world-challenge-form h3,.world-challenge-form>button,.world-challenge-form>p{grid-column:1/-1}
+@media(max-width:480px){.world-heading{padding:14px 0 6px}.world-nav{gap:4px}.world-nav button{padding:11px 2px}.world-entry{flex-wrap:wrap}.world-entry .challenge-soft-btn{width:100%}.world-challenge-form{padding:10px}}
+
+.competition-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}.competition-nav button{padding:10px 4px;min-width:0;background:#142b36;color:#c9dce3;border:1px solid #365365;border-radius:8px;font:inherit;font-weight:800;font-size:.75rem;cursor:pointer}.competition-nav button[aria-pressed=true]{color:#ffc47b;border-color:#ff9848;background:#25343b}#competition-challenges[hidden],#competition-overview[hidden]{display:none!important}@media(min-width:700px){.competition-nav{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:480px){.world-nav button{font-size:clamp(.56rem,2.2vw,.72rem)}}
+
+/* Separate Forest ambassadors from the private Profile entry. */
+.world-nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+#world-profile.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;min-width:148px;padding:14px 24px;font-size:1.04rem;letter-spacing:.045em;font-weight:900;background:#ff9145;color:#14202b;border:1px solid #ffbd82;border-radius:10px;box-shadow:0 4px 16px #ff914530;text-decoration:none}
+#world-profile.btn:hover{background:#ffb477;color:#14202b}
+#world-profile.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.challenge-toolbar[hidden],#searchHelp[hidden],.challenge-workspace>.legend[hidden]{display:none!important}
+@media(max-width:480px){#world-profile.btn{min-width:110px;min-height:48px;padding:10px 14px;font-size:.88rem}.world-nav button{font-size:clamp(.65rem,2.6vw,.8rem)}}
+
+/* Public world view: no example counts or actions without explicit demo. */
+#explorer[hidden],#public-forest[hidden],#world-demo-banner[hidden],[data-world-demo][hidden],#world-club-search-field[hidden]{display:none!important}
+#public-world-map{display:block;width:100%;height:auto;max-height:480px}
+.world-status{border:1px solid #ffbd82;border-radius:10px;padding:12px 16px;margin:10px 0;color:#ffdfac;background:#26353b}.world-status a{color:#fff;text-decoration:underline}
+
+/* Narrow phones: shrink grid/flex children, wrap translated text rather than clip the page. */
+.world-heading>div,.challenge-section-head>div,.challenge-hero-copy,.challenge-message>div,.world-directory>*,.challenge-field{min-width:0}
+.world-heading h1,.challenge-hero h1,.challenge-section-head h2,.world-entry p,.world-status,.challenge-main .btn,.challenge-main button{overflow-wrap:anywhere}
+.challenge-main .btn,.challenge-main button{max-width:100%;white-space:normal}
+@media(max-width:760px){.challenge-hero,.map-layout,.tree-layout{grid-template-columns:minmax(0,1fr)}.challenge-stat-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){
+ .world-heading{flex-wrap:wrap;align-items:flex-start}
+ .world-heading>div{flex:1 1 100%}
+ #world-profile.btn{min-width:110px}
+ .challenge-hero h1{font-size:clamp(2rem,10vw,3rem)}
+ .challenge-hero-art{min-width:0}
+ .challenge-message-actions{width:100%;min-width:0}
+ .challenge-message-actions .btn{width:100%}
+ .challenge-toolbar,.forest-grid{grid-template-columns:minmax(0,1fr)}
+ .challenge-field input,.challenge-field select,.tree-controls select{min-width:0;max-width:100%}
+ .competition-nav button{font-size:.68rem}
+}

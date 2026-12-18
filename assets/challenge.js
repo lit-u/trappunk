@@ -8,8 +8,20 @@
   const byId = new Map(people.map((person) => [person.id, person]));
   const statusLabels = { invited: "Challenge sent", accepted: "Accepted", delivered: "Device received", recorded: "Result recorded" };
   const params = new URLSearchParams(window.location.search);
+  // Only an explicit demo or an existing legacy demo deep link may show fixtures.
+  const demo = params.get("demo") === "1" || (params.get("demo") !== "0" &&
+    (byId.has(params.get("person")) || ["map","forest","tree","path","ambassadors"].includes(params.get("view")) ||
+    ["players","profiles","ambassadors"].includes(params.get("section"))));
+  window.tfWorldDemo = demo;
+  if (demo) {
+    const url = new URL(location.href); url.searchParams.set("demo","1");
+    history.replaceState(null,"",url);
+    $("explorer").hidden = false; $("public-forest").hidden = true;
+    $("world-demo-banner").hidden = false;
+    $("world-hero-demo").href = "#explorer";
+  }
   let selectedId = byId.has(params.get("person")) ? params.get("person") : people[0].id;
-  let activeView = ["map", "forest", "tree", "path"].includes(params.get("view")) ? params.get("view") : "map";
+  let activeView = ["profiles","players","ambassadors"].includes(params.get("section")) ? "ambassadors" : ["map", "forest", "tree", "path", "ambassadors"].includes(params.get("view")) ? params.get("view") : "map";
 
   function parentOf(person) {
     if (person.invitedBy && byId.has(person.invitedBy)) return person.invitedBy;
@@ -288,6 +300,9 @@
       tab.setAttribute("aria-selected", current ? "true" : "false");
       $(tab.dataset.view + "View").hidden = !current;
     }
+    document.querySelector(".challenge-toolbar").hidden = activeView === "ambassadors";
+    $("searchHelp").hidden = activeView === "ambassadors";
+    document.querySelector(".challenge-workspace > .legend").hidden = activeView === "ambassadors";
     $("personSelect").value = selectedId;
     renderForest();
     if (activeView === "tree") drawTree();
@@ -313,6 +328,7 @@
     }
   }
 
+  if (demo) {
   renderStats();
   document.querySelectorAll("[data-view]").forEach((tab) => tab.addEventListener("click", () => {
     activeView = tab.dataset.view;
@@ -328,11 +344,12 @@
     if (match) selectPerson(match.id, "path");
   });
   $("shareView").addEventListener("click", () => copyText(window.location.href));
+  }
   $("copyInvite").addEventListener("click", () => copyText(
     "I challenge you to try Olympic Trap with TrapFan! Can you beat my score? Try it first. If you enjoy it, give your device to a friend, buy a ready-to-play one for someone else, or simply invite them to try. Nothing is required. If you want, tell us who challenged whom so the chain appears in our forest. Explore: https://trapfan.com/challenge.html"
   ));
   $("copyGift").addEventListener("click", () => copyText(
     "Hello! I'd like to buy a ready-to-play TrapFan device as a gift for another shooter. Could you tell me the total price, including shipping, and how payment works? The recipient can send their delivery details directly to you privately."
   ));
-  render();
+  if (demo) render();
 })();

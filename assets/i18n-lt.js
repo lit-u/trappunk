@@ -9,6 +9,7 @@ window.TRAPFAN_TRANSLATIONS = {
     "TrapFan is designed for structured virtual practice, not certified real-world performance measurement. No simulator can guarantee improvement or replace live shooting.": "TrapFan skirtas struktūruotoms virtualioms treniruotėms, o ne sertifikuotam realių rezultatų matavimui. Joks simuliatorius negali garantuoti progreso ar pakeisti tikro šaudymo.",
     "HOME": "PRADŽIA",
     "PROFILES": "PROFILIAI",
+    "WORLD": "PASAULIS",
     "BUY DEVICE": "PIRKTI",
     "FAQ": "DUK",
     "DOCS": "ŽINYNAS",
