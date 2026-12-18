@@ -27,7 +27,7 @@
  };
  async function sync(next){
   state=next;
-  if(!next.profile?.restrictedPilot||!next.credential||next.publicView||next.demo){generation++;ref=null;token=null;data=null;$("owner-club-form").hidden=true;render();return;}
+  if(next.profile?.clubMemberPilot||!next.profile?.restrictedPilot||!next.credential||next.publicView||next.demo){generation++;ref=null;token=null;data=null;$("owner-club-form").hidden=true;render();return;}
   if(ref===next.profile&&token===next.credential){render();return;}
   if(token!==next.credential){data=null;$("owner-club-form").hidden=true;render();}
   ref=next.profile;token=next.credential;const g=++generation;loading=true;render();
