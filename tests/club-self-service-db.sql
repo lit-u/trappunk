@@ -52,6 +52,38 @@ BEGIN
  PERFORM 1 FROM tf_community.clubs;
  RAISE EXCEPTION 'Direct raw club access allowed';
  EXCEPTION WHEN insufficient_privilege THEN NULL; END;
+ x:=tf_community.club_address(a,'jura2km');
+ IF x->>'slug' IS DISTINCT FROM 'jura2km' OR x->>'slugChangesRemaining' IS DISTINCT FROM '3' THEN RAISE EXCEPTION 'Slug assignment failed'; END IF;
+ IF jsonb_array_length(tf_community.club_directory_public('jura2km'))<>1 THEN RAISE EXCEPTION 'Public address missing'; END IF;
+ PERFORM tf_community.owner_club(a,'edit','New Name','NEW NAME','','LT','alien','lime',false);
+ IF tf_community.club_address(a,NULL)->>'slug' IS DISTINCT FROM 'jura2km' THEN RAISE EXCEPTION 'Name changed slug'; END IF;
+ BEGIN
+ PERFORM tf_community.club_address(d,'jura2km');
+ RAISE EXCEPTION 'Duplicate slug allowed';
+ EXCEPTION WHEN unique_violation THEN NULL; END;
+ BEGIN
+ PERFORM tf_community.club_address(b,'member');
+ RAISE EXCEPTION 'Member assigned founder slug';
+ EXCEPTION WHEN insufficient_privilege THEN NULL; END;
+ PERFORM tf_community.club_access(a,'listClub',false,null);
+ IF jsonb_array_length(tf_community.club_directory_public('jura2km'))<>0 THEN RAISE EXCEPTION 'Private club exposed'; END IF;
+ PERFORM tf_community.club_address(a,'jura2km2');
+ PERFORM tf_community.club_address(a,'jura2km3');
+ x:=tf_community.club_address(a,'jura2km4');
+ IF x->>'slugChangesRemaining' IS DISTINCT FROM '0' THEN RAISE EXCEPTION 'Quota not enforced'; END IF;
+ BEGIN
+ PERFORM tf_community.club_address(a,'jura2km5');
+ RAISE EXCEPTION 'Fourth change allowed';
+ EXCEPTION WHEN check_violation THEN NULL; END;
+ BEGIN
+ PERFORM tf_community.club_address(d,'jura2km');
+ RAISE EXCEPTION 'Old address reassigned';
+ EXCEPTION WHEN unique_violation THEN NULL; END;
+ BEGIN
+ PERFORM tf_community.club_address(d,'admin');
+ RAISE EXCEPTION 'Reserved address assigned';
+ EXCEPTION WHEN unique_violation THEN NULL; END;
+ RAISE NOTICE 'PASS independent club address, uniqueness, private visibility, founder-only rights and quota';
  RAISE NOTICE 'PASS QR eligibility, no ownership requirement, idempotency, cross-club/member restrictions, directory opt-in and invite';
 END $$;
 ROLLBACK;
