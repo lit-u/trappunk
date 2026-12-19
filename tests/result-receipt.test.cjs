@@ -313,10 +313,10 @@ test("public route ignores demo, fragment, and owner credential; no settings or 
     calls.push(JSON.parse(o.body));
     return {ok:true,json:async()=>({profile:{handle:"test-public",settings:{skin:"master",avatar:"robot"},best:[]}})};
   },a,new Map(),"/@test-public");
-  await ready;assert.deepEqual(calls,[{action:"publicProfile",handle:"test-public"},{action:"public",handle:"test-public"}]);
+  await ready;assert.deepEqual(calls,[{action:"publicProfile",handle:"test-public"}]);
   assert.equal(root["data-skin"],"master");assert.equal(get("profile-nick").textContent,"@test-public");
   for(const id of ["skin-picker","avatar-picker","player-id","private-history","profile-settings","current","no-profile","member-card","profile-tabs","panel-profile"])assert.equal(get(id).hidden,true,id);
-  await get("profile-settings").onsubmit({preventDefault(){}});assert.equal(calls.length,2);assert.equal(preferences.size,0);
+  await get("profile-settings").onsubmit({preventDefault(){}});assert.equal(calls.length,1);assert.equal(preferences.size,0);
 });
 
 test("single authenticated profile update validates card fields and preserves immutable member identity",async()=>{
