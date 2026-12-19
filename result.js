@@ -412,7 +412,7 @@ function drawMemberQR(){
   qrId=profile.id;
 }
 $("download-qr").onclick=()=>{if(publicView||demo||!profile?.card||qrId!==profile.id)return;const a=document.createElement("a");a.download=profile.id+".png";a.href=$("member-qr").toDataURL("image/png");a.click();};
-function privateLink(){const u=new URL("/me",location.origin);u.searchParams.set("lang",lang);u.hash="recover="+credential;return u.href;}
+function privateLink(){const u=new URL("/me",location.hostname==="www.trapfan.com"?"https://trapfan.com":location.origin);u.searchParams.set("lang",lang);u.hash="recover="+credential;return u.href;}
 async function copyPrivateLink(status){if(publicView||demo||!profile?.card||!credential||credential.startsWith("s1_"))return;const link=privateLink();try{await navigator.clipboard.writeText(link);$(status).textContent=t("desktopCopied");}catch{window.prompt(t("desktopCopy"),link);}}
 $("backup-recovery").onclick=()=>copyPrivateLink("backup-status");
 $("desktop-copy").onclick=()=>copyPrivateLink("desktop-status");
@@ -422,15 +422,15 @@ async function restorePrivate(candidate){
   const r=await request({action:"profile",recoveryToken:candidate});
   if(!r.profile?.settings||!r.profile?.card)throw Error("desktopInvalid");
   const latest=readCredential();if(latest&&latest!==candidate)throw Error("desktopConflict");
-  localStorage.setItem(KEY,candidate);credential=candidate;profile=r.profile;setStatus("ownerReady");
+  try{localStorage.setItem(KEY,candidate);if(readCredential()!==candidate)throw Error();}catch{throw Error("storageBlocked");}credential=candidate;profile=r.profile;setStatus("ownerReady");
 }
 $("desktop-restore").onsubmit=async e=>{
   e.preventDefault();if(publicView||demo||profile)return;
   $("desktop-submit").disabled=true;
-  try{const u=new URL($("desktop-link").value.trim());if(u.origin!==location.origin||!["/me","/register.html"].includes(u.pathname)||u.username||u.password)throw Error("desktopInvalid");
+  try{const u=new URL($("desktop-link").value.trim());if(!trustedProfileOrigin(u.origin)||!["/me","/register.html"].includes(u.pathname)||u.username||u.password)throw Error("desktopInvalid");
     const q=new URLSearchParams(u.hash.slice(1));if(q.getAll("recover").length!==1||q.has("p"))throw Error("desktopInvalid");
     await restorePrivate(q.get("recover"));$("desktop-link").value="";$("desktop-restore-status").textContent="";render();
-  }catch(e){$("desktop-restore-status").textContent=t(e.message==="desktopConflict"?"desktopConflict":"desktopInvalid");}
+  }catch(e){$("desktop-restore-status").textContent=t(["desktopConflict","storageBlocked","unavailable","closed"].includes(e.message)?e.message:"desktopInvalid");}
   finally{$("desktop-submit").disabled=false;}
 };
 function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
@@ -531,7 +531,12 @@ function render(){
   $("desktop-access").open=$("desktop-access").open||statusKey==="qrFirstSaved";
   $("desktop-restore").hidden=publicView||demo||!!profile||!!data;
   $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady"||(publicView&&!!profile&&statusKey==="publicReady");
-  $("skin-picker").hidden=publicView;
+  const guest=!publicView&&!demo&&!profile&&!data;
+  $("skin-picker").hidden=publicView||guest;
+  document.querySelector(".mascot").toggleAttribute("hidden",guest);
+  if(guest)applySkin("master");
+  $("desktop-retry").hidden=!guest||!(credential||location.hash.startsWith("#recover="));
+  $("register").hidden=guest;
   $("privacy-footer").hidden=publicView;
   if(publicView){
     $("page-title").textContent=t("publicCardTitle");
@@ -579,10 +584,14 @@ function render(){
   globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapPhotoDemo?.sync({enabled:!publicView&&(profileDemo||canEditProfile()&&!profile?.clubMemberPilot),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
 }
+$("desktop-retry").onclick=()=>location.reload();
+Object.assign(lt,{storageBlocked:"Naršyklė neleidžia išsaugoti prisijungimo. Atverk įprastą naršyklės langą.",desktopRetry:"Bandyti atidaryti profilį dar kartą"});
+Object.assign(en,{storageBlocked:"This browser blocks sign-in storage. Open a regular browser window.",desktopRetry:"Retry opening my profile"});
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
 const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
 const demoProfile={name:"TEST ALPHA",id:"TF-000001 · DEMO",best:[{h:2,c:2,program:3,score:19,series:2},{h:1,c:2,program:1,score:14,series:1}],history:[{h:2,c:2,program:3,score:19,end:1796100000},{h:2,c:2,program:3,score:16,end:1796000000},{h:1,c:2,program:1,score:14,end:1795900000}]};
 globalThis.addEventListener?.("hashchange",()=>{if(!publicView&&!demo&&new URLSearchParams(location.hash.slice(1)).has("recover"))location.reload();});
+function trustedProfileOrigin(origin){return origin===location.origin||(["https://trapfan.com","https://www.trapfan.com"].includes(location.origin)&&["https://trapfan.com","https://www.trapfan.com"].includes(origin));}
 function readCredential(){try{const v=localStorage.getItem(KEY);return /^(?:s1_)?[a-f0-9]{64}$/.test(v||"")?v:null;}catch{return null;}}
 function createCredential(){
   const v=Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,"0")).join("");
@@ -655,10 +664,30 @@ $("claim").onsubmit=async e=>{
   // Keep the fragment available for a retry or refresh until saving succeeds.
   if(demo){profile=structuredClone(demoProfile);if(profileDemo){profile.card={city:"VILNIUS",ageGroup:null,gunSerial:null};profile.settings={handle:"test-alpha",isPublic:false,skin:"play",avatar:"silhouette"};profile.handleChangesRemaining=3;}if(profileDemo){profile.history=Array.from({length:12},(_,i)=>({h:i%3===0?1:2,c:2,program:i%3===0?1:3,score:14+(i*3)%11,end:1796100000-i*2700}));profile.best=[{h:1,c:2,program:1,score:23,series:4},{h:2,c:2,program:3,score:24,series:8}];}profile.history=profile.history.map((r,i)=>({...r,outcomes:Array.from({length:25},(_,j)=>j<r.score?((j+i)%7===0?2:1):3)}));data=structuredClone(demoData);setStatus("demo");render();return;}
   credential=readCredential();
+  // Both production aliases were historically used. Probe the older origin once
+  // per tab, and transfer only a private credential in the fragment, never a query.
+  if(location.origin==="https://trapfan.com"&&!credential&&!location.hash&&!query.has("checkedAlias")){
+    try{if(!sessionStorage.getItem("trapfan.alias.checked.v1")){
+      sessionStorage.setItem("trapfan.alias.checked.v1","1");
+      const u=new URL("/me","https://www.trapfan.com");u.searchParams.set("lang",lang);u.searchParams.set("checkAlias","1");location.replace(u.href);return;
+    }}catch{}
+  }
+  if(location.origin==="https://www.trapfan.com"&&(!hash.has("p")||!credential)){
+    const u=new URL(hash.has("p")?"/result.html":"/me","https://trapfan.com");
+    u.searchParams.set("lang",lang);u.searchParams.set("checkedAlias","1");
+    u.hash=location.hash;
+    if(!u.hash&&/^[a-f0-9]{64}$/.test(credential||""))u.hash="recover="+credential;
+    location.replace(u.href);return;
+  }
+  if(query.has("checkedAlias")||query.has("checkAlias")){
+    const u=new URL(location.href);u.searchParams.delete("checkedAlias");u.searchParams.delete("checkAlias");
+    history.replaceState(null,"",u.pathname+u.search+u.hash);
+    try{sessionStorage.setItem("trapfan.alias.checked.v1","1");}catch{}
+  }
   try{
     if(hash.has("recover")){
       if(hash.getAll("recover").length!==1||hash.has("p"))throw Error("desktopInvalid");
-      history.replaceState(null,"","/me"+location.search);await restorePrivate(hash.get("recover"));
+      await restorePrivate(hash.get("recover"));history.replaceState(null,"","/me"+location.search);
     }else if(hash.has("p")){
       if(hash.getAll("p").length!==1)throw Error("invalid_qr");
       proof=hash.get("p");const r=await request({action:"inspect",token:proof,recoveryToken:credential});
@@ -668,7 +697,7 @@ $("claim").onsubmit=async e=>{
       const r=await request({action:"profile",recoveryToken:credential});
       profile=r.profile;setStatus("ownerReady");
     }else setStatus("none");
-  }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
+  }catch(e){if(hash.has("recover")&&["desktopInvalid","desktopConflict","pilot_invite","profile_required"].includes(e.message))history.replaceState(null,"","/me"+location.search);setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
   render();
 })();
 
