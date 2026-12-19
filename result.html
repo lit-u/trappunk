@@ -85,7 +85,7 @@
         <div id="location-options" class="location-options" hidden></div>
         <p id="location-status" class="small" role="status"></p>
         <div class="location-actions"><button type="button" class="text-action" id="location-manual" data-msg="locationManual">Įrašyti rankiniu būdu</button><button type="button" class="text-action" id="location-clear" data-msg="locationClear">Išvalyti</button></div>
-        <div id="location-manual-country" hidden><label for="card-country" data-msg="cardCountry">Šalis</label><select id="card-country"></select></div>
+        <div id="location-manual-country" hidden><label for="card-country" data-msg="cardCountry">Šalis</label><input id="card-country-search" type="search" autocomplete="off" maxlength="60" aria-label="Šalies paieška / Search country" aria-controls="card-country"><select id="card-country"></select></div>
         <p class="small"><span data-msg="locationSource">Vietovių katalogas:</span> <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
       </div>
       <div class="card-two"><div><label for="card-age-group" data-msg="cardAgeGroup">Amžiaus grupė (nevieša)</label><select id="card-age-group"><option value="" data-msg="notSpecified">Nenurodyta</option><option value="2+">2+</option><option value="5+">5+</option><option value="10+">10+</option><option value="15+">15+</option><option value="18+">18+</option><option value="22+">22+</option><option value="60+">60+</option></select></div>
@@ -181,7 +181,7 @@
 <section class="panel" id="no-profile" hidden><h2 data-msg="getprofile">Tavo profilis</h2><p data-msg="profilehint">Vienas dalyvio kodas – treniruotėms ir varžyboms.</p><a class="secondary" id="register" href="/register.html" data-msg="register">Dalyvio kortelė</a><a class="secondary connect-login" id="connect-login" href="/connect.html" data-pair="login" hidden>Prisijungti iš kito įrenginio</a><button type="button" class="text-action" id="connect-forget" data-pair="forget" hidden>Pašalinti nebegaliojantį prisijungimą</button></section>
 <section class="panel" id="country-results" hidden><h2 data-msg="countryResults">Vieši patvirtinti rekordai pagal šalį</h2><p class="small" data-msg="countryResultsHint">Ne oficialus varžybų reitingas. Rodoma iki 100 įrašų.</p><form id="country-filter-form"><label for="country-filter" data-msg="cardCountry">Šalis</label><select id="country-filter" required></select><button class="secondary" type="submit" data-msg="countrySearch">Rodyti</button></form><p class="small" id="country-status" role="status"></p><div id="country-list"></div></section>
 <p class="small footer" id="privacy-footer" data-msg="privacy">QR neatstoja žaidėjo tapatybės. Mokyklų įskaitos bus atskiros.</p>
-<p class="small footer" id="own-profile-link" hidden><a class="secondary" href="/me" data-msg="goToProfile">Profilis</a></p>
+
 <p class="small footer"><a href="mailto:info@trapfan.com">info@trapfan.com</a> · <a id="footer-docs" href="/docs/index.html?lang=lt" data-msg="footerDocs">ŽINYNAS</a> · <a id="footer-tree" href="/challenge.html?lang=lt" data-msg="footerTree">Dovanų grandinė</a> · <a href="/privacy.html#lt">Privatumas</a> / <a href="/privacy.html#en">Privacy</a></p>
 <noscript>Įjunk JavaScript / Enable JavaScript.</noscript>
 </main>

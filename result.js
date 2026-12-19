@@ -252,6 +252,7 @@ function setLocation(city,code,label=city){
   $("card-city").value=city||"";$("card-country").value=code||"";
   $("card-location").value=locationText(locationLabel,code);
   $("location-manual-country").hidden=true;
+  $("card-country-search").value="";
   $("card-location").maxLength=120;
   $("country-public").checked=false;
   syncCountryConsent();locationMessage();
@@ -299,6 +300,7 @@ $("location-manual").onclick=()=>{
   closeLocationOptions();locationMode="manual";locationLabel="";
   $("card-location").value=text;$("card-location").maxLength=20;$("card-city").value=text;
   $("location-manual-country").hidden=false;
+  $("card-country-search").value="";countryOptions();
   locationMessage(ProfileLocations.cityValid(text)?"locationManualHint":"locationInvalid");
   $("card-location").focus();
 };
@@ -312,13 +314,17 @@ function countryOptions(){
     const select=$(id),previous=select.value;
     select.replaceChildren(new Option(t("notSpecified"),""));
     const options=ProfileCountries.codes.map(code=>[code,ProfileCountries.name(code,lang)]).sort((a,b)=>a[1].localeCompare(b[1],lang));
-    for(const [code,name] of options)select.add(new Option(name,code));
+    const q=id==="card-country"?ProfileLocations.fold($("card-country-search").value.trim()):"";
+    for(const [code,name] of options)if(!q||code===previous||ProfileLocations.fold(name).startsWith(q)||ProfileLocations.fold(ProfileCountries.name(code,"en")).startsWith(q)||ProfileLocations.fold(code)===q)select.add(new Option(name,code));
     select.value=previous;
   }
+  $("card-country-search").placeholder=lang==="lt"?"Ieškoti šalies…":"Search country…";
   $("card-location").placeholder=t("locationPlaceholder");
   if(locationMode==="saved")$("card-location").value=locationText(locationLabel,$("card-country").value);
   if(locationStatus)locationMessage(locationStatus);
 }
+$("card-country-search").oninput=()=>{countryOptions();};
+$("card-country-search").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();const select=$("card-country");const q=ProfileLocations.fold(e.currentTarget.value.trim());if(!q)return;const matches=Array.from(select.options).filter(o=>o.value&&(ProfileLocations.fold(o.textContent).startsWith(q)||ProfileLocations.fold(ProfileCountries.name(o.value,"en")).startsWith(q)||ProfileLocations.fold(o.value)===q));if(matches.length===1){select.value=matches[0].value;select.onchange();}select.focus();}};
 function syncCountryConsent(){
   const allowed=$("public-toggle").checked&&!!$("card-country").value&&(!profile?.restrictedPilot||profile.publicProfileEnabled===true);
   $("country-public").disabled=!allowed;
@@ -499,7 +505,6 @@ function render(){
   $("backup-recovery").hidden=!!credential?.startsWith("s1_");
   $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady";
   $("skin-picker").hidden=publicView;
-  $("own-profile-link").hidden=!publicView;
   $("country-results").hidden=demo||!profile||!!profile.restrictedPilot;
   $("privacy-footer").hidden=publicView;
   if(publicView){
