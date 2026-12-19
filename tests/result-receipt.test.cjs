@@ -140,7 +140,7 @@ function runPage(search,hash="",fetch=()=>{throw Error("unexpected network");},s
       if(!k.startsWith("trapfan-profile-skin-v1:")&&!k.startsWith("trapfan-profile-avatar-v1:"))throw Error("unexpected storage write");
       preferences.set(k,v);
     }},
-    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileAgeGroups:require("../assets/profile-age-groups.js"),ProfileCountries:require("../assets/profile-countries.js"),ProfileLocations:require("../assets/profile-locations.js"),TrapTraining:require("../assets/training-import.js"),TrapResultView:require("../assets/result-view.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
+    URLSearchParams,structuredClone,fetch,Intl,Option:class extends E{constructor(text,value){super();this.textContent=text;this.value=value;}},ProfileAgeGroups:require("../assets/profile-age-groups.js"),ProfileCountries:require("../assets/profile-countries.js"),ProfileLocations:require("../assets/profile-locations.js"),TrapfanRecords:require("../assets/records-model.js"),TrapResultView:require("../assets/result-view.js"),trapfanQR:id=>{qrPayloads.push(id);return [[true]];}});
   const ready=vm.runInContext(fs.readFileSync(path.join(__dirname,"../result.js"),"utf8"),ctx);
   return {get,ready,writes,root:ctx.document.documentElement,preferences,qrPayloads};
 }
@@ -165,7 +165,7 @@ test("demo displays fictional profile; save updates record once; language toggle
 });
 test("compact badges appear after verified records and history, within achievements",()=>{
   const html=require("node:fs").readFileSync(require("node:path").join(__dirname,"../result.html"),"utf8");
-  const section=html.slice(html.indexOf('id="panel-achievements"'),html.indexOf('id="panel-training"'));
+  const section=html.slice(html.indexOf('id="panel-achievements"'),html.indexOf('id="panel-charts"'));
   assert.ok(section.indexOf('id="records"')>=0);
   assert.ok(section.indexOf('id="records"')<section.indexOf('id="history"'));
   assert.ok(section.indexOf('id="history"')<section.indexOf('id="collection"'));
@@ -369,7 +369,7 @@ test("owner tabs default to achievements, preserve unsaved form, support keyboar
   const open=()=>runPage("","",async()=>({ok:true,json:async()=>({profile:p})}),a);
   const x=open();await x.ready;
   assert.equal(x.get("panel-achievements").hidden,false);assert.equal(x.get("panel-profile").hidden,true);assert.equal(x.get("tab-achievements")["aria-selected"],"true");
-  x.get("tab-achievements").onkeydown({key:"ArrowRight",preventDefault(){}});assert.equal(x.get("tab-training").focused,true);assert.equal(x.get("tab-training").tabIndex,0);
+  x.get("tab-achievements").onkeydown({key:"ArrowRight",preventDefault(){}});assert.equal(x.get("tab-charts").focused,true);assert.equal(x.get("tab-charts").tabIndex,0);
   x.get("card-name").value="PENDING";
   x.get("tab-achievements").onclick();x.get("tab-profile").onclick();assert.equal(x.get("card-name").value,"PENDING");
   x.get("lang").onclick();assert.equal(x.get("panel-profile").hidden,false);
@@ -403,7 +403,7 @@ test("public alias resolves canonical address; private alias is still hidden",as
 });
 
 
-test("both tabs show only the top 25-target record per category in fixed order; omit empty categories",async()=>{
+test("records show only the top 25-target record per category in fixed order; omit empty categories",async()=>{
  const best=[
   {h:3,c:2,program:7,score:25,series:1},
   {h:2,c:2,program:9,score:24,series:1},
@@ -417,9 +417,7 @@ test("both tabs show only the top 25-target record per category in fixed order; 
  await ready;
  const expected=["PROH1C2 · ISSF 320","FANH2C1 · ISSF 224","FUNNYH3C2 · ISSF 725"];
  assert.deepEqual(get("records").children.map(r=>r.children.slice(0,3).map(c=>c.textContent).join("")),expected);
- get("tab-training").onclick();await new Promise(setImmediate);
- assert.deepEqual(get("training-best").children.map(r=>r.children.slice(0,3).map(c=>c.textContent).join("")),expected);
- assert.equal(get("training-metrics").children.length,2);
+ get("tab-charts").onclick();assert.equal(get("panel-charts").hidden,false);
 });
 
 
@@ -433,7 +431,7 @@ test("owner form uses 1–8 latest dated scores per category, not personal best 
  const x=runPage("","",async(url)=>({ok:true,json:async()=>url==="/api/training-profile"?{rows:trainingRows,stats:{count:rows.length,average:20,best},isPublic:false}:{profile}}),a);
  await x.ready;
  const check=id=>{const [p,f]=x.get(id).children;assert.equal(p.children[3].children[0].textContent,"84%");assert.equal(f.children[3].children[0].textContent,"62%");assert.deepEqual(f.children[4].children[1].children.map(c=>c.textContent),["19","18","17","16","15","14","13","12"]);};
- check("records");x.get("tab-training").onclick();await new Promise(setImmediate);check("training-best");
+ check("records");x.get("tab-charts").onclick();assert.equal(x.get("panel-charts").hidden,false);
 });
 
 
