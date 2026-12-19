@@ -62,6 +62,8 @@ let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 Object.assign(lt,{qrAgeGroup:"Amžiaus grupė (nevieša)",qrChooseAge:"Pasirink",qrPrivacy:"Privatumo informacija",qrPrivate:"Profilis privatus, klubui nepriskiriamas.",qrConsent:"Esu pilnametis, perskaičiau privatumo informaciją ir sutinku su privataus profilio sukūrimu bei rezultato išsaugojimu.",qrCreate:"Sukurti profilį ir išsaugoti rezultatą",adult_required:"Šis pilotas skirtas tik pilnamečiams.",signup_capacity:"Registracijos pilotas pasiekė dalyvių limitą.",profile_changed:"Šioje naršyklėje pasikeitė profilis. Perkrauk puslapį.",qrFirstSaved:"Profilis sukurtas, rezultatas išsaugotas. Profilio skiltyje išsisaugok privačią atkūrimo nuorodą."});
 Object.assign(en,{qrAgeGroup:"Age group (private)",qrChooseAge:"Choose",qrPrivacy:"Privacy information",qrPrivate:"Your profile is private; no club membership is created.",qrConsent:"I am an adult, have read the privacy information and agree to create a private profile and save the result.",qrCreate:"Create profile and save result",adult_required:"This pilot is for adults only.",signup_capacity:"The registration pilot has reached its participant limit.",profile_changed:"The profile in this browser has changed. Reload the page.",qrFirstSaved:"Profile created and result saved. Save your private recovery link in the Profile tab."});
+Object.assign(lt,{publicCardTitle:"Vieša šaulio kortelė",publicCardHint:"Patvirtinti asmeniniai rekordai.",getprofile:"Mano profilis",profilehint:"Jau turi profilį? Šioje naršyklėje atverk savo privačią atkūrimo nuorodą iš telefono (Profilis → Papildomi veiksmai). Naujam profiliui nuskenuok nepanaudotą TFGUN RESULT QR.",register:"Dalyvio kortelė",none:"Šioje naršyklėje dar neprijungtas tavo profilis."});
+Object.assign(en,{publicCardTitle:"Public player card",publicCardHint:"Verified personal bests.",getprofile:"My profile",profilehint:"Already have a profile? Open your private recovery link from your phone in this browser (Profile → Additional actions). For a new profile, scan an unused TFGUN RESULT QR.",register:"Player card",none:"Your profile is not connected in this browser."});
 const t=k=>(lang==="en"?en:lt)[k]||k;
 // A skin is purely presentation. Never derive scoring categories or credentials from it.
 const SKINS=new Set(["master","pro","fan","funny","play"]);
@@ -503,14 +505,14 @@ function render(){
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
   drawMemberQR();
   $("backup-recovery").hidden=!!credential?.startsWith("s1_");
-  $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady";
+  $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady"||(publicView&&!!profile&&statusKey==="publicReady");
   $("skin-picker").hidden=publicView;
-  $("country-results").hidden=demo||!profile||!!profile.restrictedPilot;
+  $("country-results").hidden=publicView||demo||!profile||!!profile.restrictedPilot;
   $("privacy-footer").hidden=publicView;
   if(publicView){
-    $("page-title").textContent=profile?"@"+profile.handle:t("publicReady");
-    $("page-subtitle").textContent=t("publicReady");
-    $("profile-label").hidden=false;$("profile-label").textContent=t("publicReady");
+    $("page-title").textContent=t("publicCardTitle");
+    $("page-subtitle").textContent=t("publicCardHint");
+    $("profile-label").hidden=true;
   }
   $("current").hidden=!data||profileDemo;
   if(data){
