@@ -17,3 +17,5 @@ dialog{background:var(--panel);color:var(--ink);border:1px solid #ffffff3a;borde
 .embedded-clubhome{max-width:none;padding:0;margin:0;color:var(--ink);font:inherit}.embedded-clubhome .club{border:0;background:transparent;box-shadow:none;padding:0;margin:0}.embedded-clubhome #status:empty{display:none}.embedded-clubhome .section-head{margin-top:16px}.embedded-clubhome .empty{padding:12px}.embedded-clubhome dialog{font:inherit}.embedded-clubhome #clubs{min-width:0}
 
 .member-remove{font-size:.72rem;padding:4px 7px;margin-top:3px}.member-remove:hover{border-color:#f6a0a0}.embedded-clubhome .club-head{margin-bottom:10px}
+
+.theme-pink{--accent:#ff9bd1;--wash:#92285f}.theme-lime{--accent:#b4ed41;--wash:#415e18}.theme-black{--accent:#e0e0e0;--wash:#101010}

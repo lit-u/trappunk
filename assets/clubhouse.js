@@ -3,9 +3,9 @@
  function mount(root=document,options=null){
  const embedded=!!options,$=id=>root.querySelector("#"+id),params=new URLSearchParams(location.search),demo=!embedded&&params.get("demo")==="1",ownerMode=embedded||!demo&&params.get("owner")==="1",endpoint=ownerMode?"/api/clubhome":"/api/clubhouse";
  let lang=(embedded?options.lang:params.get("lang"))==="en"?"en":"lt",token=embedded?options.credential:null,state={canCreate:false,clubs:[]},busy=false,editor=null,multi=false;
- const emblems={clay:"🎯",fox:"🦊",owl:"🦉",rocket:"🚀",wave:"🌊",bolt:"⚡",crown:"👑",star:"⭐"};
+ const teamEmblems={clay:"🎯",fox:"🦊",owl:"🦉",rocket:"🚀",wave:"🌊",bolt:"⚡",crown:"👑",star:"⭐"},emblems={"clay":"🎯","fox":"🦊","owl":"🦉","rocket":"🚀","wave":"🌊","bolt":"⚡","crown":"👑","star":"⭐","alien":"👽","stone":"🗿","chili":"🌶️","skull":"💀","tooth":"🦷","cockroach":"🪳","mushroom":"🍄","shrimp":"🦐","ufo":"🛸","lobster":"🦞","underpants":"🩲","troll":"🧌"};
  const avatars={silhouette:"👤",punk:"🤘",goth:"🦇",emo:"🎧",ghost:"👻",neon:"💜",diva:"✨",witch:"🧙",rockabilly:"🎸",grandpa:"🧔",professor:"🧪",alien:"👽",robot:"🤖",vampire:"🧛",fox:"🦊",owl:"🦉"};
- const themes=["violet","ocean","forest","sunset"],formats={"x2":2,"x1+1":2,"x3":3,"x5":5};
+ const teamThemes=["violet","ocean","forest","sunset"],themes=["violet","ocean","forest","sunset","pink","lime","black"],formats={"x2":2,"x1+1":2,"x3":3,"x5":5};
  const T=(lt,en)=>lang==="lt"?lt:en,el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e;};
  const btn=(txt,fn,cls)=>{const e=el("button",txt,cls);e.type="button";e.disabled=busy;e.onclick=fn;return e;};
  const accent=theme=>themes.includes(theme)?theme:"violet";
@@ -45,7 +45,7 @@
    const isClub=action==="createClub"||action==="editClub",v=isClub?(c||{}):(t||{});$("editor-title").textContent=isClub?T("Tavo klubo stilius","Your club style"):T("Komandos stilius","Team style");field(f,T("Pavadinimas","Name"),"name",v.name||"").required=true;
    if(isClub){field(f,T("Miestas (nebūtina)","City (optional)"),"city",v.city||"");const country=field(f,T("Šalies kodas (pvz. LT)","Country code (e.g. LT)"),"country",v.country||"");country.maxLength=2;}
    if(action==="createTeam")choices(f,T("Komandos formatas","Team format"),"format",Object.keys(formats).map(x=>[x,x]),"x2","format");
-   choices(f,T("Ženklas","Emblem"),"emblem",Object.entries(emblems),v.emblem||(isClub?"fox":"bolt"));choices(f,T("Spalva","Color"),"theme",themes.map(x=>[x,"●"]),v.theme||"violet","theme");
+   choices(f,T("Ženklas","Emblem"),"emblem",Object.entries(isClub?emblems:teamEmblems),v.emblem||(isClub?"fox":"bolt"));choices(f,T("Spalva","Color"),"theme",(isClub?themes:teamThemes).map(x=>[x,"●"]),v.theme||"violet","theme");
   }else if(action==="demoAvatar"||action==="demoMember"){
    $("editor-title").textContent=T("Išsirink avatarą","Pick an avatar");field(f,T("Slapyvardis","Nickname"),"name",m?.handle||"").required=true;choices(f,T("Avataras","Avatar"),"avatar",Object.entries(avatars),m?.avatar||"robot");
   }else{
