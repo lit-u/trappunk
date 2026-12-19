@@ -18,7 +18,8 @@ async function main(){
   await admin.query("INSERT INTO public.tf_result_keys(device,key_id,public_der,enabled) VALUES($1,1,$3,true),($2,1,$3,true)",[device,school,keys.publicKey.export({format:"der",type:"spki"})]);
   Object.assign(process.env,{VERCEL_ENV:"production",DATABASE_URL:"postgresql://tf_owner_pilot_app:local-role-only@127.0.0.1:5432/trapfan_qa",TF_OWNER_PILOT_ENABLED:"1",TF_OWNER_PILOT_RECOVERY_HASH:hashToken(owner),TF_QR_PROFILE_ACCESS_ENABLED:"1",TF_QR_SIGNUP_ENABLED:"0",TF_CLUB_ACCESS_ENABLED:"0",TF_CLUB_ONBOARDING_ENABLED:"0"});
   const handler=require("../api/result-receipt.js"),recover=require("../api/participant-register.js");
-  server=http.createServer(async(req,res)=>{try{let raw="";for await(const chunk of req)raw+=chunk;req.body=raw?JSON.parse(raw):null;res.status=n=>{res.statusCode=n;return res;};res.json=d=>{res.setHeader("Content-Type","application/json");res.end(JSON.stringify(d));return res;};await (req.url==="/api/participant-register"?recover:handler)(req,res);}catch(e){res.statusCode=500;res.end("{}");}});
+  const gallery=(req,res)=>require("../lib/private-gallery.cjs").handler()(req,res);
+  server=http.createServer(async(req,res)=>{try{let raw="";for await(const chunk of req)raw+=chunk;req.body=raw?JSON.parse(raw):null;res.status=n=>{res.statusCode=n;return res;};res.json=d=>{res.setHeader("Content-Type","application/json");res.end(JSON.stringify(d));return res;};await (req.url==="/api/participant-register"?recover:req.url==="/api/gallery"?gallery:handler)(req,res);}catch(e){res.statusCode=500;res.end("{}");}});
   await new Promise(r=>server.listen(0,"127.0.0.1",r));const origin="http://127.0.0.1:"+server.address().port;
   async function call(body,status=200,path="/api/result-receipt",extra={}){const r=await fetch(origin+path,{method:body?"POST":"GET",headers:{"Content-Type":"application/json",Origin:"https://127.0.0.1:"+server.address().port,...extra},...(body?{body:JSON.stringify(body)}:{})});const d=await r.json();if(status!==null)assert.equal(r.status,status,JSON.stringify({action:body?.action,status:r.status,error:d.error}));assert.equal(r.headers.get("cache-control"),"private, no-store");return status===null?{status:r.status,data:d}:d;}
   const token=proof(1),signup=(recoveryToken,nickname,t=token,ageGroup="22+",consent=true)=>({action:"claim",token:t,recoveryToken,nickname,ageGroup,consent});
@@ -86,6 +87,19 @@ async function main(){
   assert.equal(teenStart.profile.youthPilot,true);assert.equal(teenStart.profile.publicProfileEnabled,false);
   assert.equal(teenStart.profile.settings.isPublic,false);assert.equal(teenStart.profile.card.ageGroup,"15+");
   await call({action:"recover",token:teen},200,"/api/participant-register");
+  process.env.TF_PRIVATE_GALLERY_ENABLED="1";
+  const listPhoto={action:"list",recoveryToken:teen};
+  await call(listPhoto,403,"/api/gallery");
+  process.env.TF_YOUTH_PRIVATE_GALLERY_ENABLED="1";
+  assert.equal((await call({action:"profile",recoveryToken:teen})).profile.privateGalleryEnabled,true);
+  assert.deepEqual((await call(listPhoto,200,"/api/gallery")).photos,[]);
+  const jpeg=require("jpeg-js"),image=Buffer.from(jpeg.encode({width:8,height:8,data:Buffer.alloc(256,170)},80).data).toString("base64"),id="00000000-0000-4000-8000-000000000001";
+  const addPhoto={action:"add",recoveryToken:teen,id,caption:"QA",image};
+  assert.equal((await call(addPhoto,200,"/api/gallery")).photos.length,1);
+  assert.equal((await call(addPhoto,200,"/api/gallery")).photos.length,1);
+  await call({...listPhoto,recoveryToken:alice},403,"/api/gallery");
+  await call({...listPhoto,recoveryToken:teen2},403,"/api/gallery");
+  assert.equal((await call({action:"edit",recoveryToken:teen,id,caption:"Edited"},200,"/api/gallery")).photos[0].caption,"Edited");
   const teenCard={name:"QA TEEN",city:"",ageGroup:"15+",gunSerial:null,gender:null,country:null,countryPublic:false};
   await call(settings(teen,false,{...teenCard,ageGroup:"22+"}),403);
   await call(settings(teen,false,{...teenCard,country:"LT",countryPublic:true}),403);
@@ -103,6 +117,7 @@ async function main(){
   await call(signup(teen2,"QA SECOND",proof(7),"15+"),403);
   assert.equal((await call({action:"claim",token:proof(7),recoveryToken:teen})).profile.history.length,2);
   assert.equal((await call({action:"withdrawYouth",recoveryToken:teen})).withdrawn,true);
+  await call(listPhoto,403,"/api/gallery");assert.equal((await admin.query("SELECT count(*)::int AS n FROM tf_gallery.photos")).rows[0].n,0);
   assert.equal((await pub("qa-teen")).status,404);
   await call({action:"profile",recoveryToken:teen},403);await call({action:"recover",token:teen},403,"/api/participant-register");
   process.env.TF_YOUTH_QR_SIGNUP_ENABLED="1";
