@@ -1,20 +1,22 @@
 -- Apply after QR signup, club-edit-v2 and multi-clubhome. No row changes at migration time.
--- Existing adults only; no TFGUN ownership, no automatic transfer or youth access.
+-- Existing adults only; at least one signed standalone QR receipt to found a club; no TFGUN ownership, transfer or youth access.
 BEGIN;
 CREATE OR REPLACE FUNCTION tf_community.owner_club(p_hash text,p_action text,p_name text,p_label text,p_city text,p_country text,p_emblem text,p_theme text,p_adult boolean) RETURNS jsonb
  LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
-DECLARE who integer; club uuid; output jsonb; can_create boolean;
+DECLARE who integer; club uuid; output jsonb; can_create boolean; has_verified boolean; has_membership boolean;
 BEGIN
  IF p_hash IS NULL OR p_hash !~ '^[0-9a-f]{64}$' OR p_action IS NULL OR p_action NOT IN ('load','create','edit') THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
  PERFORM pg_advisory_xact_lock(827341,20261207);
  SELECT m.id,p.club_id INTO who,club
  FROM public.tf_participants m LEFT JOIN tf_community.owner_club_pilot p ON p.participant_id=m.id
  WHERE m.recovery_hash=p_hash AND (m.age IS NULL OR m.age>=18)
- AND ((p.active AND (m.age_group IS NULL OR m.age_group IN ('18+','22+','60+'))) OR
+ AND ((p.active AND (m.age_group IS NULL OR m.age_group IN ('18+','22+','60+')) AND NOT EXISTS(SELECT 1 FROM tf_community.invited_profiles i WHERE i.participant_id=m.id AND NOT i.active)) OR
       (p.participant_id IS NULL AND tf_community.invited_profile_allowed(p_hash)))
  FOR UPDATE OF m;
  IF NOT FOUND THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
- can_create:=club IS NULL AND NOT EXISTS(SELECT 1 FROM tf_community.club_members cm JOIN tf_community.clubs c ON c.id=cm.club_id WHERE cm.participant_id=who AND cm.state='accepted' AND c.state='active');
+ SELECT EXISTS(SELECT 1 FROM public.tf_attempt_owners a WHERE a.participant_id=who AND a.school_id IS NULL) INTO has_verified;
+ SELECT EXISTS(SELECT 1 FROM tf_community.club_members cm JOIN tf_community.clubs c ON c.id=cm.club_id WHERE cm.participant_id=who AND cm.state='accepted' AND c.state='active') INTO has_membership;
+ can_create:=club IS NULL AND has_verified AND NOT has_membership;
  IF p_action IN ('create','edit') THEN
   IF p_name IS NULL OR char_length(p_name) NOT BETWEEN 2 AND 40 OR p_label IS NULL OR p_label !~ '^[A-Z0-9][A-Z0-9 -]{0,19}$' OR p_city IS NULL OR char_length(p_city)>40 OR p_country IS NULL OR (p_country<>'' AND p_country !~ '^[A-Z]{2}$') OR p_emblem IS NULL OR p_emblem NOT IN ('clay','fox','owl','rocket','wave','bolt','crown','star','alien','stone','chili','skull','tooth','cockroach','mushroom','shrimp','ufo','lobster','underpants','troll') OR p_theme IS NULL OR p_theme NOT IN ('violet','ocean','forest','sunset','pink','lime','black') THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
  END IF;
@@ -25,6 +27,7 @@ BEGIN
   INSERT INTO tf_community.owner_club_pilot(participant_id,club_id) VALUES(who,club)
   ON CONFLICT(participant_id) DO UPDATE SET club_id=excluded.club_id WHERE tf_community.owner_club_pilot.active;
   can_create:=false;
+  has_membership:=true;
  ELSIF p_action='edit' THEN
   UPDATE tf_community.clubs c SET name=p_name,label=p_label,city=p_city,country=p_country,emblem=p_emblem,theme=p_theme
   WHERE c.id=club AND c.founder_id=who AND c.state='active' AND EXISTS(SELECT 1 FROM tf_community.club_members m WHERE m.club_id=c.id AND m.participant_id=who AND m.state='accepted');
@@ -35,7 +38,7 @@ BEGIN
   'mySeries',(SELECT count(*) FROM public.tf_attempt_owners a WHERE a.participant_id=who AND a.school_id IS NULL))
  INTO output FROM tf_community.clubs c WHERE c.id=club AND c.founder_id=who AND c.state='active'
  AND EXISTS(SELECT 1 FROM tf_community.club_members m WHERE m.club_id=c.id AND m.participant_id=who AND m.state='accepted');
- RETURN jsonb_build_object('club',output,'canCreate',can_create);
+ RETURN jsonb_build_object('club',output,'canCreate',can_create,'hasVerifiedSeries',has_verified,'hasMembership',has_membership);
 END $$;
 
 CREATE OR REPLACE FUNCTION tf_community.club_access(p_hash text,p_action text,p_listed boolean,p_invite_hash text) RETURNS jsonb
