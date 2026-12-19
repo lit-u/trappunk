@@ -1,0 +1,64 @@
+name: Public country QA
+on:
+  push:
+    branches: [qa/public-country-20261219]
+permissions:
+  contents: read
+jobs:
+  http:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: qa
+          POSTGRES_PASSWORD: local-test-only
+          POSTGRES_DB: trapfan_qa
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U qa -d trapfan_qa"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGHOST: 127.0.0.1
+      PGPORT: 5432
+      PGUSER: qa
+      PGPASSWORD: local-test-only
+      PGDATABASE: trapfan_qa
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save
+      - run: |
+          psql -X -v ON_ERROR_STOP=1 -c "CREATE ROLE tf_owner_pilot_app LOGIN PASSWORD 'local-role-only'"
+          for f in participants result-receipts profile-preferences-production profile-demographics profile-age-groups profile-handles profile-handle-quota owner-pilot-runtime-scope owner-pilot-runtime-grants owner-club-pilot club-avatar owner-clubhome club-access-pilot club-onboarding-pilot club-membership multi-clubhome qr-signup-pilot club-edit-v2; do
+            case "$f" in profile-handles|profile-handle-quota) psql -X -1 -v ON_ERROR_STOP=1 -f "db/$f.sql";; *) psql -X -v ON_ERROR_STOP=1 -f "db/$f.sql";; esac
+          done
+          psql -X -v ON_ERROR_STOP=1 -c "GRANT SELECT(outcomes),INSERT(class_code) ON public.tf_attempt_owners TO tf_owner_pilot_app; GRANT USAGE ON SCHEMA tf_community TO tf_owner_pilot_app; GRANT EXECUTE ON FUNCTION tf_community.owner_club(text,text,text,text,text,text,text,text,boolean),tf_community.owner_clubhome(text,text,jsonb),tf_community.multi_clubhome(text,text,jsonb,boolean),tf_community.club_membership(text,text,uuid,integer),tf_community.public_clubs(),tf_community.club_access(text,text,boolean,text),tf_community.register_invited(text,text,text,text),tf_community.invited_profile_allowed(text),tf_community.qr_profile_allowed(text),tf_community.register_qr_profile(text,text,text,text,bigint,bigint) TO tf_owner_pilot_app;"
+          node --test tests/club-membership-api.test.cjs tests/club-admissions-gate.test.cjs tests/owner-club.test.cjs
+          node --test tests/result-receipt.test.cjs tests/owner-pilot.test.cjs tests/participant-registration.test.cjs
+          node tests/qr-signup-http.cjs
+          psql -X -v ON_ERROR_STOP=1 -c "SELECT conname, pg_get_constraintdef(oid) FROM pg_constraint WHERE conrelid='tf_community.clubs'::regclass AND conname IN ('clubs_emblem_check','clubs_theme_check')"
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          export CHROMIUM_PATH="$(node -e 'console.log(require("playwright").chromium.executablePath())')"
+          node tests/profile-charts-events-browser.cjs
+          node tests/training-browser.cjs
+          node tests/profile-connect-browser.cjs
+          node tests/club-edit-v2-browser.cjs
+          node tests/multi-clubhome-browser.cjs
+          node tests/qr-signup-browser.cjs
