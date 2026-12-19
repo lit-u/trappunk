@@ -1,12 +1,12 @@
 "use strict";
 (()=>{
- const demoStates=new Map(),validTabs=["chat","events","honors"];
+ const demoStates=new Map();
  const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
  function initial(c){return {owner:c.owner,rights:{chat:true,events:true,pm:false},posts:[{id:"d1",kind:"announcement",text:"Šeštadienį – šeimos FUNNY iššūkis!",handle:"Tėtis",avatar:"grandpa",self:true},{id:"d2",kind:"chat",text:"Šiandien 24/25!",handle:"Robotas",avatar:"robot",self:false},{id:"d3",kind:"chat",text:"Rytoj bus 25!",handle:"Ateivis",avatar:"alien",self:false}],events:[{id:"d4",title:"FUNNY šeimos taurė",kind:"match",occurrence:"2027-01-09",response:null}],honors:[{id:"d5",kind:"team_spirit",handle:"Kosmoso lapė",note:"Už gerą nuotaiką"}],birthdays:[{handle:"Robotas",date:"2027-01-18"}],perfect:[{handle:"Ateivis",h:3,c:2}],prefs:{share:false,birthday:""}};}
  function mount(root,opts){
   const {club,demo,lang,token,ownerMode=false}=opts,T=(lt,en)=>lang==="lt"?lt:en;
-  let tab=null,data=null,working=false,generation=0;const section=el("section",null,"life-area"),nav=el("div",null,"life-nav"),body=el("div",null,"life-body");body.hidden=true;
-  const tabs={chat:"💬 CHAT",events:"📅 EVENTS",honors:"🏅 TROPHIES"};
+  const validTabs=opts.eventsOnly?["events"]:opts.embedded?["chat","honors"]:["chat","events","honors"];let tab=null,data=null,working=false,generation=0;const section=el("section",null,"life-area"),nav=el("div",null,"life-nav"),body=el("div",null,"life-body");body.hidden=true;
+  const tabs={chat:"💬 CHAT",events:"📅 EVENTS",honors:"🏅 HONORS"};
   const labels={founder:T("Steigėjas","Founder"),contribution:T("Indėlis","Contribution"),progress:T("Pažanga","Progress"),fair_play:"Fair play",team_spirit:T("Komandos dvasia","Team spirit")};
   const faces={grandpa:"🧔",robot:"🤖",alien:"👽",fox:"🦊",owl:"🦉",punk:"🤘"};
   const button=(txt,fn,cls)=>{const b=el("button",txt,cls);b.type="button";b.onclick=fn;return b;};
@@ -52,7 +52,7 @@
    }
   }
   for(const key of validTabs){const b=button(tabs[key],()=>{if(working)return;tab=key;body.hidden=false;for(const x of nav.children)x.setAttribute("aria-pressed",String(x.dataset.tab===tab));body.replaceChildren(status);send({action:"load"});});b.dataset.tab=key;b.setAttribute("aria-pressed","false");nav.append(b);}
-  section.append(nav,body);root.append(section);
+  section.append(nav,body);root.append(section);if(opts.eventsOnly){nav.hidden=true;nav.firstElementChild.click();}
  }
  window.TrapClubhouseLife=Object.freeze({mount});
 })();
