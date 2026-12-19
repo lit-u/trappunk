@@ -55,13 +55,14 @@ async function main(){
   await call(settings(newer,true),403);
   await call(settings(alice,true,{name:"QA ALICE",city:"PRIVATE CITY",ageGroup:"15+",gunSerial:null}),403);
   const opt=await call(settings(alice,true,{name:"QA ALICE",city:"PRIVATE CITY",ageGroup:"22+",gunSerial:"123",gender:"female",country:"LT",countryPublic:true}));
-  assert.equal(opt.profile.settings.isPublic,true);assert.equal(opt.profile.card.countryPublic,false);
+  assert.equal(opt.profile.settings.isPublic,true);assert.equal(opt.profile.card.countryPublic,true);
   const projected=await pub("qa-alice");assert.equal(projected.status,200);
   assert.deepEqual(Object.keys(projected.data.profile).sort(),["best","country","handle","settings"]);
   assert.deepEqual(projected.data.profile.settings,{skin:"play",avatar:"alien"});
-  assert.equal(projected.data.profile.country,null);assert.equal(projected.data.profile.best[0].series,3);
+  assert.equal(projected.data.profile.country,"LT");assert.equal(projected.data.profile.best[0].series,3);
   assert.deepEqual(Object.keys(projected.data.profile.best[0]).sort(),["c","h","program","score","series"]);
   await call({action:"publicResults",country:"LT"},404);
+  await call(settings(alice,true,{name:"QA ALICE",city:"PRIVATE CITY",ageGroup:"22+",gunSerial:"123",gender:"female",country:"LT",countryPublic:false}));assert.equal((await pub("qa-alice")).data.profile.country,null);
   await call(settings(alice,false));assert.equal((await pub("qa-alice")).status,404);
   // Owner must choose an adult age group if the older profile has none.
   await admin.query("UPDATE public.tf_participants SET age_group=NULL WHERE recovery_hash=$1",[hashToken(owner)]);
@@ -70,7 +71,7 @@ async function main(){
   assert.equal((await pub("qa-owner")).status,200);
   process.env.TF_PUBLIC_PROFILES_ENABLED="0";assert.equal((await pub("qa-owner")).status,404);
   await call(settings(owner,false));process.env.TF_PUBLIC_PROFILES_ENABLED="1";assert.equal((await pub("qa-owner")).status,404);
-  console.log("PASS public profiles: explicit opt-in, adult group, anonymous narrow projection, no country or rankings, opt-out and kill switch");
+  console.log("PASS public profiles: explicit opt-in, adult group, anonymous narrow projection, separate country opt-in/out, no rankings, opt-out and kill switch");
   const limited=new Client({connectionString:process.env.DATABASE_URL});await limited.connect();try{await assert.rejects(limited.query("SELECT * FROM tf_community.qr_profiles"),e=>e.code==="42501");await assert.rejects(limited.query("SELECT * FROM public.tf_result_keys"),e=>e.code==="42501");}finally{await limited.end();}
   assert.deepEqual(await counts(),{profiles:3,receipts:4,qr:2,clubs:0});
   console.log("PASS real signed QR HTTP + PostgreSQL: anonymous inspect, atomic signup + receipt, invalid/TEST/school/minor/consent/reserved rejection, retry, replay and concurrent claim, private recovery, shutdown, no automatic membership");
