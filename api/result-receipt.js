@@ -41,8 +41,9 @@ module.exports=async function handler(req,res){
       }
     }
     if(!enabled())return res.status(503).json({error:"pilot_closed"});
+    if(body.action==="publicResults")return res.status(404).json({error:"public_not_found"});
     if(restricted){
-      if(body.action==="publicResults"||(body.action==="publicProfile"&&!publicEnabled))return res.status(404).json({error:"public_not_found"});
+      if(body.action==="publicProfile"&&!publicEnabled)return res.status(404).json({error:"public_not_found"});
       if(body.action!=="publicProfile"&&!pilotAuthorized(process.env,body.recoveryToken)){
         if(signup&&body.action==="inspect"&&body.recoveryToken==null)anonymous=true;
         else{
@@ -84,7 +85,6 @@ module.exports=async function handler(req,res){
       if(body.action==="profile")return loadProfile(tx,body.recoveryToken);
       if(body.action==="updateProfile")return updateProfile(tx,body,restricted?{restricted:true,publicAllowed:publicAccount}:{});
       if(body.action==="publicProfile")return loadPublicProfile(tx,body.handle);
-      if(body.action==="publicResults")return loadPublicResults(tx,body.country);
       if(restricted){delete body.nickname;delete body.consent;delete body.ageGroup;}
       return claim(tx,body);
     },{restricted,publicOwnerHash:publicEnabled?process.env.TF_OWNER_PILOT_RECOVERY_HASH:null,publicQr:publicEnabled&&qr,connect:connectEnabled(process.env),previewScoped:process.env.VERCEL_ENV==="preview"&&process.env.TF_TRAINING_ENABLED==="1"});

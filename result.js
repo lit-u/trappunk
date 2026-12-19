@@ -50,8 +50,8 @@ Object.assign(lt,{tabTraining:"Treniruotės",trainingHint:"JSON treniruotės · 
 Object.assign(en,{tabTraining:"Training",trainingHint:"JSON training · unverified. These do not change QR records, achievements or rankings.",importJson:"IMPORT JSON",chooseRounds:"Choose your series",chooseHint:"Check the player and select only your own series.",selectAll:"Select all",importSave:"Save selected",cancelImport:"Cancel",trainingPublic:"Share JSON training publicly (unverified).",trainingBests:"Personal training bests",trainingHistory:"Imported series",training_count:"Series",training_avg:"Average",training_format:"Unsupported JSON format or file too large.",training_invalid:"Invalid series data.",training_closed:"Import is not open yet.",training_public_profile:"Enable your public profile first.",training_ignored:"Invalid or incomplete series skipped: ",training_added:"Newly saved: ",training_duplicate:"Duplicate series were not saved.",training_private:"Training is private. Sharing requires a public profile.",training_unknown:"Unknown date",confirmedHistory:"Verified QR series",targetLegend:"HIT1 · HIT2 · MISS"});
 lt.cardAgeGroup="Amžiaus grupė (nevieša)";en.cardAgeGroup="Age group (private)";
 lt.demoProfileNote="Demonstracinis profilis. Tikri duomenys nesaugomi.";en.demoProfileNote="Demo profile. No real data is stored.";lt.history=lt.confirmedHistory;en.history=en.confirmedHistory;
-Object.assign(lt,{cardGender:"Lytis (nevieša)",genderMale:"Vyriška",genderFemale:"Moteriška",notSpecified:"Nenurodyta",cardCountry:"Šalis",countryPublic:"Viešai rodyti pasirinktą šalį.",countryResults:"Vieši patvirtinti rekordai pagal šalį",countryResultsHint:"Ne oficialus varžybų reitingas. Rodoma iki 100 įrašų.",countrySearch:"Rodyti",countryEmpty:"Viešų rekordų nėra.",invalid_country:"Pasirink šalį.",settingsHint:"Adresas sukuriamas pagal Nick. Amžius, lytis ir TFGUN numeris neviešinami."});
-Object.assign(en,{cardGender:"Gender (private)",genderMale:"Male",genderFemale:"Female",notSpecified:"Not specified",cardCountry:"Country",countryPublic:"Show my selected country publicly.",countryResults:"Public verified bests by country",countryResultsHint:"Not official competition rankings. Up to 100 entries.",countrySearch:"Show",countryEmpty:"No public bests.",invalid_country:"Choose a country.",settingsHint:"Your address follows your Nick. Age, gender and TFGUN serial stay private."});
+Object.assign(lt,{cardGender:"Lytis (nevieša)",genderMale:"Vyriška",genderFemale:"Moteriška",notSpecified:"Nenurodyta",cardCountry:"Šalis",countryPublic:"Viešai rodyti pasirinktą šalį.",invalid_country:"Pasirink šalį.",settingsHint:"Adresas sukuriamas pagal Nick. Amžius, lytis ir TFGUN numeris neviešinami."});
+Object.assign(en,{cardGender:"Gender (private)",genderMale:"Male",genderFemale:"Female",notSpecified:"Not specified",cardCountry:"Country",countryPublic:"Show my selected country publicly.",invalid_country:"Choose a country.",settingsHint:"Your address follows your Nick. Age, gender and TFGUN serial stay private."});
 Object.assign(lt,{title:"Profilis",subtitle:"Tavo rekordai, klubai ir varžybos.",goToProfile:"Profilis",tabAchievements:"Rekordai",showMore:"Rodyti daugiau",showLess:"Rodyti mažiau",filterAll:"Visi",sortLatest:"Naujausi",sortBest:"Geriausi",formDetails:"Paskutinės 8 serijos",filterCategory:"Kategorija",sortOrder:"Rikiavimas"});
 Object.assign(en,{title:"Profile",subtitle:"Your records, clubs and competitions.",goToProfile:"Profile",tabAchievements:"Best Series",showMore:"Show more",showLess:"Show less",filterAll:"All",sortLatest:"Latest",sortBest:"Best",formDetails:"Last 8 series",filterCategory:"Category",sortOrder:"Sort"});
 let activeTab="achievements";
@@ -312,7 +312,7 @@ function locationReady(){
   return true;
 }
 function countryOptions(){
-  for(const id of ["card-country","country-filter"]){
+  for(const id of ["card-country"]){
     const select=$(id),previous=select.value;
     select.replaceChildren(new Option(t("notSpecified"),""));
     const options=ProfileCountries.codes.map(code=>[code,ProfileCountries.name(code,lang)]).sort((a,b)=>a[1].localeCompare(b[1],lang));
@@ -507,7 +507,6 @@ function render(){
   $("backup-recovery").hidden=!!credential?.startsWith("s1_");
   $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady"||(publicView&&!!profile&&statusKey==="publicReady");
   $("skin-picker").hidden=publicView;
-  $("country-results").hidden=publicView||demo||!profile||!!profile.restrictedPilot;
   $("privacy-footer").hidden=publicView;
   if(publicView){
     $("page-title").textContent=t("publicCardTitle");
@@ -569,22 +568,6 @@ async function request(body){
   const res=await fetch("/api/result-receipt",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),cache:"no-store"});
   const json=await res.json();if(!res.ok)throw Error(json.error==="pilot_closed"?"closed":json.error||"unavailable");return json;
 }
-$("country-filter-form").onsubmit=async e=>{
-  e.preventDefault();const country=$("country-filter").value;if(!ProfileCountries.valid(country))return;
-  $("country-list").replaceChildren();$("country-status").textContent=t("loading");
-  try{
-    const response=await request({action:"publicResults",country});
-    if($("country-filter").value!==country)return;
-    for(const row of response.results){
-      const line=document.createElement("div");line.className="country-result-row";
-      const link=document.createElement("a");link.href="/@"+encodeURIComponent(row.handle);link.textContent=ProfileCountries.flag(country)+" @"+row.handle;
-      const score=document.createElement("span");score.textContent="H"+row.h+"C"+row.c+" · ISSF "+row.program+" · "+row.score+"/25";
-      line.append(link,score);$("country-list").append(line);
-    }
-    $("country-status").textContent=response.results.length?"":t("countryEmpty");
-  }catch(e){$("country-status").textContent=t(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
-};
-$("country-filter").onchange=()=>{$("country-list").replaceChildren();$("country-status").textContent="";};
 $("profile-settings").onsubmit=async e=>{
   e.preventDefault();
   if(publicView||demo||!profile?.settings||!credential)return;
