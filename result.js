@@ -345,7 +345,7 @@ function syncSettings(){
       if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age-group").value=profile.card.ageGroup||"";$("card-serial").value=profile.card.gunSerial||"";$("card-gender").value=profile.card.gender||"";setLocation(profile.card.city||"",profile.card.country||"");$("country-public").checked=profile.card.countryPublic===true;}
     }
   }
-  $("withdraw-youth").hidden=!profile?.youthPilot;document.querySelector("#profile-settings .optional-fields").hidden=!!profile?.youthPilot;
+  $("withdraw-youth").hidden=!profile?.youthPilot;$("profile-optional-fields").hidden=!!profile?.youthPilot;
   if(profile?.restrictedPilot){for(const option of $("card-age-group").options||[])option.disabled=profile.youthPilot?option.value!=="15+":!!option.value&&!ProfileAgeGroups.adult(option.value);const allowed=profile.publicProfileEnabled===true;$("public-toggle").disabled=!allowed;if(!allowed)$("public-toggle").checked=false;$("public-toggle-label").textContent=t(allowed?"publicPilotToggle":"pilotPublic");$("public-opt-in-note").hidden=!allowed;}
   const owner=canEditProfile()||profileDemo;
   $("profile-settings").hidden=!owner;$("demo-profile-note").hidden=!profileDemo;$("save-settings").disabled=profileDemo;
@@ -503,6 +503,7 @@ function render(){
   document.title=lang==="lt"?"TrapFan – Profilis":"TrapFan – Profile";
   $("lang").textContent=lang==="lt"?"EN":"LT";
   for(const el of document.querySelectorAll("[data-msg]"))el.textContent=t(el.dataset.msg);
+  if(profile?.youthPilot)$("public-opt-in-note").textContent=lang==="lt"?"Viešinant matomas tik išgalvotas Nick, avataras ir rekordai. Leidimą galima atšaukti.":"Only your invented nickname, avatar and bests are shared. You can turn sharing off.";
   $("footer-docs").href="/docs/index.html?lang="+lang;
   $("footer-tree").href="/challenge.html?lang="+lang;
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
