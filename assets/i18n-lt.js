@@ -706,3 +706,5 @@ for(const page of [window.TRAPFAN_TRANSLATIONS.common,window.TRAPFAN_TRANSLATION
   "Links show gifts and handovers only.": "Ryšiai rodo tik dovanas ir perdavimus.",
   "Gift Chain participant": "Dovanų grandinės dalyvis"
 });
+
+Object.assign(window.TRAPFAN_TRANSLATIONS.common,{"View link copied.":"Rodinio nuoroda nukopijuota.","Copy was blocked. Copy the address from your browser.":"Kopijavimas užblokuotas. Nukopijuok adresą iš naršyklės."});

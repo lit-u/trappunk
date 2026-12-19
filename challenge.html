@@ -39,6 +39,7 @@
       <label class="challenge-field">Choose a person<select id="personSelect" aria-label="Choose a demo participant"></select></label>
       <button id="shareView" type="button" class="challenge-soft-btn">Copy view link</button>
     </div>
+    <p class="small" id="copyStatus" role="status" aria-live="polite"></p>
     <p class="small challenge-hint" id="searchHelp">Demo profiles only. Search a name, choose a person, or select a branch.</p>
     <section id="mapView" class="challenge-view" role="tabpanel" aria-labelledby="mapTab">
       <div class="challenge-view-intro"><h3>How far has kindness travelled?</h3>
@@ -104,8 +105,7 @@
 </section>
 <section id="join" class="challenge-section challenge-join" aria-labelledby="join-title"><p class="eyebrow">THE GOODWILL CHAIN</p><h2 id="join-title">A gift is a joy.<br><em>Let it travel further.</em></h2><p class="lead">Receive a gift and enjoy it. If TrapFan brings you joy, give your own device to someone else or buy a new one as a gift when available. No one owes a gift in return.</p>
   <div class="cards challenge-steps"><div class="card"><p class="number">01 · RECEIVE</p><h3>Enjoy your gift</h3><p>Someone thought of you. Try TrapFan and enjoy the gift at your own pace.</p></div><div class="card"><p class="number">02 · GIVE</p><h3>Give joy to someone else</h3><p>Pass on your own device or buy a new gift for someone else when available. Giving is voluntary.</p></div><div class="card"><p class="number">03 · CONTINUE</p><h3>Keep kindness going</h3><p>If you wish, report the gift with the recipient's permission when the service opens. Private gifts can stay private.</p></div></div>
-  <div class="challenge-message"><div><h3>Send a kind message.</h3><p>Copy a gift message for the recipient. Send it privately yourself. No public address forms.</p></div><div class="challenge-message-actions"><button type="button" class="btn primary" id="copyInvite">Copy gift message</button><button type="button" class="btn" id="copyGift">Copy purchase enquiry</button></div></div>
-  <p class="small">The Gift Chain will show only voluntarily reported gifts with permission. This page is a concept preview: no checkout, gift registration or public personal data collection is available yet. <a href="https://github.com/lit-u/trappunk/discussions">Project Discussions</a></p><p class="small" id="copyStatus" role="status" aria-live="polite"></p>
+  <p class="small">The Gift Chain will show only voluntarily reported gifts with permission. This page is a concept preview: no checkout, gift registration or public personal data collection is available yet. <a href="https://github.com/lit-u/trappunk/discussions">Project Discussions</a></p>
 </section>
 </div>
 <section id="world-clubs" class="world-panel" hidden aria-labelledby="world-clubs-title"><div class="challenge-section-head"><div><h2 id="world-clubs-title">WORLD ETRAP CLUBS</h2><p id="world-clubs-note"></p></div><span class="demo-flag" data-world-demo hidden>DEMO</span></div><label class="challenge-field" id="world-club-search-field" hidden><span id="club-search-label">Find a club</span><input id="world-club-search" type="search" autocomplete="off"></label><div id="world-club-list" class="world-directory"></div></section>

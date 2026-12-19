@@ -310,16 +310,16 @@
     value = t(value);
     try {
       await navigator.clipboard.writeText(value);
-      inform("Copied. Paste the message into email or Facebook.");
+      inform("View link copied.");
     } catch (_) {
       const input = document.createElement("textarea");
       input.value = value;
       document.body.append(input);
       input.select();
       try {
-        if (document.execCommand("copy")) inform("Copied. Paste it into a private message.");
-        else inform("Copy was blocked. Copy the gift message manually.");
-      } catch (error) { inform("Copy was blocked. Please copy the message manually."); }
+        if (document.execCommand("copy")) inform("View link copied.");
+        else inform("Copy was blocked. Copy the address from your browser.");
+      } catch (error) { inform("Copy was blocked. Copy the address from your browser."); }
       input.remove();
     }
   }
@@ -341,11 +341,5 @@
   });
   $("shareView").addEventListener("click", () => copyText(window.location.href));
   }
-  $("copyInvite").addEventListener("click", () => copyText(
-    "This TrapFan is a gift for you. Enjoy it! If it brings you joy, you can pass your device on or give someone else a new one. Let's keep kindness going, without any obligation. Gift Chain: https://trapfan.com/challenge.html"
-  ));
-  $("copyGift").addEventListener("click", () => copyText(
-    "Hello! I'd like to give someone a ready-to-play TrapFan. Is it available, and what is the total price including shipping and payment procedure? The recipient can share delivery details privately."
-  ));
   if (demo) render();
 })();
