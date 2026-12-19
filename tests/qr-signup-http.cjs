@@ -74,6 +74,42 @@ async function main(){
   console.log("PASS public profiles: explicit opt-in, adult group, anonymous narrow projection, separate country opt-in/out, no rankings, opt-out and kill switch");
   const limited=new Client({connectionString:process.env.DATABASE_URL});await limited.connect();try{await assert.rejects(limited.query("SELECT * FROM tf_community.qr_profiles"),e=>e.code==="42501");await assert.rejects(limited.query("SELECT * FROM public.tf_result_keys"),e=>e.code==="42501");}finally{await limited.end();}
   assert.deepEqual(await counts(),{profiles:3,receipts:4,qr:2,clubs:0});
+  // Youth is a separate scope, never an invited or adult account.
+  const teen="f".repeat(64),under="1".repeat(64),teen2="2".repeat(64);
+  process.env.TF_QR_SIGNUP_ENABLED="1";
+  await call(signup(teen,"QA TEEN",proof(6),"15+"),403);
+  process.env.TF_YOUTH_QR_ACCESS_ENABLED="1";process.env.TF_YOUTH_QR_SIGNUP_ENABLED="1";
+  const start=await call({action:"inspect",token:proof(6),recoveryToken:null});assert.equal(start.youthSignup,true);
+  await call(signup(under,"QA UNDER",proof(6),"10+"),403);
+  await call(signup(teen,"QA TEEN",proof(6),"15+",false),400);
+  const teenStart=await call(signup(teen,"QA TEEN",proof(6),"15+"));
+  assert.equal(teenStart.profile.youthPilot,true);assert.equal(teenStart.profile.publicProfileEnabled,false);
+  assert.equal(teenStart.profile.settings.isPublic,false);assert.equal(teenStart.profile.card.ageGroup,"15+");
+  await call({action:"recover",token:teen},200,"/api/participant-register");
+  const teenCard={name:"QA TEEN",city:"",ageGroup:"15+",gunSerial:null,gender:null,country:null,countryPublic:false};
+  await call(settings(teen,false,{...teenCard,ageGroup:"22+"}),403);
+  await call(settings(teen,false,{...teenCard,country:"LT",countryPublic:true}),403);
+  await call(settings(teen,false,{...teenCard,city:"PRIVATE CITY"}),403);
+  await call(settings(teen,true,teenCard),403);
+  await call(settings(teen,false,teenCard));assert.equal((await pub("qa-teen")).status,404);
+  const scope=await admin.query("SELECT tf_community.qr_profile_allowed($1) adult,tf_community.invited_profile_allowed($1) invited,tf_community.youth_qr_allowed($1) youth",[hashToken(teen)]);assert.deepEqual(scope.rows[0],{adult:false,invited:false,youth:true});
+  await assert.rejects(admin.query("UPDATE public.tf_participants SET age_group='22+' WHERE recovery_hash=$1",[hashToken(teen)]),e=>e.code==="42501");
+  process.env.TF_YOUTH_PUBLIC_ENABLED="1";
+  await call(settings(teen,true,teenCard));
+  const teenPub=await pub("qa-teen");assert.equal(teenPub.status,200);assert.equal(teenPub.data.profile.country,null);assert.deepEqual(Object.keys(teenPub.data.profile).sort(),["best","country","handle","settings"]);
+  await call(settings(teen,false,teenCard));assert.equal((await pub("qa-teen")).status,404);
+  await call(settings(teen,true,teenCard));
+  process.env.TF_YOUTH_QR_SIGNUP_ENABLED="0";
+  await call(signup(teen2,"QA SECOND",proof(7),"15+"),403);
+  assert.equal((await call({action:"claim",token:proof(7),recoveryToken:teen})).profile.history.length,2);
+  assert.equal((await call({action:"withdrawYouth",recoveryToken:teen})).withdrawn,true);
+  assert.equal((await pub("qa-teen")).status,404);
+  await call({action:"profile",recoveryToken:teen},403);await call({action:"recover",token:teen},403,"/api/participant-register");
+  process.env.TF_YOUTH_QR_SIGNUP_ENABLED="1";
+  await call(signup(teen,"QA TEEN",proof(8),"15+"),403);
+  const check=new Client({connectionString:process.env.DATABASE_URL});await check.connect();try{await assert.rejects(check.query("SELECT * FROM tf_community.youth_qr_profiles"),e=>e.code==="42501");}finally{await check.end();}
+  assert.deepEqual(await counts(),{profiles:4,receipts:6,qr:2,clubs:0});
+  console.log("PASS youth 15+: gated admission, below-15 rejection, private default, separate scope, no demographics, no adult upgrade, separate public opt-in/out, claim/recovery, shutdown/withdrawal, no re-admission");
   console.log("PASS real signed QR HTTP + PostgreSQL: anonymous inspect, atomic signup + receipt, invalid/TEST/school/minor/consent/reserved rejection, retry, replay and concurrent claim, private recovery, shutdown, no automatic membership");
  }finally{if(server)await new Promise(r=>server.close(r));await admin.end();}
 }
