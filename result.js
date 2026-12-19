@@ -672,7 +672,7 @@ $("claim").onsubmit=async e=>{
       const u=new URL("/me","https://www.trapfan.com");u.searchParams.set("lang",lang);u.searchParams.set("checkAlias","1");location.replace(u.href);return;
     }}catch{}
   }
-  if(location.origin==="https://www.trapfan.com"&&(!hash.has("p")||!credential)){
+  if(location.origin==="https://www.trapfan.com"&&!credential?.startsWith("s1_")&&(!hash.has("p")||!credential)){
     const u=new URL(hash.has("p")?"/result.html":"/me","https://trapfan.com");
     u.searchParams.set("lang",lang);u.searchParams.set("checkedAlias","1");
     u.hash=location.hash;
