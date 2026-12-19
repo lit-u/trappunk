@@ -393,7 +393,7 @@ The designed service checks the device proof and derives the score rather than t
 
 ## Official Challenge versus a single-result QR
 
-The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Challenge Forest / TREE](https://trapfan.com/challenge.html) is a separate invitation/genealogy concept preview with illustrative data, not an official ranking or registration form.
+The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Gift Chain](https://trapfan.com/challenge.html) is a separate voluntary gift and handover concept with fictional examples, not a sports ranking, gift registration or purchase service.
 
 ## School Cup / player profile (planned service)
 
