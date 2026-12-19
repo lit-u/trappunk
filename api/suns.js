@@ -23,9 +23,11 @@ function handler(env=process.env,makeClient=()=>{const {Client}=require("pg");re
  };
 }
 const suns=handler(),family=require("../lib/family-api.cjs"),ownerClub=require("../lib/owner-club.cjs").handler(),gallery=require("../lib/private-gallery.cjs").handler(),avatar=require("../lib/club-avatar.cjs").handler(),clubhome=require("../lib/owner-clubhome.cjs").handler(),clubAccess=require("../lib/club-access.cjs").handler(),clubMembership=require("../lib/club-membership.cjs").handler();
+const superclub=require("../lib/superclub-api.cjs").handler();
 module.exports=(req,res)=>{
  let url;try{url=new URL(req.url||"/api/suns","https://local.invalid");}catch{return res.status(400).json({error:"invalid_request"});}
  const mode=req.query?.module??url.searchParams.get("module");
+ if(mode==="superclub"||url.pathname==="/api/superclub")return superclub(req,res);
  if(mode==="club-membership"||url.pathname==="/api/club-membership")return clubMembership(req,res);
  if(mode==="club-access"||url.pathname==="/api/club-access")return clubAccess(req,res);
  if(mode==="clubhome"||url.pathname==="/api/clubhome")return clubhome(req,res);
