@@ -11,7 +11,7 @@ REVOKE ALL ON tf_community.youth_qr_profiles FROM PUBLIC;
 CREATE FUNCTION tf_community.youth_qr_allowed(p_hash text) RETURNS boolean
 LANGUAGE sql VOLATILE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
  SELECT EXISTS(SELECT 1 FROM tf_community.youth_qr_profiles q JOIN public.tf_participants u ON u.id=q.participant_id
- WHERE q.active AND u.recovery_hash=p_hash AND u.age_group='15+' AND u.age IS NULL)
+ WHERE q.active AND u.recovery_hash=p_hash AND u.age_group='15+' AND u.age IS NULL FOR SHARE OF q,u)
 $$;
 CREATE FUNCTION tf_community.register_youth_qr(p_hash text,p_name text,p_device text,p_key bigint,p_attempt bigint) RETURNS integer
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
