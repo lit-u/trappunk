@@ -64,6 +64,8 @@ Object.assign(lt,{qrAgeGroup:"Amžiaus grupė (nevieša)",qrChooseAge:"Pasirink"
 Object.assign(en,{qrAgeGroup:"Age group (private)",qrChooseAge:"Choose",qrPrivacy:"Privacy information",qrPrivate:"Your profile is private; no club membership is created.",qrConsent:"I am an adult, have read the privacy information and agree to create a private profile and save the result.",qrCreate:"Create profile and save result",adult_required:"This pilot is for adults only.",signup_capacity:"The registration pilot has reached its participant limit.",profile_changed:"The profile in this browser has changed. Reload the page.",qrFirstSaved:"Profile created and result saved. Save your private recovery link in the Profile tab."});
 Object.assign(lt,{publicCardTitle:"Vieša šaulio kortelė",publicCardHint:"Patvirtinti asmeniniai rekordai.",getprofile:"Mano profilis",profilehint:"Jau turi profilį? Šioje naršyklėje atverk savo privačią atkūrimo nuorodą iš telefono (Profilis → Papildomi veiksmai). Naujam profiliui nuskenuok nepanaudotą TFGUN RESULT QR.",register:"Dalyvio kortelė",none:"Šioje naršyklėje dar neprijungtas tavo profilis."});
 Object.assign(en,{publicCardTitle:"Public player card",publicCardHint:"Verified personal bests.",getprofile:"My profile",profilehint:"Already have a profile? Open your private recovery link from your phone in this browser (Profile → Additional actions). For a new profile, scan an unused TFGUN RESULT QR.",register:"Player card",none:"Your profile is not connected in this browser."});
+Object.assign(lt,{desktopTitle:"Atidaryti profilį kompiuteryje",desktopHint:"Nukopijuok privačią nuorodą ir atverk ją savo kompiuterio naršyklėje. Ji veikia kaip slaptažodis – neskelbk ir nesiųsk kitiems. Viešas @nick adresas skirtas tik rekordams.",desktopCopy:"Kopijuoti privačią prisijungimo nuorodą",desktopPaste:"Įklijuok privačią prisijungimo nuorodą",desktopLogin:"Atidaryti mano profilį",desktopInvalid:"Nuoroda netinkama arba nebegalioja.",desktopConflict:"Šioje naršyklėje jau yra kitas profilis. Naudok kitą naršyklės profilį.",desktopCopied:"Nukopijuota. Atverk nuorodą savo kompiuteryje.",qrFirstSaved:"Profilis sukurtas, rezultatas išsaugotas.",profilehint:"Jau turi profilį telefone? Jame spausk „Atidaryti profilį kompiuteryje“. Atverk gautą privačią nuorodą čia arba įklijuok ją žemiau. Naujam profiliui nuskenuok nepanaudotą TFGUN RESULT QR."});
+Object.assign(en,{desktopTitle:"Open profile on a computer",desktopHint:"Copy your private link and open it in your computer's browser. It works like a password – keep it private. The public @handle address only shows bests.",desktopCopy:"Copy private sign-in link",desktopPaste:"Paste your private sign-in link",desktopLogin:"Open my profile",desktopInvalid:"This link is invalid or expired.",desktopConflict:"Another profile is already connected in this browser. Use a separate browser profile.",desktopCopied:"Copied. Open the link on your computer.",qrFirstSaved:"Profile created, result saved.",profilehint:"Already have a profile on your phone? Tap ‘Open profile on a computer’. Open the private link here or paste it below. For a new profile, scan an unused TFGUN RESULT QR."});
 const t=k=>(lang==="en"?en:lt)[k]||k;
 // A skin is purely presentation. Never derive scoring categories or credentials from it.
 const SKINS=new Set(["master","pro","fan","funny","play"]);
@@ -410,7 +412,27 @@ function drawMemberQR(){
   qrId=profile.id;
 }
 $("download-qr").onclick=()=>{if(publicView||demo||!profile?.card||qrId!==profile.id)return;const a=document.createElement("a");a.download=profile.id+".png";a.href=$("member-qr").toDataURL("image/png");a.click();};
-$("backup-recovery").onclick=async()=>{if(publicView||demo||!profile?.card||!credential||credential.startsWith("s1_"))return;const u=new URL("/register.html",location.origin);u.hash="recover="+credential;try{await navigator.clipboard.writeText(u.href);$("backup-status").textContent=t("backupCopied");}catch{window.prompt(t("backupRecovery"),u.href);}};
+function privateLink(){const u=new URL("/me",location.origin);u.searchParams.set("lang",lang);u.hash="recover="+credential;return u.href;}
+async function copyPrivateLink(status){if(publicView||demo||!profile?.card||!credential||credential.startsWith("s1_"))return;const link=privateLink();try{await navigator.clipboard.writeText(link);$(status).textContent=t("desktopCopied");}catch{window.prompt(t("desktopCopy"),link);}}
+$("backup-recovery").onclick=()=>copyPrivateLink("backup-status");
+$("desktop-copy").onclick=()=>copyPrivateLink("desktop-status");
+async function restorePrivate(candidate){
+  if(!/^[a-f0-9]{64}$/.test(candidate||""))throw Error("desktopInvalid");
+  const existing=readCredential();if(existing&&existing!==candidate)throw Error("desktopConflict");
+  const r=await request({action:"profile",recoveryToken:candidate});
+  if(!r.profile?.settings||!r.profile?.card)throw Error("desktopInvalid");
+  const latest=readCredential();if(latest&&latest!==candidate)throw Error("desktopConflict");
+  localStorage.setItem(KEY,candidate);credential=candidate;profile=r.profile;setStatus("ownerReady");
+}
+$("desktop-restore").onsubmit=async e=>{
+  e.preventDefault();if(publicView||demo||profile)return;
+  $("desktop-submit").disabled=true;
+  try{const u=new URL($("desktop-link").value.trim());if(u.origin!==location.origin||!["/me","/register.html"].includes(u.pathname)||u.username||u.password)throw Error("desktopInvalid");
+    const q=new URLSearchParams(u.hash.slice(1));if(q.getAll("recover").length!==1||q.has("p"))throw Error("desktopInvalid");
+    await restorePrivate(q.get("recover"));$("desktop-link").value="";$("desktop-restore-status").textContent="";render();
+  }catch(e){$("desktop-restore-status").textContent=t(e.message==="desktopConflict"?"desktopConflict":"desktopInvalid");}
+  finally{$("desktop-submit").disabled=false;}
+};
 function visibleId(code){const m=/^TF-(\d{6})( · DEMO)?$/.exec(code);return m?"ID "+Number(m[1])+(m[2]||""):"";}
 // Display original completion time in the viewer's local timezone; never use import time.
 function seriesDate(r){
@@ -505,6 +527,9 @@ function render(){
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
   drawMemberQR();
   $("backup-recovery").hidden=!!credential?.startsWith("s1_");
+  $("desktop-access").hidden=publicView||demo||!profile?.card||!credential||credential.startsWith("s1_");
+  $("desktop-access").open=$("desktop-access").open||statusKey==="qrFirstSaved";
+  $("desktop-restore").hidden=publicView||demo||!!profile||!!data;
   $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady"||(publicView&&!!profile&&statusKey==="publicReady");
   $("skin-picker").hidden=publicView;
   $("privacy-footer").hidden=publicView;
@@ -630,7 +655,10 @@ $("claim").onsubmit=async e=>{
   if(demo){profile=structuredClone(demoProfile);if(profileDemo){profile.card={city:"VILNIUS",ageGroup:null,gunSerial:null};profile.settings={handle:"test-alpha",isPublic:false,skin:"play",avatar:"silhouette"};profile.handleChangesRemaining=3;}if(profileDemo){profile.history=Array.from({length:12},(_,i)=>({h:i%3===0?1:2,c:2,program:i%3===0?1:3,score:14+(i*3)%11,end:1796100000-i*2700}));profile.best=[{h:1,c:2,program:1,score:23,series:4},{h:2,c:2,program:3,score:24,series:8}];}profile.history=profile.history.map((r,i)=>({...r,outcomes:Array.from({length:25},(_,j)=>j<r.score?((j+i)%7===0?2:1):3)}));data=structuredClone(demoData);setStatus("demo");render();return;}
   credential=readCredential();
   try{
-    if(hash.has("p")){
+    if(hash.has("recover")){
+      if(hash.getAll("recover").length!==1||hash.has("p"))throw Error("desktopInvalid");
+      history.replaceState(null,"","/me"+location.search);await restorePrivate(hash.get("recover"));
+    }else if(hash.has("p")){
       if(hash.getAll("p").length!==1)throw Error("invalid_qr");
       proof=hash.get("p");const r=await request({action:"inspect",token:proof,recoveryToken:credential});
       data=r;profile=r.profile;
