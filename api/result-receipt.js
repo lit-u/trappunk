@@ -91,7 +91,7 @@ module.exports=async function handler(req,res){
       return claim(tx,body);
     },{restricted,publicOwnerHash:publicEnabled?process.env.TF_OWNER_PILOT_RECOVERY_HASH:null,publicQr:publicEnabled&&qr,publicYouth:youthVisible,connect:connectEnabled(process.env),previewScoped:process.env.VERCEL_ENV==="preview"&&process.env.TF_TRAINING_ENABLED==="1"});
     if(restricted&&body.action==="inspect"&&!response.profile&&!response.signupPilot)return res.status(404).json({error:"profile_required"});
-    if(restricted&&response.profile&&body.action!=="publicProfile"){response.profile.restrictedPilot=true;response.profile.publicProfileEnabled=publicAccount;if(invited)response.profile.clubMemberPilot=true;if(youthAccount)response.profile.youthPilot=true;}
+    if(restricted&&response.profile&&body.action!=="publicProfile"){response.profile.restrictedPilot=true;response.profile.publicProfileEnabled=publicAccount;if(invited)response.profile.clubMemberPilot=true;if(youthAccount){response.profile.youthPilot=true;response.profile.privateGalleryEnabled=require('../lib/private-gallery.cjs').enabled(process.env)&&require('../lib/private-gallery.cjs').youthGallery(process.env);}}
     return res.status(200).json(response);
   }catch(e){
     if(e instanceof ReceiptError)return res.status(e.status).json({error:e.code});

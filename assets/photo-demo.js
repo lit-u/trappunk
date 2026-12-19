@@ -21,7 +21,7 @@
  function render(){
   el.hidden=!enabled;if(!enabled)return;
   $("photo-title").textContent=T("FOTO AKIMIRKOS","PHOTO MOMENTS");
-  $("photo-note").textContent=demoMode?T("DEMO · tik šiame lange.","DEMO · this tab only."):remote?T("Privati galerija. Nuotraukos matomos tik tau. Nekelk kitų žmonių nuotraukų be leidimo.","Private gallery. Only you can see your photos. Do not upload other people's photos without permission."):T("Privati vietinė peržiūra · dingsta perkrovus puslapį.","Private local preview · disappears on reload.");
+  $("photo-note").textContent=demoMode?T("DEMO · tik šiame lange.","DEMO · this tab only."):remote?T("Privati galerija. Nuotraukos matomos tik tau. Nekelk kitų žmonių nuotraukų be leidimo ar nuotraukų su asmens duomenimis.","Private gallery. Only you can see your photos. Do not upload other people's photos without permission."):T("Privati vietinė peržiūra · dingsta perkrovus puslapį.","Private local preview · disappears on reload.");
   $("photo-file-label").textContent=T("Pasirink nuotrauką","Choose photo");$("photo-caption-label").textContent=T("Trumpas aprašymas","Short caption");
   updateForm();grid.replaceChildren();
   if(demoMode){const sample=node("article",null,"photo-card"),image=node("img");image.src="/assets/photos/trap/trap-gameplay.webp";image.alt=T("Demonstracinė TRAP akimirka","Demo TRAP moment");const reaction=node("button","☀ "+(liked?1:0)+" "+T("Saulių","Suns")+" · DEMO");reaction.type="button";reaction.onclick=()=>{liked=!liked;render();};sample.append(image,node("p",T("Pavyzdinė klubo akimirka","Sample club moment")),reaction);grid.append(sample);}
@@ -67,5 +67,5 @@
   if(changed){ownerKey=key;token=nextToken;remote=nextRemote;epoch++;items=[];liked=false;expanded=false;editing=null;pending=null;busy=false;loaded=!remote;form.reset();status.textContent="";}
   enabled=!!key;demoMode=!!c.demo;lt=c.lang!=="en";render();if(changed&&enabled&&remote)void load();
  }};
- globalThis.TrapPhotoDemo.sync({enabled:!publicView&&(profileDemo||canEditProfile()&&!profile?.clubMemberPilot),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
+ globalThis.TrapPhotoDemo.sync({enabled:!publicView&&(profileDemo||canEditProfile()&&(!profile?.clubMemberPilot||profile?.privateGalleryEnabled===true)),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
 })();
