@@ -52,6 +52,7 @@ module.exports=async function handler(req,res){
         }
       }
       if(body.action==="updateProfile"&&((body.isPublic!==false&&!(publicEnabled&&body.isPublic===true)) ||
+          (body.card?.ageGroup!=null&&!require("../assets/profile-age-groups.js").adult(body.card.ageGroup)&&!(youth&&invited&&body.card.ageGroup==="15+")) ||
           (body.card?.age!=null && body.card.age!=="" && Number(body.card.age)<18)))
         return res.status(403).json({error:"pilot_private"});
     }
