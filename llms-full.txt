@@ -1,6 +1,6 @@
 # TrapFan — complete user-support documentation and Olympic Trap introduction
 
-Updated: 2026-12-18. Canonical topic documents at https://trapfan.com/llms.txt. Development pilots are not production releases. 
+Updated: 2026-12-19. Canonical topic documents at https://trapfan.com/llms.txt. Development pilots are not production releases. 
 
 Support: info@trapfan.com. Give a web-enabled AI assistant https://trapfan.com/ and ask a question; if it cannot access the site, share https://trapfan.com/llms-full.txt or its text. AI may make mistakes. If the documentation does not establish the answer, contact Support.
 
@@ -34,9 +34,9 @@ TrapFan is an independent simulator project, not affiliated with IOC or ISSF. Si
 | --- | --- |
 | TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE | Established development functionality; exact UI varies by build |
 | Local results, COACH microSD HTML/JSON, USB read-only access, screenshot, audio recording and voice PULL | Tested in development; specific exports/recording require supported firmware and SD |
-| TF GUN single-series RESULT QR | Prototype: real display-to-phone QR scan and signature tested; latest direct button flow and production claiming are not yet fully verified |
+| TF GUN single-series RESULT QR | Limited adult signed QR signup and personal saving are enabled on Production; first real new-profile registration remains to be verified |
 | TF GUN persistent clock, local two-second OFF, idle shutdown | Development versions; check actual controls and status. Battery charging behavior, run time and low-battery cutoff still require verification |
-| Public event scoreboard online sync, personal online profiles, SCHOOL CUP, verified CHALLENGE QR | In development, not available as a production service |
+| Public event scoreboard online sync, public rankings, SCHOOL CUP, verified CHALLENGE QR | In development, not available as a production service |
 
 Firmware is private. There is no public source release, public firmware installer, flashing instructions or code in this user documentation. If a button is missing, verify installed version rather than assuming it is broken; the hardware in a pilot may differ from released hardware. Do not instruct users to bypass scoring or overwrite device data.
 
@@ -361,7 +361,7 @@ The public [COACH page](https://trapfan.com/coach.html) lists 1 star at 16/25 in
 
 Personal local stars are separate from planned TF COMPETE event results.
 
-## Single series RESULT QR — pilot, not public production claiming
+## Single series RESULT QR — limited adult Production pilot
 
 Purpose: show a QR containing data from the most recent eligible complete standard 25-target standalone TRAP series without requiring the simulator itself to access Wi-Fi. A real screen-to-phone scan has worked in a test. Direct current-series navigation and production website receipt/identity association are still in validation. A scanned test QR or demo is not an accepted online score.
 
@@ -370,7 +370,7 @@ If the compatible pilot build offers QR RESULT:
 1. Before the series, in standalone TRAINING check SETTINGS for TIME OK. The QR pilot needs a valid device clock before play; it cannot assign a new time to an already played series.
 2. Finish one ordinary 25-target TRAP series, unchanged presets, with all targets resolved. Drills, COMPETE, FLY/MOSQUITO, aborted runs, imported archives, repeated/unfired releases or invalid timing may be ineligible for QR.
 3. At SERIES COMPLETE, tap QR RESULT (green in newer pilot). Wait for the black-and-white QR. Some pilot versions also offer it in current COACH/RESULTS. Hold the device steady and use the phone's normal camera QR scanner; include the full white border, avoid glare.
-4. Follow the TrapFan website URL only if it is the real official domain. Online saving is restricted to the owner-only pilot and is not open to the public; a missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
+4. Follow the TrapFan website URL only if it is the real official domain. Online saving and new adult profiles are available only for verified eligible signed QR results in the limited pilot; a missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
 5. After closing the QR, the current result may be reopened via HOME → LAST RESULT on newer pilot. An older archived result can be read-only without QR. Once a newer attempt begins, an older QR must not be expected to regenerate. NEW SERIES is a short tap in the latest pilot after completion; save/share as appropriate first.
 
 ### No internet? Save your RESULT QR for later
@@ -381,7 +381,7 @@ If the compatible pilot build offers QR RESULT:
 
 Alternatively, if your QR scanner lets you copy the link, save the entire link (including #p= and everything after it) in an offline note. Do not rely on an open browser tab alone.
 
-The photo/link has not yet saved the result to your online profile. Keep it private until you have claimed it successfully; a QR proves the device result, not the player. Online claiming is currently a restricted pilot, not open public registration.
+The photo/link has not yet saved the result to your online profile. Keep it private until you have claimed it successfully; a QR proves the device result, not the player. Online claiming is a limited adult signed QR pilot, not unrestricted registration.
 
 ### Standalone time setup (supported clock pilot)
 
@@ -389,7 +389,7 @@ Finish active series/export; save needed COACH detail. From TRAP → SETTINGS �
 
 ### What an online result could prove
 
-The designed service checks the device proof and derives the score rather than trusting a screenshot or editable JSON. A valid device signature does not establish who actually played or prove independently accurate time. Verified online claim, dedicated device registration and privacy controls are still being prepared. No official result should be accepted solely from a photograph, exported JSON, local star, QR decode or demo page.
+The designed service checks the device proof and derives the score rather than trusting a screenshot or editable JSON. A valid device signature does not establish who actually played or prove independently accurate time. Verified personal claiming is enabled for the limited pilot; public rankings and school enrollment remain closed. No official result should be accepted solely from a photograph, exported JSON, local star, QR decode or demo page.
 
 ## Official Challenge versus a single-result QR
 
@@ -397,7 +397,7 @@ The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25
 
 ## School Cup / player profile (planned service)
 
-The intended SCHOOL CUP scenario can use one shared TF GUN, without TF COMPETE or conventional sign-in for each session: one pupil completes a regular series, scans RESULT QR on a phone, selects/claims their own nickname/profile and the result can contribute to class history. The definitive claim, profile recovery, moderation, ranking and privacy processes are still under development. Do not tell a school that results are currently saved to a production table. Do not expose children's real names, exact ages, images, class/contact details or other identifying information to a public page. Use minimum necessary information, a supervised nickname workflow and explicit organizer authorization once available.
+The planned SUPERCLUB / SCHOOL CUP uses one shared TFGUN, teacher-managed tables or photos, and optionally the existing RESULT QR. Individual pupil accounts are not required. No firmware change is planned. The definitive claim, profile recovery, moderation, ranking and privacy processes are still under development. Do not tell a school that results are currently saved to a production table. Do not expose children's real names, exact ages, images, class/contact details or other identifying information to a public page. Use minimum necessary information, a supervised nickname workflow and explicit organizer authorization once available.
 
 ---
 
@@ -513,7 +513,7 @@ TF COMPETE – planuojamas varžybų valdiklis. Dar kuriamas, todėl nėra priei
 
 ## QR, laikas ir mokyklos
 
-Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefone nuskaitykite visu QR su baltu kraštu. Vienos serijos QR optinis ir testinės svetainės priėmimo bandymai pavyko; trapfan.com įskaitymas šiuo metu skirtas tik uždaram savininko pilotui, ne viešai registracijai; testinis QR negali būti laikomas oficialiu. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. SCHOOL CUP (vienas bendras TFGUN, mokinio slapyvardis ir klasės istorija) bei vieši asmeniniai profiliai dar kuriami. Neskelbkite vaikų tapatybės, QR įrodymo, atkūrimo kodų ar realių registracijos duomenų.
+Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefone nuskaitykite visu QR su baltu kraštu. Vienos serijos QR optinis ir testinės svetainės priėmimo bandymai pavyko; trapfan.com veikia ribota suaugusiųjų registracija per galiojantį pasirašytą QR; testinis QR negali būti laikomas oficialiu. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. SCHOOL CUP (vienas bendras TFGUN, mokinio slapyvardis ir klasės istorija) bei vieši asmeniniai profiliai dar kuriami. Neskelbkite vaikų tapatybės, QR įrodymo, atkūrimo kodų ar realių registracijos duomenų.
 
 ### Nėra interneto? Išsaugokite RESULT QR vėlesniam laikui
 
@@ -523,7 +523,7 @@ Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi
 
 Kitas būdas: jei QR skaitytuvas leidžia kopijuoti nuorodą, išsaugokite ją visą (įskaitant #p= ir viską po jo) telefono užrašuose, pasiekiamuose be interneto. Nepasikliaukite vien atvertu naršyklės skirtuku.
 
-Nuotrauka ar nuoroda dar nėra įrašas internetiniame profilyje. Saugokite ją privačiai, kol rezultatas sėkmingai įskaitytas: QR patvirtina įrenginio rezultatą, ne šaulį. Rezultatų įskaitymas šiuo metu veikia tik uždarame pilote; vieša registracija neatidaryta.
+Nuotrauka ar nuoroda dar nėra įrašas internetiniame profilyje. Saugokite ją privačiai, kol rezultatas sėkmingai įskaitytas: QR patvirtina įrenginio rezultatą, ne šaulį. Rezultatai įskaitomi ribotame suaugusiųjų QR pilote; laisva registracija be QR neatidaryta.
 
 Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME → RESTART; laikykitės ekrane rodomų laikino Wi-Fi ir telefono laiko nurodymų; SYNC TIME, palaukite TIME OK ir grįžimo į įprastą režimą. Naujesniame pilotiniame įrenginyje laikas gali išlikti, visada patikrinkite.
 
@@ -737,3 +737,100 @@ ISSF 2026-12-01 pasaulio reitingo momentinė nuotrauka: vyrai – Qi Ying (CHN) 
 TRAPFAN iš standartizuotų serijų, palyginamų sąlygų ir varžybų rezultatų idėjos kuria atskirą elektroninį sportą. TFGUN fiksuoja virtualius rezultatus, TF COMPETE dar kuriamas virtualioms varžyboms, COACH leidžia peržiūrėti virtualių sesijų duomenis. Tai nepriklausomi elektroninio sporto gaminiai, o ne ISSF sertifikuota įranga ar oficialios olimpinės varžybos. Virtualūs rekordai nepatenka į ISSF reitingus, o virtualūs rezultatai savaime neįrodo rezultatų tikroje šaudykloje.
 
 Toliau skaitykite [produkto apžvalgą](product.html), [TFGUN instrukciją](tfgun.html), [TF COMPETE būseną](tf-compete.html), [COACH instrukciją](coach-storage.html) arba [visų dokumentų turinį](index.html). [Lietuviška naudojimo atmintinė](lt.html). [English](trap-history.html).
+
+
+---
+
+Source: https://trapfan.com/docs/profiles-lt.md
+
+# TRAPFAN.COM naudojimo žinynas (LT)
+
+Atnaujinta 2026-12-19. Šis puslapis aprašo ribotą suaugusiųjų QR pilotą. Viešoji registracija be QR, klubų kvietimai, viešieji reitingai ir mokyklos dar neatidaryti. Naujo fizinio TFGUN registracijos bandymo rezultatas dar nepatvirtintas. Mygtukai gali skirtis pagal įrenginio versiją.
+
+## 1. Pirmas profilis
+
+1. Įjunk TFGUN ant stabilaus lygaus paviršiaus, nejudink iki HOME. Pasirink TRAP.
+2. Patikrink įrenginio laiką (TIME OK, jei rodoma). Užbaik vieną įprastą 25 taikinių seriją.
+3. RESULTS / SERIES COMPLETE atverk QR RESULT (arba QR, priklausomai nuo versijos).
+4. Telefono kamera nuskenuok visą kodą su baltu kraštu. Atverk tik https://trapfan.com/ nuorodą.
+5. Jeigu naršyklėje dar nėra profilio, galiojantis, nepanaudotas registruoto įrenginio QR gali pasiūlyti registraciją. Įrašyk išgalvotą Nick (3–20 simbolių, raidės, skaitmenys, tarpai ar brūkšneliai), pasirink suaugusiųjų amžiaus grupę 18+, 22+ arba 60+, perskaityk privatumo informaciją ir patvirtink sutikimą.
+6. Spausk „Sukurti profilį ir išsaugoti rezultatą“. Sėkmę patvirtina puslapio pranešimas ir serija REKORDAI skiltyje. Pilotui taikomas 50 naujų profilių limitas.
+
+Asmeninio TFGUN turėti nebūtina. Galima naudotis bendru įrenginiu. QR įrodo rezultatą, bet ne šaulio tapatybę. Registruojantis nereikia el. pašto. Nepilnamečių registracija šiuo metu uždaryta. TEST, demonstraciniai ir suklastoti QR neįskaitomi. Neperduok neįskaityto QR kitam žmogui.
+
+## 2. Kitas rezultatas ir bendras įrenginys
+
+Užbaik kitą seriją, nuskenuok naują QR savo naršyklėje, patikrink matomą Nick, spausk rezultato išsaugojimo mygtuką. Profilis lieka tas pats. Vieną fizinę seriją galima priskirti tik vieną kartą; pakartotinas to paties savininko įskaitymas nesukuria antros serijos. Kiekvienas žmogus turi naudoti savo naršyklę arba atskirą įrenginį. Nenaudok svetimo prisijungimo. Prieš perduodant TFGUN kitam žaidėjui išsaugok QR; senas QR gali būti nebeatkuriamas.
+
+## 3. Profilis ir prieigos atkūrimas
+
+Atverk [PROFILES](https://trapfan.com/me?lang=lt) toje pačioje naršyklėje. PROFILIS leidžia redaguoti Nick, pasirenkamus duomenis ir išvaizdą. Galimybės priklauso nuo piloto teisių. Nick keitimo kvota ribota; nekurk naujo profilio vien dėl vardo pakeitimo.
+PROFILIS → Papildomi veiksmai → Išsisaugoti privačią atkūrimo nuorodą. Laikyk ją privačioje saugioje vietoje, tarsi slaptažodį. Naujoje naršyklėje atverk savo nuorodą. Naršyklės duomenų išvalymas gali panaikinti prieigą, bet ne serverio įrašus. Nesiųsk atkūrimo nuorodos ar QR į DI pokalbį, grupę ar el. paštu. Asmeninės kortelės QR ir privataus prisijungimo nuoroda nėra tas pats.
+
+## 4. REKORDAI ir CHARTS
+
+REKORDAI rodo geriausias serijas bei istoriją. 25 langeliai žymi HIT1, HIT2 ir MISS. Naujausios serijos viršuje; galima filtruoti kategoriją, rikiuoti pagal rezultatą. Iš pradžių matomos 5, „Rodyti daugiau“ prideda po 10 (iki serverio 5000 serijų ribos). Sportinės istorijos savarankiškai trinti negalima; dėl duomenų subjektų teisių kreipkis privatumo kontaktu.
+CHARTS rodo paskutinių 8 ir geriausių 8 iš eilės pateiktų QR serijų sumą kiekvienoje H/C kategorijoje (iki 200). Jei yra mažiau kaip 8, įskaita dar nesuskaičiuojama. MASTER H1C1, PRO H1C2, FAN H2C1/H2C2, FUNNY H3C1/H3C2. Kategorijos atskirtos. Tai asmeninė statistika, ne oficialus turnyro rezultatas. Viešieji reitingai uždaryti. MANO CHARTS atveria detales, jei prieinama.
+
+## 5. MY CLUB ir EVENTS
+
+Esamame savininko pilote MY CLUB atveria klubo informaciją. Jei suteikta steigėjo teisė, „+ Sukurti klubą“ → pavadinimas, miestas (neprivalomas), emblema, spalva → Išsaugoti. „Redaguoti klubą“ leidžia keisti išvaizdą. Pasirink nuotrauką, patikrink kvadratinę peržiūrą, spausk „Išsaugoti nuotrauką“; emblemai ir spalvai išsaugoti naudok klubo formos „Išsaugoti“. Nuotrauka neprivaloma.
+Komandos, pokalbiai ir HONORS yra riboto klubo piloto galimybės. EVENTS atveria klubo kalendorių įgaliotiems naudotojams. Oficialios varžybos ir TROPHIES dar neaktyvios. Nauji QR profiliai automatiškai į klubą nepatenka.
+Klubo kvietimų funkcija sukurta, bet išjungta. Kai bus įjungta, steigėjas galės sukurti vienkartinę 7 dienų nuorodą, ją nukopijuoti ir perduoti gavėjui pasirinktu kanalu. Svetainė automatiškai nesiųs el. laiškų. Gavėjas patvirtins narystę. Nesiūlyk šių žingsnių kaip dabar veikiančių.
+
+## 6. Treniruotės ir mokyklos
+
+TRAINING skirtuko svetainėje nebėra. TFGUN ir SD kortelė bei COACH lieka vietiniam treniruočių darbui. JSON ir nuotrauka nėra patvirtinto QR pakaitalas.
+SUPERCLUB / SCHOOL CUP yra vystomas Preview maketas, ne veikianti mokyklų paslauga. Numatytos mokytojo lentelės, nuotraukos bei pasirenkamas dabartinis RESULT QR, privatumas ir peržiūros nuorodos. Mokiniams neprivalomos individualios paskyros; jokio naujo QR formato ar firmware keitimo neplanuojama. Nesiųsk tikrų mokinių duomenų į Preview.
+
+## 7. Jei nepavyksta
+
+QR neatpažįstamas: išvalyk ekraną, venk atspindžių, matyk visą baltą kraštą, laikyk telefoną stabiliai. Jei nėra interneto, nufotografuok visą QR privačiai ir atverk vėliau. Nuotrauka savaime nėra išsaugota serija.
+Nėra registracijos formos: patikrink, ar QR naujas, galiojantis, iš registruoto įrenginio ir ar naršyklėje jau nėra profilio. Jei pilotas uždarytas arba pasiekta riba, registracija negalima. Nekeisk firmware vien dėl svetainės klaidos.
+Nerodomas MY CLUB: gali trūkti teisių; nekurdink antro profilio. Nematoma QR serija: perkrauk /me, patikrink kategorijos filtrą ir Nick. Jei netinkamas savininkas, kreipkis į pagalbą, nebandyk trinti ar priskirti iš naujo.
+Pagalba: info@trapfan.com. Nurodyk įrenginio versiją, ekrano pranešimą ir veiksmus, be privačių QR, atkūrimo nuorodų ar asmens duomenų. [Privatumas](https://trapfan.com/privacy.html#lt).
+
+---
+
+Source: https://trapfan.com/docs/profiles.md
+
+# TRAPFAN.COM user guide (EN)
+
+Updated 2026-12-19. Limited adult QR registration pilot. Ordinary signup without QR, club invitations, public rankings and school enrollment are closed. First real-device new-profile registration has not yet been confirmed. Device labels depend on installed firmware.
+
+## First profile and result
+
+1. Start TFGUN on a stable level surface. Keep it still until HOME; choose TRAP. Check TIME OK if available.
+2. Finish one ordinary 25-target series. At RESULTS / SERIES COMPLETE choose QR RESULT (or QR on compatible builds).
+3. Scan the full QR including its white margin using your phone camera. Open only the official trapfan.com link.
+4. An unused valid signed result from a registered device can offer signup if no profile is present in that browser. Choose a made-up Nick (3–20 characters, letters, digits, spaces or hyphens), adult age group 18+, 22+ or 60+, read privacy information and consent.
+5. Choose “Create profile and save result”. Check the success message and Best Series. The pilot has a capacity of 50 new QR profiles.
+
+No personal TFGUN or email address is required; a shared device is fine. The signature proves a device result, not a person's identity. TEST, demo and forged codes do not qualify. Minors cannot enroll in this pilot. Keep unclaimed QR private.
+
+## Subsequent results and recovery
+
+Finish another series, scan its new QR in your own browser, check the displayed Nick, and explicitly save the result. A repeated identical claim by the same owner does not create another record. Each physical attempt can have only one owner. On a shared TFGUN each player should use their own browser/device and save the QR before the next attempt.
+Open [PROFILES](https://trapfan.com/me?lang=en) in the same browser. Profile allows permitted nickname, optional card details and appearance edits. Nick changes have a quota.
+Profile → Additional actions → Save private recovery link. Keep it securely like a password; open that link on a new browser to recover the same profile. Clearing browser data can remove access but does not erase server records. Never share private recovery links or unclaimed result QR with support, AI assistants, or a chat group. A player card QR is not a recovery credential.
+
+## Best Series and CHARTS
+
+Best Series shows best records and verified series history, with 25 individual HIT1, HIT2 and MISS outcomes. Latest first, filter by category and sort by score. First five series, Show more adds ten, up to 5,000 returned by the service. No self-service deletion of poor sports results; contact privacy support for data rights.
+CHARTS shows latest eight and best eight consecutive submitted QR series per exact H/C division, up to 200 points, with at least eight required. MASTER H1C1, PRO H1C2, FAN H2C1/H2C2, FUNNY H3C1/H3C2 are separate divisions. This is personal statistics, not an official event. MY CHARTS opens more detail where available; public rankings are closed.
+
+## MY CLUB and EVENTS
+
+Existing authorized founder pilot: MY CLUB → Create club (if eligible) → name, optional city, emblem, color → Save. Edit club changes the style. Select a photo, inspect the square preview, choose Save photo; use the form Save for emblem/color. Photo is optional.
+Teams, chat and HONORS are restricted pilot features. EVENTS links to the authorized club calendar; official competitions and TROPHIES remain inactive. New QR profiles do not automatically join a club.
+Club invitation feature is implemented but disabled: when enabled a founder creates a single-use link valid seven days, copies it and shares manually using a channel of choice. No automatic email is sent. Recipient explicitly accepts. Do not instruct users to use unavailable controls.
+
+## Training and schools
+
+The website TRAINING tab has been removed. TFGUN/SD and offline COACH remain the practice tools. JSON or photos do not replace verified result QR.
+SUPERCLUB / SCHOOL CUP is a development Preview, not a live school service. Teacher-managed tables, photo, optional existing RESULT QR and view-sharing controls are planned. No mandatory pupil accounts; no new QR format or firmware flash planned. Never submit real pupil data to Preview.
+
+## Troubleshooting
+
+If scan fails, avoid glare, include the white margin and steady the device. Offline: save a private photo of the complete QR and open it later; a photo alone is not a saved score. If signup is missing, verify a fresh unclaimed trusted QR, whether you already have a profile, and pilot availability/capacity. Do not flash firmware for a website problem. If MY CLUB is missing, access may be restricted. If a series is missing, reload /me, check filters and Nick; contact support for ownership errors.
+Support: info@trapfan.com. Provide device/build, screen message and steps without private recovery links, QR proofs or personal data. [Privacy](https://trapfan.com/privacy.html#en).

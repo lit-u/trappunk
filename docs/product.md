@@ -22,9 +22,9 @@ TrapFan is an independent simulator project, not affiliated with IOC or ISSF. Si
 | --- | --- |
 | TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE | Established development functionality; exact UI varies by build |
 | Local results, COACH microSD HTML/JSON, USB read-only access, screenshot, audio recording and voice PULL | Tested in development; specific exports/recording require supported firmware and SD |
-| TF GUN single-series RESULT QR | Prototype: real display-to-phone QR scan and signature tested; latest direct button flow and production claiming are not yet fully verified |
+| TF GUN single-series RESULT QR | Limited adult signed QR signup and personal saving are enabled on Production; first real new-profile registration remains to be verified |
 | TF GUN persistent clock, local two-second OFF, idle shutdown | Development versions; check actual controls and status. Battery charging behavior, run time and low-battery cutoff still require verification |
-| Public event scoreboard online sync, personal online profiles, SCHOOL CUP, verified CHALLENGE QR | In development, not available as a production service |
+| Public event scoreboard online sync, public rankings, SCHOOL CUP, verified CHALLENGE QR | In development, not available as a production service |
 
 Firmware is private. There is no public source release, public firmware installer, flashing instructions or code in this user documentation. If a button is missing, verify installed version rather than assuming it is broken; the hardware in a pilot may differ from released hardware. Do not instruct users to bypass scoring or overwrite device data.
 

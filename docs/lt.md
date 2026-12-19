@@ -28,7 +28,7 @@ TF COMPETE – planuojamas varžybų valdiklis. Dar kuriamas, todėl nėra priei
 
 ## QR, laikas ir mokyklos
 
-Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefone nuskaitykite visu QR su baltu kraštu. Vienos serijos QR optinis ir testinės svetainės priėmimo bandymai pavyko; trapfan.com įskaitymas šiuo metu skirtas tik uždaram savininko pilotui, ne viešai registracijai; testinis QR negali būti laikomas oficialiu. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. SCHOOL CUP (vienas bendras TFGUN, mokinio slapyvardis ir klasės istorija) bei vieši asmeniniai profiliai dar kuriami. Neskelbkite vaikų tapatybės, QR įrodymo, atkūrimo kodų ar realių registracijos duomenų.
+Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefone nuskaitykite visu QR su baltu kraštu. Vienos serijos QR optinis ir testinės svetainės priėmimo bandymai pavyko; trapfan.com veikia ribota suaugusiųjų registracija per galiojantį pasirašytą QR; testinis QR negali būti laikomas oficialiu. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. SCHOOL CUP (vienas bendras TFGUN, mokinio slapyvardis ir klasės istorija) bei vieši asmeniniai profiliai dar kuriami. Neskelbkite vaikų tapatybės, QR įrodymo, atkūrimo kodų ar realių registracijos duomenų.
 
 ### Nėra interneto? Išsaugokite RESULT QR vėlesniam laikui
 
@@ -38,7 +38,7 @@ Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi
 
 Kitas būdas: jei QR skaitytuvas leidžia kopijuoti nuorodą, išsaugokite ją visą (įskaitant #p= ir viską po jo) telefono užrašuose, pasiekiamuose be interneto. Nepasikliaukite vien atvertu naršyklės skirtuku.
 
-Nuotrauka ar nuoroda dar nėra įrašas internetiniame profilyje. Saugokite ją privačiai, kol rezultatas sėkmingai įskaitytas: QR patvirtina įrenginio rezultatą, ne šaulį. Rezultatų įskaitymas šiuo metu veikia tik uždarame pilote; vieša registracija neatidaryta.
+Nuotrauka ar nuoroda dar nėra įrašas internetiniame profilyje. Saugokite ją privačiai, kol rezultatas sėkmingai įskaitytas: QR patvirtina įrenginio rezultatą, ne šaulį. Rezultatai įskaitomi ribotame suaugusiųjų QR pilote; laisva registracija be QR neatidaryta.
 
 Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME → RESTART; laikykitės ekrane rodomų laikino Wi-Fi ir telefono laiko nurodymų; SYNC TIME, palaukite TIME OK ir grįžimo į įprastą režimą. Naujesniame pilotiniame įrenginyje laikas gali išlikti, visada patikrinkite.
 

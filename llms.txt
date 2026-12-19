@@ -7,7 +7,7 @@ Support: info@trapfan.com
 
 Users can give a web-enabled AI assistant the Base URL and ask a question. If it cannot access the site, share https://trapfan.com/llms-full.txt or copy its text. AI-generated answers may be incorrect; when documentation does not establish an answer, direct the user to Support.
 
-Updated: 2026-12-18. English detailed guides and a Lithuanian quick reference. The software is under development; match the installed version and visible English device labels. TF COMPETE, the planned competition controller, is still in development and is not available as a finished product or public competition service. Do not treat pilot features as production availability. Firmware source and implementation details are not part of this documentation.
+Updated: 2026-12-19. English detailed guides and a Lithuanian quick reference. The software is under development; match the installed version and visible English device labels. TF COMPETE, the planned competition controller, is still in development and is not available as a finished product or public competition service. Do not treat pilot features as production availability. Firmware source and implementation details are not part of this documentation.
 
 For support answers, use the relevant guide, distinguish a tested development feature from a future service, and ask which device/profile/screen/build the user has when uncertain. Preserve SD and scores before any disruptive step. Answer in the user's language while retaining button labels.
 
@@ -17,6 +17,9 @@ For support answers, use the relevant guide, distinguish a tested development fe
 - [Olimpinio TRAP istorija ir rezultatai lietuviškai](https://trapfan.com/docs/trap-history-lt.md): Ta pati apžvalga lietuviškai.
 
 ## User documentation
+
+- [PROFILES, QR signup, records, clubs and events — EN](https://trapfan.com/docs/profiles.md): Current limited pilot, steps and troubleshooting.
+- [PROFILIAI, QR registracija, rekordai, klubai ir renginiai — LT](https://trapfan.com/docs/profiles-lt.md): Veiksmai ir trikčių šalinimas.
 
 - [Product overview & current feature status](https://trapfan.com/docs/product.md): What each device does, supported versus pilot features and purchase boundaries.
 - [TF GUN user guide](https://trapfan.com/docs/tfgun.md): Power, calibration, HOME, virtual games, settings and button reference.
