@@ -1,0 +1,43 @@
+name: SUPERCLUB local demo QA
+on:
+  push:
+    branches: [qa/superclub-demo-20261219]
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/superclub-demo.test.cjs
+      - run: npm install --no-save playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/trapfan-http.log 2>&1 &
+          node - <<'JS'
+          const {chromium}=require('playwright'),assert=require('node:assert/strict');
+          (async()=>{const b=await chromium.launch({headless:true});try{
+           for(const width of [320,1440]){
+            const p=await b.newPage({viewport:{width,height:900}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
+            await p.goto('http://127.0.0.1:8765/superclub-preview.html');await p.locator('#sc-rows tr').first().waitFor();
+            assert.equal(await p.locator('#sc-rows tr').count(),4);assert.equal(await p.locator('#sc-share').isDisabled(),true);
+            await p.locator('#sc-input').fill('7A;87\n6B;90\n5A;90');await p.locator('#sc-apply').click();
+            assert.deepEqual(await p.locator('#sc-rows tr').allTextContents(),['15A90/100','16B90/100','37A87/100']);
+            await p.locator('#mode-photo').click();await p.locator('#sc-photo').setInputFiles({name:'synthetic.png',mimeType:'image/png',buffer:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jf5sAAAAASUVORK5CYII=','base64')});await p.locator('#sc-image').waitFor();
+            await p.locator('#sc-remove').click();assert.equal(await p.locator('#sc-image').isVisible(),false);
+            await p.locator('#mode-qr').click();assert.equal(await p.locator('#pane-qr').isVisible(),true);
+            await p.locator('#sc-visibility').selectOption('link');await p.locator('#sc-share').click();
+            const link=await p.locator('#sc-url').inputValue();assert.ok(link.includes('#demo='));
+            assert.ok(!decodeURIComponent(link).includes('Mokyklų TRAP iššūkis'));
+            const v=await b.newPage();await v.goto(link);await v.locator('#sc-rows tr').first().waitFor();assert.equal(await v.locator('#sc-editor').isVisible(),false);assert.equal(await v.locator('#sc-rows tr').count(),3);await v.close();
+            await p.locator('#sc-visibility').selectOption('private');assert.equal(await p.locator('#sc-share').isDisabled(),true);
+            assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+            await p.goto('http://127.0.0.1:8765/docs/profiles-lt.html');assert.ok(await p.getByRole('heading',{name:'TRAPFAN.COM naudojimo žinynas (LT)'}).isVisible());
+            assert.deepEqual(errors,[]);await p.close();
+           }console.log('PASS SUPERCLUB demo 320/1440, class ties, local photo, QR disabled, aggregate viewer, private mode, docs');
+          }finally{await b.close();}})().catch(e=>{console.error(e);process.exit(1);});
+          JS
