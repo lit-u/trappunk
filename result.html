@@ -78,7 +78,7 @@
     <h3 data-msg="settingsTitle">Redaguoti profilį</h3>
     <div id="card-fields" class="card-fields" hidden>
       <label for="card-name" data-msg="cardName">Nick</label><input id="card-name" minlength="3" maxlength="20" autocomplete="off" required disabled>
-      <details class="optional-fields"><summary data-msg="optionalDetails">Papildomi duomenys (neprivalomi)</summary>
+      <details class="optional-fields" id="profile-optional-fields"><summary data-msg="optionalDetails">Papildomi duomenys (neprivalomi)</summary>
       <div class="location-field">
         <label for="card-location" data-msg="locationLabel">Miestas / šalis</label>
         <input id="card-location" type="text" maxlength="120" autocomplete="off" aria-controls="location-options" aria-describedby="location-status">
@@ -100,7 +100,7 @@
     <label class="agreement public-agreement"><input id="public-toggle" type="checkbox"><span id="public-toggle-label" data-msg="publicToggle">Rodyti viešai mano slapyvardį, avatarą, rekordus ir ženklelius.</span></label>
     <div id="style-options" class="style-options"></div>
     <p id="public-opt-in-note" class="small" hidden data-msg="publicOptInNote">Viešą profilį galės peržiūrėti bet kas. Viešinimą galima išjungti.</p><p class="small" data-msg="settingsHint">Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys bei istorija neviešinami.</p>
-    <button class="primary" type="submit" id="save-settings" data-msg="saveSettings">Išsaugoti profilį</button>
+    <button type="button" class="text-action" id="withdraw-youth" hidden data-msg="withdrawYouth">Atšaukti profilio sutikimą</button><button class="primary" type="submit" id="save-settings" data-msg="saveSettings">Išsaugoti profilį</button>
     <p class="small" id="settings-status" role="status" aria-live="polite"></p>
     <a class="profile-link-text" id="public-link" hidden></a>
     <section id="suns-panel" hidden><div class="suns-head"><h3>SUNS</h3><span id="suns-balance"></span></div><p id="suns-intro"></p><p id="suns-note"></p><details><summary id="suns-history-title">History</summary><ul id="suns-history"></ul></details></section>

@@ -57,13 +57,15 @@ Object.assign(en,{title:"Profile",subtitle:"Your records, clubs and competitions
 let activeTab="achievements";
 let historyCategory="all",historySort="latest",historyLimit=5;
 const tabs=["achievements","club","charts","events","profile"];
-function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true;}
+function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true&&!profile?.youthPilot;}
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 Object.assign(lt,{qrAgeGroup:"Amžiaus grupė (nevieša)",qrChooseAge:"Pasirink",qrPrivacy:"Privatumo informacija",qrPrivate:"Profilis privatus, klubui nepriskiriamas.",qrConsent:"Esu pilnametis, perskaičiau privatumo informaciją ir sutinku su privataus profilio sukūrimu bei rezultato išsaugojimu.",qrCreate:"Sukurti profilį ir išsaugoti rezultatą",adult_required:"Šis pilotas skirtas tik pilnamečiams.",signup_capacity:"Registracijos pilotas pasiekė dalyvių limitą.",profile_changed:"Šioje naršyklėje pasikeitė profilis. Perkrauk puslapį.",qrFirstSaved:"Profilis sukurtas, rezultatas išsaugotas. Profilio skiltyje išsisaugok privačią atkūrimo nuorodą."});
 Object.assign(en,{qrAgeGroup:"Age group (private)",qrChooseAge:"Choose",qrPrivacy:"Privacy information",qrPrivate:"Your profile is private; no club membership is created.",qrConsent:"I am an adult, have read the privacy information and agree to create a private profile and save the result.",qrCreate:"Create profile and save result",adult_required:"This pilot is for adults only.",signup_capacity:"The registration pilot has reached its participant limit.",profile_changed:"The profile in this browser has changed. Reload the page.",qrFirstSaved:"Profile created and result saved. Save your private recovery link in the Profile tab."});
 Object.assign(lt,{publicCardTitle:"Vieša šaulio kortelė",publicCardHint:"Patvirtinti asmeniniai rekordai.",getprofile:"Mano profilis",profilehint:"Jau turi profilį? Šioje naršyklėje atverk savo privačią atkūrimo nuorodą iš telefono (Profilis → Papildomi veiksmai). Naujam profiliui nuskenuok nepanaudotą TFGUN RESULT QR.",register:"Dalyvio kortelė",none:"Šioje naršyklėje dar neprijungtas tavo profilis."});
 Object.assign(en,{publicCardTitle:"Public player card",publicCardHint:"Verified personal bests.",getprofile:"My profile",profilehint:"Already have a profile? Open your private recovery link from your phone in this browser (Profile → Additional actions). For a new profile, scan an unused TFGUN RESULT QR.",register:"Player card",none:"Your profile is not connected in this browser."});
+Object.assign(lt,{qrConsent15:"Man yra bent 15 metų. Perskaičiau privatumo informaciją ir sutinku su privataus profilio sukūrimu bei rezultato saugojimu. Naudoju išgalvotą Nick.",youth_private_fields:"15–17 m. profilyje galima keisti tik slapyvardį ir išvaizdą.",withdrawYouth:"Atšaukti profilio sutikimą",withdrawYouthConfirm:"Profilis taps nepasiekiamas, o viešinimas bus išjungtas. Dėl duomenų ištrynimo kreipkis info@trapfan.com. Atšaukti sutikimą?"});
+Object.assign(en,{qrConsent15:"I am at least 15. I have read the privacy information and agree to create a private profile and store my result. I use a made-up nickname.",youth_private_fields:"A 15–17 profile can change only its nickname and appearance.",withdrawYouth:"Withdraw profile consent",withdrawYouthConfirm:"Your profile will become inaccessible and sharing will be disabled. Contact info@trapfan.com about data erasure. Withdraw consent?"});
 Object.assign(lt,{desktopTitle:"Atidaryti profilį kompiuteryje",desktopHint:"Nukopijuok privačią nuorodą ir atverk ją savo kompiuterio naršyklėje. Ji veikia kaip slaptažodis – neskelbk ir nesiųsk kitiems. Viešas @nick adresas skirtas tik rekordams.",desktopCopy:"Kopijuoti privačią prisijungimo nuorodą",desktopPaste:"Įklijuok privačią prisijungimo nuorodą iš savo QR profilio telefone",desktopLogin:"Atidaryti mano profilį",desktopInvalid:"Nuoroda netinkama arba nebegalioja.",desktopConflict:"Šioje naršyklėje jau yra kitas profilis. Naudok kitą naršyklės profilį.",desktopCopied:"Nukopijuota. Atverk nuorodą savo kompiuteryje.",qrFirstSaved:"Profilis sukurtas, rezultatas išsaugotas.",profilehint:"Telefone atverk savo QR profilį → „Atidaryti profilį kompiuteryje“ → „Kopijuoti privačią prisijungimo nuorodą“. Įklijuok nuorodą žemiau. Naujam profiliui nuskenuok nepanaudotą TFGUN RESULT QR."});
 Object.assign(en,{desktopTitle:"Open profile on a computer",desktopHint:"Copy your private link and open it in your computer's browser. It works like a password – keep it private. The public @handle address only shows bests.",desktopCopy:"Copy private sign-in link",desktopPaste:"Paste your private sign-in link from your mobile QR profile",desktopLogin:"Open my profile",desktopInvalid:"This link is invalid or expired.",desktopConflict:"Another profile is already connected in this browser. Use a separate browser profile.",desktopCopied:"Copied. Open the link on your computer.",qrFirstSaved:"Profile created, result saved.",profilehint:"On your phone, open your QR profile → ‘Open profile on a computer’ → ‘Copy private sign-in link’. Paste the link below. For a new profile, scan an unused TFGUN RESULT QR."});
 const t=k=>(lang==="en"?en:lt)[k]||k;
@@ -219,7 +221,7 @@ function syncTabs(){
   $("profile-tabs").classList.toggle("has-club",canViewClub());
   $("profile-tabs").hidden=!enabled;$("profile-tabs").setAttribute("aria-label",t("tabLabel"));
   for(const name of tabs){
-    const allowed=name==="club"?canViewClub():name==="profile"?canEditProfile()||profileDemo:true;
+    const allowed=name==="club"?canViewClub():name==="events"?(!profile?.youthPilot):name==="profile"?canEditProfile()||profileDemo:true;
     const selected=activeTab===name&&allowed;
     $("tab-"+name).setAttribute("aria-selected",String(selected));$("tab-"+name).tabIndex=selected?0:-1;
     $("panel-"+name).hidden=!selected;
@@ -229,7 +231,7 @@ function syncTabs(){
   if(enabled){$("panel-achievements").setAttribute("role","tabpanel");$("panel-achievements").setAttribute("aria-labelledby","tab-achievements");}
   else{$("panel-achievements").setAttribute("role","region");$("panel-achievements").removeAttribute("aria-labelledby");$("panel-achievements").setAttribute("aria-label",t("tabAchievements"));}
 }
-function selectTab(name){if(!canEditProfile()&&!demo||publicView||!tabs.includes(name))return;if(name==="club"&&!canViewClub())return;activeTab=name;syncTabs();syncEvents();}
+function selectTab(name){if(!canEditProfile()&&!demo||publicView||!tabs.includes(name))return;if(name==="club"&&!canViewClub()||name==="events"&&profile?.youthPilot)return;activeTab=name;syncTabs();syncEvents();}
 for(const name of tabs){
   const button=$("tab-"+name);button.onclick=()=>selectTab(name);
   button.onkeydown=e=>{
@@ -345,7 +347,8 @@ function syncSettings(){
       if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age-group").value=profile.card.ageGroup||"";$("card-serial").value=profile.card.gunSerial||"";$("card-gender").value=profile.card.gender||"";setLocation(profile.card.city||"",profile.card.country||"");$("country-public").checked=profile.card.countryPublic===true;}
     }
   }
-  if(profile?.restrictedPilot){for(const option of $("card-age-group").options||[])option.disabled=!!option.value&&!ProfileAgeGroups.adult(option.value);const allowed=profile.publicProfileEnabled===true;$("public-toggle").disabled=!allowed;if(!allowed)$("public-toggle").checked=false;$("public-toggle-label").textContent=t(allowed?"publicPilotToggle":"pilotPublic");$("public-opt-in-note").hidden=!allowed;}
+  $("withdraw-youth").hidden=!profile?.youthPilot;$("profile-optional-fields").hidden=!!profile?.youthPilot;
+  if(profile?.restrictedPilot){for(const option of $("card-age-group").options||[])option.disabled=profile.youthPilot?option.value!=="15+":!!option.value&&!ProfileAgeGroups.adult(option.value);const allowed=profile.publicProfileEnabled===true;$("public-toggle").disabled=!allowed;if(!allowed)$("public-toggle").checked=false;$("public-toggle-label").textContent=t(allowed?"publicPilotToggle":"pilotPublic");$("public-opt-in-note").hidden=!allowed;}
   const owner=canEditProfile()||profileDemo;
   $("profile-settings").hidden=!owner;$("demo-profile-note").hidden=!profileDemo;$("save-settings").disabled=profileDemo;
   $("card-fields").hidden=!owner||!profile.card;
@@ -522,6 +525,7 @@ function render(){
   document.title=lang==="lt"?"TrapFan – Profilis":"TrapFan – Profile";
   $("lang").textContent=lang==="lt"?"EN":"LT";
   for(const el of document.querySelectorAll("[data-msg]"))el.textContent=t(el.dataset.msg);
+  if(profile?.youthPilot)$("public-opt-in-note").textContent=lang==="lt"?"Viešinant matomas tik išgalvotas Nick, avataras ir rekordai. Leidimą galima atšaukti.":"Only your invented nickname, avatar and bests are shared. You can turn sharing off.";
   $("footer-docs").href="/docs/index.html?lang="+lang;
   $("footer-tree").href="/challenge.html?lang="+lang;
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
@@ -530,6 +534,7 @@ function render(){
   $("desktop-access").hidden=publicView||demo||!profile?.card||!credential||credential.startsWith("s1_");
   $("desktop-access").open=$("desktop-access").open||statusKey==="qrFirstSaved";
   $("desktop-restore").hidden=publicView||demo||!!profile||!!data;
+
   $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady"||(publicView&&!!profile&&statusKey==="publicReady");
   $("skin-picker").hidden=publicView;
   $("privacy-footer").hidden=publicView;
@@ -565,7 +570,7 @@ function render(){
     $("qr-signup-fields").hidden=!signup;
     $("qr-age-group").required=signup;
     $("qr-privacy-link").href="/privacy.html#"+lang;
-    if(signup){const label=$("consent").parentElement?.querySelector("[data-msg=consent]");if(label)label.textContent=t("qrConsent");}
+    if(signup){const ages=$("qr-age-group"),opt=ages.querySelector('option[value="15+"]');if(data.youthSignup===true&&!opt)ages.add(new Option("15+","15+"),1);else if(data.youthSignup!==true&&opt)opt.remove();const label=$("consent").parentElement?.querySelector("[data-msg=consent]");if(label)label.textContent=t(data.youthSignup===true?"qrConsent15":"qrConsent");}
     $("save").textContent=t(demo?"saveDemo":signup?"qrCreate":"save");
     $("saved").hidden=!saved; if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
   }
@@ -597,17 +602,18 @@ async function request(body){
 $("profile-settings").onsubmit=async e=>{
   e.preventDefault();
   if(publicView||demo||!profile?.settings||!credential)return;
-  if(profile.card&&!locationReady())return;
+  if(profile.card&&!profile.youthPilot&&!locationReady())return;
   $("save-settings").disabled=true;settingsStatus=null;$("settings-status").textContent="";
   try{
     const body={action:"updateProfile",recoveryToken:credential,
       isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
-    if(profile.card){body.card={name:$("card-name").value,city:$("card-city").value,ageGroup:$("card-age-group").value||null,gunSerial:$("card-serial").value.trim()||null,gender:$("card-gender").value||null,country:$("card-country").value||null,countryPublic:$("country-public").checked};}
+    if(profile.card){body.card=profile.youthPilot?{name:$("card-name").value,city:"",ageGroup:"15+",gunSerial:null,gender:null,country:null,countryPublic:false}:{name:$("card-name").value,city:$("card-city").value,ageGroup:$("card-age-group").value||null,gunSerial:$("card-serial").value.trim()||null,gender:$("card-gender").value||null,country:$("card-country").value||null,countryPublic:$("country-public").checked};}
     const r=await request(body);
     profile=r.profile;settingsStatus="settingsSaved";
   }catch(e){settingsStatus=Object.hasOwn(lt,e.message)?e.message:"unavailable";}
   finally{$("save-settings").disabled=false;render();}
 };
+$("withdraw-youth").onclick=async()=>{if(!profile?.youthPilot||!credential||publicView||demo)return;if(!window.confirm(t("withdrawYouthConfirm")))return;$("withdraw-youth").disabled=true;try{const r=await request({action:"withdrawYouth",recoveryToken:credential});if(!r.withdrawn)throw Error("unavailable");if(readCredential()===credential)localStorage.removeItem(KEY);location.replace("/me?lang="+lang);}catch(e){$("settings-status").textContent=t("unavailable");$("withdraw-youth").disabled=false;}};
 $("claim").onsubmit=async e=>{
   e.preventDefault();if(saved||!data||$("save").disabled)return;
   $("save").disabled=true;
