@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#09131d">
-<meta name="description" content="TFWorld: explore E-TRAP clubs, competitions and the Challenge Forest. Electronic target sport; no real shot or ammunition.">
+<meta name="description" content="TFWorld: explore E-TRAP clubs, competitions and the Gift Chain. Electronic target sport; no real shot or ammunition.">
 <title>TFWorld · TrapFan</title>
 <link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/challenge.css">
 <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="any">
@@ -18,34 +18,34 @@
 <nav class="world-nav" id="world-nav" aria-label="Community">
  <button type="button" data-world="clubs" aria-pressed="false">CLUBS</button>
  <button type="button" data-world="competitions" aria-pressed="false">COMPETITIONS</button>
- <button type="button" data-world="forest" aria-pressed="true">FOREST</button>
+ <button type="button" data-world="forest" aria-pressed="true">GIFT CHAIN</button>
 </nav>
 <div id="world-demo-banner" class="world-status" hidden><strong data-lang="en" lang="en">DEMO · All displayed clubs, people and scores are fictional.</strong><strong data-lang="lt" lang="lt" hidden>DEMO · Visi rodomi klubai, dalyviai ir rezultatai išgalvoti.</strong> <a id="world-exit-demo" href="challenge.html"><span data-lang="en">Exit demo</span><span data-lang="lt" hidden>Išeiti iš demonstracijos</span></a></div>
-<div id="world-forest"><section id="public-forest" class="challenge-section" aria-labelledby="public-forest-title"><div class="challenge-section-head"><div><h2 id="public-forest-title"><span data-lang="en">World map</span><span data-lang="lt" hidden>Pasaulio žemėlapis</span></h2><p data-lang="en">The live Forest directory is not open yet. No real participant connections are displayed.</p><p data-lang="lt" hidden>Tikrasis iššūkių miškas dar neatidarytas. Realių dalyvių ryšiai nerodomi.</p></div></div><div class="map-frame"><svg id="public-world-map" viewBox="0 0 1000 500" role="img" aria-label="World map without participant data"></svg></div><p><a class="btn" id="world-open-demo" href="challenge.html?demo=1"><span data-lang="en">Explore interactive demo</span><span data-lang="lt" hidden>Peržiūrėti interaktyvią demonstraciją</span></a></p></section><section id="explorer" class="challenge-section" aria-labelledby="explorer-title" hidden>
-  <div class="challenge-section-head"><div><p class="eyebrow">THE CHALLENGE EXPLORER</p><h2 id="explorer-title">Discover the <em>forest.</em></h2><p>Choose a tree, follow a person, and see how a challenge travels.</p></div><span class="demo-flag">ILLUSTRATIVE DATA</span></div>
+<div id="world-forest"><section id="public-forest" class="challenge-section" aria-labelledby="public-forest-title"><div class="challenge-section-head"><div><h2 id="public-forest-title"><span data-lang="en">World map</span><span data-lang="lt" hidden>Pasaulio žemėlapis</span></h2><p data-lang="en">The Gift Chain is a goodwill project. Receive a gift, enjoy it and, if you wish, give to someone else. The live gift map is not open yet.</p><p data-lang="lt" hidden>Dovanų grandinė – gerumo iniciatyva. Gauk dovaną, mėgaukis ja ir, jei nori, padovanok kitam. Tikras dovanų žemėlapis dar neatidarytas.</p></div></div><div class="map-frame"><svg id="public-world-map" viewBox="0 0 1000 500" role="img" aria-label="World map without participant data"></svg></div><p><a class="btn" id="world-open-demo" href="challenge.html?demo=1"><span data-lang="en">Explore interactive demo</span><span data-lang="lt" hidden>Peržiūrėti interaktyvią demonstraciją</span></a></p></section><section id="explorer" class="challenge-section" aria-labelledby="explorer-title" hidden>
+  <div class="challenge-section-head"><div><p class="eyebrow">GIFT CHAIN EXPLORER</p><h2 id="explorer-title">Discover the <em>gift chain.</em></h2><p>Follow the journey of a gift from one person to the next.</p></div><span class="demo-flag">ILLUSTRATIVE DATA</span></div>
   <div class="challenge-stat-row" aria-label="Demo statistics">
-    <div><strong id="statShooters">—</strong><span>Shooters</span></div><div><strong id="statTrees">—</strong><span>Independent trees</span></div><div><strong id="statCountries">—</strong><span>Countries</span></div><div><strong id="statGifts">—</strong><span>Device gifts</span></div>
+    <div><strong id="statPeople">—</strong><span>People</span></div><div><strong id="statTrees">—</strong><span>Gift chains</span></div><div><strong id="statCountries">—</strong><span>Countries</span></div><div><strong id="statGifts">—</strong><span>Gifts and handovers</span></div>
   </div>
   <div class="challenge-workspace">
-    <div class="challenge-tabs" role="tablist" aria-label="Explore genealogy">
+    <div class="challenge-tabs" role="tablist" aria-label="Explore gift connections">
       <button type="button" role="tab" id="mapTab" aria-controls="mapView" aria-selected="true" data-view="map">WORLD MAP</button>
-      <button type="button" role="tab" id="forestTab" aria-controls="forestView" aria-selected="false" data-view="forest">WORLD FOREST</button>
-      <button type="button" role="tab" id="treeTab" aria-controls="treeView" aria-selected="false" data-view="tree">MY TREE</button>
+      <button type="button" role="tab" id="forestTab" aria-controls="forestView" aria-selected="false" data-view="forest">GIFT CHAINS</button>
+      <button type="button" role="tab" id="treeTab" aria-controls="treeView" aria-selected="false" data-view="tree">MY CHAIN</button>
       <button type="button" role="tab" id="pathTab" aria-controls="pathView" aria-selected="false" data-view="path">MY PATH</button>
       <button type="button" role="tab" id="ambassadorsTab" aria-controls="ambassadorsView" aria-selected="false" data-view="ambassadors">AMBASSADORS</button>
     </div>
     <div class="challenge-toolbar">
-      <label class="challenge-field">Find a shooter<input id="searchInput" type="search" placeholder="Name or country" autocomplete="off" aria-describedby="searchHelp"></label>
+      <label class="challenge-field">Find a participant<input id="searchInput" type="search" placeholder="Name or country" autocomplete="off" aria-describedby="searchHelp"></label>
       <label class="challenge-field">Choose a person<select id="personSelect" aria-label="Choose a demo participant"></select></label>
       <button id="shareView" type="button" class="challenge-soft-btn">Copy view link</button>
     </div>
     <p class="small challenge-hint" id="searchHelp">Demo profiles only. Search a name, choose a person, or select a branch.</p>
     <section id="mapView" class="challenge-view" role="tabpanel" aria-labelledby="mapTab">
-      <div class="challenge-view-intro"><h3>How far has the challenge travelled?</h3>
-      <p>Follow voluntarily reported cross-border invitations and device handovers, grouped by country. Lines are not shipping tracks. Fictional example data only.</p></div>
+      <div class="challenge-view-intro"><h3>How far has kindness travelled?</h3>
+      <p>Follow voluntarily reported gifts and device handovers by country. Lines are not shipping tracks. Fictional examples only.</p></div>
       <div class="map-filters">
         <label class="challenge-field">Connection type
-          <select id="mapType"><option value="all">All reported links</option><option value="invited">Challenge invitations</option><option value="gifted">New devices gifted</option><option value="passed">Own devices passed on</option></select>
+          <select id="mapType"><option value="all">All gifts and handovers</option><option value="gifted">New devices gifted</option><option value="passed">Own devices passed on</option></select>
         </label>
         <label class="challenge-field">Focus country
           <select id="mapCountry"><option value="all">All countries</option></select>
@@ -53,41 +53,41 @@
         <div class="map-zoom" role="group" aria-label="Map zoom"><button type="button" data-mapzoom="world" aria-pressed="true">WORLD</button><button type="button" data-mapzoom="europe" aria-pressed="false">EUROPE</button></div>
       </div>
       <div class="map-layout">
-        <div class="map-frame"><svg id="connectionsSvg" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="World map of aggregated international challenge links"></svg>
-          <div class="map-key"><span><i class="map-line invite"></i>Invitation</span><span><i class="map-line gift"></i>New gift</span><span><i class="map-line pass"></i>Passed on</span></div>
+        <div class="map-frame"><svg id="connectionsSvg" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="World map of international gifts"></svg>
+          <div class="map-key"><span><i class="map-line gift"></i>New gift</span><span><i class="map-line pass"></i>Passed on</span></div>
         </div>
         <aside id="mapInfo" class="map-info" aria-live="polite"></aside>
       </div>
       <div id="mapRoutes" class="map-routes" aria-live="polite"></div>
-      <p class="small">Countries are approximate centroids, not home addresses. These are invented examples to demonstrate navigation. When thousands join, routes will remain aggregated by country pair; individual genealogy stays in MY TREE / MY PATH.</p>
+      <p class="small">Countries are approximate centroids, not home addresses. These are fictional examples. The map shows country-level gift connections; individual journeys appear in MY CHAIN / MY PATH.</p>
     </section>
     <section id="forestView" class="challenge-view" role="tabpanel" aria-labelledby="forestTab" hidden>
-      <div class="challenge-view-intro"><h3>Independent beginnings</h3><p>People who discover TrapFan on their own start new trees. One forest can have thousands of roots.</p></div>
+      <div class="challenge-view-intro"><h3>Every gift has a beginning</h3><p>Anyone can start a gift chain by giving a device to someone else. Each reported handover can continue that chain.</p></div>
       <div id="forestGrid" class="forest-grid"></div>
     </section>
     <section id="treeView" class="challenge-view" role="tabpanel" aria-labelledby="treeTab" hidden>
-      <div class="challenge-view-intro"><h3 id="treeTitle">A challenge tree</h3><p>Warm links show reported gifts; blue links show invitations without a reported gift. Select any shooter to inspect the connection. Private handovers are not automatically tracked.</p></div>
-      <div class="tree-controls"><label for="treeRoot">Tree origin</label><select id="treeRoot"></select><span id="treeCount" class="small"></span></div>
+      <div class="challenge-view-intro"><h3 id="treeTitle">A gift chain</h3><p>Orange links show new gifts; green links show devices passed on. Select a participant to explore their gift journey. Private handovers are not automatically tracked.</p></div>
+      <div class="tree-controls"><label for="treeRoot">Chain origin</label><select id="treeRoot"></select><span id="treeCount" class="small"></span></div>
       <div class="tree-layout">
-        <div class="tree-scroll" tabindex="0" aria-label="Scrollable challenge genealogy"><svg id="treeSvg" role="img" aria-label="Interactive challenge genealogy" xmlns="http://www.w3.org/2000/svg"></svg></div>
+        <div class="tree-scroll" tabindex="0" aria-label="Scrollable gift chain"><svg id="treeSvg" role="img" aria-label="Interactive gift chain" xmlns="http://www.w3.org/2000/svg"></svg></div>
         <aside class="person-panel" id="personPanel" aria-live="polite"></aside>
       </div>
-      <p class="small tree-scale-note">For large forests, the live version will load one branch at a time. This prototype draws only a small demonstration tree.</p>
+      <p class="small tree-scale-note">This prototype shows a small fictional gift chain.</p>
     </section>
     <section id="pathView" class="challenge-view" role="tabpanel" aria-labelledby="pathTab" hidden>
-      <div class="challenge-view-intro"><h3>Where did my challenge come from?</h3><p>Follow a single person back to the first recorded member of the tree. Only voluntarily reported invitations and gifts appear here.</p></div>
+      <div class="challenge-view-intro"><h3>Where did my gift come from?</h3><p>Follow a gift back to the first recorded giver. Only voluntarily reported gifts and handovers appear here.</p></div>
       <div id="pathTrail" class="path-trail"></div><div id="pathSummary" class="path-summary"></div>
     </section>
     <section id="ambassadorsView" class="challenge-view" role="tabpanel" hidden aria-labelledby="ambassadorsTab"><div class="challenge-section-head"><div><h2 id="world-players-title">AMBASSADORS</h2><p id="world-players-note"></p></div><span class="demo-flag" data-world-demo hidden>DEMO</span></div><label class="challenge-field"><span id="player-search-label">Find an ambassador</span><input id="world-player-search" type="search" autocomplete="off"></label><div id="world-player-list" class="world-directory"></div></section>
-    <div class="legend" aria-label="Connection legend"><span><i class="legend-line gift"></i> Device gifted</span><span><i class="legend-line invite"></i> Challenge only</span><span><i class="legend-line pass"></i> Own device passed on</span><span><i class="legend-root"></i> Independent start</span></div>
+    <div class="legend" aria-label="Connection legend"><span><i class="legend-line gift"></i> Device gifted</span><span><i class="legend-line pass"></i> Own device passed on</span><span><i class="legend-root"></i> Independent start</span></div>
   </div>
 </section>
 <section class="challenge-hero" aria-labelledby="challenge-title">
   <div class="challenge-hero-copy">
-    <span class="pill">CHALLENGE FOREST · PUBLIC CONCEPT</span>
-    <h1 id="challenge-title">Try it.<br><em>Pass it on.</em></h1>
-    <p class="lead">A shooter challenges another. Try TrapFan first. If you enjoy it, you can gift a new device to a friend, pass along your own, or simply keep playing. No obligation. Every reported connection has its own story.</p>
-    <div class="btns"><a class="btn primary" id="world-hero-demo" href="challenge.html?demo=1">Explore the forest</a><a class="btn" href="#join">Pass on a challenge</a></div>
+    <span class="pill">GIFT CHAIN · PUBLIC CONCEPT</span>
+    <h1 id="challenge-title">Receive a gift.<br><em>Keep kindness going.</em></h1>
+    <p class="lead">Someone gave you TrapFan. Enjoy the gift. If you like it, pass your device on or give someone else a new one. Let kindness keep travelling. A gift never creates an obligation.</p>
+    <div class="btns"><a class="btn primary" id="world-hero-demo" href="challenge.html?demo=1">Explore Gift Chain</a><a class="btn" href="#join">Give a gift</a></div>
     <p class="small">An idea in development. No purchases or registrations are available on this page yet.</p>
   </div>
   <div class="challenge-hero-art" aria-hidden="true">
@@ -99,13 +99,13 @@
       <g fill="#f5f4e8" font-family="system-ui,sans-serif" font-weight="750" text-anchor="middle"><text x="240" y="40" font-size="17">A</text><text x="92" y="168" font-size="14">B</text><text x="388" y="168" font-size="14">C</text><text x="49" y="270" font-size="12">D</text><text x="143" y="270" font-size="12">E</text><text x="337" y="270" font-size="12">F</text><text x="431" y="270" font-size="12">G</text></g>
       <g fill="#ffb76b"><circle cx="175" cy="91" r="4"/><circle cx="304" cy="94" r="4"/><circle cx="116" cy="208" r="3"/></g>
     </svg>
-    <span class="challenge-art-caption">Every branch begins with a person.</span>
+    <span class="challenge-art-caption">Every gift begins with a kind gesture.</span>
   </div>
 </section>
-<section id="join" class="challenge-section challenge-join" aria-labelledby="join-title"><p class="eyebrow">THE GOODWILL CHAIN</p><h2 id="join-title">You don't have to buy.<br><em>You can just play.</em></h2><p class="lead">Try a device. If you like it, you can buy a ready-to-play one for a friend, hand over your own, or just tell someone about the game. All three are welcome, and none is required. If buying a new device, arrange payment and shipping privately with the seller.</p>
-  <div class="cards challenge-steps"><div class="card"><p class="number">01 · CHALLENGE</p><h3>Invite a person</h3><p>Send a friendly challenge through email or Facebook. They can say yes, no, or simply try it.</p></div><div class="card"><p class="number">02 · SHARE (OPTIONAL)</p><h3>New or passed on</h3><p>Buy a ready-to-play board for a friend, pass on your own, or invite them to get one themselves. No purchase is required.</p></div><div class="card"><p class="number">03 · GROW</p><h3>Leave a trace, if you wish</h3><p>Tell us who challenged whom so the forest can grow. Private handovers we never hear about stay outside the public tree.</p></div></div>
-  <div class="challenge-message"><div><h3>Start with a message.</h3><p>Copy an invitation and send it using your own email or Facebook account. No public address forms.</p></div><div class="challenge-message-actions"><button type="button" class="btn primary" id="copyInvite">Copy challenge invitation</button><button type="button" class="btn" id="copyGift">Copy gift request</button></div></div>
-  <p class="small">The forest will show only voluntarily reported connections, not every device handover. Preview only: there is no checkout, personal-data collection or official challenge registration yet. <a href="https://github.com/lit-u/trappunk/discussions">Project Discussions</a></p><p class="small" id="copyStatus" role="status" aria-live="polite"></p>
+<section id="join" class="challenge-section challenge-join" aria-labelledby="join-title"><p class="eyebrow">THE GOODWILL CHAIN</p><h2 id="join-title">A gift is a joy.<br><em>Let it travel further.</em></h2><p class="lead">Receive a gift and enjoy it. If TrapFan brings you joy, give your own device to someone else or buy a new one as a gift when available. No one owes a gift in return.</p>
+  <div class="cards challenge-steps"><div class="card"><p class="number">01 · RECEIVE</p><h3>Enjoy your gift</h3><p>Someone thought of you. Try TrapFan and enjoy the gift at your own pace.</p></div><div class="card"><p class="number">02 · GIVE</p><h3>Give joy to someone else</h3><p>Pass on your own device or buy a new gift for someone else when available. Giving is voluntary.</p></div><div class="card"><p class="number">03 · CONTINUE</p><h3>Keep kindness going</h3><p>If you wish, report the gift with the recipient's permission when the service opens. Private gifts can stay private.</p></div></div>
+  <div class="challenge-message"><div><h3>Send a kind message.</h3><p>Copy a gift message for the recipient. Send it privately yourself. No public address forms.</p></div><div class="challenge-message-actions"><button type="button" class="btn primary" id="copyInvite">Copy gift message</button><button type="button" class="btn" id="copyGift">Copy purchase enquiry</button></div></div>
+  <p class="small">The Gift Chain will show only voluntarily reported gifts with permission. This page is a concept preview: no checkout, gift registration or public personal data collection is available yet. <a href="https://github.com/lit-u/trappunk/discussions">Project Discussions</a></p><p class="small" id="copyStatus" role="status" aria-live="polite"></p>
 </section>
 </div>
 <section id="world-clubs" class="world-panel" hidden aria-labelledby="world-clubs-title"><div class="challenge-section-head"><div><h2 id="world-clubs-title">WORLD ETRAP CLUBS</h2><p id="world-clubs-note"></p></div><span class="demo-flag" data-world-demo hidden>DEMO</span></div><label class="challenge-field" id="world-club-search-field" hidden><span id="club-search-label">Find a club</span><input id="world-club-search" type="search" autocomplete="off"></label><div id="world-club-list" class="world-directory"></div></section>
@@ -120,27 +120,141 @@
 <div id="competition-overview" class="world-directory" hidden></div>
 <div id="competition-challenges" hidden><div id="world-challenge-list" class="world-directory"></div><form id="world-challenge-form" class="world-challenge-form"><h3 id="world-draft-title">Challenge a club</h3><label class="challenge-field"><span id="world-from-label">From</span><select id="world-from"></select></label><label class="challenge-field"><span id="world-to-label">To</span><select id="world-to"></select></label><label class="challenge-field"><span id="world-format-label">Format</span><select id="world-format"><option>x2</option><option>x1+1</option><option selected>x3</option><option>x5</option></select></label><label class="challenge-field"><span id="world-category-label">Category</span><select id="world-category"><option>MASTER</option><option selected>PRO</option><option>FAN</option><option>FUNNY</option></select></label><button class="btn primary" id="world-create" type="submit">Preview challenge</button><p id="world-draft-status" class="small" role="status"></p></form></div></section>
 </main>
-<footer class="footer"><div class="wrap foot"><div><strong>TrapFan</strong> · Olympic Trap Gyro Simulator<br>Independent project, not affiliated with IOC or ISSF.</div><div class="links"><a class="footer-community" href="https://www.facebook.com/groups/2676032672838386" target="_blank" rel="noopener noreferrer" aria-label="Trap Fans Club – Facebook"><span class="footer-fb-icon" aria-hidden="true">f</span>Trap Fans Club</a><a href="mailto:info@trapfan.com">info@trapfan.com</a><a href="/docs/index.html">DOCS</a><a href="/challenge.html">Challenge Forest</a><a href="/privacy.html#en" data-lang="en">Privacy</a><a href="/privacy.html#lt" data-lang="lt" hidden>Privatumas</a></div></div></footer>
-<script type="application/json" id="demoData">[
-{"id":"alex","name":"Alex","country":"Lithuania","origin":"independent","invitedBy":null,"giftFrom":null,"status":"recorded","score":"23/25"},
-{"id":"olivia","name":"Olivia","country":"Poland","invitedBy":"alex","giftFrom":"alex","status":"recorded","score":"24/25"},
-{"id":"simas","name":"Simas","country":"Lithuania","invitedBy":"alex","giftFrom":"alex","status":"accepted","score":null},
-{"id":"mark","name":"Mark","country":"Germany","invitedBy":"alex","giftFrom":null,"status":"recorded","score":"21/25"},
-{"id":"emma","name":"Emma","country":"Latvia","invitedBy":"simas","giftFrom":"simas","status":"delivered","score":null},
-{"id":"tomas","name":"Tomas","country":"Estonia","invitedBy":"simas","giftFrom":null,"status":"recorded","score":"19/25"},
-{"id":"lucas","name":"Lucas","country":"France","invitedBy":"olivia","giftFrom":"olivia","status":"invited","score":null},
-{"id":"anna","name":"Anna","country":"Spain","invitedBy":"mark","giftFrom":"mark","status":"recorded","score":"22/25"},
-{"id":"noah","name":"Noah","country":"United Kingdom","invitedBy":"mark","giftFrom":"anna","status":"accepted","score":null},
-{"id":"ruta","name":"Rūta","country":"Latvia","origin":"independent","invitedBy":null,"giftFrom":null,"status":"recorded","score":"20/25"},
-{"id":"kai","name":"Kai","country":"Finland","invitedBy":"ruta","giftFrom":"ruta","status":"accepted","score":null},
-{"id":"mina","name":"Mina","country":"Denmark","origin":"independent","invitedBy":null,"giftFrom":null,"status":"accepted","score":null},
-{"id":"theo","name":"Theo","country":"Netherlands","invitedBy":"mina","giftFrom":null,"status":"invited","score":null},
-{"id":"maya","name":"Maya","country":"United States","invitedBy":"noah","giftFrom":"noah","status":"recorded","score":"20/25"},
-{"id":"akira","name":"Akira","country":"Japan","invitedBy":"olivia","giftFrom":null,"status":"accepted","score":null},
-{"id":"sofia","name":"Sofia","country":"Brazil","invitedBy":"lucas","giftFrom":"lucas","status":"delivered","score":null},
-{"id":"nomsa","name":"Nomsa","country":"South Africa","invitedBy":"anna","giftFrom":null,"passedOnFrom":"anna","status":"accepted","score":null},
-{"id":"lucy","name":"Lucy","country":"Australia","invitedBy":"kai","giftFrom":null,"status":"recorded","score":"18/25"}
-]</script>
+<footer class="footer"><div class="wrap foot"><div><strong>TrapFan</strong> · Olympic Trap Gyro Simulator<br>Independent project, not affiliated with IOC or ISSF.</div><div class="links"><a class="footer-community" href="https://www.facebook.com/groups/2676032672838386" target="_blank" rel="noopener noreferrer" aria-label="Trap Fans Club – Facebook"><span class="footer-fb-icon" aria-hidden="true">f</span>Trap Fans Club</a><a href="mailto:info@trapfan.com">info@trapfan.com</a><a href="/docs/index.html">DOCS</a><a href="/challenge.html">Gift Chain</a><a href="/privacy.html#en" data-lang="en">Privacy</a><a href="/privacy.html#lt" data-lang="lt" hidden>Privatumas</a></div></div></footer>
+<script type="application/json" id="demoData">
+[
+  {
+    "id": "alex",
+    "name": "Alex",
+    "country": "Lithuania",
+    "origin": "independent",
+    "giftFrom": null,
+    "status": "started"
+  },
+  {
+    "id": "olivia",
+    "name": "Olivia",
+    "country": "Poland",
+    "giftFrom": "alex",
+    "status": "received"
+  },
+  {
+    "id": "simas",
+    "name": "Simas",
+    "country": "Lithuania",
+    "giftFrom": "alex",
+    "status": "received"
+  },
+  {
+    "id": "mark",
+    "name": "Mark",
+    "country": "Germany",
+    "giftFrom": null,
+    "status": "started"
+  },
+  {
+    "id": "emma",
+    "name": "Emma",
+    "country": "Latvia",
+    "giftFrom": "simas",
+    "status": "received"
+  },
+  {
+    "id": "tomas",
+    "name": "Tomas",
+    "country": "Estonia",
+    "giftFrom": null,
+    "status": "started"
+  },
+  {
+    "id": "lucas",
+    "name": "Lucas",
+    "country": "France",
+    "giftFrom": "olivia",
+    "status": "received"
+  },
+  {
+    "id": "anna",
+    "name": "Anna",
+    "country": "Spain",
+    "giftFrom": "mark",
+    "status": "received"
+  },
+  {
+    "id": "noah",
+    "name": "Noah",
+    "country": "United Kingdom",
+    "giftFrom": "anna",
+    "status": "received"
+  },
+  {
+    "id": "ruta",
+    "name": "Rūta",
+    "country": "Latvia",
+    "origin": "independent",
+    "giftFrom": null,
+    "status": "started"
+  },
+  {
+    "id": "kai",
+    "name": "Kai",
+    "country": "Finland",
+    "giftFrom": "ruta",
+    "status": "received"
+  },
+  {
+    "id": "mina",
+    "name": "Mina",
+    "country": "Denmark",
+    "origin": "independent",
+    "giftFrom": null,
+    "status": "started"
+  },
+  {
+    "id": "theo",
+    "name": "Theo",
+    "country": "Netherlands",
+    "giftFrom": null,
+    "status": "started"
+  },
+  {
+    "id": "maya",
+    "name": "Maya",
+    "country": "United States",
+    "giftFrom": "noah",
+    "status": "received"
+  },
+  {
+    "id": "akira",
+    "name": "Akira",
+    "country": "Japan",
+    "giftFrom": null,
+    "status": "started"
+  },
+  {
+    "id": "sofia",
+    "name": "Sofia",
+    "country": "Brazil",
+    "giftFrom": "lucas",
+    "status": "received"
+  },
+  {
+    "id": "nomsa",
+    "name": "Nomsa",
+    "country": "South Africa",
+    "giftFrom": null,
+    "passedOnFrom": "anna",
+    "status": "received"
+  },
+  {
+    "id": "lucy",
+    "name": "Lucy",
+    "country": "Australia",
+    "giftFrom": null,
+    "status": "started"
+  }
+]
+</script>
 <script src="assets/challenge.js" defer></script>
 <script src="assets/challenge-map.js" defer></script>
 <script src="assets/challenge-world.js" defer></script>

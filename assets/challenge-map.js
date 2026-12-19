@@ -37,7 +37,7 @@
 
   const reports = [];
   for (const person of people) {
-    for (const [field, kind] of [["invitedBy","invited"],["giftFrom","gifted"],["passedOnFrom","passed"]]) {
+    for (const [field, kind] of [["giftFrom","gifted"],["passedOnFrom","passed"]]) {
       const source = byId.get(person[field]);
       if (!source || source.country === person.country || !countries[source.country] || !countries[person.country]) continue;
       reports.push({ from: source.country, to: person.country, kind, who: person.id });
@@ -114,8 +114,8 @@
       const pt = projection(name);
       const n = people.filter(p => p.country === name).length;
       const selected = name === focus;
-      const g = node("g",{role:"button",tabindex:"0","aria-label":name+", "+n+" demo shooter"+(n===1?"":"s")+". Focus country.",style:"cursor:pointer"});
-      g.append(node("title",{},name+" · "+n+" demo shooter"+(n===1?"":"s")));
+      const g = node("g",{role:"button",tabindex:"0","aria-label":name+", "+n+" demo participant"+(n===1?"":"s")+". Focus country.",style:"cursor:pointer"});
+      g.append(node("title",{},name+" · "+n+" demo participant"+(n===1?"":"s")));
       g.append(node("circle",{cx:pt.x,cy:pt.y,r:selected?11:7+Math.sqrt(n),fill:selected?"#ffd190":"#9ee5b9",opacity:".22"}));
       g.append(node("circle",{cx:pt.x,cy:pt.y,r:selected?5.8:4.3,fill:selected?"#ffd190":"#d1f6d3",stroke:"#0e343a","stroke-width":"1.6"}));
       if(selected){
@@ -135,11 +135,11 @@
       htmlNode("h3","",panelHeadline),htmlNode("strong","map-info-value",String(total)),
       htmlNode("p","", "reported cross-border link"+(total===1?"":"s")+" shown"));
     if(focus !== "all"){
-      $info.append(htmlNode("p","",people.filter(p=>p.country===focus).length+" demo shooters in "+focus+"."));
+      $info.append(htmlNode("p","",people.filter(p=>p.country===focus).length+" demo participants in "+focus+"."));
       const button=htmlNode("button","challenge-soft-btn","Show all countries");
       button.type="button";button.addEventListener("click",()=>{$country.value="all";render()});
       $info.append(button);
-    }else $info.append(htmlNode("p","",pc+" countries in the demo dataset. Links can include both an invitation and a device gift."));
+    }else $info.append(htmlNode("p","",pc+" countries in the demo dataset. Links show gifts and handovers only."));
     $info.append(htmlNode("p","map-note","Only reported links. The real chain may be larger than this map."));
     $routes.replaceChildren(htmlNode("h4","","Reported country-to-country routes"));
     if(!list.length){

@@ -19,13 +19,13 @@
     const k = s.trim();
     const exact = has(page,k) ? page[k] : has(dict.common,k) ? dict.common[k] : has(dict.extra,k) ? dict.extra[k] : null;
     if (exact !== null) return s.replace(k, exact);
-    // Only generated Challenge Forest labels reach these patterns. Never change IDs, scores or country keys.
+    // Only generated Gift Chain labels reach these patterns. Never change IDs, scores or country keys.
     let v = k;
-    v = v.replace(/^(.+)'s challenge tree$/, "$1 – iššūkių medis")
-         .replace(/^(.+)'s [Tt]ree$/, "$1 – medis")
+    v = v.replace(/^(.+)'s gift chain$/, "$1 – dovanų grandinė")
+         .replace(/^(.+)'s [Cc]hain$/, "$1 – grandinė")
          .replace(/^(.+)'s story$/, "$1 – istorija")
-         .replace(/^(\d+) connected shooters in this example$/, "Dalyvių šiame pavyzdyje: $1")
-         .replace(/ · (\d+) shooters$/, " · dalyvių: $1")
+         .replace(/^(\d+) connected people in this example$/, "Dalyvių šiame pavyzdyje: $1")
+         .replace(/ · (\d+) people$/, " · dalyvių: $1")
          .replace(/^Score:? (\d+\/\d+)$/, "Rezultatas: $1")
          .replace(/^GENERATION (\d+)$/, "$1 KARTA")
          .replace(/^Generation (\d+) of (.+?)'s tree\. /, "$2 – $1 karta. ")
@@ -34,9 +34,9 @@
          .replace(/No device transfer reported\. /, "Apie perdavimą nepranešta. ")
          .replace(/Direct descendants: (\d+)\./, "Dalyvių šakoje: $1.")
          .replace(/^reported cross-border links? shown$/, "rodomi pranešti tarptautiniai ryšiai")
-         .replace(/^(\d+) demo shooters in (.+)\.$/, "$2 · demonstracinių dalyvių: $1")
-         .replace(/^(\d+) countries in the demo dataset\. Links can include both an invitation and a device gift\.$/, "Šalių demonstracijoje: $1. Ryšiai gali apimti kvietimą ir įrenginio dovaną.")
-         .replace(/(\d+) demo shooters?/g, "dalyvių: $1")
+         .replace(/^(\d+) demo participants in (.+)\.$/, "$2 · demonstracinių dalyvių: $1")
+         .replace(/^(\d+) countries in the demo dataset\. Links show gifts and handovers only\.$/, "Šalių demonstracijoje: $1. Ryšiai rodo tik dovanas ir perdavimus.")
+         .replace(/(\d+) demo participants?/g, "dalyvių: $1")
          .replace(/\. Select participant\.$/, ". Pasirinkti dalyvį.")
          .replace(/\. Focus country\.$/, ". Pasirinkti šalį.");
     if (v.includes(" · ") || v.includes(" → ") || v.includes("dalyvių:") || v.includes("Pasirinkti")) {

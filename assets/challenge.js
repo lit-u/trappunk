@@ -6,7 +6,7 @@
   const country = window.tfCountry || (value => value);
   const people = JSON.parse($("demoData").textContent);
   const byId = new Map(people.map((person) => [person.id, person]));
-  const statusLabels = { invited: "Challenge sent", accepted: "Accepted", delivered: "Device received", recorded: "Result recorded" };
+  const statusLabels = { received: "Gift received", started: "Chain started" };
   const params = new URLSearchParams(window.location.search);
   // Only an explicit demo or an existing legacy demo deep link may show fixtures.
   const demo = params.get("demo") === "1" || (params.get("demo") !== "0" &&
@@ -24,7 +24,6 @@
   let activeView = ["profiles","players","ambassadors"].includes(params.get("section")) ? "ambassadors" : ["map", "forest", "tree", "path", "ambassadors"].includes(params.get("view")) ? params.get("view") : "map";
 
   function parentOf(person) {
-    if (person.invitedBy && byId.has(person.invitedBy)) return person.invitedBy;
     if (person.giftFrom && byId.has(person.giftFrom)) return person.giftFrom;
     if (person.passedOnFrom && byId.has(person.passedOnFrom)) return person.passedOnFrom;
     return null;
@@ -36,7 +35,7 @@
   });
   const roots = people.filter((person) => parentOf(person) === null);
   const countryCount = new Set(people.map((person) => person.country)).size;
-  const giftedCount = people.filter((person) => person.giftFrom).length;
+  const giftedCount = people.filter((person) => person.giftFrom || person.passedOnFrom).length;
 
   function ancestry(id) {
     const result = [];
@@ -89,7 +88,7 @@
     render();
   }
   function renderStats() {
-    $("statShooters").textContent = String(people.length);
+    $("statPeople").textContent = String(people.length);
     $("statTrees").textContent = String(roots.length);
     $("statCountries").textContent = String(countryCount);
     $("statGifts").textContent = String(giftedCount);
@@ -104,7 +103,7 @@
     roots.forEach((person) => {
       const opt = document.createElement("option");
       opt.value = person.id;
-      opt.textContent = t(person.name + "'s tree");
+      opt.textContent = t(person.name + "'s chain");
       rootSelect.append(opt);
     });
   }
@@ -135,20 +134,20 @@
       card.type = "button";
       const topline = el("div", "forest-topline");
       topline.append(el("span", "", "INDEPENDENT START"), el("span", "", "●"));
-      card.append(topline, miniTree(), el("strong", "", root.name + "'s Tree"));
-      card.append(el("span", "forest-meta", root.country + " · " + (descendants(root.id) + 1) + " shooters"));
-      card.append(el("span", "forest-visit", "Explore this tree →"));
+      card.append(topline, miniTree(), el("strong", "", root.name + "'s chain"));
+      card.append(el("span", "forest-meta", root.country + " · " + (descendants(root.id) + 1) + " people"));
+      card.append(el("span", "forest-visit", "Explore this chain →"));
       card.addEventListener("click", () => selectPerson(root.id, "tree"));
       grid.append(card);
     }
-    if (!matches.length) grid.append(el("p", "forest-empty", "No demo trees match that search. Try a different name or country."));
+    if (!matches.length) grid.append(el("p", "forest-empty", "No demo gift chains match that search. Try another name or country."));
   }
   function drawTree() {
     const root = byId.get(rootFor(selectedId));
     const svg = $("treeSvg");
     svg.replaceChildren();
-    $("treeTitle").textContent = t(root.name + "'s challenge tree");
-    $("treeCount").textContent = t((descendants(root.id) + 1) + " connected shooters in this example");
+    $("treeTitle").textContent = t(root.name + "'s gift chain");
+    $("treeCount").textContent = t((descendants(root.id) + 1) + " connected people in this example");
     $("treeRoot").value = root.id;
 
     const visible = new Map();
@@ -216,8 +215,8 @@
       g.append(svgEl("text", { x: xy.x - 39, y: xy.y - 12, fill: "#f4faf7", "font-size": "15", "font-weight": "750" }, name));
       g.append(svgEl("text", { x: xy.x - 70, y: xy.y + 15, fill: "#b1cbd0", "font-size": "11.5" },
         country(person.country).length > 21 ? country(person.country).slice(0, 19) + "…" : country(person.country)));
-      const note = person.score ? "Score " + person.score : statusLabels[person.status] || "Participant";
-      g.append(svgEl("text", { x: xy.x - 70, y: xy.y + 32, fill: person.score ? "#ffcb86" : "#a4dfbf", "font-size": "11", "font-weight": "650" }, note));
+      const note = statusLabels[person.status] || "Participant";
+      g.append(svgEl("text", { x: xy.x - 70, y: xy.y + 32, fill: "#a4dfbf", "font-size": "11", "font-weight": "650" }, note));
       g.addEventListener("click", () => selectPerson(person.id, "tree"));
       g.addEventListener("keydown", (event) => {
         if (event.key === "Enter" || event.key === " ") { event.preventDefault(); selectPerson(person.id, "tree"); }
@@ -242,14 +241,12 @@
       row.append(el("dt", "", label), el("dd", "", value));
       dl.append(row);
     }
-    detail("Challenge status", statusLabels[person.status] || "Joined");
-    detail("Invited by", person.invitedBy && byId.has(person.invitedBy) ? byId.get(person.invitedBy).name : "Independent start");
+    detail("Gift status", statusLabels[person.status] || "Joined");
     detail("New device gifted by", person.giftFrom && byId.has(person.giftFrom) ? byId.get(person.giftFrom).name : "Not reported");
     if (person.passedOnFrom && byId.has(person.passedOnFrom)) detail("Own device passed on by", byId.get(person.passedOnFrom).name);
-    detail("Score", person.score || "No result recorded");
-    detail("People in their branch", String(descendants(person.id)));
+    detail("People reached", String(descendants(person.id)));
     panel.append(dl);
-    const button = el("button", "challenge-soft-btn", "Follow this person's path");
+    const button = el("button", "challenge-soft-btn", "Follow the gift's path");
     button.type = "button";
     button.addEventListener("click", () => { activeView = "path"; render(); });
     panel.append(button);
@@ -264,13 +261,12 @@
         const previous = path[i - 1];
         const given = member.giftFrom === previous.id;
         const passed = member.passedOnFrom === previous.id;
-        const join = el("div", "path-connector" + (given || passed ? "" : " invite"), passed ? "PASS ON →" : (given ? "GIFT →" : "INVITE →"));
+        const join = el("div", "path-connector" + (given || passed ? "" : " invite"), passed ? "PASS ON →" : "GIFT →");
         trail.append(join);
       }
       const card = el("div", "path-card" + (member.id === person.id ? " current" : ""));
-      card.append(el("span", "path-index", i === 0 ? "TREE ORIGIN" : "GENERATION " + (i + 1)));
+      card.append(el("span", "path-index", i === 0 ? "CHAIN ORIGIN" : "GENERATION " + (i + 1)));
       card.append(el("strong", "", member.name), el("small", "", member.country));
-      if (member.score) card.append(el("small", "", "Score: " + member.score));
       trail.append(card);
     });
     const summary = $("pathSummary");
@@ -281,7 +277,7 @@
       ? "New device gifted by " + byId.get(person.giftFrom).name + ". "
       : "No device transfer reported. ";
     summary.append(el("p", "", "Generation " + path.length + " of " + path[0].name +
-      "'s tree. " + note + "Direct descendants: " + descendants(person.id) + "."));
+      "'s chain. " + note + "Direct descendants: " + descendants(person.id) + "."));
     summary.append(el("p", "", "Click a person below to follow another path:"));
     const list = el("div", "path-descendants");
     const direct = children.get(person.id) || [];
@@ -322,7 +318,7 @@
       input.select();
       try {
         if (document.execCommand("copy")) inform("Copied. Paste it into a private message.");
-        else inform("Copy was blocked. Please select the invitation text and copy it manually.");
+        else inform("Copy was blocked. Copy the gift message manually.");
       } catch (error) { inform("Copy was blocked. Please copy the message manually."); }
       input.remove();
     }
@@ -346,10 +342,10 @@
   $("shareView").addEventListener("click", () => copyText(window.location.href));
   }
   $("copyInvite").addEventListener("click", () => copyText(
-    "I challenge you to try Olympic Trap with TrapFan! Can you beat my score? Try it first. If you enjoy it, give your device to a friend, buy a ready-to-play one for someone else, or simply invite them to try. Nothing is required. If you want, tell us who challenged whom so the chain appears in our forest. Explore: https://trapfan.com/challenge.html"
+    "This TrapFan is a gift for you. Enjoy it! If it brings you joy, you can pass your device on or give someone else a new one. Let's keep kindness going, without any obligation. Gift Chain: https://trapfan.com/challenge.html"
   ));
   $("copyGift").addEventListener("click", () => copyText(
-    "Hello! I'd like to buy a ready-to-play TrapFan device as a gift for another shooter. Could you tell me the total price, including shipping, and how payment works? The recipient can send their delivery details directly to you privately."
+    "Hello! I'd like to give someone a ready-to-play TrapFan. Is it available, and what is the total price including shipping and payment procedure? The recipient can share delivery details privately."
   ));
   if (demo) render();
 })();
