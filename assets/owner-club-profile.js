@@ -23,7 +23,7 @@
  $("owner-club-open").onclick=()=>{if(busy||!data)return;const c=data.club;$("owner-club-name").value=c?.name||"TrapFan Club";$("owner-club-city").value=c?.city||"";emblem=c?.emblem||"alien";theme=c?.theme||"violet";$("owner-club-consent-row").hidden=!!c;$("owner-club-consent").required=!c;$("owner-club-consent").checked=false;$("owner-club-form").hidden=false;window.TrapClubAvatar?.reset();picks();};
  $("owner-club-cancel").onclick=()=>{$("owner-club-form").hidden=true;window.TrapClubAvatar?.reset();};
  $("owner-club-form").onsubmit=async e=>{e.preventDefault();if(busy||!data||!token)return;busy=true;$("owner-club-save").disabled=true;const g=generation;
-  try{const b={action:data.club?"edit":"create",name:$("owner-club-name").value,city:$("owner-club-city").value,country:data.club?.country||"",emblem,theme};if(b.action==="create")b.consent=$("owner-club-consent").checked;const r=await request(b);if(g!==generation)return;data=r;$("owner-club-form").hidden=true;window.TrapClubAvatar?.reset();status("Išsaugota.","Saved.");render();}
+  try{const b={action:data.club?"edit":"create",name:$("owner-club-name").value,city:$("owner-club-city").value,country:data.club?.country||"",emblem,theme};if(b.action==="create")b[state?.profile?.youthPilot?"consent":"adult"]=$("owner-club-consent").checked;const r=await request(b);if(g!==generation)return;data=r;$("owner-club-form").hidden=true;window.TrapClubAvatar?.reset();status("Išsaugota.","Saved.");render();}
   catch{if(g===generation)status("Nepavyko išsaugoti. Bandyk dar kartą.","Could not save. Try again.");}
   finally{busy=false;$("owner-club-save").disabled=false;}
  };
