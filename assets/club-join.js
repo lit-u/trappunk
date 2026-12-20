@@ -7,7 +7,7 @@
  const u=new URLSearchParams(location.hash.slice(1)),invite=u.get("invite")||"";
  if(location.hash)history.replaceState(null,"",location.pathname+location.search);
  const KEY="trapfan-participant-recovery-v1";let credential=null;try{credential=localStorage.getItem(KEY);}catch{}
- const valid=v=>typeof v==="string"&&/^[a-f0-9]{64}$/.test(v);
+ const valid=v=>typeof v==="string"&&/^[a-f0-9]{64}$/.test(v),validCredential=v=>typeof v==="string"&&/^(?:s1_)?[a-f0-9]{64}$/.test(v);
  $("join-title").textContent=T("Klubo kvietimas","Club invitation");$("join-profile").textContent=T("PROFILIAI","PROFILES");$("join-profile").href="/me?lang="+lang;$("join-world").href="/challenge.html?section=clubs&lang="+lang;
  $("join-label").textContent=T("Kvietimo kodas","Invitation code");$("join-submit").textContent=T("Priimti kvietimą","Accept invitation");
  $("join-note").textContent=T("Kvietimas skirtas jau patvirtintam profiliui. Vieša registracija dar uždaryta.","An invitation requires an already approved profile. Public registration is not open yet.");
@@ -33,7 +33,7 @@
  }catch{$("join-status").textContent=T("Registracija nepavyko. Patikrink kvietimą arba pasirink kitą Nick. Esamas profilis nekeičiamas.","Registration failed. Check your invitation or choose another Nick. Existing profiles are not changed.");}
  finally{button.disabled=false;}
  };
- if(!valid(credential)){if(credential){$("join-status").textContent=T("Pirmiausia naudok pagrindinį profilio atkūrimo raktą.","Use your primary profile recovery key first.");return;}void offerRegistration().then(ok=>{if(!ok)$("join-status").textContent=T("Reikalingas galiojantis klubo kvietimas.","A valid club invitation is required.");});return;}
+ if(!validCredential(credential)){if(credential){$("join-status").textContent=T("Pirmiausia naudok pagrindinį profilio atkūrimo raktą.","Use your primary profile recovery key first.");return;}void offerRegistration().then(ok=>{if(!ok)$("join-status").textContent=T("Reikalingas galiojantis klubo kvietimas.","A valid club invitation is required.");});return;}
  (async()=>{try{const r=await call({action:"memberships"});draw(r.memberships);$("join-form").hidden=false;if(valid(invite))$("join-invite").value=invite;}catch{if(!await offerRegistration())$("join-status").textContent=T("Profilis dar neturi leidimo prisijungti prie klubo arba kvietimai nepasiekiami.","This profile is not yet approved to join a club, or invitations are unavailable.");}})();
  $("join-form").onsubmit=async e=>{e.preventDefault();const code=$("join-invite").value.trim();if(!valid(code)){$("join-status").textContent=T("Netinkamas kvietimo kodas.","Invalid invitation code.");return;}$("join-submit").disabled=true;
   try{const r=await call({action:"redeem",invite:code});draw(r.memberships);$("join-invite").value="";$("join-form").hidden=true;$("join-status").textContent=T("Narystė patvirtinta.","Membership confirmed.");}

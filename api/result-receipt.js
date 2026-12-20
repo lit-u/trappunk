@@ -1,8 +1,8 @@
 "use strict";
 const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,loadPublicResults,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
-const {connectEnabled}=require("../lib/profile-connect.cjs");
+const {connectEnabled,isSession,accessHash,resolveHash}=require("../lib/profile-connect.cjs");
 const {withTransaction}=require("../lib/result-receipt-db.cjs");
-const {restrictedPilot,pilotEnabled,pilotAuthorized,hashToken}=require("../lib/participant-registration.cjs");
+const {restrictedPilot,pilotEnabled,pilotAuthorized,pilotAuthorizedHash,hashToken}=require("../lib/participant-registration.cjs");
 const {qrAccess,qrSignup,clubAccess,youthAccess,youthSignup,youthPublic}=require("../lib/qr-signup.cjs");
 function enabled(){return pilotEnabled(process.env,"TF_RESULT_RECEIPTS_ENABLED");}
 function sameOrigin(req){
@@ -30,6 +30,7 @@ module.exports=async function handler(req,res){
       throw Error("body");
     if(!["inspect","claim","profile","updateProfile","publicProfile","publicResults","withdrawYouth"].includes(body.action))throw Error("action");
   }catch{return res.status(400).json({error:"invalid_request"});}
+  const linked=isSession(body.recoveryToken);
   let db,invited=false,anonymous=false,publicAccount=false,youthAccount=false;const signup=qrSignup(process.env),qr=qrAccess(process.env),club=clubAccess(process.env);
   try{
     // Current physical pilot keys cannot be authenticated by the site. Show
@@ -49,7 +50,7 @@ module.exports=async function handler(req,res){
         if(signup&&body.action==="inspect"&&body.recoveryToken==null)anonymous=true;
         else{
           if(!club&&!qr&&!youth)return res.status(403).json({error:"pilot_invite"});
-          try{hashToken(body.recoveryToken);invited=true;}catch{return res.status(403).json({error:"pilot_invite"});}
+          try{if(linked&&!connectEnabled(process.env))throw Error();accessHash(body.recoveryToken);invited=true;}catch{return res.status(403).json({error:"pilot_invite"});}
         }
       }
       if(body.action==="updateProfile"&&((body.isPublic!==false&&!(publicEnabled&&body.isPublic===true)) ||
@@ -66,11 +67,12 @@ module.exports=async function handler(req,res){
     db=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});
     await db.connect();
     const response=await withTransaction(db,async tx=>{
-      let allowed=false,qrAllowed=false;
+      let allowed=false,qrAllowed=false,rootHash=null;
+      if(restricted&&linked&&body.action!=="publicProfile"){try{rootHash=await resolveHash(db,process.env,body.recoveryToken);}catch{throw new ReceiptError("pilot_invite",403);}if(pilotAuthorizedHash(process.env,rootHash))invited=false;}
       if(restricted&&body.action==="publicProfile")return loadPublicProfile(tx,body.handle);
       publicAccount=publicEnabled&&!invited&&!anonymous;
-      if(invited){const hash=hashToken(body.recoveryToken);qrAllowed=qr&&await tx.qrAllowed(hash);youthAccount=!qrAllowed&&youth&&await tx.youthAllowed(hash);allowed=qrAllowed||youthAccount||(club&&await tx.invitedAllowed(hash));publicAccount=youthAccount?youthVisible:publicEnabled&&qrAllowed;
-        if(!allowed&&!(signup&&["inspect","claim"].includes(body.action)))throw new ReceiptError("pilot_invite",403);}
+      if(invited){const hash=rootHash||hashToken(body.recoveryToken);qrAllowed=qr&&await tx.qrAllowed(hash);youthAccount=!qrAllowed&&youth&&await tx.youthAllowed(hash);allowed=qrAllowed||youthAccount||(club&&await tx.invitedAllowed(hash));publicAccount=youthAccount?youthVisible:publicEnabled&&qrAllowed;
+        if(!allowed&&(linked||!(signup&&["inspect","claim"].includes(body.action))))throw new ReceiptError("pilot_invite",403);}
       if((anonymous||invited&&!allowed)&&body.action==="inspect"){
         if(invited&&await tx.member(hashToken(body.recoveryToken)))throw new ReceiptError("pilot_invite",403);
         const response=await inspect(tx,body.token,null);
@@ -82,7 +84,7 @@ module.exports=async function handler(req,res){
         youthAccount=body.ageGroup==="15+"&&youthOpen;publicAccount=youthAccount?youthVisible:publicEnabled&&qr;return claim(tx,body,{qrSignup:true,denyExisting:true,youthSignup:youthOpen});
       }
       if(restricted&&body.action==="updateProfile"&&!youthAccount&&body.card&&Object.hasOwn(body.card,"ageGroup")&&(invited||body.card.ageGroup!=null)&&!require("../assets/profile-age-groups.js").adult(body.card.ageGroup))throw new ReceiptError("pilot_private",403);
-      if(body.action==="withdrawYouth"){if(!youthAccount||Object.keys(body).some(k=>!["action","recoveryToken"].includes(k)))throw new ReceiptError("pilot_invite",403);return {withdrawn:await tx.withdrawYouth(hashToken(body.recoveryToken))};}
+      if(body.action==="withdrawYouth"){if(!youthAccount||Object.keys(body).some(k=>!["action","recoveryToken"].includes(k)))throw new ReceiptError("pilot_invite",403);return {withdrawn:await tx.withdrawYouth(rootHash||hashToken(body.recoveryToken))};}
       if(body.action==="inspect")return inspect(tx,body.token,body.recoveryToken);
       if(body.action==="profile")return loadProfile(tx,body.recoveryToken);
       if(body.action==="updateProfile")return updateProfile(tx,body,restricted?{restricted:true,publicAllowed:publicAccount,youth:youthAccount}:{});

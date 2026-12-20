@@ -1,10 +1,10 @@
 "use strict";
-const {isSession,accessHash,accessWhere,connectEnabled}=require("../lib/profile-connect.cjs");
+const {isSession,accessHash,accessWhere,connectEnabled,resolveHash}=require("../lib/profile-connect.cjs");
 const { Client } = require("pg");
 const {qrAccess,clubAccess,youthAccess}=require("../lib/qr-signup.cjs");
 const cards=require("../lib/compete-profile-lookup.cjs");
 const { authorized } = require("../lib/compete-sync.cjs");
-const { normalizeProfile, hashToken, publicProfile, parseIds, restrictedPilot, pilotEnabled, pilotAuthorized } = require("../lib/participant-registration.cjs");
+const { normalizeProfile, hashToken, publicProfile, parseIds, restrictedPilot, pilotEnabled, pilotAuthorized, pilotAuthorizedHash } = require("../lib/participant-registration.cjs");
 
 module.exports = async function handler(req, res) {
   res.setHeader("Cache-Control", "private, no-store");
@@ -48,7 +48,7 @@ module.exports = async function handler(req, res) {
         return res.status(403).json({error:"Pilot invitation required"});
       if(!pilotAuthorized(process.env,body.token)){
         if(body.action!=="recover"||(!clubAccess(process.env)&&!qrAccess(process.env)&&!youthAccess(process.env))||Object.keys(body).some(k=>!["action","token"].includes(k)))return res.status(403).json({error:"Pilot invitation required"});
-        hashToken(body.token);invitedRecovery=true;
+        if(isSession(body.token)&&!connectEnabled(process.env))throw Error("Profile required");accessHash(body.token);invitedRecovery=true;
       }
     }
     if (body.action === "lookup") {
@@ -77,8 +77,9 @@ module.exports = async function handler(req, res) {
     await db.connect();
     if(invitedRecovery){
       await db.query("BEGIN");
-      let allowed=false;
-      if(clubAccess(process.env))allowed=(await db.query("SELECT tf_community.invited_profile_allowed($1) AS allowed",[hash])).rows[0]?.allowed===true;
+      if(isSession(body.token)){try{hash=await resolveHash(db,process.env,body.token);}catch{await db.query("ROLLBACK");return res.status(403).json({error:"Profile required"});}}
+      let allowed=pilotAuthorizedHash(process.env,hash);
+      if(!allowed&&clubAccess(process.env))allowed=(await db.query("SELECT tf_community.invited_profile_allowed($1) AS allowed",[hash])).rows[0]?.allowed===true;
       if(!allowed&&qrAccess(process.env))allowed=(await db.query("SELECT tf_community.qr_profile_allowed($1) AS allowed",[hash])).rows[0]?.allowed===true;
       if(!allowed&&youthAccess(process.env))allowed=(await db.query("SELECT tf_community.youth_qr_allowed($1) AS allowed",[hash])).rows[0]?.allowed===true;
       if(!allowed){await db.query("ROLLBACK");return res.status(403).json({error:"Pilot invitation required"});}
