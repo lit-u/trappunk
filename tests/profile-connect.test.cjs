@@ -49,3 +49,14 @@ test("linked browser cannot create registration; recover resolves session only w
  const send=async body=>{const out={setHeader(){},status(s){this.code=s;return this;},json(x){this.body=x;return this;}};await module.exports({method:"POST",headers:{host:"preview.example",origin:"https://preview.example","content-type":"application/json"},body},out);return out;};
  for(const action of ["register","update"])assert.equal((await send({action,token:session})).code,403);assert.equal(calls.length,0);const r=await send({action:"recover",token:session});assert.equal(r.code,200);assert.equal(r.body.participant.id,"TF-100007");assert.match(calls[0][0],/tf_profile_access_id/);assert.equal(calls[0][1][0],core.accessHash(session));e.TF_PROFILE_CONNECT_ENABLED="0";assert.equal((await send({action:"recover",token:session})).code,403);assert.equal(calls.length,1);
 });
+
+test("production pairing requires explicit flag and restricted QR scope; root hash resolution never accepts a caller's hash",async()=>{
+ const p={VERCEL_ENV:"production",DATABASE_URL:"mock",TF_OWNER_PILOT_ENABLED:"1",TF_OWNER_PILOT_RECOVERY_HASH:hashToken(root),TF_QR_PROFILE_ACCESS_ENABLED:"1",TF_PROFILE_CONNECT_ENABLED:"1"};
+ assert.equal(core.connectEnabled(p),true);assert.equal(core.connectEnabled({...p,TF_PROFILE_CONNECT_ENABLED:"0"}),false);
+ const calls=[],db={query:async(sql,args)=>{calls.push([sql,args]);return {rows:[{root_hash:hashToken(root)}]};}};
+ assert.equal(await core.resolveHash(db,p,session),hashToken(root));assert.equal(calls[0][1][0],core.accessHash(session));
+ assert.equal(await core.resolveHash(db,p,root),hashToken(root));assert.equal(calls.length,1);
+ await assert.rejects(core.resolveHash(db,{...p,TF_PROFILE_CONNECT_ENABLED:"0"},session),{code:"42501"});
+ await assert.rejects(core.resolveHash({query:async()=>({rows:[{root_hash:null}]})},p,session),{code:"42501"});
+ assert.equal(calls.length,1);
+});

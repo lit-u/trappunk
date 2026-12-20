@@ -19,7 +19,8 @@ async function main(){
   Object.assign(process.env,{VERCEL_ENV:"production",DATABASE_URL:"postgresql://tf_owner_pilot_app:local-role-only@127.0.0.1:5432/trapfan_qa",TF_OWNER_PILOT_ENABLED:"1",TF_OWNER_PILOT_RECOVERY_HASH:hashToken(owner),TF_QR_PROFILE_ACCESS_ENABLED:"1",TF_QR_SIGNUP_ENABLED:"0",TF_CLUB_ACCESS_ENABLED:"0",TF_CLUB_ONBOARDING_ENABLED:"0"});
   const handler=require("../api/result-receipt.js"),recover=require("../api/participant-register.js");
   const gallery=(req,res)=>require("../lib/private-gallery.cjs").handler()(req,res);
-  server=http.createServer(async(req,res)=>{try{let raw="";for await(const chunk of req)raw+=chunk;req.body=raw?JSON.parse(raw):null;res.status=n=>{res.statusCode=n;return res;};res.json=d=>{res.setHeader("Content-Type","application/json");res.end(JSON.stringify(d));return res;};await (req.url==="/api/participant-register"?recover:req.url==="/api/gallery"?gallery:handler)(req,res);}catch(e){res.statusCode=500;res.end("{}");}});
+  const connect=require("../api/profile-connect.js"),clubHandlers=Object.fromEntries([["owner-club","owner-club"],["clubhome","owner-clubhome"],["club-access","club-access"],["club-membership","club-membership"],["club-avatar","club-avatar"]].map(([route,mod])=>["/api/"+route,(req,res)=>require("../lib/"+mod+".cjs").handler()(req,res)]));
+  server=http.createServer(async(req,res)=>{try{let raw="";for await(const chunk of req)raw+=chunk;req.body=raw?JSON.parse(raw):null;res.status=n=>{res.statusCode=n;return res;};res.json=d=>{res.setHeader("Content-Type","application/json");res.end(JSON.stringify(d));return res;};await (req.url==="/api/participant-register"?recover:req.url==="/api/gallery"?gallery:req.url==="/api/profile-connect"?connect:clubHandlers[req.url]||handler)(req,res);}catch(e){res.statusCode=500;res.end("{}");}});
   await new Promise(r=>server.listen(0,"127.0.0.1",r));const origin="http://127.0.0.1:"+server.address().port;
   async function call(body,status=200,path="/api/result-receipt",extra={}){const r=await fetch(origin+path,{method:body?"POST":"GET",headers:{"Content-Type":"application/json",Origin:"https://127.0.0.1:"+server.address().port,...extra},...(body?{body:JSON.stringify(body)}:{})});const d=await r.json();if(status!==null)assert.equal(r.status,status,JSON.stringify({action:body?.action,status:r.status,error:d.error}));assert.equal(r.headers.get("cache-control"),"private, no-store");return status===null?{status:r.status,data:d}:d;}
   const token=proof(1),signup=(recoveryToken,nickname,t=token,ageGroup="22+",consent=true)=>({action:"claim",token:t,recoveryToken,nickname,ageGroup,consent});
@@ -123,7 +124,33 @@ async function main(){
   process.env.TF_YOUTH_QR_SIGNUP_ENABLED="0";
   await call(signup(teen2,"QA SECOND",proof(7),"15+"),403);
   assert.equal((await call({action:"claim",token:proof(7),recoveryToken:teen})).profile.history.length,2);
-  assert.equal((await call({action:"withdrawYouth",recoveryToken:teen})).withdrawn,true);
+  const pairPath="/api/profile-connect",pair=(b,status=200)=>call(b,status,pairPath);
+  assert.equal((await pair(null)).enabled,false);
+  process.env.TF_PROFILE_CONNECT_ENABLED="1";
+  assert.equal((await pair(null)).enabled,true);
+  await pair({action:"issue",recoveryToken:teen2},403);
+  const old=await pair({action:"issue",recoveryToken:alice}),fresh=await pair({action:"issue",recoveryToken:alice});
+  await pair({action:"redeem",code:old.code},404);
+  const linked=await pair({action:"redeem",code:fresh.code});assert.equal(linked.id,first.profile.id);assert.match(linked.accessToken,/^s1_[0-9a-f]{64}$/);assert.notEqual(linked.accessToken,alice);
+  const a2=linked.accessToken;await pair({action:"redeem",code:fresh.code},404);
+  const teenCode=await pair({action:"issue",recoveryToken:teen}),t2=(await pair({action:"redeem",code:teenCode.code})).accessToken;
+  assert.equal((await call({action:"profile",recoveryToken:a2})).profile.id,first.profile.id);
+  assert.equal((await call({action:"recover",token:a2},200,"/api/participant-register")).participant.id,first.profile.id);
+  assert.equal((await call({action:"profile",recoveryToken:t2})).profile.youthPilot,true);
+  assert.deepEqual((await call({...listPhoto,recoveryToken:a2},200,"/api/gallery")).photos,[]);
+  assert.equal((await call({...listPhoto,recoveryToken:t2},200,"/api/gallery")).photos[0].caption,"Edited");
+  await call(settings(t2,false,{...teenCard,ageGroup:"22+"}),403);
+  await call(settings(a2,false));
+  const pending=await pair({action:"issue",recoveryToken:alice});await pair({action:"cancel",recoveryToken:alice,code:pending.code});await pair({action:"redeem",code:pending.code},404);
+  const expired=await pair({action:"issue",recoveryToken:alice});await admin.query("UPDATE tf_runtime_scope.tf_profile_pair_codes SET expires_at=clock_timestamp()-interval '1 second'");await pair({action:"redeem",code:expired.code},404);
+  const raceCode=await pair({action:"issue",recoveryToken:alice});const pairRace=await Promise.all([pair({action:"redeem",code:raceCode.code},null),pair({action:"redeem",code:raceCode.code},null)]);assert.deepEqual(pairRace.map(r=>r.status).sort(),[200,404]);
+  const secondary=pairRace.find(r=>r.status===200).data.accessToken;await pair({action:"disconnect",recoveryToken:secondary});await call({action:"profile",recoveryToken:secondary},403);
+  await pair({action:"revokeAll",recoveryToken:a2},403);
+  process.env.TF_PROFILE_CONNECT_ENABLED="0";await call({action:"profile",recoveryToken:a2},403);await pair({action:"issue",recoveryToken:alice},503);process.env.TF_PROFILE_CONNECT_ENABLED="1";
+  assert.equal((await call({action:"withdrawYouth",recoveryToken:t2})).withdrawn,true);
+  await call({action:"profile",recoveryToken:t2},403);await call({...listPhoto,recoveryToken:t2},403,"/api/gallery");await pair({action:"issue",recoveryToken:t2},403);
+  await pair({action:"revokeAll",recoveryToken:alice});await call({action:"profile",recoveryToken:a2},403);
+  console.log("PASS linked profiles: one-shot concurrent redeem, expiry, cancellation, gallery isolation, youth withdrawal, revoke, primary recovery unchanged");
   await call(listPhoto,403,"/api/gallery");assert.equal((await admin.query("SELECT count(*)::int AS n FROM tf_gallery.photos")).rows[0].n,0);
   assert.equal((await pub("qa-teen")).status,404);
   await call({action:"profile",recoveryToken:teen},403);await call({action:"recover",token:teen},403,"/api/participant-register");
@@ -132,6 +159,22 @@ async function main(){
   const check=new Client({connectionString:process.env.DATABASE_URL});await check.connect();try{await assert.rejects(check.query("SELECT * FROM tf_community.youth_qr_profiles"),e=>e.code==="42501");}finally{await check.end();}
   assert.deepEqual(await counts(),{profiles:4,receipts:6,qr:2,clubs:0});
   console.log("PASS youth 15+: gated admission, below-15 rejection, private default, separate scope, no demographics, no adult upgrade, separate public opt-in/out, claim/recovery, shutdown/withdrawal, no re-admission");
+  Object.assign(process.env,{TF_OWNER_CLUB_ENABLED:"1",TF_OWNER_CLUBHOME_ENABLED:"1",TF_CLUB_ACCESS_ENABLED:"1",TF_CLUB_MEMBER_ADMIN_ENABLED:"1",TF_CLUB_MULTI_HOME_ENABLED:"1",TF_CLUB_SELF_SERVICE_ENABLED:"1",TF_CLUB_MULTI_MEMBER_READY:"1",TF_CLUB_DIRECTORY_ENABLED:"1",TF_CLUB_STATISTICS_ENABLED:"1",TF_CLUB_AVATAR_ENABLED:"1"});
+  const linkAgain=await pair({action:"issue",recoveryToken:alice}),linkedClub=(await pair({action:"redeem",code:linkAgain.code})).accessToken;
+  const clubCreate={action:"create",recoveryToken:linkedClub,name:"Linked Club",city:"",country:"LT",emblem:"alien",theme:"lime",adult:true};
+  assert.equal((await call(clubCreate,200,"/api/owner-club")).club.name,"Linked Club");
+  const home=await call({action:"load",recoveryToken:linkedClub},200,"/api/clubhome");const cid=home.clubs[0].id;
+  assert.equal(home.clubs[0].owner,true);
+  assert.equal((await call({action:"load",recoveryToken:linkedClub},200,"/api/club-membership")).clubs[0].id,cid);
+  await call({action:"setSlug",recoveryToken:linkedClub,slug:"linked-club"},200,"/api/club-access");
+  await call({action:"listClub",recoveryToken:linkedClub,listed:true},200,"/api/club-access");
+  await call({action:"statsClub",recoveryToken:linkedClub,clubId:cid,enabled:true},200,"/api/club-access");
+  await call({action:"load",recoveryToken:linkedClub},200,"/api/club-avatar");
+  await call({action:"claim",token:proof(8),recoveryToken:linkedClub});
+  await pair({action:"revokeAll",recoveryToken:alice});
+  for(const [path,action] of [["owner-club","load"],["clubhome","load"],["club-membership","load"],["club-access","statsLoad"],["club-avatar","load"],["gallery","list"]])await call({action,recoveryToken:linkedClub},403,"/api/"+path);
+  const checkSession=new Client({connectionString:process.env.DATABASE_URL});await checkSession.connect();try{await assert.rejects(checkSession.query("SELECT * FROM tf_runtime_scope.tf_profile_sessions"),e=>e.code==="42501");await assert.rejects(checkSession.query("SELECT * FROM tf_runtime_scope.tf_profile_pair_codes"),e=>e.code==="42501");}finally{await checkSession.end();}
+  console.log("PASS linked adult club creation, home, membership, slug, avatar, stats, signed QR claim and cross-API revocation");
   console.log("PASS real signed QR HTTP + PostgreSQL: anonymous inspect, atomic signup + receipt, invalid/TEST/school/minor/consent/reserved rejection, retry, replay and concurrent claim, private recovery, shutdown, no automatic membership");
  }finally{if(server)await new Promise(r=>server.close(r));await admin.end();}
 }
