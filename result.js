@@ -486,7 +486,7 @@ $("my-charts").onclick=()=>{
 };
 Object.assign(lt,{chartsTitle:"Mano QR reitingai",chartsRule:"Paskutinės 8 ir geriausios 8 iš eilės pateiktos QR serijos kiekvienoje H/C kategorijoje. Įskaita nuo 8 serijų.",chartsCommunity:"Bendri reitingai",pilotNotOpen:"Pilotas dar uždarytas",schoolNotOpen:"Dar kuriama",calendarTitle:"Klubo kalendorius",matchesTitle:"Varžybos ir iššūkiai",matchesClosed:"Oficialios varžybos ir QR iššūkių registracija dar neaktyvios.",trophiesEmpty:"Oficialių varžybų trofėjų skiltis dar neaktyvi."});
 Object.assign(en,{chartsTitle:"My QR rankings",chartsRule:"Latest 8 and best 8 consecutive submitted QR series in each H/C division. Qualified from 8 series.",chartsCommunity:"Community rankings",pilotNotOpen:"Pilot not open yet",schoolNotOpen:"In development",calendarTitle:"Club calendar",matchesTitle:"Competitions and challenges",matchesClosed:"Official competitions and QR challenge registration are not open yet.",trophiesEmpty:"Official competition trophies are not available yet."});
-function syncEvents(){globalThis.TrapProfileEvents?.sync({profile,credential,publicView,demo,lang,active:activeTab==="events"});}
+function syncEvents(){globalThis.TrapClubStats?.sync({profile,credential,publicView,demo,lang,active:activeTab==="club"});globalThis.TrapProfileEvents?.sync({profile,credential,publicView,demo,lang,active:activeTab==="events"});}
 function renderChartOverview(){
  const box=$("my-chart-overview");box.replaceChildren();
  const titles=lang==="lt"?["Kategorija","Paskutinės 8","Geriausios 8","Serijos"]:["Division","Latest 8","Best 8","Series"];
@@ -584,7 +584,7 @@ function render(){
   globalThis.TrapQrChartsProfile?.sync({profile,credential,publicView,demo,lang});
   globalThis.TrapSunsProfile?.sync({profile,credential,publicView,demo,lang});
   globalThis.TrapOwnerClub?.sync({profile,credential,publicView,demo,lang});
-  globalThis.TrapMemberClub?.sync({profile,credential,publicView,demo,lang});globalThis.TrapClubStats?.sync({profile,credential,publicView,demo,lang,active:activeTab==="club"});syncEvents();
+  globalThis.TrapMemberClub?.sync({profile,credential,publicView,demo,lang});syncEvents();
   globalThis.TrapFamilyProfile?.sync({profile,credential,publicView,demo,profileDemo,familyDemo:query.get("family")==="1",lang,data,saved});
   globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapPhotoDemo?.sync({enabled:!publicView&&(profileDemo||canEditProfile()&&(!profile?.clubMemberPilot||profile?.privateGalleryEnabled===true)),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
