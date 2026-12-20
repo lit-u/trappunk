@@ -1,7 +1,7 @@
 -- Synthetic stats consent and latest-eight aggregation. Run on disposable QA database only.
 BEGIN;
 INSERT INTO public.tf_participants(recovery_hash,name,city,age_group,owns_tfgun,gun_serial,consent_version)
-VALUES (repeat('1',64),'STAT A','','22+',true,'1',1),(repeat('2',64),'STAT B','','22+',true,'1',1),(repeat('3',64),'STAT C','','22+',false,null,1),(repeat('4',64),'STAT D','','22+',false,null,1),(repeat('5',64),'STAT E','','15+',false,null,1);
+VALUES (repeat('1',64),'STAT A','','22+',true,'001',1),(repeat('2',64),'STAT B','','22+',true,'001',1),(repeat('3',64),'STAT C','','22+',false,null,1),(repeat('4',64),'STAT D','','22+',false,null,1),(repeat('5',64),'STAT E','','15+',false,null,1);
 INSERT INTO tf_community.invited_profiles(participant_id) SELECT id FROM public.tf_participants WHERE name LIKE 'STAT %';
 INSERT INTO tf_community.club_join_pilot(participant_id) SELECT id FROM public.tf_participants WHERE name LIKE 'STAT %';
 INSERT INTO tf_community.qr_profiles(participant_id) SELECT id FROM public.tf_participants WHERE name LIKE 'STAT %';
