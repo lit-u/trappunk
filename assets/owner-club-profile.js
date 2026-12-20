@@ -18,18 +18,18 @@
   $("owner-club-home").hidden=!club;window.TrapClubhouseInline?.sync($("owner-club-home"),club?{club,credential:token,lang:state?.lang}:null);$("owner-club-note").textContent=club?"":data.hasVerifiedSeries===false?T("Klubui įkurti išsaugok bent vieną patvirtintą QR seriją savo profilyje.","Save at least one verified QR series in your profile to create a club."):data.hasMembership===true?T("Jau priklausai klubui.","You already belong to a club."):T("Sukurk savo klubą.","Create your club.");
   window.TrapClubAvatar?.sync({club:!!club,credential:token,lang:state?.lang});
   $("owner-club-open").classList.toggle("club-edit-quiet",!!club);$("owner-club-open").hidden=!club&&!data.canCreate;$("owner-club-open").textContent=club?T("Redaguoti klubą","Edit club"):T("+ Sukurti klubą","+ Create club");
-  $("owner-club-name-label").textContent=T("Klubo pavadinimas","Club name");$("owner-club-city-label").textContent=T("Miestas (neprivalomas)","City (optional)");$("owner-club-emblem-label").textContent=T("Emblema","Emblem");$("owner-club-theme-label").textContent=T("Spalva","Color");$("owner-club-consent-label").textContent=T("Esu pilnametis ir kuriu privatų klubą.","I am an adult and am creating a private club.");$("owner-club-save").textContent=T("Išsaugoti","Save");$("owner-club-cancel").textContent=T("Atšaukti","Cancel");
+  $("owner-club-name-label").textContent=T("Klubo pavadinimas","Club name");$("owner-club-city-label").textContent=T("Miestas (neprivalomas)","City (optional)");$("owner-club-emblem-label").textContent=T("Emblema","Emblem");$("owner-club-theme-label").textContent=T("Spalva","Color");$("owner-club-consent-label").textContent=T("Kuriu privatų klubą. Nenaudoju asmens kontaktų ar adreso.","I am creating a private club. No personal contact details or addresses.");$("owner-club-save").textContent=T("Išsaugoti","Save");$("owner-club-cancel").textContent=T("Atšaukti","Cancel");
  }
  $("owner-club-open").onclick=()=>{if(busy||!data)return;const c=data.club;$("owner-club-name").value=c?.name||"TrapFan Club";$("owner-club-city").value=c?.city||"";emblem=c?.emblem||"alien";theme=c?.theme||"violet";$("owner-club-consent-row").hidden=!!c;$("owner-club-consent").required=!c;$("owner-club-consent").checked=false;$("owner-club-form").hidden=false;window.TrapClubAvatar?.reset();picks();};
  $("owner-club-cancel").onclick=()=>{$("owner-club-form").hidden=true;window.TrapClubAvatar?.reset();};
  $("owner-club-form").onsubmit=async e=>{e.preventDefault();if(busy||!data||!token)return;busy=true;$("owner-club-save").disabled=true;const g=generation;
-  try{const b={action:data.club?"edit":"create",name:$("owner-club-name").value,city:$("owner-club-city").value,country:data.club?.country||"",emblem,theme};if(b.action==="create")b.adult=$("owner-club-consent").checked;const r=await request(b);if(g!==generation)return;data=r;$("owner-club-form").hidden=true;window.TrapClubAvatar?.reset();status("Išsaugota.","Saved.");render();}
+  try{const b={action:data.club?"edit":"create",name:$("owner-club-name").value,city:$("owner-club-city").value,country:data.club?.country||"",emblem,theme};if(b.action==="create")b.consent=$("owner-club-consent").checked;const r=await request(b);if(g!==generation)return;data=r;$("owner-club-form").hidden=true;window.TrapClubAvatar?.reset();status("Išsaugota.","Saved.");render();}
   catch{if(g===generation)status("Nepavyko išsaugoti. Bandyk dar kartą.","Could not save. Try again.");}
   finally{busy=false;$("owner-club-save").disabled=false;}
  };
  async function sync(next){
   state=next;
-  if(!next.profile?.restrictedPilot||!next.credential||next.publicView||next.demo){generation++;ref=null;token=null;data=null;service=false;$("owner-club-form").hidden=true;render();return;}
+  if(!next.profile?.restrictedPilot||next.profile.youthPilot&&!next.profile.youthClubsEnabled||!next.credential||next.publicView||next.demo){generation++;ref=null;token=null;data=null;service=false;$("owner-club-form").hidden=true;render();return;}
   if(ref===next.profile&&token===next.credential){render();return;}
   if(token!==next.credential){data=null;service=false;$("owner-club-form").hidden=true;render();}
   ref=next.profile;token=next.credential;const g=++generation;loading=true;render();

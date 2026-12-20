@@ -57,7 +57,7 @@ Object.assign(en,{title:"Profile",subtitle:"Your records, clubs and competitions
 let activeTab="achievements";
 let historyCategory="all",historySort="latest",historyLimit=5;
 const tabs=["achievements","club","charts","events","profile"];
-function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true&&!profile?.youthPilot;}
+function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true&&(!profile?.youthPilot||profile.youthClubsEnabled===true);}
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
 let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
 Object.assign(lt,{qrAgeGroup:"Amžiaus grupė (nevieša)",qrChooseAge:"Pasirink",qrPrivacy:"Privatumo informacija",qrPrivate:"Profilis privatus, klubui nepriskiriamas.",qrConsent:"Esu pilnametis, perskaičiau privatumo informaciją ir sutinku su privataus profilio sukūrimu bei rezultato išsaugojimu.",qrCreate:"Sukurti profilį ir išsaugoti rezultatą",adult_required:"Šis pilotas skirtas tik pilnamečiams.",signup_capacity:"Registracijos pilotas pasiekė dalyvių limitą.",profile_changed:"Šioje naršyklėje pasikeitė profilis. Perkrauk puslapį.",qrFirstSaved:"Profilis sukurtas, rezultatas išsaugotas. Profilio skiltyje išsisaugok privačią atkūrimo nuorodą."});
