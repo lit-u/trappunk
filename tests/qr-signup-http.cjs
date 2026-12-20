@@ -98,6 +98,13 @@ async function main(){
   assert.equal((await call(addPhoto,200,"/api/gallery")).photos.length,1);
   assert.equal((await call(addPhoto,200,"/api/gallery")).photos.length,1);
   await call({...listPhoto,recoveryToken:alice},403,"/api/gallery");
+  process.env.TF_ADULT_PRIVATE_GALLERY_ENABLED="1";
+  assert.equal((await call({action:"profile",recoveryToken:alice})).profile.privateGalleryEnabled,true);
+  assert.deepEqual((await call({...listPhoto,recoveryToken:alice},200,"/api/gallery")).photos,[]);
+  assert.equal((await call({...addPhoto,recoveryToken:alice},200,"/api/gallery")).photos.length,1);
+  assert.equal((await call({...addPhoto,recoveryToken:alice,action:"edit",image:undefined,caption:"Adult"},200,"/api/gallery")).photos[0].caption,"Adult");
+  assert.equal((await call({action:"remove",recoveryToken:alice,id},200,"/api/gallery")).photos.length,0);
+  assert.equal((await call(listPhoto,200,"/api/gallery")).photos[0].caption,"QA");
   await call({...listPhoto,recoveryToken:teen2},403,"/api/gallery");
   assert.equal((await call({action:"edit",recoveryToken:teen,id,caption:"Edited"},200,"/api/gallery")).photos[0].caption,"Edited");
   const teenCard={name:"QA TEEN",city:"",ageGroup:"15+",gunSerial:null,gender:null,country:null,countryPublic:false};
