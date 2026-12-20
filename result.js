@@ -584,7 +584,7 @@ function render(){
   globalThis.TrapQrChartsProfile?.sync({profile,credential,publicView,demo,lang});
   globalThis.TrapSunsProfile?.sync({profile,credential,publicView,demo,lang});
   globalThis.TrapOwnerClub?.sync({profile,credential,publicView,demo,lang});
-  globalThis.TrapMemberClub?.sync({profile,credential,publicView,demo,lang});syncEvents();
+  globalThis.TrapMemberClub?.sync({profile,credential,publicView,demo,lang});globalThis.TrapClubStats?.sync({profile,credential,publicView,demo,lang,active:activeTab==="club"});syncEvents();
   globalThis.TrapFamilyProfile?.sync({profile,credential,publicView,demo,profileDemo,familyDemo:query.get("family")==="1",lang,data,saved});
   globalThis.TrapCommunityProfile?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapPhotoDemo?.sync({enabled:!publicView&&(profileDemo||canEditProfile()&&(!profile?.clubMemberPilot||profile?.privateGalleryEnabled===true)),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
