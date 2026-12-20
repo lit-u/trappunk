@@ -45,10 +45,6 @@
       "destination": "/records.html"
     },
     {
-      "source": "/club",
-      "destination": "/clubs.html"
-    },
-    {
       "source": "/club/:slug",
       "destination": "/clubs.html"
     }
@@ -306,6 +302,18 @@
           "value": "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/club",
+      "destination": "/challenge.html?section=clubs",
+      "permanent": false
+    },
+    {
+      "source": "/clubs.html",
+      "destination": "/challenge.html?section=clubs",
+      "permanent": false
     }
   ]
 }
