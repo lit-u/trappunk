@@ -538,7 +538,7 @@ function render(){
   $("status").textContent=t(statusKey);$("status").hidden=statusKey==="ownerReady"||(publicView&&!!profile&&statusKey==="publicReady");
   const guest=!publicView&&!demo&&!profile&&!data;
   $("skin-picker").hidden=publicView||guest;
-  $("profile-mascot").hidden=guest;
+  $("profile-mascot").hidden=publicView||demo||!saved||!data?.verified;
   if(guest)applySkin("master");
   $("desktop-retry").hidden=!guest||!(credential||location.hash.startsWith("#recover="));
   $("register").hidden=guest;
