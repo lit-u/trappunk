@@ -84,6 +84,9 @@
     <output id="handle" for="card-name" class="derived-handle" aria-live="polite"></output>
     <p class="small" id="handle-quota" hidden></p>
     <label class="agreement public-agreement"><input id="public-toggle" type="checkbox"><span id="public-toggle-label" data-msg="publicToggle">Rodyti viešai mano slapyvardį, avatarą, rekordus ir ženklelius.</span></label>
+    <label class="agreement public-agreement"><input id="share-history" type="checkbox" disabled><span data-msg="shareHistory">Viešai rodyti QR serijų istoriją</span></label>
+    <label class="agreement public-agreement"><input id="share-charts" type="checkbox" disabled><span data-msg="shareCharts">Viešai rodyti CHARTS statistiką</span></label>
+    <p class="small" data-msg="shareSportsHint">Pasirinktinai nuo 15 metų. Bet kas galės matyti pasirinktus sporto rezultatus, bet ne įrenginio numerius ar tikslų laiką.</p>
     <div id="style-options" class="style-options"></div>
     <p id="public-opt-in-note" class="small" hidden data-msg="publicOptInNote">Viešą profilį galės peržiūrėti bet kas. Viešinimą galima išjungti.</p><p class="small" data-msg="settingsHint">Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys bei istorija neviešinami.</p>
     <button type="button" class="text-action" id="withdraw-youth" hidden data-msg="withdrawYouth">Atšaukti profilio sutikimą</button><button class="primary" type="submit" id="save-settings" data-msg="saveSettings">Išsaugoti profilį</button>
@@ -137,6 +140,7 @@
   </div><p class="small" id="history-empty" data-msg="empty">Dar nėra išsaugotų serijų.</p><div class="series-legend"><span><i class="outcome-1">✓</i> HIT1</span><span><i class="outcome-2">2</i> HIT2</span><span><i class="outcome-3">×</i> MISS</span></div><div id="history" class="history"></div><p id="history-count" class="small history-count"></p><button id="history-more" class="secondary" type="button" hidden>Rodyti daugiau</button>
   
   </div>
+  <section id="public-charts" hidden><h3>CHARTS</h3><p class="small" data-msg="chartsRule"></p><div class="chart-overview" id="public-chart-overview"></div></section>
   <div id="collection"><h3 id="collection-title" data-msg="collection">Mano ženkleliai</h3><div id="badges" class="badges" role="group" aria-labelledby="collection-title"></div></div>
   <p class="small footnote" data-msg="awards">Oficialios žvaigždės skiriamos pagal atskiras CHALLENGE taisykles.</p>
   </div>
