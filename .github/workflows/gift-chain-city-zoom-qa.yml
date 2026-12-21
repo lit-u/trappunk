@@ -1,0 +1,17 @@
+name: Gift Chain city zoom QA
+on:
+  push:
+    branches:
+      - qa/gift-chain-city-zoom-20261221
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/challenge-map.js && node --check tests/world-clubs-browser.cjs
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install chromium --with-deps
+      - run: CHROMIUM_PATH="$(node -p "require('playwright').chromium.executablePath()")" node tests/world-clubs-browser.cjs
