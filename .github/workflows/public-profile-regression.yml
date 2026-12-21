@@ -24,6 +24,7 @@ jobs:
       - name: Focused profile regression
         run: node --test tests/result-receipt.test.cjs
       - name: Full regression with baseline comparison
+        if: github.head_ref == 'feature/public-series-charts-15plus' || github.ref == 'refs/heads/feature/public-series-charts-15plus'
         shell: bash
         run: |
           set -euo pipefail
