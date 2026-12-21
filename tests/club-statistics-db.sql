@@ -46,7 +46,13 @@ BEGIN
  EXCEPTION WHEN insufficient_privilege THEN NULL; END;
  PERFORM tf_community.club_stats_settings(repeat('2',64),cid,false,NULL);
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
- IF x->>'contributors'<>'2' OR x->'divisions'->0->'distribution' IS DISTINCT FROM 'null'::jsonb THEN RAISE EXCEPTION 'Consent withdrawal / small group failed %',x; END IF;
+ IF x->>'contributors'<>'2' OR x->'divisions'->0->>'qualified'<>'2' THEN RAISE EXCEPTION 'Consent withdrawal failed %',x; END IF;
+ PERFORM tf_community.club_stats_settings(repeat('3',64),cid,false,NULL);
+ x:=tf_community.club_directory_stats('statsclub')->0->'stats';
+ IF x->>'contributors'<>'1' OR x->'divisions'->0->'distribution' IS DISTINCT FROM '{"under50":0,"from50":0,"from75":0,"from90":1,"topBand":90,"medianBand":90}'::jsonb THEN RAISE EXCEPTION 'Single contributor failed %',x; END IF;
+ PERFORM tf_community.club_stats_settings(a,cid,false,NULL);
+ x:=tf_community.club_directory_stats('statsclub')->0->'stats';
+ IF x->>'contributors'<>'0' OR x->'divisions' IS DISTINCT FROM '[]'::jsonb THEN RAISE EXCEPTION 'No consent failed %',x; END IF;
  PERFORM tf_community.club_stats_settings(a,cid,NULL,false);
  IF (tf_community.club_directory_stats('statsclub')->0->'stats') IS DISTINCT FROM 'null'::jsonb THEN RAISE EXCEPTION 'Club opt-out failed'; END IF;
  PERFORM tf_community.club_access(a,'listClub',false,NULL);
