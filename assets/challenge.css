@@ -183,3 +183,5 @@
  .challenge-field input,.challenge-field select,.tree-controls select{min-width:0;max-width:100%}
  .competition-nav button{font-size:.68rem}
 }
+
+#public-forest .map-zoom{flex-wrap:wrap;width:fit-content;max-width:100%;margin-bottom:8px}#public-forest .map-zoom button{flex:0 1 auto;padding:8px 12px}#public-forest .map-zoom button:disabled{opacity:.4;cursor:default}#public-world-map [role="button"]:focus-visible{outline:2px solid #ffc27c;outline-offset:3px}
