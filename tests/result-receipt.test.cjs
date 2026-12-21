@@ -586,3 +586,13 @@ test("v2 serial mismatch, malformed metadata, tampering, reserved pilot",async()
   for(let i=0;i<bytes.length;i++){const bad=Buffer.from(bytes);bad[i]^=1;assert.throws(()=>authenticate(decode(bad.toString("base64url")),der),undefined,"byte "+i);}
   assert.equal((await inspect(null,make({keyId:PILOT,localSeries:1}))).result.seriesLabel,undefined);
 });
+
+test("public sports projection is independently opt-in and strips private fields",async()=>{
+ const raw={handle:"test-public",skin:"play",avatar:"punk",country:null,best:[],history:[{h:1,c:2,program:3,score:25,outcomes:Array(25).fill(1),end:123,device:"private",seriesLabel:"TFG001-2"}],charts:[{h:1,c:2,latest:190,best:195,series:9,private:"secret"}]};
+ const get=async flags=>(await loadPublicProfile({publicProfile:async()=>({...raw,...flags})},"test-public")).profile;
+ const no=await get({});assert.equal(no.history,undefined);assert.equal(no.charts,undefined);
+ const history=await get({shareHistory:true});assert.deepEqual(history.history,[{h:1,c:2,program:3,score:25,outcomes:Array(25).fill(1)}]);assert.equal(history.charts,undefined);
+ const charts=await get({shareCharts:true});assert.equal(charts.history,undefined);assert.deepEqual(charts.charts,[{h:1,c:2,latest:190,best:195,series:9}]);
+ assert.equal(normalizeSettings({handle:"test-public",isPublic:false,skin:"play",avatar:"punk",shareHistory:true}).shareHistory,false);
+ assert.throws(()=>normalizeSettings({handle:"test-public",isPublic:true,skin:"play",avatar:"punk",shareCharts:"true"}),{code:"invalid_settings"});
+});
