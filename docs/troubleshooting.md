@@ -1,6 +1,6 @@
 # TrapFan troubleshooting and frequently asked support questions
 
-Updated: 2026-12-03. All procedures concern the virtual simulator and compatible pilot hardware. Match the user's actual device, installed version, visible screen, power source and task. Preserve scores/files before disruptive steps.
+Updated: 2026-12-21. All procedures concern the virtual simulator and compatible pilot hardware. Match the user's actual device, installed version, visible screen, power source and task. Preserve scores/files before disruptive steps.
 
 ## Startup, touch, power and battery
 
@@ -60,16 +60,22 @@ TF COMPETE, the planned competition controller, is still in development and is n
 ## QR, profiles and records
 
 **RESULT QR missing or fails.**
-Check that this is a compatible standalone QR pilot, recent complete normal TRAP series, TIME OK before starting, and no new attempt after saving. Drills/COMPETE/aborted/old imported results are ineligible. A read-only LAST RESULT can lack QR by design. Do not regenerate or modify a proof to bypass eligibility; use local archived results instead.
+Check that this is a compatible standalone QR build, recent complete normal TRAP series, TIME OK before starting, and no new attempt after saving. Drills/COMPETE/aborted/old imported results are ineligible. A read-only LAST RESULT can lack QR by design. Do not regenerate or modify a proof to bypass eligibility; use local archived results instead.
 
 **Phone reads a URL but website says test/unverified/not found.**
-Expected for unregistered pilot proof or incomplete public deployment. The optical scan and service acceptance are different. Do not ask users to upload a raw token publicly, and don't promise online saving. Try standard camera scanning, full white border, no glare, normal steady distance; validate official domain only.
+Possible for an unregistered/disabled device or key, invalid proof, conflicting claim or a restricted/unavailable service. The optical scan and service acceptance are different. Do not ask users to upload a raw token publicly, and verify the actual saved status rather than assuming success. Try standard camera scanning, full white border, no glare, normal steady distance; validate official domain only.
 
 **Could another person use my local record or scan my QR?**
-A local score and a QR do not themselves identify the human player. Shared-device attribution requires the intended supervised claimant flow; don't publish proof or someone else's identity. No finished production profile or official QR-claim service is documented as available here.
+A local score and a QR do not themselves identify the human player. Shared-device attribution requires the intended supervised claimant flow; don't publish proof or someone else's identity. Restricted production profile claiming is available for eligible 15+ users with valid signed QR; this is not an official competition service.
 
 ## When contacting support
 
 Public project information and discussions: [TrapFan FAQ](https://trapfan.com/faq.html), [project Discussions](https://github.com/lit-u/trappunk/discussions). For private purchase/support contact use the current official contact channel if provided; do not assume an unverified email is active.
 
 Report just what is necessary: TF GUN or TF COMPETE, version if displayed, device serial privately as needed, visible screen/error exactly, profile, steps to reproduce, whether USB/battery powered, SD format/presence, and what was already tried. Send a redacted screenshot if helpful. Keep copies of scores and SD exports. Do not post passwords, payment or delivery data, QR proof tokens, recovery credentials, child identities or real participant rosters publicly. Do not disassemble, factory reset, format or reflash a functioning unit as generic troubleshooting. If exact release behavior is uncertain, ask support before taking an irreversible action.
+
+**NEW PLAYER loops or old history stays.** Finish/STOP the active series and wait for saves/REC to finish. Revised V1 standalone NEW PLAYER clears local history and restarts the visible label at 1; older builds may not. Export first. It does not clear website records, SD exports or the signing identity. Contact support if it persists; never erase NVS yourself.
+
+**Profile not connected / another browser.** Use the private sign-in link from your mobile QR profile or a fresh five-minute one-time QR link on your own computer. Do not use a public /@nick link to log in. A separate browser profile is needed for different players. See [website guide](https://trapfan.com/docs/profiles.md).
+
+**MY CLUB missing / statistics absent.** Check active profile and age eligibility, at least one verified QR for founding, membership and feature availability. Founder publishing and member opt-in are independent. APPROX requires at least four eligible series in a division per qualified contributor. No statistics or public listing should be fabricated.

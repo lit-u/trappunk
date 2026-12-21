@@ -159,7 +159,7 @@ Source: https://trapfan.com/docs/product.md
 
 # TrapFan product and availability
 
-Updated: 2026-12-03. Language: English. Scope: public user support, including development pilots; not a firmware release announcement.
+Updated: 2026-12-21. Language: English. Scope: public user support, including development pilots; not a firmware release announcement.
 
 ## What are the devices?
 
@@ -177,13 +177,14 @@ TrapFan is an independent simulator project, not affiliated with IOC or ISSF. Si
 
 ## Feature status
 
-| Feature | Status on 2026-12-03 |
+| Feature | Status on 2026-12-21 |
 | --- | --- |
-| TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE | Established development functionality; exact UI varies by build |
+| TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE | Standalone V1 candidate physically tested; exact UI varies by installed build |
 | Local results, COACH microSD HTML/JSON, USB read-only access, screenshot, audio recording and voice PULL | Tested in development; specific exports/recording require supported firmware and SD |
-| TF GUN single-series RESULT QR | Prototype: real display-to-phone QR scan and signature tested; latest direct button flow and production claiming are not yet fully verified |
+| TF GUN single-series RESULT QR | Signed single-series QR and restricted production profile claiming available for registered compatible units; legacy QR remains supported |
 | TF GUN persistent clock, local two-second OFF, idle shutdown | Development versions; check actual controls and status. Battery charging behavior, run time and low-battery cutoff still require verification |
-| Public event scoreboard online sync, personal online profiles, SCHOOL CUP, verified CHALLENGE QR | In development, not available as a production service |
+| Private QR profiles, optional public player cards, clubs, WORLD, Gift Chain | Restricted production service; age and feature scope apply. See [website guide](https://trapfan.com/docs/profiles.md) |
+| Public event scoreboard online sync, SCHOOL CUP/SUPERCLUB, FAMILY, SUNS, official CHALLENGE/TF COMPETE | Not launched as public services |
 
 Firmware is private. There is no public source release, public firmware installer, flashing instructions or code in this user documentation. If a button is missing, verify installed version rather than assuming it is broken; the hardware in a pilot may differ from released hardware. Do not instruct users to bypass scoring or overwrite device data.
 
@@ -194,20 +195,22 @@ Firmware is private. There is no public source release, public firmware installe
 - [Scores, stars, QR and sharing](https://trapfan.com/docs/results-qr.md)
 - [Troubleshooting](https://trapfan.com/docs/troubleshooting.md)
 
+The December standalone candidate deliberately disables COMPETE (a grey placeholder may remain). NEW PLAYER and local series numbering, SETTINGS volume, and optional QR series labels depend on installed revision. Public INSTALL/UPDATE is not offered. See [website profiles and clubs](https://trapfan.com/docs/profiles.md).
+
 ---
 
 Source: https://trapfan.com/docs/tfgun.md
 
 # TF GUN / TrapFanGun — user guide and controls
 
-Updated: 2026-12-03. The guide covers the virtual simulator, not real firearms. Labels below are the English labels on the device; layout and availability vary by firmware. Use the visible controls rather than guessed screen coordinates.
+Updated: 2026-12-21. The guide covers the virtual simulator, not real firearms. Labels below are the English labels on the device; layout and availability vary by firmware. Use the visible controls rather than guessed screen coordinates.
 
 ## First use and power
 
 1. Use a prepared TF GUN with its specified power source and holder. No software installation is needed.
 2. Place the unit on a stable, level surface before turning it on. Hold the middle physical PWR button until startup begins (older units typically require several seconds, approximately 4 seconds). Release it without moving the unit.
 3. Keep it completely still while START is displayed. The motion sensor calibrates. Wait for the normal HOME screen; allow roughly 10–15 seconds. The START picture is not confirmation of readiness. Once ready, pick it up.
-4. Choose TRAP, MOSQUITO or FLY. If you see the competition home and WAIT PLAYER instead, use the appropriate TRAINING profile switch when idle.
+4. Choose TRAP, MOSQUITO or FLY. The standalone V1 candidate starts in standalone mode; older development firmware may display WAIT PLAYER. If so, return to TRAINING when idle or contact support.
 5. On shutdown, finish the active series, recording or export first. In newer pilot versions the HOME power/OFF icon must be held about two seconds and released. Physical power-hold timing varies by build. Short touches should not shut down the newer pilot. USB power can keep the electronics powered even after the screen turns off.
 
 Some versions require approximately 5 seconds motionless for calibration; waiting for HOME is more reliable than counting seconds. An ongoing START stall beyond approximately 30 seconds warrants a stationary restart. Do not repeatedly reset while the unit is saving. See [Troubleshooting](https://trapfan.com/docs/troubleshooting.md) for power and charging limitations.
@@ -220,11 +223,11 @@ Some versions require approximately 5 seconds motionless for calibration; waitin
 | MOSQUITO | Open the separate moving-target game |
 | FLY | Open the separate garden/flies tracking game |
 | COACH | Open saved results and optional detailed review/export |
-| COMPETE | Development mode; not yet available for public competitions |
+| COMPETE | Grey/inactive in standalone V1 candidate; not yet available for public competitions |
 | TRAINING | Return to standalone profile from competition after the event work is safe; profile switch may restart |
 | Camera icon | Save an image of the current simulator screen to SD on supported versions |
 | REC | Open local audio recorder on supported TRAINING builds; not voice PULL |
-| LAST RESULT | Newer RESULT QR pilot only: reopen the latest completed series or a read-only archived result |
+| LAST RESULT | Reopen the latest completed series or a read-only archived result on compatible versions |
 | OFF / power symbol | Hold about 2 seconds and release on newer pilot; finish saves and leave active series first |
 | Battery icon / segments | Approximate visual battery indicator, not necessarily a voltage readout or charging confirmation |
 
@@ -239,7 +242,7 @@ Physical controls on the commonly tested TFGUN layout: short press of the PHOTO/
 5. Tap PULL to release one virtual clay. With MIC ON, a voice/sound trigger can release a clay when ready. Manual PULL still works. MIC OFF is the straightforward default for a noisy room.
 6. Move the device to follow the screen target and tap FIRE for a virtual attempt. On builds with FIRE INPUT, ensure it is TOUCH unless a supported external input is intentionally connected (see the [advanced external FIRE button guide](external-fire.md), Waveshare V2 only). On a regular TRAP target up to two virtual attempts are available; a HIT on either counts as one target hit, not two. A second attempt after an existing first HIT does not erase the hit. Allow the game to resolve and follow its next-target prompt.
 7. Complete the 25 targets. The ordinary completed series has one score out of 25, with first/second virtual attempt counts and MISS. Avoid STOP or changing presets midway if you want a complete comparable series.
-8. Read SERIES COMPLETE / RESULTS. Use NEW SERIES to start another series, COACH for review, or BACK/HOME to leave. In the 2026-12-02 QR pilot NEW SERIES is a normal tap-and-release; it no longer requires a hold. Preserve/export the current result before starting over if needed.
+8. Read SERIES COMPLETE / RESULTS. Use NEW SERIES to start another series, COACH for review, or BACK/HOME to leave. In newer standalone versions NEW SERIES is a normal tap-and-release; it no longer requires a hold. Preserve/export the current result before starting over if needed.
 
 ## TRAP controls and meanings
 
@@ -288,6 +291,16 @@ Select FLY from HOME. Move the device to follow moving on-screen flies in the ga
 ## TRAINING or COMPETE?
 
 TRAINING is for personal standalone play, games and local COACH. TF COMPETE, the planned competition controller, is still in development and is not available as a finished product or public competition service.
+
+## Standalone V1 settings and shared devices
+
+- SETTINGS: verify TIME OK before starting a series intended for RESULT QR. If time is missing, use the supported SYNC TIME flow or support. The clock may persist on prepared units. Do not change timestamps of already completed series.
+- SETTINGS → VOL −/+ (on the newer volume update): shared speaker level 0–4, same setting as REC. Use it when REC is locked during an unfinished series; changing volume does not start recording. Older versions only have VOL controls in REC. MIC ON/OFF is unrelated to speaker volume.
+- SETTINGS → NEW PLAYER (supported revised standalone candidate): finish/STOP the active series, wait for saving/recording/export to finish, export anything needed, then select NEW PLAYER and confirm only if you intend to clear the local history. This clears the local result/drill history and starts visible series numbering at 1 on corrected versions. It does not erase the device identity, durable QR key, canonical attempt numbering, settings, clock or SD exports; already claimed website results are unaffected. A local label can repeat after reset; it is not the signed global attempt identity. Older builds may not clear the dedicated history correctly. If reset loops, finish the active series and do not factory erase the device.
+- The large TFG-series label (for example TFG341-1) is useful for matching your own video to the local series, not proof of player identity. A newer QR version can carry this label; availability depends on firmware and server compatibility. Older valid QR still works without it. See [QR guide](https://trapfan.com/docs/results-qr.md).
+- Local retained regular result history is a rolling store (50 series in tested versions), not unlimited cloud storage. Export before older records are overwritten. Detailed COACH motion data has separate availability and may be lost on restart.
+- MIC OFF and SHOT VIEW OFF are straightforward starting choices. Keep still on a stable table for startup; if center drifts noticeably, leave the unit still at HOME for additional settling and RECENTER when ready. Persistent drift needs support, not arbitrary firmware changes.
+- COMPETE is intentionally inactive on the standalone candidate. No public firmware installer or remote UPDATE is available. Do not reflash a prepared unit yourself.
 
 ---
 
@@ -407,7 +420,7 @@ Source: https://trapfan.com/docs/coach-storage.md
 
 # COACH, SD card, USB, photo and audio — TF GUN
 
-Updated: 2026-12-03. Applies to supported standalone TRAINING builds.
+Updated: 2026-12-21. Applies to supported standalone TRAINING builds.
 
 ## Prepare a card
 
@@ -416,9 +429,9 @@ Normal play does not require microSD. For exports, screenshots and REC, use a su
 ## Save and copy a completed result
 
 1. Complete a normal 25-target TRAP series; wait until the game has resolved the final target and displays RESULTS / SERIES COMPLETE.
-2. Open COACH (from completion or HOME), then the relevant RESULTS or export control. On builds with a dedicated EXPORT ALL / SAVE RESULTS action, use it to create a numbered RESULTS_ALL_*.JSON file. Do not interrupt the save. For detailed review use the visible COACH EXPORT HTML action.
+2. Open COACH (from completion or HOME), then the relevant RESULTS or export control. In newer builds RESULTS → EXPORT JSON saves the selected series; where EXPORT ALL / SAVE RESULTS is offered it saves a numbered archive of retained series. Do not interrupt the save. For detailed review use the visible COACH EXPORT HTML action.
 3. Wait for successful save confirmation. A missing card, SD ERROR, busy state or failed save is not successful export.
-4. If USB READ ONLY access is supported, connect the running controller to the computer with a data-capable USB cable while idle. Wait through PREPARE SD / USB CONNECTED; some cards need 20–30 seconds. The presented SD drive is read-only by design. Copy files from it to a computer, not onto it.
+4. If USB READ ONLY access is supported, connect the running controller to the computer with a data-capable USB cable while idle. Wait through PREPARE SD / USB CONNECTED; some cards need 20–30 seconds. Read-only mode is normal on supported older builds; newer development USB modes may differ. Copy exports to the computer and avoid writing to a busy device.
 5. Safely eject the drive on the computer and disconnect USB when safe. Let the device return to normal play. Alternatively power off safely and use an SD card reader. Keep backups. Do not remove the card or power off during writing.
 
 Different screens may expose the export button in COACH or RESULTS; do not press a nonexistent label. Export the detailed COACH data before a reset, new session or profile change. Volatile motion detail may be lost even when the ordinary saved score survives.
@@ -427,7 +440,7 @@ Different screens may expose the export button in COACH or RESULTS; do not press
 
 | File | Contents |
 | --- | --- |
-| RESULTS_ALL_0001.JSON, later numbered files | Snapshot of locally retained series and practice data: outcomes, scores, available metadata; repeated exports may contain the same series. Not authenticated proof of a record |
+| Selected RESULTS JSON or RESULTS_ALL_*.JSON | Selected series or retained-series snapshot, depending on export action: outcomes, scores, available metadata. Repeated exports may overlap. Not authenticated proof of a record |
 | COACH_0001.HTML, later numbered files | Standalone offline COACH page with a particular captured session and its available detailed data |
 | PHOTO folder, numbered JPG/BMP images | Simulator screen pictures in supported builds; not photo/video of the physical surroundings and not official score proof |
 | REC0001.WAV, later numbered WAV files | Local microphone recording. Current development audio is 12 kHz, 16-bit mono; no automatic transcription |
@@ -439,7 +452,7 @@ The existing numbered files are not meant to be overwritten. Older data may lack
 
 1. Copy your trusted TF GUN COACH HTML file to a computer and open it in a current browser. No internet account is needed for offline analysis.
 2. Use RESULTS for individual outcomes; TRAJECTORY for available clay and device movement paths; ANALYSIS for timing and movement metrics; HISTORY for saved sessions; CLASSES & STARS for local class/star displays.
-3. To combine archives, use IMPORT JSON / HTML and choose the trusted exported RESULTS_ALL JSON or COACH HTML. Missing detailed data stay missing. Do not double-count repeated exports. Imports are into the offline browser document, not a write back to TF GUN.
+3. To combine archives, use IMPORT JSON / HTML and choose a trusted compatible exported RESULTS JSON or COACH HTML. Missing detailed data stay missing. Do not double-count repeated exports. Imports are into the offline browser document, not a write back to TF GUN.
 4. Use SAVE HTML to create a new standalone file with current imported data and notes. EXPORT JSON saves a portable archive. Keep the original file and the new download. A browser normally cannot silently overwrite the original.
 5. EXPORT CARD HTML, if present, creates a shareable achievement card from selected results. A card is not verified proof or an official title. DELETE SERIES changes the local browser archive; preserve an original copy before deleting anything.
 
@@ -471,6 +484,8 @@ On firmware with screen capture, use the HOME camera icon or the short physical 
 - REC is a separate local microphone recorder. Open REC from HOME or hold the PHOTO/REC physical control about 3 seconds on supported builds. Start the recording using the visible REC control, then STOP & SAVE (label may appear as STOP/SAVE). Wait for the final WAV; BACK in tested builds finalizes an active recording. Make an audible short test and play back the copied WAV before relying on it.
 - REC is not an always-on recording feature during COMPETE and does not transcribe speech. Obtain permission to record others.
 
+On supported newer standalone firmware, SETTINGS also has VOL −/+ for the same speaker volume, useful when REC is locked by an unfinished series. REC can record and play WAV locally on compatible units. The website TRAINING import tab is no longer offered; offline COACH imports and exports remain available. No SD card is needed for normal play or RESULT QR.
+
 ---
 
 Source: https://trapfan.com/docs/tf-compete.md
@@ -487,7 +502,7 @@ Source: https://trapfan.com/docs/results-qr.md
 
 # TF GUN scores, stars, RESULT QR and Challenge
 
-Offline QR tip updated: 2026-12-06. Local practice and event standings are distinct from verified public records.
+Updated: 2026-12-21. Local practice and event standings are distinct from verified public records.
 
 ## Score and categories
 
@@ -508,16 +523,16 @@ The public [COACH page](https://trapfan.com/coach.html) lists 1 star at 16/25 in
 
 Personal local stars are separate from planned TF COMPETE event results.
 
-## Single series RESULT QR — pilot, not public production claiming
+## Single series RESULT QR — restricted production claiming
 
-Purpose: show a QR containing data from the most recent eligible complete standard 25-target standalone TRAP series without requiring the simulator itself to access Wi-Fi. A real screen-to-phone scan has worked in a test. Direct current-series navigation and production website receipt/identity association are still in validation. A scanned test QR or demo is not an accepted online score.
+Purpose: show a QR containing data from the most recent eligible complete standard 25-target standalone TRAP series without requiring the simulator itself to access Wi-Fi. Real screen-to-phone scanning and restricted production claiming have worked with registered compatible devices. Eligible 15+ profiles can use QR-first signup where capacity and access permit. Ordinary open registration is not available. A scanned test QR or demo is not an accepted online score. Save only your own result. A stored QR does not have a general age-based expiry in the documented receipt flow, but acceptance still depends on a valid registered device/key, eligible proof, service availability and no conflicting claim.
 
 If the compatible pilot build offers QR RESULT:
 
 1. Before the series, in standalone TRAINING check SETTINGS for TIME OK. The QR pilot needs a valid device clock before play; it cannot assign a new time to an already played series.
 2. Finish one ordinary 25-target TRAP series, unchanged presets, with all targets resolved. Drills, COMPETE, FLY/MOSQUITO, aborted runs, imported archives, repeated/unfired releases or invalid timing may be ineligible for QR.
 3. At SERIES COMPLETE, tap QR RESULT (green in newer pilot). Wait for the black-and-white QR. Some pilot versions also offer it in current COACH/RESULTS. Hold the device steady and use the phone's normal camera QR scanner; include the full white border, avoid glare.
-4. Follow the TrapFan website URL only if it is the real official domain. Online saving is restricted to the owner-only pilot and is not open to the public; a missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
+4. Follow the TrapFan website URL only if it is the real official domain. In the restricted production service, save to your connected profile or use eligible QR-first profile creation (15+). A missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
 5. After closing the QR, the current result may be reopened via HOME → LAST RESULT on newer pilot. An older archived result can be read-only without QR. Once a newer attempt begins, an older QR must not be expected to regenerate. NEW SERIES is a short tap in the latest pilot after completion; save/share as appropriate first.
 
 ### No internet? Save your RESULT QR for later
@@ -528,7 +543,7 @@ If the compatible pilot build offers QR RESULT:
 
 Alternatively, if your QR scanner lets you copy the link, save the entire link (including #p= and everything after it) in an offline note. Do not rely on an open browser tab alone.
 
-The photo/link has not yet saved the result to your online profile. Keep it private until you have claimed it successfully; a QR proves the device result, not the player. Online claiming is currently a restricted pilot, not open public registration.
+The photo/link has not yet saved the result to your online profile. Keep it private until you have claimed it successfully; a QR proves the device result, not the player. Online claiming is a restricted production service for eligible profiles; QR-first registration requires an unused valid result.
 
 ### Standalone time setup (supported clock pilot)
 
@@ -536,15 +551,15 @@ Finish active series/export; save needed COACH detail. From TRAP → SETTINGS �
 
 ### What an online result could prove
 
-The designed service checks the device proof and derives the score rather than trusting a screenshot or editable JSON. A valid device signature does not establish who actually played or prove independently accurate time. Verified online claim, dedicated device registration and privacy controls are still being prepared. No official result should be accepted solely from a photograph, exported JSON, local star, QR decode or demo page.
+The designed service checks the device proof and derives the score rather than trusting a screenshot or editable JSON. A valid device signature does not establish who actually played or prove independently accurate time. Production verifies signed results from registered devices. One canonical attempt can be claimed once; the same profile's identical retry is idempotent. A signed local series label can appear on compatible versions in private history, but the label itself is not a unique identifier. Old valid QR tokens without a label remain supported. No official result should be accepted solely from a photograph, exported JSON, local star, QR decode or demo page.
 
 ## Official Challenge versus a single-result QR
 
-The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Gift Chain](https://trapfan.com/challenge.html) is a separate voluntary gift and handover concept with fictional examples, not a sports ranking, gift registration or purchase service.
+The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Gift Chain](https://trapfan.com/challenge.html) is a separate voluntary gift and handover concept with owner-reported city-level aggregates and a separate fictional demo, not a sports ranking, gift registration or purchase service.
 
-## School Cup / player profile (planned service)
+## Player profiles, personal bests and school plans
 
-The intended SCHOOL CUP scenario can use one shared TF GUN, without TF COMPETE or conventional sign-in for each session: one pupil completes a regular series, scans RESULT QR on a phone, selects/claims their own nickname/profile and the result can contribute to class history. The definitive claim, profile recovery, moderation, ranking and privacy processes are still under development. Do not tell a school that results are currently saved to a production table. Do not expose children's real names, exact ages, images, class/contact details or other identifying information to a public page. Use minimum necessary information, a supervised nickname workflow and explicit organizer authorization once available.
+For current QR-first registration, private history, public cards, club membership, private sign-in links, one-time QR linking and privacy, see [website guide](https://trapfan.com/docs/profiles.md) and [Lithuanian guide](https://trapfan.com/docs/profiles-lt.md). The website TRAINING import tab has been removed; offline COACH remains available. Personal latest eight and best consecutive eight QR series are not official competition results. SUPERCLUB / SCHOOL CUP teacher-managed tables, photos and optional QR are still a development prototype, not a live school service. Do not enter real pupil data into demos.
 
 ---
 
@@ -552,7 +567,7 @@ Source: https://trapfan.com/docs/troubleshooting.md
 
 # TrapFan troubleshooting and frequently asked support questions
 
-Updated: 2026-12-03. All procedures concern the virtual simulator and compatible pilot hardware. Match the user's actual device, installed version, visible screen, power source and task. Preserve scores/files before disruptive steps.
+Updated: 2026-12-21. All procedures concern the virtual simulator and compatible pilot hardware. Match the user's actual device, installed version, visible screen, power source and task. Preserve scores/files before disruptive steps.
 
 ## Startup, touch, power and battery
 
@@ -612,13 +627,13 @@ TF COMPETE, the planned competition controller, is still in development and is n
 ## QR, profiles and records
 
 **RESULT QR missing or fails.**
-Check that this is a compatible standalone QR pilot, recent complete normal TRAP series, TIME OK before starting, and no new attempt after saving. Drills/COMPETE/aborted/old imported results are ineligible. A read-only LAST RESULT can lack QR by design. Do not regenerate or modify a proof to bypass eligibility; use local archived results instead.
+Check that this is a compatible standalone QR build, recent complete normal TRAP series, TIME OK before starting, and no new attempt after saving. Drills/COMPETE/aborted/old imported results are ineligible. A read-only LAST RESULT can lack QR by design. Do not regenerate or modify a proof to bypass eligibility; use local archived results instead.
 
 **Phone reads a URL but website says test/unverified/not found.**
-Expected for unregistered pilot proof or incomplete public deployment. The optical scan and service acceptance are different. Do not ask users to upload a raw token publicly, and don't promise online saving. Try standard camera scanning, full white border, no glare, normal steady distance; validate official domain only.
+Possible for an unregistered/disabled device or key, invalid proof, conflicting claim or a restricted/unavailable service. The optical scan and service acceptance are different. Do not ask users to upload a raw token publicly, and verify the actual saved status rather than assuming success. Try standard camera scanning, full white border, no glare, normal steady distance; validate official domain only.
 
 **Could another person use my local record or scan my QR?**
-A local score and a QR do not themselves identify the human player. Shared-device attribution requires the intended supervised claimant flow; don't publish proof or someone else's identity. No finished production profile or official QR-claim service is documented as available here.
+A local score and a QR do not themselves identify the human player. Shared-device attribution requires the intended supervised claimant flow; don't publish proof or someone else's identity. Restricted production profile claiming is available for eligible 15+ users with valid signed QR; this is not an official competition service.
 
 ## When contacting support
 
@@ -626,17 +641,23 @@ Public project information and discussions: [TrapFan FAQ](https://trapfan.com/fa
 
 Report just what is necessary: TF GUN or TF COMPETE, version if displayed, device serial privately as needed, visible screen/error exactly, profile, steps to reproduce, whether USB/battery powered, SD format/presence, and what was already tried. Send a redacted screenshot if helpful. Keep copies of scores and SD exports. Do not post passwords, payment or delivery data, QR proof tokens, recovery credentials, child identities or real participant rosters publicly. Do not disassemble, factory reset, format or reflash a functioning unit as generic troubleshooting. If exact release behavior is uncertain, ask support before taking an irreversible action.
 
+**NEW PLAYER loops or old history stays.** Finish/STOP the active series and wait for saves/REC to finish. Revised V1 standalone NEW PLAYER clears local history and restarts the visible label at 1; older builds may not. Export first. It does not clear website records, SD exports or the signing identity. Contact support if it persists; never erase NVS yourself.
+
+**Profile not connected / another browser.** Use the private sign-in link from your mobile QR profile or a fresh five-minute one-time QR link on your own computer. Do not use a public /@nick link to log in. A separate browser profile is needed for different players. See [website guide](https://trapfan.com/docs/profiles.md).
+
+**MY CLUB missing / statistics absent.** Check active profile and age eligibility, at least one verified QR for founding, membership and feature availability. Founder publishing and member opt-in are independent. APPROX requires at least four eligible series in a division per qualified contributor. No statistics or public listing should be fabricated.
+
 ---
 
 Source: https://trapfan.com/docs/lt.md
 
 # TrapFan — lietuviška naudotojo atmintinė ir terminai
 
-QR patarimas atnaujintas 2026-12-06. Pagrindinės detalios instrukcijos anglų kalba pateiktos [indekse](https://trapfan.com/llms.txt). Atsakant lietuviškai išlaikyti tikrus angliškus įrenginio mygtukų pavadinimus. Funkcijos priklauso nuo įdiegtos versijos; naujausi bandymai nėra galutinis komercinis leidimas.
+Atnaujinta 2026-12-21. Pagrindinės detalios instrukcijos anglų kalba pateiktos [indekse](https://trapfan.com/llms.txt). Atsakant lietuviškai išlaikyti tikrus angliškus įrenginio mygtukų pavadinimus. Funkcijos priklauso nuo įdiegtos versijos; naujausi bandymai nėra galutinis komercinis leidimas.
 
 ## TFGUN: kaip pradėti?
 
-TrapFanGun (TFGUN, TF GUN) — virtualus sportinis treniruoklis; nieko fiziškai neiššauna. Paprastam žaidimui nereikia interneto, telefono, kompiuterio, paskyros ar SD. Padėkite ant lygaus paviršiaus, palaikykite vidurinį PWR, paleiskite ir nejudinkite, kol START pasikeis į HOME (įprastai 10–15 s). Pasirinkite TRAP, FLY arba MOSQUITO. Jeigu rodoma WAIT PLAYER, įrenginys yra COMPETE režime; treniruotei grįžkite į TRAINING, kai nėra aktyvaus darbo.
+TrapFanGun (TFGUN, TF GUN) — virtualus sportinis treniruoklis; nieko fiziškai neiššauna. Paprastam žaidimui nereikia interneto, telefono, kompiuterio, paskyros ar SD. Padėkite ant lygaus paviršiaus, palaikykite vidurinį PWR, paleiskite ir nejudinkite, kol START pasikeis į HOME (įprastai 10–15 s). Pasirinkite TRAP, FLY arba MOSQUITO. V1 standalone kandidate COMPETE neaktyvus; senesnėje bandomojoje versijoje rodant WAIT PLAYER grįžkite į TRAINING, kai nėra aktyvaus darbo.
 
 TRAP: pasirinkite AIM nustatymus, prireikus LOOK peržiūrėkite trajektorijas, naudokite RECENTER. PULL paleidžia virtualią lėkštelę, FIRE — virtualus bandymas ekrane. Jeigu FIRE neveikia ir yra FIRE INPUT, pasirinkite TOUCH, o ne EXTERNAL. MIC leidžia garsu aktyvuoti PULL, ne FIRE; triukšme naudokite MIC OFF ir rankinį PULL. Viena lėkštelė gali būti įskaityta tik vieną kartą, net jei atliekami du bandymai. Baikite 25 taikinius ir peržiūrėkite RESULTS. Naujausio bandomojo build NEW SERIES — paprastas paspaudimas. COACH atveria analizę ir eksportą. BACK ir STOP gali būti ribojami aktyvaus žaidimo metu.
 
@@ -660,7 +681,7 @@ TF COMPETE – planuojamas varžybų valdiklis. Dar kuriamas, todėl nėra priei
 
 ## QR, laikas ir mokyklos
 
-Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefone nuskaitykite visu QR su baltu kraštu. Vienos serijos QR optinis ir testinės svetainės priėmimo bandymai pavyko; trapfan.com įskaitymas šiuo metu skirtas tik uždaram savininko pilotui, ne viešai registracijai; testinis QR negali būti laikomas oficialiu. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. SCHOOL CUP (vienas bendras TFGUN, mokinio slapyvardis ir klasės istorija) bei vieši asmeniniai profiliai dar kuriami. Neskelbkite vaikų tapatybės, QR įrodymo, atkūrimo kodų ar realių registracijos duomenų.
+Prieš tinkamą įprastą 25 taikinių TRAP seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefonu nuskaitykite visą QR su baltu kraštu. Patvirtintus QR galima įskaityti ribotoje trapfan.com paslaugoje; tinkamas dar neįskaitytas QR gali leisti susikurti 15+ profilį. Tai ne neribota registracija ar oficialios varžybos. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. QR įrodo įrenginio rezultatą, ne šaulio tapatybę. Senesni QR galioja ir be naujos vietinės TFG-serijos etiketės. SCHOOL CUP/SUPERCLUB dar kuriami. Neskelbkite QR įrodymų, atkūrimo kodų ar vaikų duomenų.
 
 ### Nėra interneto? Išsaugokite RESULT QR vėlesniam laikui
 
@@ -670,7 +691,7 @@ Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi
 
 Kitas būdas: jei QR skaitytuvas leidžia kopijuoti nuorodą, išsaugokite ją visą (įskaitant #p= ir viską po jo) telefono užrašuose, pasiekiamuose be interneto. Nepasikliaukite vien atvertu naršyklės skirtuku.
 
-Nuotrauka ar nuoroda dar nėra įrašas internetiniame profilyje. Saugokite ją privačiai, kol rezultatas sėkmingai įskaitytas: QR patvirtina įrenginio rezultatą, ne šaulį. Rezultatų įskaitymas šiuo metu veikia tik uždarame pilote; vieša registracija neatidaryta.
+Nuotrauka ar nuoroda dar nėra įrašas internetiniame profilyje. Saugokite ją privačiai, kol rezultatas sėkmingai įskaitytas: QR patvirtina įrenginio rezultatą, ne šaulį. Rezultatų įskaitymas veikia ribotoje Production paslaugoje; tinkamas dar neįskaitytas QR leidžia registruotis pagal amžiaus ir prieigos sąlygas.
 
 Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME → RESTART; laikykitės ekrane rodomų laikino Wi-Fi ir telefono laiko nurodymų; SYNC TIME, palaukite TIME OK ir grįžimo į įprastą režimą. Naujesniame pilotiniame įrenginyje laikas gali išlikti, visada patikrinkite.
 
@@ -686,6 +707,17 @@ Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME �
 - Jei reikia pagalbos, [trapfan.com FAQ](https://trapfan.com/faq.html) ir [Discussions](https://github.com/lit-u/trappunk/discussions). Nurodykite įrenginį, versiją, būseną, veiksmus, SD/USB/maitinimą ir klaidą. Jokio viešo slaptažodžių, klientų kontaktų, mokinių identifikavimo, oficialaus QR ar privačių duomenų perdavimo.
 
 Tai virtualus žaidimas ir treniruoklis, ne oficialus IOC/ISSF įrenginys, ne medicininė ar tikro šaudymo rezultatų diagnostika.
+
+## V1 standalone naujovės ir svetainė
+
+- SETTINGS → VOL −/+ naujesniame atnaujinime valdo tą patį 0–4 garsiakalbio garsumą kaip REC, net kai nebaigta serija neleidžia atverti REC. MIC yra PULL, ne garsumo valdymas. REC įrašo ir atkuria WAV palaikomose versijose.
+- SETTINGS → NEW PLAYER naujesnėje pataisytoje versijoje: užbaikite arba STOP aktyvią seriją, palaukite įrašymo pabaigos, eksportuokite reikalingus duomenis ir tik tada patvirtinkite vietinės istorijos išvalymą. Matoma numeracija pradedama nuo 1; įrenginio identitetas, QR raktas, unikalus vidinis bandymo numeris, nustatymai, laikas, SD failai ir svetainėje įskaityti rezultatai išlieka. Senesnėse versijose istorijos išvalymas gali neveikti tinkamai; neatkurkite gamyklinių nustatymų savarankiškai.
+- TFG-serijos etiketė, pvz., TFG341-1, gali kartotis po NEW PLAYER. Naujo QR formato palaikoma etiketė svetainės privačioje istorijoje rodoma tik kai patvirtinta. Senesnio QR rezultatas išlieka tinkamas be etiketės.
+- Vietinė 50 serijų žiedinė istorija patikrinta palaikomuose build; tai ne neribota atmintis. Eksportuokite laiku. RESULTS → EXPORT JSON gali išsaugoti pasirinktą seriją; COACH → EXPORT HTML išsaugo detalų offline puslapį. SD neprivaloma žaidimui ir QR.
+- Įjungę laikykite stabiliai ant stalo iki HOME; jei RECENTER dreifuoja, papildomai palaikykite ramiai ir pakartokite RECENTER. Nei akies testas, nei individualus firmware kalibravimas žaidėjui neprivalomi.
+- Viešas firmware INSTALL/UPDATE nepaleistas, COMPETE V1 standalone neaktyvus. Kreipkitės į pagalbą.
+
+Išsami [svetainės instrukcija lietuviškai](https://trapfan.com/docs/profiles-lt.md): QR profilio kūrimas, telefono ir kompiuterio prisijungimas, REKORDAI, CHARTS, EVENTS, galerija, 15+ privatumas, klubai, komandos, CHAT/PM, WORLD žemėlapis, BEST/APPROX ir Dovanų grandinė. TRAINING svetainės skirtukas pašalintas, offline COACH veikia toliau. SUNS, FAMILY, SUPERCLUB ir oficiali COMPETE paslauga dar nepaleisti.
 
 ---
 

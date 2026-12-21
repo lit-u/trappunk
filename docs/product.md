@@ -1,6 +1,6 @@
 # TrapFan product and availability
 
-Updated: 2026-12-03. Language: English. Scope: public user support, including development pilots; not a firmware release announcement.
+Updated: 2026-12-21. Language: English. Scope: public user support, including development pilots; not a firmware release announcement.
 
 ## What are the devices?
 
@@ -18,13 +18,14 @@ TrapFan is an independent simulator project, not affiliated with IOC or ISSF. Si
 
 ## Feature status
 
-| Feature | Status on 2026-12-03 |
+| Feature | Status on 2026-12-21 |
 | --- | --- |
-| TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE | Established development functionality; exact UI varies by build |
+| TF GUN standalone TRAP, FLY, MOSQUITO, motion control, touchscreen virtual FIRE | Standalone V1 candidate physically tested; exact UI varies by installed build |
 | Local results, COACH microSD HTML/JSON, USB read-only access, screenshot, audio recording and voice PULL | Tested in development; specific exports/recording require supported firmware and SD |
-| TF GUN single-series RESULT QR | Prototype: real display-to-phone QR scan and signature tested; latest direct button flow and production claiming are not yet fully verified |
+| TF GUN single-series RESULT QR | Signed single-series QR and restricted production profile claiming available for registered compatible units; legacy QR remains supported |
 | TF GUN persistent clock, local two-second OFF, idle shutdown | Development versions; check actual controls and status. Battery charging behavior, run time and low-battery cutoff still require verification |
-| Public event scoreboard online sync, personal online profiles, SCHOOL CUP, verified CHALLENGE QR | In development, not available as a production service |
+| Private QR profiles, optional public player cards, clubs, WORLD, Gift Chain | Restricted production service; age and feature scope apply. See [website guide](https://trapfan.com/docs/profiles.md) |
+| Public event scoreboard online sync, SCHOOL CUP/SUPERCLUB, FAMILY, SUNS, official CHALLENGE/TF COMPETE | Not launched as public services |
 
 Firmware is private. There is no public source release, public firmware installer, flashing instructions or code in this user documentation. If a button is missing, verify installed version rather than assuming it is broken; the hardware in a pilot may differ from released hardware. Do not instruct users to bypass scoring or overwrite device data.
 
@@ -34,3 +35,5 @@ Firmware is private. There is no public source release, public firmware installe
 - [COACH, exports and storage](https://trapfan.com/docs/coach-storage.md)
 - [Scores, stars, QR and sharing](https://trapfan.com/docs/results-qr.md)
 - [Troubleshooting](https://trapfan.com/docs/troubleshooting.md)
+
+The December standalone candidate deliberately disables COMPETE (a grey placeholder may remain). NEW PLAYER and local series numbering, SETTINGS volume, and optional QR series labels depend on installed revision. Public INSTALL/UPDATE is not offered. See [website profiles and clubs](https://trapfan.com/docs/profiles.md).

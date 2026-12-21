@@ -1,13 +1,13 @@
 # TF GUN / TrapFanGun — user guide and controls
 
-Updated: 2026-12-03. The guide covers the virtual simulator, not real firearms. Labels below are the English labels on the device; layout and availability vary by firmware. Use the visible controls rather than guessed screen coordinates.
+Updated: 2026-12-21. The guide covers the virtual simulator, not real firearms. Labels below are the English labels on the device; layout and availability vary by firmware. Use the visible controls rather than guessed screen coordinates.
 
 ## First use and power
 
 1. Use a prepared TF GUN with its specified power source and holder. No software installation is needed.
 2. Place the unit on a stable, level surface before turning it on. Hold the middle physical PWR button until startup begins (older units typically require several seconds, approximately 4 seconds). Release it without moving the unit.
 3. Keep it completely still while START is displayed. The motion sensor calibrates. Wait for the normal HOME screen; allow roughly 10–15 seconds. The START picture is not confirmation of readiness. Once ready, pick it up.
-4. Choose TRAP, MOSQUITO or FLY. If you see the competition home and WAIT PLAYER instead, use the appropriate TRAINING profile switch when idle.
+4. Choose TRAP, MOSQUITO or FLY. The standalone V1 candidate starts in standalone mode; older development firmware may display WAIT PLAYER. If so, return to TRAINING when idle or contact support.
 5. On shutdown, finish the active series, recording or export first. In newer pilot versions the HOME power/OFF icon must be held about two seconds and released. Physical power-hold timing varies by build. Short touches should not shut down the newer pilot. USB power can keep the electronics powered even after the screen turns off.
 
 Some versions require approximately 5 seconds motionless for calibration; waiting for HOME is more reliable than counting seconds. An ongoing START stall beyond approximately 30 seconds warrants a stationary restart. Do not repeatedly reset while the unit is saving. See [Troubleshooting](https://trapfan.com/docs/troubleshooting.md) for power and charging limitations.
@@ -20,11 +20,11 @@ Some versions require approximately 5 seconds motionless for calibration; waitin
 | MOSQUITO | Open the separate moving-target game |
 | FLY | Open the separate garden/flies tracking game |
 | COACH | Open saved results and optional detailed review/export |
-| COMPETE | Development mode; not yet available for public competitions |
+| COMPETE | Grey/inactive in standalone V1 candidate; not yet available for public competitions |
 | TRAINING | Return to standalone profile from competition after the event work is safe; profile switch may restart |
 | Camera icon | Save an image of the current simulator screen to SD on supported versions |
 | REC | Open local audio recorder on supported TRAINING builds; not voice PULL |
-| LAST RESULT | Newer RESULT QR pilot only: reopen the latest completed series or a read-only archived result |
+| LAST RESULT | Reopen the latest completed series or a read-only archived result on compatible versions |
 | OFF / power symbol | Hold about 2 seconds and release on newer pilot; finish saves and leave active series first |
 | Battery icon / segments | Approximate visual battery indicator, not necessarily a voltage readout or charging confirmation |
 
@@ -39,7 +39,7 @@ Physical controls on the commonly tested TFGUN layout: short press of the PHOTO/
 5. Tap PULL to release one virtual clay. With MIC ON, a voice/sound trigger can release a clay when ready. Manual PULL still works. MIC OFF is the straightforward default for a noisy room.
 6. Move the device to follow the screen target and tap FIRE for a virtual attempt. On builds with FIRE INPUT, ensure it is TOUCH unless a supported external input is intentionally connected (see the [advanced external FIRE button guide](external-fire.md), Waveshare V2 only). On a regular TRAP target up to two virtual attempts are available; a HIT on either counts as one target hit, not two. A second attempt after an existing first HIT does not erase the hit. Allow the game to resolve and follow its next-target prompt.
 7. Complete the 25 targets. The ordinary completed series has one score out of 25, with first/second virtual attempt counts and MISS. Avoid STOP or changing presets midway if you want a complete comparable series.
-8. Read SERIES COMPLETE / RESULTS. Use NEW SERIES to start another series, COACH for review, or BACK/HOME to leave. In the 2026-12-02 QR pilot NEW SERIES is a normal tap-and-release; it no longer requires a hold. Preserve/export the current result before starting over if needed.
+8. Read SERIES COMPLETE / RESULTS. Use NEW SERIES to start another series, COACH for review, or BACK/HOME to leave. In newer standalone versions NEW SERIES is a normal tap-and-release; it no longer requires a hold. Preserve/export the current result before starting over if needed.
 
 ## TRAP controls and meanings
 
@@ -88,3 +88,13 @@ Select FLY from HOME. Move the device to follow moving on-screen flies in the ga
 ## TRAINING or COMPETE?
 
 TRAINING is for personal standalone play, games and local COACH. TF COMPETE, the planned competition controller, is still in development and is not available as a finished product or public competition service.
+
+## Standalone V1 settings and shared devices
+
+- SETTINGS: verify TIME OK before starting a series intended for RESULT QR. If time is missing, use the supported SYNC TIME flow or support. The clock may persist on prepared units. Do not change timestamps of already completed series.
+- SETTINGS → VOL −/+ (on the newer volume update): shared speaker level 0–4, same setting as REC. Use it when REC is locked during an unfinished series; changing volume does not start recording. Older versions only have VOL controls in REC. MIC ON/OFF is unrelated to speaker volume.
+- SETTINGS → NEW PLAYER (supported revised standalone candidate): finish/STOP the active series, wait for saving/recording/export to finish, export anything needed, then select NEW PLAYER and confirm only if you intend to clear the local history. This clears the local result/drill history and starts visible series numbering at 1 on corrected versions. It does not erase the device identity, durable QR key, canonical attempt numbering, settings, clock or SD exports; already claimed website results are unaffected. A local label can repeat after reset; it is not the signed global attempt identity. Older builds may not clear the dedicated history correctly. If reset loops, finish the active series and do not factory erase the device.
+- The large TFG-series label (for example TFG341-1) is useful for matching your own video to the local series, not proof of player identity. A newer QR version can carry this label; availability depends on firmware and server compatibility. Older valid QR still works without it. See [QR guide](https://trapfan.com/docs/results-qr.md).
+- Local retained regular result history is a rolling store (50 series in tested versions), not unlimited cloud storage. Export before older records are overwritten. Detailed COACH motion data has separate availability and may be lost on restart.
+- MIC OFF and SHOT VIEW OFF are straightforward starting choices. Keep still on a stable table for startup; if center drifts noticeably, leave the unit still at HOME for additional settling and RECENTER when ready. Persistent drift needs support, not arbitrary firmware changes.
+- COMPETE is intentionally inactive on the standalone candidate. No public firmware installer or remote UPDATE is available. Do not reflash a prepared unit yourself.

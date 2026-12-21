@@ -1,10 +1,10 @@
 # TrapFan — lietuviška naudotojo atmintinė ir terminai
 
-QR patarimas atnaujintas 2026-12-06. Pagrindinės detalios instrukcijos anglų kalba pateiktos [indekse](https://trapfan.com/llms.txt). Atsakant lietuviškai išlaikyti tikrus angliškus įrenginio mygtukų pavadinimus. Funkcijos priklauso nuo įdiegtos versijos; naujausi bandymai nėra galutinis komercinis leidimas.
+Atnaujinta 2026-12-21. Pagrindinės detalios instrukcijos anglų kalba pateiktos [indekse](https://trapfan.com/llms.txt). Atsakant lietuviškai išlaikyti tikrus angliškus įrenginio mygtukų pavadinimus. Funkcijos priklauso nuo įdiegtos versijos; naujausi bandymai nėra galutinis komercinis leidimas.
 
 ## TFGUN: kaip pradėti?
 
-TrapFanGun (TFGUN, TF GUN) — virtualus sportinis treniruoklis; nieko fiziškai neiššauna. Paprastam žaidimui nereikia interneto, telefono, kompiuterio, paskyros ar SD. Padėkite ant lygaus paviršiaus, palaikykite vidurinį PWR, paleiskite ir nejudinkite, kol START pasikeis į HOME (įprastai 10–15 s). Pasirinkite TRAP, FLY arba MOSQUITO. Jeigu rodoma WAIT PLAYER, įrenginys yra COMPETE režime; treniruotei grįžkite į TRAINING, kai nėra aktyvaus darbo.
+TrapFanGun (TFGUN, TF GUN) — virtualus sportinis treniruoklis; nieko fiziškai neiššauna. Paprastam žaidimui nereikia interneto, telefono, kompiuterio, paskyros ar SD. Padėkite ant lygaus paviršiaus, palaikykite vidurinį PWR, paleiskite ir nejudinkite, kol START pasikeis į HOME (įprastai 10–15 s). Pasirinkite TRAP, FLY arba MOSQUITO. V1 standalone kandidate COMPETE neaktyvus; senesnėje bandomojoje versijoje rodant WAIT PLAYER grįžkite į TRAINING, kai nėra aktyvaus darbo.
 
 TRAP: pasirinkite AIM nustatymus, prireikus LOOK peržiūrėkite trajektorijas, naudokite RECENTER. PULL paleidžia virtualią lėkštelę, FIRE — virtualus bandymas ekrane. Jeigu FIRE neveikia ir yra FIRE INPUT, pasirinkite TOUCH, o ne EXTERNAL. MIC leidžia garsu aktyvuoti PULL, ne FIRE; triukšme naudokite MIC OFF ir rankinį PULL. Viena lėkštelė gali būti įskaityta tik vieną kartą, net jei atliekami du bandymai. Baikite 25 taikinius ir peržiūrėkite RESULTS. Naujausio bandomojo build NEW SERIES — paprastas paspaudimas. COACH atveria analizę ir eksportą. BACK ir STOP gali būti ribojami aktyvaus žaidimo metu.
 
@@ -28,7 +28,7 @@ TF COMPETE – planuojamas varžybų valdiklis. Dar kuriamas, todėl nėra priei
 
 ## QR, laikas ir mokyklos
 
-Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefone nuskaitykite visu QR su baltu kraštu. Vienos serijos QR optinis ir testinės svetainės priėmimo bandymai pavyko; trapfan.com įskaitymas šiuo metu skirtas tik uždaram savininko pilotui, ne viešai registracijai; testinis QR negali būti laikomas oficialiu. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. SCHOOL CUP (vienas bendras TFGUN, mokinio slapyvardis ir klasės istorija) bei vieši asmeniniai profiliai dar kuriami. Neskelbkite vaikų tapatybės, QR įrodymo, atkūrimo kodų ar realių registracijos duomenų.
+Prieš tinkamą įprastą 25 taikinių TRAP seriją SETTINGS turi rodyti TIME OK. SERIES COMPLETE → QR RESULT → telefonu nuskaitykite visą QR su baltu kraštu. Patvirtintus QR galima įskaityti ribotoje trapfan.com paslaugoje; tinkamas dar neįskaitytas QR gali leisti susikurti 15+ profilį. Tai ne neribota registracija ar oficialios varžybos. LAST RESULT naujesniame HOME atveria paskutinį rezultatą; pradėjus naują bandymą senas gali likti tik skaitymui, be QR. QR įrodo įrenginio rezultatą, ne šaulio tapatybę. Senesni QR galioja ir be naujos vietinės TFG-serijos etiketės. SCHOOL CUP/SUPERCLUB dar kuriami. Neskelbkite QR įrodymų, atkūrimo kodų ar vaikų duomenų.
 
 ### Nėra interneto? Išsaugokite RESULT QR vėlesniam laikui
 
@@ -38,7 +38,7 @@ Naujausiame TFGUN QR pilote: prieš įprastą 25 taikinių seriją SETTINGS turi
 
 Kitas būdas: jei QR skaitytuvas leidžia kopijuoti nuorodą, išsaugokite ją visą (įskaitant #p= ir viską po jo) telefono užrašuose, pasiekiamuose be interneto. Nepasikliaukite vien atvertu naršyklės skirtuku.
 
-Nuotrauka ar nuoroda dar nėra įrašas internetiniame profilyje. Saugokite ją privačiai, kol rezultatas sėkmingai įskaitytas: QR patvirtina įrenginio rezultatą, ne šaulį. Rezultatų įskaitymas šiuo metu veikia tik uždarame pilote; vieša registracija neatidaryta.
+Nuotrauka ar nuoroda dar nėra įrašas internetiniame profilyje. Saugokite ją privačiai, kol rezultatas sėkmingai įskaitytas: QR patvirtina įrenginio rezultatą, ne šaulį. Rezultatų įskaitymas veikia ribotoje Production paslaugoje; tinkamas dar neįskaitytas QR leidžia registruotis pagal amžiaus ir prieigos sąlygas.
 
 Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME → RESTART; laikykitės ekrane rodomų laikino Wi-Fi ir telefono laiko nurodymų; SYNC TIME, palaukite TIME OK ir grįžimo į įprastą režimą. Naujesniame pilotiniame įrenginyje laikas gali išlikti, visada patikrinkite.
 
@@ -54,3 +54,14 @@ Jei SYNC TIME funkcija yra: užbaikite darbą, TRAP → SETTINGS → SYNC TIME �
 - Jei reikia pagalbos, [trapfan.com FAQ](https://trapfan.com/faq.html) ir [Discussions](https://github.com/lit-u/trappunk/discussions). Nurodykite įrenginį, versiją, būseną, veiksmus, SD/USB/maitinimą ir klaidą. Jokio viešo slaptažodžių, klientų kontaktų, mokinių identifikavimo, oficialaus QR ar privačių duomenų perdavimo.
 
 Tai virtualus žaidimas ir treniruoklis, ne oficialus IOC/ISSF įrenginys, ne medicininė ar tikro šaudymo rezultatų diagnostika.
+
+## V1 standalone naujovės ir svetainė
+
+- SETTINGS → VOL −/+ naujesniame atnaujinime valdo tą patį 0–4 garsiakalbio garsumą kaip REC, net kai nebaigta serija neleidžia atverti REC. MIC yra PULL, ne garsumo valdymas. REC įrašo ir atkuria WAV palaikomose versijose.
+- SETTINGS → NEW PLAYER naujesnėje pataisytoje versijoje: užbaikite arba STOP aktyvią seriją, palaukite įrašymo pabaigos, eksportuokite reikalingus duomenis ir tik tada patvirtinkite vietinės istorijos išvalymą. Matoma numeracija pradedama nuo 1; įrenginio identitetas, QR raktas, unikalus vidinis bandymo numeris, nustatymai, laikas, SD failai ir svetainėje įskaityti rezultatai išlieka. Senesnėse versijose istorijos išvalymas gali neveikti tinkamai; neatkurkite gamyklinių nustatymų savarankiškai.
+- TFG-serijos etiketė, pvz., TFG341-1, gali kartotis po NEW PLAYER. Naujo QR formato palaikoma etiketė svetainės privačioje istorijoje rodoma tik kai patvirtinta. Senesnio QR rezultatas išlieka tinkamas be etiketės.
+- Vietinė 50 serijų žiedinė istorija patikrinta palaikomuose build; tai ne neribota atmintis. Eksportuokite laiku. RESULTS → EXPORT JSON gali išsaugoti pasirinktą seriją; COACH → EXPORT HTML išsaugo detalų offline puslapį. SD neprivaloma žaidimui ir QR.
+- Įjungę laikykite stabiliai ant stalo iki HOME; jei RECENTER dreifuoja, papildomai palaikykite ramiai ir pakartokite RECENTER. Nei akies testas, nei individualus firmware kalibravimas žaidėjui neprivalomi.
+- Viešas firmware INSTALL/UPDATE nepaleistas, COMPETE V1 standalone neaktyvus. Kreipkitės į pagalbą.
+
+Išsami [svetainės instrukcija lietuviškai](https://trapfan.com/docs/profiles-lt.md): QR profilio kūrimas, telefono ir kompiuterio prisijungimas, REKORDAI, CHARTS, EVENTS, galerija, 15+ privatumas, klubai, komandos, CHAT/PM, WORLD žemėlapis, BEST/APPROX ir Dovanų grandinė. TRAINING svetainės skirtukas pašalintas, offline COACH veikia toliau. SUNS, FAMILY, SUPERCLUB ir oficiali COMPETE paslauga dar nepaleisti.

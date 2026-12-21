@@ -1,6 +1,6 @@
 # COACH, SD card, USB, photo and audio — TF GUN
 
-Updated: 2026-12-03. Applies to supported standalone TRAINING builds.
+Updated: 2026-12-21. Applies to supported standalone TRAINING builds.
 
 ## Prepare a card
 
@@ -9,9 +9,9 @@ Normal play does not require microSD. For exports, screenshots and REC, use a su
 ## Save and copy a completed result
 
 1. Complete a normal 25-target TRAP series; wait until the game has resolved the final target and displays RESULTS / SERIES COMPLETE.
-2. Open COACH (from completion or HOME), then the relevant RESULTS or export control. On builds with a dedicated EXPORT ALL / SAVE RESULTS action, use it to create a numbered RESULTS_ALL_*.JSON file. Do not interrupt the save. For detailed review use the visible COACH EXPORT HTML action.
+2. Open COACH (from completion or HOME), then the relevant RESULTS or export control. In newer builds RESULTS → EXPORT JSON saves the selected series; where EXPORT ALL / SAVE RESULTS is offered it saves a numbered archive of retained series. Do not interrupt the save. For detailed review use the visible COACH EXPORT HTML action.
 3. Wait for successful save confirmation. A missing card, SD ERROR, busy state or failed save is not successful export.
-4. If USB READ ONLY access is supported, connect the running controller to the computer with a data-capable USB cable while idle. Wait through PREPARE SD / USB CONNECTED; some cards need 20–30 seconds. The presented SD drive is read-only by design. Copy files from it to a computer, not onto it.
+4. If USB READ ONLY access is supported, connect the running controller to the computer with a data-capable USB cable while idle. Wait through PREPARE SD / USB CONNECTED; some cards need 20–30 seconds. Read-only mode is normal on supported older builds; newer development USB modes may differ. Copy exports to the computer and avoid writing to a busy device.
 5. Safely eject the drive on the computer and disconnect USB when safe. Let the device return to normal play. Alternatively power off safely and use an SD card reader. Keep backups. Do not remove the card or power off during writing.
 
 Different screens may expose the export button in COACH or RESULTS; do not press a nonexistent label. Export the detailed COACH data before a reset, new session or profile change. Volatile motion detail may be lost even when the ordinary saved score survives.
@@ -20,7 +20,7 @@ Different screens may expose the export button in COACH or RESULTS; do not press
 
 | File | Contents |
 | --- | --- |
-| RESULTS_ALL_0001.JSON, later numbered files | Snapshot of locally retained series and practice data: outcomes, scores, available metadata; repeated exports may contain the same series. Not authenticated proof of a record |
+| Selected RESULTS JSON or RESULTS_ALL_*.JSON | Selected series or retained-series snapshot, depending on export action: outcomes, scores, available metadata. Repeated exports may overlap. Not authenticated proof of a record |
 | COACH_0001.HTML, later numbered files | Standalone offline COACH page with a particular captured session and its available detailed data |
 | PHOTO folder, numbered JPG/BMP images | Simulator screen pictures in supported builds; not photo/video of the physical surroundings and not official score proof |
 | REC0001.WAV, later numbered WAV files | Local microphone recording. Current development audio is 12 kHz, 16-bit mono; no automatic transcription |
@@ -32,7 +32,7 @@ The existing numbered files are not meant to be overwritten. Older data may lack
 
 1. Copy your trusted TF GUN COACH HTML file to a computer and open it in a current browser. No internet account is needed for offline analysis.
 2. Use RESULTS for individual outcomes; TRAJECTORY for available clay and device movement paths; ANALYSIS for timing and movement metrics; HISTORY for saved sessions; CLASSES & STARS for local class/star displays.
-3. To combine archives, use IMPORT JSON / HTML and choose the trusted exported RESULTS_ALL JSON or COACH HTML. Missing detailed data stay missing. Do not double-count repeated exports. Imports are into the offline browser document, not a write back to TF GUN.
+3. To combine archives, use IMPORT JSON / HTML and choose a trusted compatible exported RESULTS JSON or COACH HTML. Missing detailed data stay missing. Do not double-count repeated exports. Imports are into the offline browser document, not a write back to TF GUN.
 4. Use SAVE HTML to create a new standalone file with current imported data and notes. EXPORT JSON saves a portable archive. Keep the original file and the new download. A browser normally cannot silently overwrite the original.
 5. EXPORT CARD HTML, if present, creates a shareable achievement card from selected results. A card is not verified proof or an official title. DELETE SERIES changes the local browser archive; preserve an original copy before deleting anything.
 
@@ -63,3 +63,5 @@ On firmware with screen capture, use the HOME camera icon or the short physical 
 - VOL + / VOL − adjust the speaker level (0 = muted, 1–4 in tested builds).
 - REC is a separate local microphone recorder. Open REC from HOME or hold the PHOTO/REC physical control about 3 seconds on supported builds. Start the recording using the visible REC control, then STOP & SAVE (label may appear as STOP/SAVE). Wait for the final WAV; BACK in tested builds finalizes an active recording. Make an audible short test and play back the copied WAV before relying on it.
 - REC is not an always-on recording feature during COMPETE and does not transcribe speech. Obtain permission to record others.
+
+On supported newer standalone firmware, SETTINGS also has VOL −/+ for the same speaker volume, useful when REC is locked by an unfinished series. REC can record and play WAV locally on compatible units. The website TRAINING import tab is no longer offered; offline COACH imports and exports remain available. No SD card is needed for normal play or RESULT QR.

@@ -1,6 +1,6 @@
 # TF GUN scores, stars, RESULT QR and Challenge
 
-Offline QR tip updated: 2026-12-06. Local practice and event standings are distinct from verified public records.
+Updated: 2026-12-21. Local practice and event standings are distinct from verified public records.
 
 ## Score and categories
 
@@ -21,16 +21,16 @@ The public [COACH page](https://trapfan.com/coach.html) lists 1 star at 16/25 in
 
 Personal local stars are separate from planned TF COMPETE event results.
 
-## Single series RESULT QR — pilot, not public production claiming
+## Single series RESULT QR — restricted production claiming
 
-Purpose: show a QR containing data from the most recent eligible complete standard 25-target standalone TRAP series without requiring the simulator itself to access Wi-Fi. A real screen-to-phone scan has worked in a test. Direct current-series navigation and production website receipt/identity association are still in validation. A scanned test QR or demo is not an accepted online score.
+Purpose: show a QR containing data from the most recent eligible complete standard 25-target standalone TRAP series without requiring the simulator itself to access Wi-Fi. Real screen-to-phone scanning and restricted production claiming have worked with registered compatible devices. Eligible 15+ profiles can use QR-first signup where capacity and access permit. Ordinary open registration is not available. A scanned test QR or demo is not an accepted online score. Save only your own result. A stored QR does not have a general age-based expiry in the documented receipt flow, but acceptance still depends on a valid registered device/key, eligible proof, service availability and no conflicting claim.
 
 If the compatible pilot build offers QR RESULT:
 
 1. Before the series, in standalone TRAINING check SETTINGS for TIME OK. The QR pilot needs a valid device clock before play; it cannot assign a new time to an already played series.
 2. Finish one ordinary 25-target TRAP series, unchanged presets, with all targets resolved. Drills, COMPETE, FLY/MOSQUITO, aborted runs, imported archives, repeated/unfired releases or invalid timing may be ineligible for QR.
 3. At SERIES COMPLETE, tap QR RESULT (green in newer pilot). Wait for the black-and-white QR. Some pilot versions also offer it in current COACH/RESULTS. Hold the device steady and use the phone's normal camera QR scanner; include the full white border, avoid glare.
-4. Follow the TrapFan website URL only if it is the real official domain. Online saving is restricted to the owner-only pilot and is not open to the public; a missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
+4. Follow the TrapFan website URL only if it is the real official domain. In the restricted production service, save to your connected profile or use eligible QR-first profile creation (15+). A missing page, test/development or unverified notice is not proof of a saved record. Do not share the QR publicly if claiming the result later.
 5. After closing the QR, the current result may be reopened via HOME → LAST RESULT on newer pilot. An older archived result can be read-only without QR. Once a newer attempt begins, an older QR must not be expected to regenerate. NEW SERIES is a short tap in the latest pilot after completion; save/share as appropriate first.
 
 ### No internet? Save your RESULT QR for later
@@ -41,7 +41,7 @@ If the compatible pilot build offers QR RESULT:
 
 Alternatively, if your QR scanner lets you copy the link, save the entire link (including #p= and everything after it) in an offline note. Do not rely on an open browser tab alone.
 
-The photo/link has not yet saved the result to your online profile. Keep it private until you have claimed it successfully; a QR proves the device result, not the player. Online claiming is currently a restricted pilot, not open public registration.
+The photo/link has not yet saved the result to your online profile. Keep it private until you have claimed it successfully; a QR proves the device result, not the player. Online claiming is a restricted production service for eligible profiles; QR-first registration requires an unused valid result.
 
 ### Standalone time setup (supported clock pilot)
 
@@ -49,12 +49,12 @@ Finish active series/export; save needed COACH detail. From TRAP → SETTINGS �
 
 ### What an online result could prove
 
-The designed service checks the device proof and derives the score rather than trusting a screenshot or editable JSON. A valid device signature does not establish who actually played or prove independently accurate time. Verified online claim, dedicated device registration and privacy controls are still being prepared. No official result should be accepted solely from a photograph, exported JSON, local star, QR decode or demo page.
+The designed service checks the device proof and derives the score rather than trusting a screenshot or editable JSON. A valid device signature does not establish who actually played or prove independently accurate time. Production verifies signed results from registered devices. One canonical attempt can be claimed once; the same profile's identical retry is idempotent. A signed local series label can appear on compatible versions in private history, but the label itself is not a unique identifier. Old valid QR tokens without a label remain supported. No official result should be accepted solely from a photograph, exported JSON, local star, QR decode or demo page.
 
 ## Official Challenge versus a single-result QR
 
-The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Gift Chain](https://trapfan.com/challenge.html) is a separate voluntary gift and handover concept with fictional examples, not a sports ranking, gift registration or purchase service.
+The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Gift Chain](https://trapfan.com/challenge.html) is a separate voluntary gift and handover concept with owner-reported city-level aggregates and a separate fictional demo, not a sports ranking, gift registration or purchase service.
 
-## School Cup / player profile (planned service)
+## Player profiles, personal bests and school plans
 
-The intended SCHOOL CUP scenario can use one shared TF GUN, without TF COMPETE or conventional sign-in for each session: one pupil completes a regular series, scans RESULT QR on a phone, selects/claims their own nickname/profile and the result can contribute to class history. The definitive claim, profile recovery, moderation, ranking and privacy processes are still under development. Do not tell a school that results are currently saved to a production table. Do not expose children's real names, exact ages, images, class/contact details or other identifying information to a public page. Use minimum necessary information, a supervised nickname workflow and explicit organizer authorization once available.
+For current QR-first registration, private history, public cards, club membership, private sign-in links, one-time QR linking and privacy, see [website guide](https://trapfan.com/docs/profiles.md) and [Lithuanian guide](https://trapfan.com/docs/profiles-lt.md). The website TRAINING import tab has been removed; offline COACH remains available. Personal latest eight and best consecutive eight QR series are not official competition results. SUPERCLUB / SCHOOL CUP teacher-managed tables, photos and optional QR are still a development prototype, not a live school service. Do not enter real pupil data into demos.
