@@ -596,3 +596,38 @@ test("public sports projection is independently opt-in and strips private fields
  assert.equal(normalizeSettings({handle:"test-public",isPublic:false,skin:"play",avatar:"punk",shareHistory:true}).shareHistory,false);
  assert.throws(()=>normalizeSettings({handle:"test-public",isPublic:true,skin:"play",avatar:"punk",shareCharts:"true"}),{code:"invalid_settings"});
 });
+
+test("public sports cards show identical result strips and CHARTS without private controls",async()=>{
+  const shared={handle:"test-public",settings:{skin:"master",avatar:"robot"},best:[],history:[{h:1,c:2,program:3,score:23,outcomes:[...Array(23).fill(1),3,3]}],charts:[{h:1,c:2,latest:183,best:190,series:10}]};
+  const {get,ready}=runPage("","",async()=>({ok:true,json:async()=>({profile:shared})}),a,new Map(),"/@test-public");
+  await ready;
+  assert.equal(get("private-history").hidden,false);
+  assert.equal(get("history").children.length,1);
+  assert.equal(get("history").children[0].children[1].children.length,25);
+  assert.equal(get("public-charts").hidden,false);
+  assert.match(get("public-chart-overview").textContent,/183\/200/);
+  assert.match(get("public-chart-overview").textContent,/190\/200/);
+  assert.equal(get("profile-settings").hidden,true);
+  assert.equal(get("my-charts").hidden,true);
+});
+test("restricted adult and youth share the same gated sports query; no consent means no history read",async()=>{
+  const {adapter}=require("../lib/result-receipt-db.cjs");
+  const history=Array.from({length:9},(_,i)=>({h:1,c:2,program:3,score:20+i%3,first_hits:20+i%3,second_hits:0,outcomes:Array(25).fill(1),ended_utc:1800000000-i*100}));
+  for(const youth of [false,true])for(const shareHistory of [false,true])for(const shareCharts of [false,true]){
+    const calls=[];
+    const tx=adapter({query:async(sql,args)=>{
+      calls.push(sql);
+      if(sql.includes("information_schema.columns"))return {rows:[{ready:true}]};
+      if(sql.includes("tf_profile_preferences p JOIN"))return {rows:sql.includes("m.age_group='15+'")!==youth?[]:[{participant_id:7,handle:"test-public",skin:"play",avatar:"punk",country:null,share_history:shareHistory,share_charts:shareCharts}]};
+      if(sql.includes("MAX(score)"))return {rows:[]};
+      if(sql.includes("ORDER BY ended_utc DESC"))return {rows:history};
+      throw Error("unexpected query");
+    }},{restricted:true,publicOwnerHash:"owner",publicQr:true,publicYouth:true});
+    const p=(await loadPublicProfile(tx,"test-public")).profile;
+    assert.equal(Array.isArray(p.history),shareHistory);
+    assert.equal(Array.isArray(p.charts),shareCharts);
+    assert.equal(calls.some(s=>s.includes("ORDER BY ended_utc DESC")),shareHistory||shareCharts);
+    if(shareCharts){const c=p.charts.find(x=>x.h===1&&x.c===2);assert.equal(c.series,9);assert.equal(c.latest,167);assert.equal(c.best,169);}
+    if(shareHistory)assert.equal(Object.hasOwn(p.history[0],"ended_utc"),false);
+  }
+});
