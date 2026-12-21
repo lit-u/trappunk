@@ -1,7 +1,7 @@
 /* Private gallery. Demo and non-owner Preview stay local; production owner uses authenticated storage. */
 (()=>{"use strict";
  const $=id=>document.getElementById(id),el=$("photo-gallery"),grid=$("photo-grid"),form=$("photo-form"),status=$("photo-status");
- let enabled=false,lt=true,busy=false,expanded=false,items=[],liked=false,demoMode=false,remote=false,ownerKey=null,token=null,epoch=0,loaded=false,editing=null,pending=null;
+ let enabled=false,lt=true,busy=false,expanded=false,items=[],liked=false,demoMode=false,remote=false,ownerKey=null,token=null,epoch=0,loaded=false,editing=null,pending=null,shared=false;
  const T=(a,b)=>lt?a:b,node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
  async function paint(canvas,blob){let image;try{image=await createImageBitmap(blob);canvas.width=image.width;canvas.height=image.height;canvas.getContext("2d").drawImage(image,0,0);}catch{canvas.hidden=true;}finally{image?.close();}}
  const to64=async blob=>{const bytes=new Uint8Array(await blob.arrayBuffer());let s="";for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));return btoa(s);};
@@ -21,7 +21,7 @@
  function render(){
   el.hidden=!enabled;if(!enabled)return;
   $("photo-title").textContent=T("FOTO AKIMIRKOS","PHOTO MOMENTS");
-  $("photo-note").textContent=demoMode?T("DEMO · tik šiame lange.","DEMO · this tab only."):remote?T("Privati galerija. Nuotraukos matomos tik tau. Nekelk kitų žmonių nuotraukų be leidimo ar nuotraukų su asmens duomenimis.","Private gallery. Only you can see your photos. Do not upload other people's photos without permission."):T("Privati vietinė peržiūra · dingsta perkrovus puslapį.","Private local preview · disappears on reload.");
+  $("photo-note").textContent=demoMode?T("DEMO · tik šiame lange.","DEMO · this tab only."):remote?(shared?T("Vieša galerija. Visos nuotraukos ir aprašymai matomi viešame profilyje. Nekelk kitų žmonių nuotraukų be leidimo ar asmens duomenų.","Public gallery. All photos and captions appear on your public profile. Do not share others’ photos without permission or personal details."):T("Privati galerija. Nuotraukos matomos tik tau, kol neįjungsi viso profilio viešinimo.","Private gallery. Only you can see your photos until you enable full public profile sharing.")):T("Privati vietinė peržiūra · dingsta perkrovus puslapį.","Private local preview · disappears on reload.");
   $("photo-file-label").textContent=T("Pasirink nuotrauką","Choose photo");$("photo-caption-label").textContent=T("Trumpas aprašymas","Short caption");
   updateForm();grid.replaceChildren();
   if(demoMode){const sample=node("article",null,"photo-card"),image=node("img");image.src="/assets/photos/trap/trap-gameplay.webp";image.alt=T("Demonstracinė TRAP akimirka","Demo TRAP moment");const reaction=node("button","☀ "+(liked?1:0)+" "+T("Saulių","Suns")+" · DEMO");reaction.type="button";reaction.onclick=()=>{liked=!liked;render();};sample.append(image,node("p",T("Pavyzdinė klubo akimirka","Sample club moment")),reaction);grid.append(sample);}
@@ -65,7 +65,7 @@
   const nextRemote=!!(c.enabled&&!c.demo&&c.restricted&&c.credential),key=c.enabled?(c.demo?"demo":c.owner??null):null,nextToken=nextRemote?c.credential:null;
   const changed=key!==ownerKey||nextToken!==token||nextRemote!==remote;
   if(changed){ownerKey=key;token=nextToken;remote=nextRemote;epoch++;items=[];liked=false;expanded=false;editing=null;pending=null;busy=false;loaded=!remote;form.reset();status.textContent="";}
-  enabled=!!key;demoMode=!!c.demo;lt=c.lang!=="en";render();if(changed&&enabled&&remote)void load();
+  enabled=!!key;demoMode=!!c.demo;shared=c.shared===true;lt=c.lang!=="en";render();if(changed&&enabled&&remote)void load();
  }};
- globalThis.TrapPhotoDemo.sync({enabled:!publicView&&(profileDemo||canEditProfile()&&(!profile?.clubMemberPilot||profile?.privateGalleryEnabled===true)),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,lang});
+ globalThis.TrapPhotoDemo.sync({enabled:!publicView&&(profileDemo||canEditProfile()&&(!profile?.clubMemberPilot||profile?.privateGalleryEnabled===true)),demo:profileDemo,owner:profile?.id,credential,restricted:profile?.restrictedPilot,shared:profile?.settings?.isPublic===true&&profile?.settings?.shareGallery===true,lang});
 })();
