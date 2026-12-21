@@ -231,3 +231,6 @@ button,.secondary{cursor:pointer}.primary,.secondary{display:block;text-align:ce
 .receipt-series-label{align-self:center;color:#f2eaff;font-size:.73rem;font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums}
 #history .series-meta{flex-wrap:wrap;column-gap:5px;row-gap:2px}
 #history .series-meta .series-label{font-size:.64rem;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--muted);max-width:100%;white-space:normal;overflow-wrap:anywhere}
+
+/* Compact history score: the strip already shows the 25 targets. */
+#history .series-score{font-size:clamp(1.05rem,3.8vw,1.5rem);font-weight:950;line-height:1}

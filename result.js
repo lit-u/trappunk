@@ -458,7 +458,7 @@ function seriesRow(r,verified){
  if(Array.isArray(r.outcomes)&&r.outcomes.length===25){
   for(const [i,v] of r.outcomes.entries()){const cell=node("span",v===1?"✓":v===2?"2":"×","series-target outcome-"+v);cell.setAttribute("aria-label",(i+1)+" "+["","HIT1","HIT2","MISS"][v]);strip.append(cell);}
  }else{strip.append(node("span","—","missing-outcomes"));}
- const right=node("div",null,"series-right");right.append(node("strong",r.score+"/25","series-score"));
+ const right=node("div",null,"series-right");const score=node("strong",String(r.score),"series-score");score.setAttribute("aria-label",r.score+"/25");right.append(score);
  const when=seriesDate(r);if(!publicView)right.append(node("small",when.time||"—","series-time"));
  el.append(meta,strip,right);return el;
 }
