@@ -19,10 +19,43 @@
   if (!window.tfWorldDemo) {
     const svg = $("public-world-map");
     if (svg) {
-      const make = (tag, attrs) => {const e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));return e;};
-      svg.setAttribute("aria-label",window.tfLang==="lt"?"Pasaulio žemėlapis be dalyvių duomenų":"World map without participant data");
-      svg.append(make("rect",{x:0,y:0,width:1000,height:500,fill:"#081c28"}));
-      svg.append(make("path",{d:LAND,fill:"#1b4245",stroke:"#427073","stroke-width":"1.2","stroke-linejoin":"round"}));
+      // Owner-provided city totals and direction; no recipient names or addresses.
+      const cities=[{id:"palanga",name:"Palanga",lat:55.92,lon:21.07,count:2},{id:"vilnius",name:"Vilnius",lat:54.69,lon:25.28,count:2}];
+      const lt=window.tfLang==="lt";
+      const make=(tag,attrs={},label)=>{const n=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(label!==undefined)n.textContent=label;return n;};
+      const worldPoint=c=>({x:(c.lon+180)/360*1000,y:(85-c.lat)/170*500});
+      const localPoint=c=>({x:140+(c.lon-20.5)*130,y:100+(56.2-c.lat)*155});
+      function draw(local=false){
+        svg.replaceChildren();
+        svg.setAttribute("aria-label",lt?"Dovanų grandinė: Palanga 2, Vilnius 2, kryptis iš Palangos į Vilnių":"Gift Chain: Palanga 2, Vilnius 2, direction from Palanga to Vilnius");
+        svg.setAttribute("viewBox",local?"0 0 1000 420":"0 0 1000 500");
+        svg.append(make("rect",{x:0,y:0,width:1000,height:500,fill:"#081c28"}));
+        if(!local)svg.append(make("path",{d:LAND,fill:"#1b4245",stroke:"#427073","stroke-width":"1.2","stroke-linejoin":"round"}));
+        else {
+          for(let x=100;x<1000;x+=130)svg.append(make("path",{d:"M"+x+" 0V420",stroke:"#244554","stroke-width":1}));
+          for(let y=50;y<420;y+=77.5)svg.append(make("path",{d:"M0 "+y+"H1000",stroke:"#244554","stroke-width":1}));
+          svg.append(make("text",{x:28,y:40,fill:"#b4cccf","font-size":25,"font-weight":700},lt?"LIETUVA · MIESTŲ SCHEMA":"LITHUANIA · CITY SCHEMATIC"));
+        }
+        const points=cities.map(local?localPoint:worldPoint),[p,q]=points;
+        const defs=make("defs"),marker=make("marker",{id:"gift-city-arrow",viewBox:"0 0 10 10",refX:9,refY:5,markerWidth:5,markerHeight:5,orient:"auto-start-reverse"});
+        marker.append(make("path",{d:"M0 0L10 5L0 10Z",fill:"#ffc27c"}));defs.append(marker);svg.append(defs);
+        // Curve the short world-scale connection above the city dots; enlarge it in local view.
+        const end={x:q.x-(local?17:4),y:q.y-(local?12:3)};
+        const route=make("path",{d:local?"M"+(p.x+16)+" "+p.y+" Q"+((p.x+q.x)/2)+" "+(p.y-95)+" "+end.x+" "+end.y:"M"+p.x+" "+(p.y-4)+" Q"+(p.x+8)+" "+(p.y-36)+" "+end.x+" "+end.y,fill:"none",stroke:"#ffc27c","stroke-width":local?4:2.2,"stroke-linecap":"round","marker-end":"url(#gift-city-arrow)","data-gift-route":"palanga-vilnius"});
+        route.append(make("title",{},"Palanga → Vilnius"));svg.append(route);
+        cities.forEach((c,i)=>{
+          const pt=points[i],g=make("g",{"data-gift-city":c.id});g.append(make("title",{},c.name+" "+c.count));
+          g.append(make("circle",{cx:pt.x,cy:pt.y,r:local?12:3.3,fill:"#ffc27c",stroke:"#081c28","stroke-width":local?3:1.2}));
+          const x=local?pt.x:(i===0?pt.x-30:pt.x+30),y=local?pt.y+45:(i===0?pt.y-20:pt.y+24);
+          if(!local)g.append(make("path",{d:"M"+pt.x+" "+pt.y+"L"+x+" "+(y-5),fill:"none",stroke:"#ffc27c","stroke-width":1.1}));
+          g.append(make("text",{x,y,"text-anchor":local?"middle":i===0?"end":"start",fill:"#fff3de","font-size":local?30:16,"font-weight":850,style:"paint-order:stroke;stroke:#081c28;stroke-width:4;stroke-linejoin:round"},c.name+" "+c.count));svg.append(g);
+        });
+        $("gift-map-world")?.setAttribute("aria-pressed",String(!local));
+        $("gift-map-lithuania")?.setAttribute("aria-pressed",String(local));
+      }
+      $("gift-map-world")?.addEventListener("click",()=>draw(false));
+      $("gift-map-lithuania")?.addEventListener("click",()=>draw(true));
+      draw(false);
     }
     return;
   }
