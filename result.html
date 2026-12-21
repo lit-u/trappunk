@@ -83,10 +83,8 @@
     <label for="handle" data-msg="handleLabel">Profilio adresas (@nick)</label>
     <output id="handle" for="card-name" class="derived-handle" aria-live="polite"></output>
     <p class="small" id="handle-quota" hidden></p>
-    <label class="agreement public-agreement"><input id="public-toggle" type="checkbox"><span id="public-toggle-label" data-msg="publicToggle">Rodyti viešai mano slapyvardį, avatarą, rekordus ir ženklelius.</span></label>
-    <label class="agreement public-agreement"><input id="share-history" type="checkbox" disabled><span data-msg="shareHistory">Viešai rodyti QR serijų istoriją</span></label>
-    <label class="agreement public-agreement"><input id="share-charts" type="checkbox" disabled><span data-msg="shareCharts">Viešai rodyti CHARTS statistiką</span></label>
-    <p class="small" data-msg="shareSportsHint">Pasirinktinai nuo 15 metų. Bet kas galės matyti pasirinktus sporto rezultatus, bet ne įrenginio numerius ar tikslų laiką.</p>
+    <label class="agreement public-agreement"><input id="public-toggle" type="checkbox"><span id="public-toggle-label" data-msg="publicToggle">Viešai rodyti mano profilį, QR serijas, CHARTS, ženklelius ir nuotraukas.</span></label>
+    <p id="public-renew-note" class="small" hidden data-msg="publicRenew">Ankstesnis viešinimas galioja iki išsaugojimo. Pažymėk varnelę, jei nori viešinti ir serijas, CHARTS bei visas galerijos nuotraukas.</p>
     <div id="style-options" class="style-options"></div>
     <p id="public-opt-in-note" class="small" hidden data-msg="publicOptInNote">Viešą profilį galės peržiūrėti bet kas. Viešinimą galima išjungti.</p><p class="small" data-msg="settingsHint">Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys bei istorija neviešinami.</p>
     <button type="button" class="text-action" id="withdraw-youth" hidden data-msg="withdrawYouth">Atšaukti profilio sutikimą</button><button class="primary" type="submit" id="save-settings" data-msg="saveSettings">Išsaugoti profilį</button>
@@ -133,6 +131,7 @@
     <div class="photo-actions"><button id="photo-add" type="submit" class="secondary">Pridėti</button><button id="photo-cancel" type="button" class="secondary">Atšaukti</button></div></form>
     <p id="photo-status" class="small" role="status" aria-live="polite"></p>
   </section>
+  <section id="public-gallery" class="photo-gallery" hidden><h3 data-msg="publicGalleryTitle">FOTO AKIMIRKOS</h3><div id="public-photo-grid" class="photo-grid"></div></section>
   <div id="private-history"><h3 data-msg="history">Patvirtintos QR serijos</h3>
   <div id="history-filters" class="history-filters" hidden>
     <label><span data-msg="filterCategory">Kategorija</span><select id="history-category"><option value="all" data-msg="filterAll">Visi</option><option>MASTER</option><option>PRO</option><option>FAN</option><option>FUNNY</option></select></label>
