@@ -37,7 +37,7 @@ GRANT EXECUTE ON FUNCTION tf_gallery.public_photos(text) TO tf_owner_pilot_app;
 -- Public roster requires the new full-profile consent and an accepted membership
 -- in an actively listed club. Never return private profiles or participant IDs.
 CREATE OR REPLACE FUNCTION tf_community.public_club_members(p_slug text,p_owner_hash text,p_qr boolean,p_youth boolean)
-RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $
+RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
  SELECT coalesce(jsonb_object_agg(x.slug,x.members),'{}'::jsonb)
  FROM (
   SELECT d->>'slug' AS slug,coalesce((
@@ -54,7 +54,7 @@ RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg
   ),'[]'::jsonb) AS members
   FROM jsonb_array_elements(tf_community.club_directory_public(p_slug)) d
  ) x;
-$;
+$$;
 REVOKE ALL ON FUNCTION tf_community.public_club_members(text,text,boolean,boolean) FROM PUBLIC;
 GRANT EXECUTE ON FUNCTION tf_community.public_club_members(text,text,boolean,boolean) TO tf_owner_pilot_app;
 COMMIT;
