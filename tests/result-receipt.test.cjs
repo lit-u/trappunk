@@ -305,7 +305,7 @@ test("server settings override local preferences; owner submits exact change",as
   get("skin").value="funny";get("skin").onchange();get("avatar-select").value="punk";get("avatar-select").onchange();
   get("lang").onclick();assert.equal(get("handle").textContent,"trapfan.com/@benino");
   await get("profile-settings").onsubmit({preventDefault(){}});
-  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,isPublic:true,skin:"funny",avatar:"punk",card:{name:"Benino",city:"VILNIUS",ageGroup:"22+",gunSerial:"003",gender:null,country:null,countryPublic:false}});
+  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,isPublic:true,skin:"funny",avatar:"punk",shareGallery:true,card:{name:"Benino",city:"VILNIUS",ageGroup:"22+",gunSerial:"003",gender:null,country:null,countryPublic:false}});
   assert.equal(get("public-link").href,"/@benino");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"Nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-nick").textContent,"BENINO");assert.equal(get("panel-profile").hidden,false);get("tab-achievements").onclick();assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
   assert.equal(preferences.get("trapfan-profile-skin-v1:TF-100000"),"master");
 });
@@ -630,4 +630,28 @@ test("restricted adult and youth share the same gated sports query; no consent m
     if(shareCharts){const c=p.charts.find(x=>x.h===1&&x.c===2);assert.equal(c.series,9);assert.equal(c.latest,167);assert.equal(c.best,169);}
     if(shareHistory)assert.equal(Object.hasOwn(p.history[0],"ended_utc"),false);
   }
+});
+
+test("single renewed public consent covers history, charts and gallery, without changing old consent silently",async()=>{
+ const base={handle:"test-public",skin:"play",avatar:"punk",isPublic:true};
+ assert.equal(Object.hasOwn(normalizeSettings(base),"shareGallery"),false);
+ const on=normalizeSettings({...base,shareGallery:true});assert.equal(on.shareHistory,true);assert.equal(on.shareCharts,true);assert.equal(on.shareGallery,true);
+ const off=normalizeSettings({...base,isPublic:false,shareGallery:true});assert.equal(off.shareHistory,false);assert.equal(off.shareCharts,false);assert.equal(off.shareGallery,false);
+ assert.throws(()=>normalizeSettings({...base,shareGallery:"yes"}),{code:"invalid_settings"});
+ const raw={handle:"test-public",skin:"play",avatar:"punk",best:[],photos:[{caption:"Sports",image:"YWJj",id:"private",created_at:123}]};
+ const get=async flags=>(await loadPublicProfile({publicProfile:async()=>({...raw,...flags})},"test-public")).profile;
+ assert.equal((await get({})).photos,undefined);
+ assert.deepEqual((await get({shareGallery:true})).photos,[{caption:"Sports",image:"YWJj"}]);
+});
+test("legacy public profile must renew wider consent; public gallery has no editing controls",async()=>{
+ const legacy={name:"TEST",id:"TF-100000",history:[],best:[],settings:{handle:"test-public",isPublic:true,skin:"play",avatar:"punk",shareHistory:true,shareCharts:true}};
+ const owner=runPage("","",async()=>({ok:true,json:async()=>({profile:legacy})}),a,new Map(),"/me");
+ await owner.ready;
+ assert.equal(owner.get("public-toggle").checked,false);
+ assert.equal(owner.get("public-renew-note").hidden,false);
+ const viewer=runPage("","",async()=>({ok:true,json:async()=>({profile:{handle:"test-public",best:[],settings:{skin:"play",avatar:"punk"},photos:[{caption:"Sports moment",image:"YWJj"}]}})}),a,new Map(),"/@test-public");
+ await viewer.ready;
+ assert.equal(viewer.get("public-gallery").hidden,false);
+ assert.match(viewer.get("public-photo-grid").textContent,/Sports moment/);
+ assert.equal(viewer.get("profile-settings").hidden,true);
 });
