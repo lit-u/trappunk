@@ -4,6 +4,9 @@ on:
     paths:
       - 'result.js'
       - 'result.html'
+      - 'assets/photo-demo.js'
+      - 'db/unified-public-profile.sql'
+      - 'tests/unified-public-profile-db.sql'
       - 'lib/result-receipt*.cjs'
       - 'tests/result-receipt.test.cjs'
       - '.github/workflows/public-profile-regression.yml'
@@ -16,6 +19,19 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: local-test-only
+          POSTGRES_DB: gallery_qa
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -24,6 +40,10 @@ jobs:
       - run: npm install --ignore-scripts --no-audit --no-fund
       - name: Focused profile regression
         run: node --test tests/result-receipt.test.cjs tests/private-gallery.test.cjs
+      - name: Isolated SQL consent and revocation tests
+        env:
+          PGPASSWORD: local-test-only
+        run: psql -h localhost -U postgres -d gallery_qa -X -v ON_ERROR_STOP=1 -f tests/unified-public-profile-db.sql
       - name: Full regression with baseline comparison
         if: github.head_ref == 'feature/public-series-charts-15plus' || github.ref == 'refs/heads/feature/public-series-charts-15plus'
         shell: bash
