@@ -227,6 +227,11 @@ window.TRAPFAN_TRANSLATIONS = {
       "Community": "Bendruomenė"
     },
     "order.html": {
+      "Interested in TFGUN?": "Domina TFGUN?",
+      "We are preparing for launch. For purchase, price and delivery enquiries, contact us by email.": "Ruošiamės prekybos pradžiai. Dėl įsigijimo, kainos ir pristatymo kreipkitės el. paštu.",
+      "Only non-binding enquiries are accepted for now. No orders or payments.": "Kol kas priimamos neįpareigojančios užklausos. Užsakymai ir mokėjimai nepriimami.",
+      "Interested in a ready-to-use device for yourself? Contact us for purchase and delivery information.": "Domina paruoštas įrenginys sau? Kreipkitės dėl įsigijimo ir pristatymo informacijos.",
+      "Interested in giving a ready-to-use device as a gift? Contact us for details. Please do not send delivery addresses yet.": "Norėtumėte padovanoti paruoštą įrenginį? Kreipkitės dėl informacijos. Pristatymo adresų kol kas nesiųskite.",
       "Ready-to-play device · TrapFan": "Paruoštas žaisti įrenginys · TrapFan",
       "HOME": "PRADŽIA",
       "BUY DEVICE": "PIRKTI",
