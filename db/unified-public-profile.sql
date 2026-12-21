@@ -34,4 +34,27 @@ RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg
 $$;
 REVOKE ALL ON FUNCTION tf_gallery.public_photos(text) FROM PUBLIC;
 GRANT EXECUTE ON FUNCTION tf_gallery.public_photos(text) TO tf_owner_pilot_app;
+-- Public roster requires the new full-profile consent and an accepted membership
+-- in an actively listed club. Never return private profiles or participant IDs.
+CREATE OR REPLACE FUNCTION tf_community.public_club_members(p_slug text,p_owner_hash text,p_qr boolean,p_youth boolean)
+RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $
+ SELECT coalesce(jsonb_object_agg(x.slug,x.members),'{}'::jsonb)
+ FROM (
+  SELECT d->>'slug' AS slug,coalesce((
+   SELECT jsonb_agg(jsonb_build_object('handle',p.handle) ORDER BY p.handle)
+   FROM tf_community.clubs c
+   JOIN tf_community.club_members m ON m.club_id=c.id AND m.state='accepted'
+   JOIN public.tf_profile_preferences p ON p.participant_id=m.participant_id AND p.is_public AND p.share_gallery
+   JOIN public.tf_participants u ON u.id=m.participant_id
+   WHERE c.slug=d->>'slug' AND p.handle IS NOT NULL AND (
+    (u.age_group IN ('18+','22+','60+') AND (u.age IS NULL OR u.age>=18) AND
+      (u.recovery_hash=p_owner_hash OR (p_qr AND tf_community.qr_profile_allowed(u.recovery_hash))))
+    OR (p_youth AND u.age_group='15+' AND tf_community.youth_qr_allowed(u.recovery_hash))
+   )
+  ),'[]'::jsonb) AS members
+  FROM jsonb_array_elements(tf_community.club_directory_public(p_slug)) d
+ ) x;
+$;
+REVOKE ALL ON FUNCTION tf_community.public_club_members(text,text,boolean,boolean) FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION tf_community.public_club_members(text,text,boolean,boolean) TO tf_owner_pilot_app;
 COMMIT;
