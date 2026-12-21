@@ -23,7 +23,9 @@ BEGIN
  PERFORM tf_community.club_stats_settings(a,cid,true,NULL);
  PERFORM tf_community.club_stats_settings(repeat('2',64),cid,true,NULL);
  PERFORM tf_community.club_stats_settings(repeat('3',64),cid,true,NULL);
- -- Latest eight per participant: A=100%, B=80%, C=60%. Old pre-join and ninth attempt must not alter results.
+ -- Simulate legacy consent for A; then explicitly expand to full history.
+ UPDATE tf_community.club_members SET stats_history_join=NULL WHERE club_id=cid AND participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a);
+ -- Latest eight: A=100%, B=80%, C=60%. Ninth attempt does not alter latest-eight.
  INSERT INTO public.tf_attempt_owners(device,attempt,participant_id,proof_id,h,c,program,first_hits,second_hits,score,started_utc,ended_utc,outcomes,claimed_at)
  SELECT CASE WHEN p.name='STAT C' THEN '010203040507' ELSE '010203040506' END,
   p.id::bigint*100+g,p.id,repeat('e',64),1,1,1,CASE p.name WHEN 'STAT A' THEN 25 WHEN 'STAT B' THEN 20 ELSE 15 END,0,CASE p.name WHEN 'STAT A' THEN 25 WHEN 'STAT B' THEN 20 ELSE 15 END,
@@ -37,6 +39,11 @@ BEGIN
  IF x->>'members'<>'4' OR x->>'contributors'<>'3' OR x->>'qrSeries'<>'25' OR x->>'verifiedDevices'<>'2' OR x->>'declaredDevices'<>'1' THEN RAISE EXCEPTION 'Wrong aggregate %',x; END IF;
  IF x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":80,"series":25}]'::jsonb THEN RAISE EXCEPTION 'BEST/APPROX aggregate failed %',x; END IF;
  IF x->'divisions'->0->>'qualified'<>'3' OR x->'divisions'->0->'distribution' IS DISTINCT FROM '{"under50":0,"from50":1,"from75":1,"from90":1,"topBand":90,"medianBand":75}'::jsonb THEN RAISE EXCEPTION 'Wrong score distribution %',x; END IF;
+ PERFORM tf_community.club_stats_settings(a,cid,true,NULL);
+ x:=tf_community.club_directory_stats('statsclub')->0->'stats';
+ IF x->>'qrSeries'<>'26' OR x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":80,"series":26}]'::jsonb THEN RAISE EXCEPTION 'Full history expansion failed %',x; END IF;
+ -- Remove old synthetic receipt to test exact 4/3 qualification boundaries below.
+ DELETE FROM public.tf_attempt_owners WHERE participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a) AND ended_utc=150;
  BEGIN
  PERFORM tf_community.club_stats_settings(repeat('2',64),cid,NULL,false);
  RAISE EXCEPTION 'Non-founder changed publication';
@@ -51,7 +58,7 @@ BEGIN
  PERFORM tf_community.club_stats_settings(repeat('3',64),cid,false,NULL);
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
  IF x->>'contributors'<>'1' OR x->'divisions'->0->'distribution' IS DISTINCT FROM '{"under50":0,"from50":0,"from75":0,"from90":1,"topBand":90,"medianBand":90}'::jsonb THEN RAISE EXCEPTION 'Single contributor failed %',x; END IF;
- -- Keep only four latest valid receipts for A. Older pre-join receipt must not count.
+ -- Keep only four latest valid receipts for A. Pre-join fixture already removed.
  DELETE FROM public.tf_attempt_owners WHERE participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a) AND attempt IN (SELECT id::bigint*100+g FROM public.tf_participants CROSS JOIN generate_series(1,4) g WHERE recovery_hash=a UNION ALL SELECT id::bigint*100+99 FROM public.tf_participants WHERE recovery_hash=a);
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
  IF x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":100,"series":4}]'::jsonb THEN RAISE EXCEPTION 'Four series performance failed %',x; END IF;
@@ -68,6 +75,6 @@ BEGIN
  IF (tf_community.club_directory_stats('statsclub')->0->'stats') IS DISTINCT FROM 'null'::jsonb THEN RAISE EXCEPTION 'Club opt-out failed'; END IF;
  PERFORM tf_community.club_access(a,'listClub',false,NULL);
  IF jsonb_array_length(tf_community.club_directory_stats('statsclub'))<>0 THEN RAISE EXCEPTION 'Private club exposed'; END IF;
- RAISE NOTICE 'PASS statistics defaults, adult consent, distinct devices, latest eight, pre-join exclusion, distribution, opt-out and privacy';
+ RAISE NOTICE 'PASS statistics defaults, adult consent, distinct devices, latest eight, legacy consent and full-history expansion, distribution, opt-out and privacy';
 END $$;
 ROLLBACK;
