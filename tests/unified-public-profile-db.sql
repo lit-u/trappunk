@@ -16,8 +16,8 @@ CREATE TABLE tf_community.clubs(id int PRIMARY KEY,slug text);
 CREATE TABLE tf_community.club_members(club_id int,participant_id int,state text);
 INSERT INTO tf_community.clubs VALUES(1,'public-club'),(2,'private-club');
 INSERT INTO tf_community.club_members VALUES(1,1,'accepted'),(1,2,'accepted'),(1,3,'accepted'),(1,4,'accepted'),(2,1,'accepted');
-CREATE FUNCTION tf_community.qr_profile_allowed(text) RETURNS boolean LANGUAGE sql AS $ SELECT $1='adult' $;
-CREATE FUNCTION tf_community.club_directory_public(text) RETURNS jsonb LANGUAGE sql AS $ SELECT CASE WHEN $1 IS NULL OR $1='public-club' THEN '[{"slug":"public-club"}]'::jsonb ELSE '[]'::jsonb END $;
+CREATE FUNCTION tf_community.qr_profile_allowed(text) RETURNS boolean LANGUAGE sql AS $$ SELECT $1='adult' $$;
+CREATE FUNCTION tf_community.club_directory_public(text) RETURNS jsonb LANGUAGE sql AS $$ SELECT CASE WHEN $1 IS NULL OR $1='public-club' THEN '[{"slug":"public-club"}]'::jsonb ELSE '[]'::jsonb END $$;
 \ir ../db/unified-public-profile.sql
 DO $$ BEGIN
  IF tf_community.public_club_members(NULL,'adult',true,true)<>'{"public-club":[]}'::jsonb THEN RAISE EXCEPTION 'legacy members leaked'; END IF;
@@ -30,11 +30,11 @@ DO $$ BEGIN
  IF tf_gallery.public_photos('test-adult')<>'[{"caption":"Synthetic photo","image":"/9j/2Q=="}]'::jsonb OR tf_gallery.public_photos('test-youth')<>tf_gallery.public_photos('test-adult') THEN RAISE EXCEPTION 'public projection mismatch'; END IF;
  IF tf_gallery.public_photos('test-withdrawn')<>'[]'::jsonb OR tf_gallery.public_photos('test-under15')<>'[]'::jsonb THEN RAISE EXCEPTION 'ineligible profile leaked'; END IF;
 END $$;
-DO $ BEGIN
+DO $$ BEGIN
  IF tf_community.public_club_members(NULL,'adult',true,true)<>'{"public-club":[{"handle":"test-adult"},{"handle":"test-youth"}]}'::jsonb THEN RAISE EXCEPTION 'roster mismatch'; END IF;
  IF tf_community.public_club_members('private-club','adult',true,true)<>'{}'::jsonb THEN RAISE EXCEPTION 'private club leaked'; END IF;
  IF tf_community.public_club_members(NULL,'adult',true,false)<>'{"public-club":[{"handle":"test-adult"}]}'::jsonb THEN RAISE EXCEPTION 'youth flag bypass'; END IF;
-END $;
+END $$;
 GRANT USAGE ON SCHEMA tf_community TO tf_owner_pilot_app;
 SET ROLE tf_owner_pilot_app;
 DO $$ BEGIN
@@ -48,7 +48,7 @@ DO $$ BEGIN
  IF EXISTS(SELECT 1 FROM public.tf_profile_preferences WHERE participant_id IN (1,2) AND (share_gallery OR share_history OR share_charts)) THEN RAISE EXCEPTION 'revocation failed'; END IF;
  IF tf_gallery.public_photos('test-adult')<>'[]'::jsonb OR tf_gallery.public_photos('test-youth')<>'[]'::jsonb THEN RAISE EXCEPTION 'revoked photos leaked'; END IF;
 END $$;
-DO $ BEGIN
+DO $$ BEGIN
  IF tf_community.public_club_members(NULL,'adult',true,true)<>'{"public-club":[]}'::jsonb THEN RAISE EXCEPTION 'revoked roster leaked'; END IF;
-END $;
+END $$;
 SELECT 'UNIFIED PUBLIC GALLERY AND ROSTER SQL PASS' AS result;
