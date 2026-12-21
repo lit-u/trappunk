@@ -1,0 +1,23 @@
+name: Public profile regression
+on:
+  pull_request:
+    paths:
+      - 'result.js'
+      - 'result.html'
+      - 'lib/result-receipt*.cjs'
+      - 'tests/result-receipt.test.cjs'
+      - '.github/workflows/public-profile-regression.yml'
+  push:
+    branches:
+      - feature/public-series-charts-15plus
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm test
