@@ -7,7 +7,8 @@
  $("search-label").textContent=T("Ieškoti klubo, miesto ar šalies","Find a club, city or country");$("search").hidden=$("search-label").hidden=!!slug;
  $("sort-label").textContent=T("Rikiuoti pagal","Sort by");$("division-label").textContent=T("Kategorija","Division");$("sort").hidden=$("sort-label").hidden=!!slug;
  function option(el,value,label){const o=document.createElement("option");o.value=value;o.textContent=label;el.append(o);}
- for(const [v,a,b] of [["name","Pavadinimą","Name"],["country","Šalį","Country"],["city","Miestą","City"],["members","Narių skaičių","Members"],["verifiedDevices","Naudotus QR įrenginius","QR devices used"],["declaredDevices","Deklaruotus TFGUN","Declared TFGUNs"],["qrSeries","QR serijų skaičių","QR series"],["topBand","Stipriausią grupę","Top band"],["medianBand","Vidurinę grupę","Median band"]])option($("sort"),v,T(a,b));
+ for(const [v,a,b] of [["name","Pavadinimą","Name"],["country","Šalį","Country"],["city","Miestą","City"],["members","Narių skaičių","Members"],["qrSeries","QR serijų skaičių","QR series"],["best","BEST","BEST"],["approx","APPROX","APPROX"]])option($("sort"),v,T(a,b));
+ option($("division"),"all",T("Visos kategorijos","All divisions"));
  for(const [v,n] of [["1:1","MASTER"],["1:2","PRO"],["2:1","FAN C1"],["2:2","FAN C2"],["3:1","FUNNY C1"],["3:2","FUNNY C2"]])option($("division"),v,n);
  let rows=[],busy=false;
  const fold=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
@@ -16,19 +17,23 @@
  const division=c=>(c.stats?.divisions||[]).find(d=>d.h+":"+d.c===$("division").value);
  function node(tag,txt,cls){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e;}
  function band(n){return ({0:"0–<50%",50:"50–<75%",75:"75–<90%",90:"90–100%"})[n]||"—";}
- function metric(c,k){if(k==="topBand"||k==="medianBand")return N(division(c)?.distribution?.[k]);return N(c.stats?.[k]);}
+ const performances=c=>(c.stats?.performances||[]).filter(d=>$("division").value==="all"||d.h+":"+d.c===$("division").value);
+ function divisionName(d){return ({"1:1":"MASTER","1:2":"PRO","2:1":"FAN C1","2:2":"FAN C2","3:1":"FUNNY C1","3:2":"FUNNY C2"})[d.h+":"+d.c]||"";}
+ function metric(c,k){if(k==="best"||k==="approx")return $("division").value==="all"?null:N(performances(c)[0]?.[k]);return N(c.stats?.[k]);}
  function draw(){
+  const all=$("division").value==="all";for(const o of $("sort").options)if(["best","approx"].includes(o.value))o.disabled=all;if(all&&["best","approx"].includes($("sort").value))$("sort").value="name";
   const term=fold($("search").value.trim()),list=$("clubs"),sort=$("sort").value;list.replaceChildren();
   let filtered=rows.filter(c=>fold([c.name,c.city,country(c.country),c.country,c.slug].join(" ")).includes(term));
   const cmp=(a,b)=>String(a||"").localeCompare(String(b||""),lang);
   filtered.sort((a,b)=>sort==="name"?cmp(a.name,b.name):sort==="city"?cmp(a.city,b.city)||cmp(a.name,b.name):sort==="country"?cmp(country(a.country),country(b.country))||cmp(a.city,b.city):((metric(b,sort)??-1)-(metric(a,sort)??-1))||cmp(a.name,b.name));
   for(const c of filtered){const card=node("article",null,"club");const title=node("h2"),label=(faces[c.emblem]||"🎯")+" "+c.name;if(!slug&&valid(c.slug)){const link=node("a",label);link.href="/club/"+c.slug+"?lang="+lang;title.append(link);}else title.textContent=label;card.append(title,node("p",[c.city,country(c.country)].filter(Boolean).join(" · ")));
-   if(c.stats){const stats=c.stats,dl=node("dl",null,"club-metrics");for(const [k,a,b] of [["members","Nariai","Members"],["contributors","Sutikę dalyvauti","Opted in"],["verifiedDevices","QR įrenginiai","QR devices used"],["declaredDevices","Deklaruoti TFGUN","Declared TFGUNs"],["qrSeries","QR serijos","QR series"]]){const div=node("div");div.append(node("dt",T(a,b)),node("dd",String(N(stats[k])??"—")));dl.append(div);}card.append(dl);
-    const d=division(c),dist=d?.distribution,qualified=N(d?.qualified)||0;
-    card.append(node("h3",$("division").selectedOptions[0].textContent+" · "+T("4–8 naujausios serijos","4–8 latest series")));
-    if(!dist||qualified<1){card.append(node("p",T("Dar nėra dalyvio su bent 4 šios kategorijos QR serijomis.","No contributor has at least four QR series in this division yet."),"stats-note"));}
-    else{card.append(node("p",T("Įskaitoje: ","Qualified: ")+qualified),node("p",T("Stipriausia grupė: ","Top band: ")+band(dist.topBand)+" · "+T("Vidurinė grupė: ","Median band: ")+band(dist.medianBand)));const bars=node("div",null,"club-bands");
-     for(const [k,label] of [["from90","90–100%"],["from75","75–<90%"],["from50","50–<75%"],["under50","0–<50%"]]){const row=node("div",null,"club-band"),n=N(dist[k])||0,m=node("meter");m.min=0;m.max=qualified;m.value=n;m.setAttribute("aria-label",label);row.append(node("span",label),m,node("strong",String(n)));bars.append(row);}card.append(bars,node("p",T("Patvirtintos QR treniruotės po įstojimo, ne oficialios varžybos.","Verified QR practice after joining, not official competition."),"stats-note"));}}
+   if(c.stats){const stats=c.stats,dl=node("dl",null,"club-metrics");for(const [k,a,b] of [["members","Nariai","Members"],["qrSeries","QR serijos","QR series"]]){const div=node("div");div.append(node("dt",T(a,b)),node("dd",String(N(stats[k])??"—")));dl.append(div);}card.append(dl);
+    const perf=performances(c);
+    if(perf.length){const table=node("div",null,"club-performance");const head=node("div",null,"club-performance-row club-performance-head");head.append(node("span",T("Kategorija","Division")),node("span","BEST"),node("span","APPROX"));table.append(head);
+     for(const d of perf){const row=node("div",null,"club-performance-row");row.append(node("strong",divisionName(d)),node("strong",N(d.best)!==null?d.best+"/25":"—"),node("strong",N(d.approx)!==null?"≈ "+d.approx+"%":"—"));table.append(row);}card.append(table,node("p",T("BEST – rekordas po įstojimo. APPROX – 4–8 naujausių serijų pataikymas.","BEST – record since joining. APPROX – hit rate across latest 4–8 series."),"stats-note"));}
+    else card.append(node("p",T("Šioje kategorijoje QR rezultatų dar nėra.","No QR results in this division yet."),"stats-note"));
+    if(slug){for(const d of (stats.divisions||[]).filter(d=>all||d.h+":"+d.c===$("division").value)){const dist=d.distribution,qualified=N(d.qualified)||0;if(!dist||!qualified)continue;const details=node("details",null,"club-distribution");details.append(node("summary",divisionName(d)+" · "+T("Rezultatų pasiskirstymas","Score distribution")));const bars=node("div",null,"club-bands");for(const [k,label] of [["from90","90–100%"],["from75","75–<90%"],["from50","50–<75%"],["under50","0–<50%"]]){const row=node("div",null,"club-band"),n=N(dist[k])||0,m=node("meter");m.min=0;m.max=qualified;m.value=n;m.setAttribute("aria-label",label);row.append(node("span",label),m,node("strong",String(n)));bars.append(row);}details.append(bars);card.append(details);}}
+   }
    else if(rows.some(x=>Object.hasOwn(x,"stats")))card.append(node("p",T("Klubas statistikos dar neskelbia.","Club statistics not published."),"stats-note"));
    list.append(card);if(slug&&!world)$("heading").textContent=c.name;
   }if(world)window.TrapClubMap?.draw(filtered,lang);$("status").textContent=filtered.length?"":slug?T("Klubas nerastas arba privatus.","Club not found or private."):T("Klubų nerasta.","No clubs found.");

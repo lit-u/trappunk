@@ -35,6 +35,7 @@ BEGIN
   extract(epoch FROM clock_timestamp()-interval '90 minutes')::bigint-30,extract(epoch FROM clock_timestamp()-interval '90 minutes')::bigint,array_fill(3::smallint,ARRAY[25]),clock_timestamp() FROM public.tf_participants p WHERE p.name='STAT A';
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
  IF x->>'members'<>'4' OR x->>'contributors'<>'3' OR x->>'qrSeries'<>'25' OR x->>'verifiedDevices'<>'2' OR x->>'declaredDevices'<>'1' THEN RAISE EXCEPTION 'Wrong aggregate %',x; END IF;
+ IF x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":80,"series":25}]'::jsonb THEN RAISE EXCEPTION 'BEST/APPROX aggregate failed %',x; END IF;
  IF x->'divisions'->0->>'qualified'<>'3' OR x->'divisions'->0->'distribution' IS DISTINCT FROM '{"under50":0,"from50":1,"from75":1,"from90":1,"topBand":90,"medianBand":75}'::jsonb THEN RAISE EXCEPTION 'Wrong score distribution %',x; END IF;
  BEGIN
  PERFORM tf_community.club_stats_settings(repeat('2',64),cid,NULL,false);
@@ -53,12 +54,15 @@ BEGIN
  -- Keep only four latest valid receipts for A. Older pre-join receipt must not count.
  DELETE FROM public.tf_attempt_owners WHERE participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a) AND attempt IN (SELECT id::bigint*100+g FROM public.tf_participants CROSS JOIN generate_series(1,4) g WHERE recovery_hash=a UNION ALL SELECT id::bigint*100+99 FROM public.tf_participants WHERE recovery_hash=a);
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
+ IF x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":100,"series":4}]'::jsonb THEN RAISE EXCEPTION 'Four series performance failed %',x; END IF;
  IF x->>'qrSeries'<>'4' OR x->'divisions'->0->>'qualified'<>'1' OR x->'divisions'->0->'distribution' IS DISTINCT FROM '{"under50":0,"from50":0,"from75":0,"from90":1,"topBand":90,"medianBand":90}'::jsonb THEN RAISE EXCEPTION 'Four-series qualification failed %',x; END IF;
  DELETE FROM public.tf_attempt_owners WHERE participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a) AND attempt=(SELECT id::bigint*100+5 FROM public.tf_participants WHERE recovery_hash=a);
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
+ IF x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":null,"series":3}]'::jsonb THEN RAISE EXCEPTION 'Best with three series failed %',x; END IF;
  IF x->>'qrSeries'<>'3' OR x->'divisions' IS DISTINCT FROM '[]'::jsonb THEN RAISE EXCEPTION 'Three-series exclusion failed %',x; END IF;
  PERFORM tf_community.club_stats_settings(a,cid,false,NULL);
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
+ IF x->'performances' IS DISTINCT FROM '[]'::jsonb THEN RAISE EXCEPTION 'Opt-out performance exposed %',x; END IF;
  IF x->>'contributors'<>'0' OR x->'divisions' IS DISTINCT FROM '[]'::jsonb THEN RAISE EXCEPTION 'No consent failed %',x; END IF;
  PERFORM tf_community.club_stats_settings(a,cid,NULL,false);
  IF (tf_community.club_directory_stats('statsclub')->0->'stats') IS DISTINCT FROM 'null'::jsonb THEN RAISE EXCEPTION 'Club opt-out failed'; END IF;
