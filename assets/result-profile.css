@@ -226,3 +226,8 @@ button,.secondary{cursor:pointer}.primary,.secondary{display:block;text-align:ce
 #card-country-search{width:100%;margin-bottom:6px;box-sizing:border-box;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:10px 8px;min-width:0}
 
 #desktop-access{margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:10px}#desktop-access summary{cursor:pointer;font-weight:700}#desktop-restore{margin:12px 0}#desktop-link{box-sizing:border-box;width:100%;margin-bottom:8px}
+
+/* Optional verified filming label stays above the uninterrupted 25-cell strip. */
+.receipt-series-label{align-self:center;color:#f2eaff;font-size:.73rem;font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums}
+#history .series-meta{flex-wrap:wrap;column-gap:5px;row-gap:2px}
+#history .series-meta .series-label{font-size:.64rem;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--muted);max-width:100%;white-space:normal;overflow-wrap:anywhere}

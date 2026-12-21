@@ -450,6 +450,8 @@ function seriesDate(r){
 function seriesRow(r,verified){
  const el=node("div",null,"series-row"),meta=node("div",null,"series-meta");
  const cat=categoryNode(r);meta.append(cat,node("small",preset(r)));
+ const label=verified&&!publicView?TrapResultView.seriesLabel(r):"";
+ if(label)meta.append(node("small",label,"series-label"));
  // Existing single-series threshold; never award stars for unsigned imports.
  if(verified&&r.score>=16){const star=node("span","★","series-star");star.setAttribute("aria-label","1");meta.append(star);}
  const strip=node("div",null,"series-strip");
@@ -553,6 +555,8 @@ function render(){
     const x=data.result;$("score").textContent=x.score;$("preset").textContent="H"+x.h+"C"+x.c;
     $("category").textContent=category(x);$("category").dataset.category=category(x);
     $("program").textContent="ISSF "+x.program;$("duration").textContent=timeText(x.duration);
+    const label=(demo||data.verified===true)&&!publicView?TrapResultView.seriesLabel(x):"";
+    $("receipt-series-label").textContent=label;$("receipt-series-label").hidden=!label;
     $("first").textContent=x.first;$("second").textContent=x.second;$("miss").textContent=x.miss;
     $("badge").textContent=t(demo?"demoBadge":data.verified?"verifiedBadge":"testBadge");
     $("badge").classList.toggle("verified",data.verified===true&&!demo);
@@ -593,7 +597,7 @@ $("desktop-retry").onclick=()=>location.reload();
 Object.assign(lt,{storageBlocked:"Naršyklė neleidžia išsaugoti prisijungimo. Atverk įprastą naršyklės langą.",desktopRetry:"Bandyti atidaryti profilį dar kartą"});
 Object.assign(en,{storageBlocked:"This browser blocks sign-in storage. Open a regular browser window.",desktopRetry:"Retry opening my profile"});
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
-const demoData={result:{h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
+const demoData={result:{seriesLabel:"TFG001-24",h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
 const demoProfile={name:"TEST ALPHA",id:"TF-000001 · DEMO",best:[{h:2,c:2,program:3,score:19,series:2},{h:1,c:2,program:1,score:14,series:1}],history:[{h:2,c:2,program:3,score:19,end:1796100000},{h:2,c:2,program:3,score:16,end:1796000000},{h:1,c:2,program:1,score:14,end:1795900000}]};
 globalThis.addEventListener?.("hashchange",()=>{if(!publicView&&!demo&&new URLSearchParams(location.hash.slice(1)).has("recover"))location.reload();});
 function trustedProfileOrigin(origin){return origin===location.origin||(["https://trapfan.com","https://www.trapfan.com"].includes(location.origin)&&["https://trapfan.com","https://www.trapfan.com"].includes(origin));}
@@ -668,7 +672,7 @@ $("claim").onsubmit=async e=>{
     render();return;
   }
   // Keep the fragment available for a retry or refresh until saving succeeds.
-  if(demo){profile=structuredClone(demoProfile);if(profileDemo){profile.card={city:"VILNIUS",ageGroup:null,gunSerial:null};profile.settings={handle:"test-alpha",isPublic:false,skin:"play",avatar:"silhouette"};profile.handleChangesRemaining=3;}if(profileDemo){profile.history=Array.from({length:12},(_,i)=>({h:i%3===0?1:2,c:2,program:i%3===0?1:3,score:14+(i*3)%11,end:1796100000-i*2700}));profile.best=[{h:1,c:2,program:1,score:23,series:4},{h:2,c:2,program:3,score:24,series:8}];}profile.history=profile.history.map((r,i)=>({...r,outcomes:Array.from({length:25},(_,j)=>j<r.score?((j+i)%7===0?2:1):3)}));data=structuredClone(demoData);setStatus("demo");render();return;}
+  if(demo){profile=structuredClone(demoProfile);if(profileDemo){profile.card={city:"VILNIUS",ageGroup:null,gunSerial:null};profile.settings={handle:"test-alpha",isPublic:false,skin:"play",avatar:"silhouette"};profile.handleChangesRemaining=3;}if(profileDemo){profile.history=Array.from({length:12},(_,i)=>({h:i%3===0?1:2,c:2,program:i%3===0?1:3,score:14+(i*3)%11,end:1796100000-i*2700}));profile.best=[{h:1,c:2,program:1,score:23,series:4},{h:2,c:2,program:3,score:24,series:8}];}profile.history=profile.history.map((r,i)=>({...r,seriesLabel:i%3===2?null:"TFG001-"+(24-i),outcomes:Array.from({length:25},(_,j)=>j<r.score?((j+i)%7===0?2:1):3)}));data=structuredClone(demoData);setStatus("demo");render();return;}
   credential=readCredential();
   // Both production aliases were historically used. Probe the older origin once
   // per tab, and transfer only a private credential in the fragment, never a query.
