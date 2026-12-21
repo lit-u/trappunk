@@ -23,7 +23,7 @@ BEGIN
  PERFORM tf_community.club_stats_settings(a,cid,true,NULL);
  PERFORM tf_community.club_stats_settings(repeat('2',64),cid,true,NULL);
  PERFORM tf_community.club_stats_settings(repeat('3',64),cid,true,NULL);
- -- Simulate legacy consent for A; then explicitly expand to full history.
+ -- Existing opt-in with legacy scope must automatically include full history.
  UPDATE tf_community.club_members SET stats_history_join=NULL WHERE club_id=cid AND participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a);
  -- Latest eight: A=100%, B=80%, C=60%. Ninth attempt does not alter latest-eight.
  INSERT INTO public.tf_attempt_owners(device,attempt,participant_id,proof_id,h,c,program,first_hits,second_hits,score,started_utc,ended_utc,outcomes,claimed_at)
@@ -36,12 +36,10 @@ BEGIN
  SELECT '010203040506',p.id::bigint*100+99,p.id,repeat('e',64),1,1,1,0,0,0,
   extract(epoch FROM clock_timestamp()-interval '90 minutes')::bigint-30,extract(epoch FROM clock_timestamp()-interval '90 minutes')::bigint,array_fill(3::smallint,ARRAY[25]),clock_timestamp() FROM public.tf_participants p WHERE p.name='STAT A';
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
- IF x->>'members'<>'4' OR x->>'contributors'<>'3' OR x->>'qrSeries'<>'25' OR x->>'verifiedDevices'<>'2' OR x->>'declaredDevices'<>'1' THEN RAISE EXCEPTION 'Wrong aggregate %',x; END IF;
- IF x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":80,"series":25}]'::jsonb THEN RAISE EXCEPTION 'BEST/APPROX aggregate failed %',x; END IF;
+ IF x->>'members'<>'4' OR x->>'contributors'<>'3' OR x->>'qrSeries'<>'26' OR x->>'verifiedDevices'<>'2' OR x->>'declaredDevices'<>'1' THEN RAISE EXCEPTION 'Wrong aggregate %',x; END IF;
+ IF x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":80,"series":26}]'::jsonb THEN RAISE EXCEPTION 'BEST/APPROX aggregate failed %',x; END IF;
  IF x->'divisions'->0->>'qualified'<>'3' OR x->'divisions'->0->'distribution' IS DISTINCT FROM '{"under50":0,"from50":1,"from75":1,"from90":1,"topBand":90,"medianBand":75}'::jsonb THEN RAISE EXCEPTION 'Wrong score distribution %',x; END IF;
- PERFORM tf_community.club_stats_settings(a,cid,true,NULL);
- x:=tf_community.club_directory_stats('statsclub')->0->'stats';
- IF x->>'qrSeries'<>'26' OR x->'performances' IS DISTINCT FROM '[{"h":1,"c":1,"best":25,"approx":80,"series":26}]'::jsonb THEN RAISE EXCEPTION 'Full history expansion failed %',x; END IF;
+ IF (tf_community.club_stats_settings(a,NULL,NULL,NULL)->'clubs'->0->>'fullHistory') IS DISTINCT FROM 'true' THEN RAISE EXCEPTION 'Automatic full history status failed'; END IF;
  -- Remove old synthetic receipt to test exact 4/3 qualification boundaries below.
  DELETE FROM public.tf_attempt_owners WHERE participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a) AND ended_utc=150;
  BEGIN
@@ -75,6 +73,6 @@ BEGIN
  IF (tf_community.club_directory_stats('statsclub')->0->'stats') IS DISTINCT FROM 'null'::jsonb THEN RAISE EXCEPTION 'Club opt-out failed'; END IF;
  PERFORM tf_community.club_access(a,'listClub',false,NULL);
  IF jsonb_array_length(tf_community.club_directory_stats('statsclub'))<>0 THEN RAISE EXCEPTION 'Private club exposed'; END IF;
- RAISE NOTICE 'PASS statistics defaults, adult consent, distinct devices, latest eight, legacy consent and full-history expansion, distribution, opt-out and privacy';
+ RAISE NOTICE 'PASS statistics defaults, adult consent, distinct devices, latest eight, automatic full history for existing opt-in, distribution, opt-out and privacy';
 END $$;
 ROLLBACK;
