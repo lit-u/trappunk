@@ -50,6 +50,13 @@ BEGIN
  PERFORM tf_community.club_stats_settings(repeat('3',64),cid,false,NULL);
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
  IF x->>'contributors'<>'1' OR x->'divisions'->0->'distribution' IS DISTINCT FROM '{"under50":0,"from50":0,"from75":0,"from90":1,"topBand":90,"medianBand":90}'::jsonb THEN RAISE EXCEPTION 'Single contributor failed %',x; END IF;
+ -- Keep only four latest valid receipts for A. Older pre-join receipt must not count.
+ DELETE FROM public.tf_attempt_owners WHERE participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a) AND attempt IN (SELECT id::bigint*100+g FROM public.tf_participants CROSS JOIN generate_series(1,4) g WHERE recovery_hash=a UNION ALL SELECT id::bigint*100+99 FROM public.tf_participants WHERE recovery_hash=a);
+ x:=tf_community.club_directory_stats('statsclub')->0->'stats';
+ IF x->>'qrSeries'<>'4' OR x->'divisions'->0->>'qualified'<>'1' OR x->'divisions'->0->'distribution' IS DISTINCT FROM '{"under50":0,"from50":0,"from75":0,"from90":1,"topBand":90,"medianBand":90}'::jsonb THEN RAISE EXCEPTION 'Four-series qualification failed %',x; END IF;
+ DELETE FROM public.tf_attempt_owners WHERE participant_id=(SELECT id FROM public.tf_participants WHERE recovery_hash=a) AND attempt=(SELECT id::bigint*100+5 FROM public.tf_participants WHERE recovery_hash=a);
+ x:=tf_community.club_directory_stats('statsclub')->0->'stats';
+ IF x->>'qrSeries'<>'3' OR x->'divisions' IS DISTINCT FROM '[]'::jsonb THEN RAISE EXCEPTION 'Three-series exclusion failed %',x; END IF;
  PERFORM tf_community.club_stats_settings(a,cid,false,NULL);
  x:=tf_community.club_directory_stats('statsclub')->0->'stats';
  IF x->>'contributors'<>'0' OR x->'divisions' IS DISTINCT FROM '[]'::jsonb THEN RAISE EXCEPTION 'No consent failed %',x; END IF;

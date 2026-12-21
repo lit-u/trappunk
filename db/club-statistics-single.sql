@@ -18,7 +18,7 @@ WITH directory AS (
 ), ranked AS (
  SELECT *,row_number() OVER(PARTITION BY club_id,participant_id,h,c ORDER BY ended_utc DESC,device,attempt DESC) AS n FROM receipts
 ), scores AS (
- SELECT club_id,participant_id,h,c,sum(score)::numeric/2 AS pct FROM ranked WHERE n<=8 GROUP BY club_id,participant_id,h,c HAVING count(*)=8
+ SELECT club_id,participant_id,h,c,sum(score)::numeric*4/count(*) AS pct FROM ranked WHERE n<=8 GROUP BY club_id,participant_id,h,c HAVING count(*)>=4
 ), divisions AS (
  SELECT club_id,h,c,count(*)::int AS qualified,CASE WHEN count(*)>=1 THEN jsonb_build_object('under50',count(*) FILTER(WHERE pct<50),'from50',count(*) FILTER(WHERE pct>=50 AND pct<75),'from75',count(*) FILTER(WHERE pct>=75 AND pct<90),'from90',count(*) FILTER(WHERE pct>=90),'topBand',CASE WHEN max(pct)>=90 THEN 90 WHEN max(pct)>=75 THEN 75 WHEN max(pct)>=50 THEN 50 ELSE 0 END,'medianBand',CASE WHEN percentile_cont(0.5) WITHIN GROUP(ORDER BY pct)>=90 THEN 90 WHEN percentile_cont(0.5) WITHIN GROUP(ORDER BY pct)>=75 THEN 75 WHEN percentile_cont(0.5) WITHIN GROUP(ORDER BY pct)>=50 THEN 50 ELSE 0 END) ELSE NULL END AS distribution
  FROM scores GROUP BY club_id,h,c
