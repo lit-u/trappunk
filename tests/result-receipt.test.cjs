@@ -9,18 +9,20 @@ const keys=generateKeyPairSync("ec",{namedCurve:"prime256v1"});
 const wrong=generateKeyPairSync("ec",{namedCurve:"prime256v1"});
 const der=keys.publicKey.export({format:"der",type:"spki"});
 const a="a".repeat(64),b="b".repeat(64);
-function make({keyId=1,attempt=10,h=2,c=2,program=3,key=keys.privateKey,mutate=()=>{}}={}){
-  const p=Buffer.alloc(34);p.write("TR");p[2]=1;p[3]=h*16+c;p[4]=program;
+function make({keyId=1,attempt=10,h=2,c=2,program=3,key=keys.privateKey,mutate=()=>{},localSeries,seriesSerial=1}={}){
+  const p=Buffer.alloc(localSeries===undefined?34:42);p.write("TR");p[2]=localSeries===undefined?1:2;p[3]=h*16+c;p[4]=program;
   Buffer.from("010203040506","hex").copy(p,5);
   p.writeUInt32BE(keyId,11);p.writeUInt32BE(attempt,15);
   p.writeUInt32BE(1796200300,19);p.writeUInt32BE(1796200397,23);
   for(let i=0;i<25;i++)p[27+(i>>2)]|=(i<18?1:i<21?2:3)<<(6-2*(i%4));
+  if(localSeries!==undefined){p.writeUInt32BE(seriesSerial,34);p.writeUInt32BE(localSeries,38);}
   mutate(p);
   return Buffer.concat([p,sign("sha256",p,{key,dsaEncoding:"ieee-p1363"})]).toString("base64url");
 }
 function memory({school=null,known=true}={}){
   const members=new Map(),attempts=new Map(),enrolled=new Set();
   return {members,attempts,enrolled,key:async(d,k)=>known&&d==="010203040506"&&(k===1||k===2)?{public_der:der,school_id:school}:null,
+    seriesSerial:async()=>({serial:1}),
     member:async h=>members.get(h)||null,
     async createMember(h,name){if(!members.has(h))members.set(h,{id:members.size+1,name});return members.get(h);},
     enrollment:async(id,s)=>enrolled.has(id)&&s===school?{school_id:s,class_code:"4A"}:null,
@@ -560,4 +562,27 @@ test("closed Preview registration cannot be bypassed via a signed QR claim",asyn
   const known=await callApi({action:"claim",...body(make())});
   assert.equal(known.code,200);assert.equal(known.data.verified,true);
   assert.equal(db.members.size,1);assert.equal(db.attempts.size,1);
+});
+
+
+test("v1/v2 coexist; signed local label, stable attempt ownership, repeated visible numbers",async()=>{
+  const db=memory(),old=make({attempt:10}),fresh=make({attempt:11,localSeries:1});
+  assert.equal((await claim(db,body(old))).result.seriesLabel,undefined);
+  assert.equal((await inspect(db,fresh,a)).result.seriesLabel,"TFG001-1");
+  assert.equal((await claim(db,body(fresh))).result.seriesLabel,"TFG001-1");
+  assert.equal((await claim(db,body(fresh))).created,false);
+  await assert.rejects(claim(db,body(fresh,b)),{code:"already_claimed"});
+  await assert.rejects(claim(db,body(make({attempt:10,localSeries:1}))),{code:"already_claimed"});
+  await assert.rejects(claim(db,body(make({attempt:11}))),{code:"already_claimed"});
+  assert.equal((await claim(db,body(make({attempt:12,localSeries:1}),b))).result.seriesLabel,"TFG001-1");
+  assert.equal(db.attempts.size,3);
+  assert.equal([...db.attempts.values()][1].p.seriesLabel,"TFG001-1");
+});
+test("v2 serial mismatch, malformed metadata, tampering, reserved pilot",async()=>{
+  const db=memory(),token=make({localSeries:1});
+  await assert.rejects(inspect(db,make({localSeries:1,seriesSerial:2}),a),{code:"untrusted"});
+  for(const opt of [{localSeries:0},{localSeries:11},{localSeries:1,seriesSerial:1000000000}])assert.throws(()=>decode(make(opt)));
+  const bytes=Buffer.from(token,"base64url");
+  for(let i=0;i<bytes.length;i++){const bad=Buffer.from(bytes);bad[i]^=1;assert.throws(()=>authenticate(decode(bad.toString("base64url")),der),undefined,"byte "+i);}
+  assert.equal((await inspect(null,make({keyId:PILOT,localSeries:1}))).result.seriesLabel,undefined);
 });
