@@ -8,7 +8,8 @@
  // Display only a server-provided label. Never derive it from a profile or the canonical attempt.
  function seriesLabel(r){
   const v=r?.seriesLabel;
-  return typeof v==="string"&&/^TFG[0-9]{3}-[1-9][0-9]{0,9}$/.test(v)&&Number(v.slice(7))<=0xffffffff?v:"";
+  const m=typeof v==="string"&&/^TFG([0-9]{3}|[1-9][0-9]{3,8})-([1-9][0-9]{0,9})$/.exec(v);
+  return m&&Number(m[2])<=0xffffffff?v:"";
  }
  return {select,seriesLabel};
 });
