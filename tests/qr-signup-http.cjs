@@ -257,6 +257,7 @@ async function main(){
   await call({action:"statsMember",clubId:yid,enabled:true,recoveryToken:y2},200,ap);
   await call({action:"leave",clubId:yid,recoveryToken:y2},200,mp);
   await pm("pmLoad",y2,{},403);
+  assert.equal((await admin.query("SELECT count(*)::int AS n FROM tf_community.youth_pm_pairs")).rows[0].n,0);
   assert.deepEqual((await call({action:"load",recoveryToken:y2},200,mp)).clubs,[]);
   assert.equal((await call({action:"load",recoveryToken:y2},200,yp)).canCreate,true);
   await call({action:"load",clubId:yid,recoveryToken:y2},403,hp);

@@ -10,6 +10,15 @@ CREATE TABLE tf_community.youth_pm_messages(
 CREATE TABLE tf_community.youth_pm_reports(
  message_id uuid PRIMARY KEY,club_id uuid NOT NULL REFERENCES tf_community.clubs(id),reporter integer NOT NULL REFERENCES public.tf_participants(id),sender integer NOT NULL REFERENCES public.tf_participants(id),body text NOT NULL,created_at timestamptz NOT NULL DEFAULT now());
 REVOKE ALL ON tf_community.youth_pm_pairs,tf_community.youth_pm_blocks,tf_community.youth_pm_messages,tf_community.youth_pm_reports FROM PUBLIC,tf_owner_pilot_app;
+CREATE FUNCTION tf_community.youth_pm_leave_cleanup() RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
+BEGIN
+ IF OLD.state='accepted' AND (TG_OP='DELETE' OR NEW.state IS DISTINCT FROM 'accepted') THEN
+  DELETE FROM tf_community.youth_pm_pairs WHERE club_id=OLD.club_id AND (low_id=OLD.participant_id OR high_id=OLD.participant_id);
+ END IF;
+ RETURN NULL;
+END $$;
+REVOKE ALL ON FUNCTION tf_community.youth_pm_leave_cleanup() FROM PUBLIC,tf_owner_pilot_app;
+CREATE TRIGGER youth_pm_membership_cleanup AFTER UPDATE OF state OR DELETE ON tf_community.club_members FOR EACH ROW EXECUTE FUNCTION tf_community.youth_pm_leave_cleanup();
 CREATE FUNCTION tf_community.youth_pm(p_hash text,p_action text,p jsonb) RETURNS jsonb
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
 DECLARE who integer; other_id integer; cid uuid; lo integer; hi integer; pair tf_community.youth_pm_pairs%ROWTYPE; msg tf_community.youth_pm_messages%ROWTYPE; result jsonb;
