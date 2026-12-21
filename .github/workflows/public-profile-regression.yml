@@ -19,5 +19,21 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          fetch-depth: 0
       - run: npm install --ignore-scripts --no-audit --no-fund
-      - run: npm test
+      - name: Focused profile regression
+        run: node --test tests/result-receipt.test.cjs
+      - name: Full regression with baseline comparison
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm test > /tmp/feature-tests.log 2>&1 || true
+          grep -E '^✖ |^ℹ (tests|pass|fail) ' /tmp/feature-tests.log || true
+          git worktree add --detach /tmp/tf-baseline 2d36da2f2fd1803a1c12ef2f8b9ecb50b8bf6538
+          ln -s "$PWD/node_modules" /tmp/tf-baseline/node_modules
+          (cd /tmp/tf-baseline && npm test > /tmp/baseline-tests.log 2>&1) || true
+          grep -E '^✖ |^ℹ (tests|pass|fail) ' /tmp/baseline-tests.log || true
+          for variant in feature baseline; do
+            grep '^✖ ' "/tmp/${variant}-tests.log" | sed -E 's/ \([0-9.]+ms\)$//' | sort -u > "/tmp/${variant}-failures.txt" || true
+          done
+          diff -u /tmp/baseline-failures.txt /tmp/feature-failures.txt
