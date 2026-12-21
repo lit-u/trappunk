@@ -227,7 +227,7 @@ async function main(){
   assert.equal((await call({action:"respondTeam",clubId:yid,teamId:mixed,accept:true,category:"female",recoveryToken:yLink},200,hp)).clubs[0].teams.find(t=>t.id===mixed).state,"active");
   assert.equal((await admin.query("SELECT count(*)::int AS n FROM public.tf_participants WHERE recovery_hash IN ($1,$2) AND gender IS NOT NULL",[hashToken(y1),hashToken(y2)])).rows[0].n,0);
   console.log("PASS youth member-only chat, report/hide, mixed-category selection and conflict");
-  const team=(await call({action:"createTeam",clubId:yid,name:"QA Team",format:"x2",emblem:"clay",theme:"violet",recoveryToken:yLink},200,hp)).clubs[0].teams[0].id;
+  const team=(await call({action:"createTeam",clubId:yid,name:"QA Team",format:"x2",emblem:"clay",theme:"violet",recoveryToken:yLink},200,hp)).clubs[0].teams.find(t=>t.format==="x2").id;
   await call({action:"inviteTeam",teamId:team,handle:"qa-youth-two",recoveryToken:yLink},200,hp);
   await call({action:"inviteTeam",teamId:team,self:true,recoveryToken:yLink},200,hp);
   await call({action:"respondTeam",clubId:yid,teamId:team,accept:true,recoveryToken:y2},200,hp);
