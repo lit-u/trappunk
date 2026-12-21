@@ -4,26 +4,27 @@
  const T=(a,b)=>lang==="lt"?a:b;
  const root=$("club-stats-settings"),list=$("club-stats-options"),status=$("club-stats-status");
  if(!root||!list||!status)return;
- root.open=true;
+ let ownerClub=false;
+ function place(){const host=ownerClub?$("club-public-settings"):$("member-stats-host");if(!host||root.parentElement===host)return;if(ownerClub)host.insertBefore(root,$("owner-club-open"));else host.append(root);}
  const retry=document.createElement("button");retry.type="button";retry.className="secondary club-edit-quiet";retry.onclick=()=>void load();status.after(retry);
  async function call(b,key){const r=await fetch("/api/club-access",{method:"POST",headers:{"Content-Type":"application/json"} ,cache:"no-store",body:JSON.stringify({...b,recoveryToken:key})});if(!r.ok)throw Error();return r.json();}
  function render(){
-  root.hidden=!token;list.replaceChildren();$("club-stats-summary").textContent=T("Klubo statistika","Club statistics");
+  place();root.hidden=!token||(!ownerClub&&phase==="empty");list.replaceChildren();$("club-stats-summary").textContent=T("Klubo statistika","Club statistics");
   retry.hidden=phase!=="error"&&phase!=="empty";retry.disabled=busy;retry.textContent=T("Atnaujinti","Refresh");
   if(!token)return;
   if(phase==="loading")status.textContent=T("Kraunama statistika…","Loading statistics…");
   if(phase==="error")status.textContent=T("Nustatymų nepavyko užkrauti. Bandyk atnaujinti.","Could not load settings. Try refreshing.");
   if(phase==="empty")status.textContent=T("Statistikos nustatymai atsiras įstojus į klubą arba jį sukūrus.","Statistics settings appear after joining or creating a club.");
   for(const c of rows){
-   const title=document.createElement("h4");title.textContent=c.name;list.append(title);
+   const title=document.createElement("h4");title.textContent=c.name;if(rows.length>1||!ownerClub||!c.owner)list.append(title);
    for(const [action,enabled,lt,en] of [...(c.owner?[["statsClub",c.publicStats,"Skelbti klubo statistiką","Publish club statistics"]]:[]),["statsMember",c.memberConsent,"Įtraukti mano rezultatus į viešą klubo statistiką","Include my results in public club statistics"]]){
     const label=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");label.className="agreement club-stats-choice";input.type="checkbox";input.dataset.statsAction=action;input.checked=enabled;input.disabled=busy;span.textContent=T(lt,en);input.onchange=()=>{if(action==="statsMember"&&input.checked&&!confirm(T("Statistika gali būti skelbiama ir kai dalyvauji vienas. Tuomet tavo rezultatų grupę galima atpažinti. Sutinki?","Statistics may be published even when you are the only contributor, so your score band may be identifiable. Agree?"))){input.checked=false;return;}void save(action,c.id,input.checked);};label.append(input,span);list.append(label);
    }
-   const note=document.createElement("p");note.className="small";note.textContent=T("Viešai rodomi tik bendri skaičiai ir rezultatų grupės. Vieno dalyvio rezultatai gali būti atpažįstami. Pasiskirstymui reikia bent 4 tos pačios kategorijos QR serijų po įstojimo; skaičiuojamos iki 8 naujausių.","Only aggregate counts and score bands are published. A sole contributor's results may be identifiable. Distribution requires at least four QR series in one category after joining; up to eight latest series count.");list.append(note);
+   const note=document.createElement("p");note.className="small";note.textContent=T("Rezultatų grupės: 4–8 naujausios tos pačios kategorijos QR serijos po įstojimo. Vieno dalyvio rezultatus galima atpažinti.","Score bands: 4–8 latest QR series in one division after joining. A sole contributor may be identifiable.");list.append(note);
   }
  }
  async function load(){if(!token||!active||busy)return;const g=++epoch,key=token;phase="loading";render();try{const cap=await fetch("/api/club-access",{cache:"no-store"}).then(r=>r.ok?r.json():null);if(g!==epoch)return;if(cap?.stats!==true)throw Error();const r=await call({action:"statsLoad"},key);if(g!==epoch)return;if(!Array.isArray(r.clubs))throw Error();rows=r.clubs;phase=rows.length?"ready":"empty";status.textContent="";render();}catch{if(g===epoch){rows=[];phase="error";render();}}}
  async function save(action,clubId,enabled){if(!token||busy)return;const g=epoch,key=token;busy=true;render();try{const r=await call({action,clubId,enabled},key);if(g!==epoch)return;if(!Array.isArray(r.clubs))throw Error();rows=r.clubs;phase=rows.length?"ready":"empty";status.textContent=T("Išsaugota.","Saved.");}catch{if(g===epoch)status.textContent=T("Nepavyko išsaugoti. Bandyk dar kartą.","Could not save. Try again.");}finally{if(g===epoch){busy=false;render();}}}
- window.TrapClubStats={sync(c){const next=c.profile?.restrictedPilot&&(!c.profile.youthPilot||c.profile.youthClubsEnabled===true)&&!c.publicView&&!c.demo?c.credential:null;lang=c.lang||"lt";const reload=next!==token||(!active&&c.active);active=!!c.active;if(next!==token){epoch++;rows=[];busy=false;token=next;phase="idle";status.textContent="";root.open=true;}render();if(reload&&token&&active)void load();},refresh:load};
+ window.TrapClubStats={sync(c){const next=c.profile?.restrictedPilot&&(!c.profile.youthPilot||c.profile.youthClubsEnabled===true)&&!c.publicView&&!c.demo?c.credential:null;lang=c.lang||"lt";const reload=next!==token||(!active&&c.active);active=!!c.active;if(next!==token){epoch++;rows=[];busy=false;token=next;phase="idle";status.textContent="";}render();if(reload&&token&&active)void load();},refresh:load,setOwnerClub(value){ownerClub=!!value;place();render();}};
  window.addEventListener("focus",()=>{if(token&&active)void load();});
 })();
