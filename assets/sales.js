@@ -4,6 +4,7 @@
   const price = document.getElementById("salePrice");
   const availability = document.getElementById("saleAvailability");
   const status = document.getElementById("saleStatus");
+  const inquiry = document.getElementById("saleInquiry");
   const self = document.getElementById("checkoutSelf");
   const gift = document.getElementById("checkoutGift");
 
@@ -38,11 +39,14 @@
   // Both flows must be configured. Partial activation would mislead buyers.
   const open = config.enabled === true && validPrice && selfUrl && giftUrl;
   if (!open) {
-    status.textContent = "Checkout is not open yet. No payment or order is being accepted.";
+    status.hidden = true;
+    inquiry.hidden = false;
     self.hidden = true;
     gift.hidden = true;
     return;
   }
+  inquiry.hidden = true;
+  status.hidden = false;
   status.textContent = "Secure payment is handled by Stripe. The seller prepares and ships the device.";
   self.href = selfUrl;
   gift.href = giftUrl;
