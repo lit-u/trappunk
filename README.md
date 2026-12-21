@@ -3,7 +3,7 @@
 
 Public project website for a low-cost, ESP32-S3-based Olympic Trap training simulator.
 
-**Status:** Public TrapFan information site. Browser installation is not offered. The simulator firmware and its source remain private.
+**Status (2026-12-21):** Public information and restricted signed-QR profile/club service with WORLD directory, Gift Chain and offline COACH support. Browser firmware installation is not offered. The simulator firmware and its source remain private. TF COMPETE, SUPERCLUB, FAMILY, SUNS and official rankings are not released public services.
 
 ## Website
 Live production website: https://trapfan.com/ (deployed on Vercel from main).
@@ -15,14 +15,15 @@ Legacy GitHub Pages address (may still be available): https://lit-u.github.io/tr
 - V2 information and community contact: `install.html`
 - Build: `build.html`
 - Coach: `coach.html`
-- FAQ: `faq.html` — 10 expandable questions, no JavaScript required
-- Community: `community.html`\n- Challenge Forest: `challenge.html` — static concept preview with fictional data and interactive WORLD FOREST, MY TREE and MY PATH views
+- FAQ: `faq.html` — expandable QUICK TIPS and FAQ
+- WORLD / Gift Chain: `challenge.html` — public club catalogue and schematic city-level gift chain; separate fictional demo.
+- Private profile: `/me`; optional public card `/@nick`; club detail `/club/slug`; `/club` redirects to WORLD CLUBS.
 
 ## Discussions
 Enable **Settings → General → Features → Discussions** in this repository. Then the community link will open https://github.com/lit-u/trappunk/discussions.
 
 ## GitHub Pages
-Open **Settings → Pages**. Choose **Deploy from a branch**, then select **main** and **/(root)** and save. All pages are static HTML/CSS, so no GitHub Actions workflow is needed.
+Open **Settings → Pages**. Choose **Deploy from a branch**, then select **main** and **/(root)** and save. Static pages may be viewed on GitHub Pages, but the private profile and club services require the configured production API and database on Vercel.
 
 ## Source code and licensing
 The public site is separate from the private firmware. No software source license has been granted for the firmware. No public firmware installation or firmware source distribution is offered.
@@ -38,12 +39,16 @@ Firmware installation is not currently offered on the public website. Interested
 ## Edit FAQ questions
 
 Open [`faq.html`](faq.html) or the [GitHub editor](https://github.com/lit-u/trappunk/edit/main/faq.html). Find the section between `<!-- FAQ ITEMS START -->` and `<!-- FAQ ITEMS END -->`. Each question is inside `<summary>`, each answer is inside `<div class="faq-answer">`. Commit to `main` to publish the edits.
-\n## Challenge Forest prototype\n\nThe challenge genealogy explorer includes WORLD MAP (country-level cross-border links), WORLD FOREST, MY TREE and MY PATH. The world map aggregates reported invitation, new-device gift, and own-device pass-on links by country, with a Europe zoom. It uses a simplified coastline derived from the public-domain Natural Earth low-resolution dataset; country points are centroids, never precise addresses.\n\nThe challenge genealogy explorer is entirely static. Sample participants and links are embedded inside `challenge.html` and labeled as **illustrative data**. Invitations and device gifts are separate fields (`invitedBy`, `giftFrom`). Independently joined players begin new trees. Browser interactions do not register real participants or accept payment. Before production, replace the demo dataset with a privacy-reviewed database and a branch/pagination API for large networks; provide consent and account/order processes separately. Delivery addresses should be handled privately, never shown in the tree.\n
+## WORLD and Gift Chain
+
+WORLD includes the opt-in club directory with schematic city/country map; the separate Gift Chain displays owner-reported city aggregates and a distinct fictional demo. No purchase/parcel tracking or personal address disclosure. The private profile and club features use authorized production APIs; GitHub Pages alone cannot provide these services.
 ## EN / LT website language
 
 English is the default. One shared header switch stores the visitor's explicit language choice; `?lang=lt` and `?lang=en` override it. All nine public HTML pages use `assets/i18n.js`, `assets/i18n-lt.js` and `assets/i18n.css`. Update the Lithuanian dictionary when changing English website copy. The COMPETE guide keeps its paired `data-lang` content and uses the shared switch. Challenge Forest translates generated UI without changing its demo data keys. Actual device labels and embedded screen artwork retain the original language.
 
 ## Public user documentation for people and AI assistants
+
+- [Website guide EN](docs/profiles.md) / [LT](docs/profiles-lt.md): QR profile creation, private sign-in and one-time linking, 15+ rules, MY CLUB, teams, CHAT/PM, WORLD and club statistics.
 
 - [Documentation index](https://trapfan.com/docs/index.html) (browser pages; the main FAQ menu opens the quick questions, with four inner tabs: FAQ, DOCS, COACH and COMPETE).
 - [Olympic Trap history and 2022–2026 international podiums, records and rankings](docs/trap-history.md), [lietuviškai](docs/trap-history-lt.md). Refresh dated snapshots from official ISSF sources and keep different final formats separate.

@@ -1,0 +1,66 @@
+# TrapFan website — profiles, clubs and WORLD
+
+Updated: 2026-12-21. Restricted production service, not an unrestricted registration or official competition launch. Features depend on eligibility and availability. See [Privacy](https://trapfan.com/privacy.html).
+
+## Create a profile and claim a series
+
+1. On a prepared TFGUN check SETTINGS → TIME OK, complete an eligible standard 25-target TRAP series, tap QR RESULT, scan the complete QR with a phone and open the official trapfan.com link.
+2. Check score and HIT/CLAY category. Save to your existing connected profile. If you have none, an eligible unused verified QR may offer Create profile and save result: enter your own nickname, select your truthful age group, read privacy information and confirm. QR-first signup is restricted to eligible users aged 15+ and capacity; no ordinary open registration without a valid QR.
+3. Save later series to the same profile. A repeated identical claim in the same profile creates no duplicate; a result already claimed by another profile cannot be claimed again. A signature authenticates device data, not the human player, age or independent time. No identity-document checks. Never claim someone else's result.
+4. Open PROFILES or https://trapfan.com/me to return to your private profile. Before NEW SERIES or device handover, save the QR. Without internet photograph the entire QR with its white border or save the complete link including #p= in offline notes. Later scan the gallery image (Google Lens/Photos if supported), open the link and claim. Photo alone is not an online record. No general proof age expiry in the documented flow, but valid registered device/key, eligible proof, availability and no conflicting claim are required.
+
+## Open your profile on another device
+
+In your connected mobile QR profile expand Open profile on a computer. Copy your private sign-in link and open it on your own computer, or paste it into the /me sign-in field. Treat this link as a password; keep a recovery backup. A public /@nick address does not sign you in.
+
+Alternatively create a one-time sign-in QR in your connected profile, scan/open on your own second device and confirm. Code valid for 5 minutes, single use; independent linked session up to 90 days, max 10 active sessions. Generate another code if expired/consumed. Primary profile can cancel unused codes and revoke linked sessions. Different players should use different browser profiles. Clearing browser storage can disconnect you. Use the canonical trapfan.com domain; if credentials are lost, contact support rather than registering over the existing profile. Never send live codes or recovery links to other people or an AI.
+
+## Private profile tabs
+
+- BEST SERIES / REKORDAI: verified QR history, best results and category-separated outcomes. The 25-cell strip distinguishes first hit, second hit and MISS. A large score means hits out of 25 even if /25 is omitted; completion time is browser local time. Where the QR and server support a verified local series label, a label such as TFG001-24 may appear in private history. Older valid QRs remain supported without a label. Labels may repeat after NEW PLAYER.
+- MY CLUB: second tab where available, opens the club home directly.
+- CHARTS: private latest eight and best consecutive eight submitted verified QR series, separately by exact HIT/CLAY combination. Eight full series = 200 targets. Insufficient history is not a zero or an official ranking.
+- EVENTS: authorized club calendar and RSVP where available. Official competition registration and TROPHIES not launched.
+- PROFILE: edit nickname, appearance and eligible optional details, privacy, gallery, recovery/access. The former website TRAINING import tab was removed on 19 December. Device JSON/HTML and offline COACH still work; they do not earn verified QR records or upload through the removed tab.
+
+MASTER = Hit1 Clay1; PRO = Hit1 Clay2; FAN = Hit2 Clay1 or Clay2; FUNNY = Hit3 Clay1 or Clay2. Compare exact settings. Country-based home training rankings were retired.
+
+## Profile, gallery and age
+
+Private by default. Eligible adults may edit optional city, country, age group, gender, declared TFGUN ownership/serial where offered. Search country by name or country code. Ownership declaration is not proof of purchase. Nick / @nick changes limited to three per 12 months. A public /@nick card is separate from the private editor: opt in to show nickname, built-in avatar and verified aggregate personal bests; eligible adults can separately opt in to show country. Disable visibility to stop public sharing. Private history and photos not public.
+
+Private gallery: Add photo, select image, optional caption, save; edit captions or delete own photos. Up to 12 images per eligible profile, resized; originals and image metadata are not retained by the gallery. No public photo publishing. Respect other people's privacy.
+
+Age 15–17: restricted QR profile with made-up nickname and self-declared age band; nickname and appearance editable; private gallery and optional limited public card. No personal city, country, gender or email collected in this profile. Public card only nickname, built-in avatar and aggregate bests. No personal location, photos or private history. Under 15 independent QR registration unavailable. Guardian-managed FAMILY is a separate development concept, not public service. Youth withdrawal disables access and sharing, cleans up memberships, invitations and conversations according to active policy; not a guarantee of instantaneous deletion of receipts/backups. Contact info@trapfan.com about data rights.
+
+## MY CLUB
+
+One club model for families, friends, seniors, school groups and sport groups. Separate teacher-managed SUPERCLUB is still development.
+
+1. An eligible active 15+ profile with at least one verified standalone QR series can found a club. No TFGUN ownership required. Open MY CLUB and choose create.
+2. Set name, optional club city/country, emblem, theme and square club avatar where offered. Unique /club/slug address independent of display name. Edit club and public settings are near the bottom. New club private by default.
+3. Founder invites eligible profiles using private invitation links, manages membership/settings as authorized. Recipient must accept. Do not publicly post invitations or credentials. Member can leave; founder/archive operations depend on rights. Club membership not required for personal records.
+4. Team x2, x3 and x5: two, three and five members. x1+1 separate mixed team category. Create, invite, wait for acceptance; incomplete drafts not ranked as complete teams. For youth mixed team category is self-declared at acceptance, not saved as profile gender. Teams are not official competition entries.
+5. CHAT: active members, founder announcements, group messages. Use report/hide where offered. Adult HONORS, birthdays, calendar and RSVP depend on permissions and opt-in. HONORS are not official TROPHIES. Youth has enabled sport/chat features, not adult-only honors/birthday features.
+6. PM: adult access follows applicable role; 15–17 peer PM only between active youth profiles in the same club, explicit request/accept, text-only up to 500 characters, filtering and limits, block/unblock and report-and-block. No adult-youth direct messages. Membership loss or withdrawal removes conversation under active policy. Reports stored for operator access; no guaranteed immediate monitoring or automatic response. Do not share contact information, recovery links or sensitive data.
+
+## WORLD — club directory, map and statistics
+
+WORLD → CLUBS is the shared catalogue; /club redirects there; /club/slug opens an individual club page. Search/sort with available filters. Schematic map uses approximate club city/country, not personal coordinates; unknown locations may not be plotted. Listing is voluntary and separate from publishing statistics.
+
+In MY CLUB bottom controls the founder opts into WORLD listing and aggregate statistics separately. Each active member separately consents to include their eligible signed QR results. Opt-in includes all eligible history, even before joining; no extra history button. Opt out to exclude that member's results. Only verified standalone QR receipts contribute, not JSON/screenshots.
+
+- Member and QR series counts where permitted.
+- BEST: highest eligible single-series score for exact HIT/CLAY.
+- APPROX: rounded arithmetic mean of qualified consenting members' individual hit percentages over their latest four to eight eligible series in that division. Equal weight per member. At least four series per qualified member; absent if none qualify. Example: two members averaging 80% and 90% give 85%, regardless of whether one has four or eight recent series.
+- Only divisions with data; select one division for performance sorting. Additional distribution where available on club detail. No named member or individual receipt is exposed by aggregate, but a sole contributor may be identifiable. Consent matters.
+
+Country is for finding clubs/public participants; official national competition standings are separate and not launched.
+
+## Gift Chain
+
+https://trapfan.com/challenge.html — receive/enjoy a TFGUN, optionally give a new one or pass it onward later. No obligation, point requirement, purchase, shipping tracking or public participant identity. WORLD / LITHUANIA and city zoom show schematic owner-reported aggregate links between cities, not street addresses or live delivery. Separate demo is fictional. Not a sport ranking.
+
+## Not yet public
+
+TF COMPETE, official event rankings/TROPHIES, SUPERCLUB/SCHOOL CUP teacher table/photo/optional QR prototype, FAMILY guardian-managed profiles, SUNS rewards/wallet/transfers/exchange, public browser firmware INSTALL/UPDATE. Do not promise conversion, money balance, free devices or live school service. Prepared TFGUN has installed software. Contact info@trapfan.com. Do not enter real pupil data into demos.
