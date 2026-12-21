@@ -640,6 +640,16 @@ window.TRAPFAN_TRANSLATIONS = {
 
 /* Gift Chain copy; exact page translations override historical labels. */
 for(const page of [window.TRAPFAN_TRANSLATIONS.common,window.TRAPFAN_TRANSLATIONS.pages["index.html"],window.TRAPFAN_TRANSLATIONS.pages["challenge.html"],window.TRAPFAN_TRANSLATIONS.pages["order.html"]])if(page)Object.assign(page,{
+  "Let the chain of kindness continue beyond you!": "Tegul gerumo grandinė nenutrūksta ties tavimi!",
+  "One thoughtful gesture can bring people together. A TrapFan gift is an invitation to discover something new and share the joy.": "Vienas geras poelgis gali suartinti žmones. TrapFan dovana – kvietimas atrasti ką nors naujo ir dalytis džiaugsmu.",
+  "Giving is always voluntary.": "Dovanoti visada gali savo noru.",
+  "Discover E-TRAP and enjoy practising at your own pace.": "Atrask E-TRAP ir treniruokis savo tempu.",
+  "When you choose to, pass on your device or give someone a new one when available.": "Kai pats nuspręsi, perduok savo įrenginį kitam arba, kai bus galima įsigyti, padovanok naują.",
+  "Leave a trace of goodwill": "Palik gerumo pėdsaką",
+  "When gift reporting opens, you can share a city-level handover with the recipient’s permission.": "Atidarius dovanų registraciją, gavęs gavėjo leidimą galėsi pažymėti, kurį miestą pasiekė dovana.",
+  "No purchase or gift registration is available on this page. Private gifts can stay private.": "Šiame puslapyje dar nėra pirkimo ar dovanų registracijos. Privačios dovanos gali likti privačios.",
+  "How does it work?": "Kaip tai veikia?",
+  "Three simple steps.": "Trys paprasti žingsniai.",
   "GIFT CHAIN": "DOVANŲ GRANDINĖ",
   "GIFT CHAIN · PUBLIC CONCEPT": "DOVANŲ GRANDINĖ · VIEŠA KONCEPCIJA",
   "Receive a gift.": "Gauk dovaną.",

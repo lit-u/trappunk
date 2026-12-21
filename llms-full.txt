@@ -74,7 +74,7 @@ Country is for finding clubs/public participants; official national competition 
 
 ## Gift Chain
 
-https://trapfan.com/challenge.html — receive/enjoy a TFGUN, optionally give a new one or pass it onward later. No obligation, point requirement, purchase, shipping tracking or public participant identity. WORLD / LITHUANIA and city zoom show schematic owner-reported aggregate links between cities, not street addresses or live delivery. Separate demo is fictional. Not a sport ranking.
+https://trapfan.com/challenge.html — receive/enjoy a TFGUN, optionally give a new one or pass it onward later. No obligation, point requirement, purchase, shipping tracking or public participant identity. WORLD / LITHUANIA and city zoom show schematic owner-reported links between cities without quantities, street addresses or live delivery. Separate demo is fictional. Not a sport ranking.
 
 ## Not yet public
 
@@ -147,7 +147,7 @@ MY CLUB apačioje steigėjas atskirai pasirenka klubo matomumą WORLD ir suvesti
 
 ## Dovanų grandinė / Gift Chain
 
-https://trapfan.com/challenge.html – gavote TFGUN, naudokitės, o vėliau, jei norite, padovanokite naują ar perduokite savąjį. Jokio įsipareigojimo pirkti ar dovanoti. WORLD / LITHUANIA ir miesto priartinimas rodo schemines pateiktų miestų skaičių bei perdavimo kryptis, ne adresus ar siuntos sekimą. Atskirame DEMO išgalvoti duomenys. Tai ne varžybų reitingas.
+https://trapfan.com/challenge.html – gavote TFGUN, naudokitės, o vėliau, jei norite, padovanokite naują ar perduokite savąjį. Jokio įsipareigojimo pirkti ar dovanoti. WORLD / LITHUANIA ir miesto priartinimas rodo miestus ir schemines perdavimo kryptis, be dovanų skaičiaus, adresų ar siuntos sekimo. Atskirame DEMO išgalvoti duomenys. Tai ne varžybų reitingas.
 
 ## Dar nepaleista
 
@@ -555,7 +555,7 @@ The designed service checks the device proof and derives the score rather than t
 
 ## Official Challenge versus a single-result QR
 
-The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Gift Chain](https://trapfan.com/challenge.html) is a separate voluntary gift and handover concept with owner-reported city-level aggregates and a separate fictional demo, not a sports ranking, gift registration or purchase service.
+The proposed 200-target TrapFan Challenge uses 8 consecutive complete regular 25-target series in one exact standard H1 category: H1C1 MASTER or H1C2 PRO. FAN/FUNNY and drills are not eligible for this official record category. Formal evidence requirements and the public verification process must be finalized before an official submission. The planned multi-series CHALLENGE QR is different from single-series RESULT QR. The voluntary [Gift Chain](https://trapfan.com/challenge.html) is a separate voluntary gift and handover concept with owner-reported city connections without quantities and a separate fictional demo, not a sports ranking, gift registration or purchase service.
 
 ## Player profiles, personal bests and school plans
 

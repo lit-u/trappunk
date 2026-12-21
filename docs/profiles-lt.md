@@ -61,7 +61,7 @@ MY CLUB apačioje steigėjas atskirai pasirenka klubo matomumą WORLD ir suvesti
 
 ## Dovanų grandinė / Gift Chain
 
-https://trapfan.com/challenge.html – gavote TFGUN, naudokitės, o vėliau, jei norite, padovanokite naują ar perduokite savąjį. Jokio įsipareigojimo pirkti ar dovanoti. WORLD / LITHUANIA ir miesto priartinimas rodo schemines pateiktų miestų skaičių bei perdavimo kryptis, ne adresus ar siuntos sekimą. Atskirame DEMO išgalvoti duomenys. Tai ne varžybų reitingas.
+https://trapfan.com/challenge.html – gavote TFGUN, naudokitės, o vėliau, jei norite, padovanokite naują ar perduokite savąjį. Jokio įsipareigojimo pirkti ar dovanoti. WORLD / LITHUANIA ir miesto priartinimas rodo miestus ir schemines perdavimo kryptis, be dovanų skaičiaus, adresų ar siuntos sekimo. Atskirame DEMO išgalvoti duomenys. Tai ne varžybų reitingas.
 
 ## Dar nepaleista
 

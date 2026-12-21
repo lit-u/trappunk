@@ -19,8 +19,8 @@
   if (!window.tfWorldDemo) {
     const svg = $("public-world-map");
     if (svg) {
-      // Owner-provided city totals and direction; no recipient names or addresses.
-      const cities=[{id:"palanga",name:"Palanga",lat:55.92,lon:21.07,count:2},{id:"vilnius",name:"Vilnius",lat:54.69,lon:25.28,count:2}];
+      // Owner-provided city connections only; no quantities, recipient names or addresses.
+      const cities=[{id:"palanga",name:"Palanga",lat:55.92,lon:21.07},{id:"vilnius",name:"Vilnius",lat:54.69,lon:25.28}];
       const lt=window.tfLang==="lt";
       const make=(tag,attrs={},label)=>{const n=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(label!==undefined)n.textContent=label;return n;};
       const worldPoint=c=>({x:(c.lon+180)/360*1000,y:(85-c.lat)/170*500});
@@ -38,7 +38,7 @@
       function selectCity(c){mode="local";focus=c;scale=2.5;draw(true);}
       function draw(local=false){
         svg.replaceChildren();
-        svg.setAttribute("aria-label",lt?"Dovanų grandinė: Palanga 2, Vilnius 2, kryptis iš Palangos į Vilnių":"Gift Chain: Palanga 2, Vilnius 2, direction from Palanga to Vilnius");
+        svg.setAttribute("aria-label",lt?"Dovanų grandinė: Palanga, Vilnius, kryptis iš Palangos į Vilnių":"Gift Chain: Palanga, Vilnius, direction from Palanga to Vilnius");
         svg.setAttribute("viewBox",local?"0 0 1000 420":"0 0 1000 500");
         svg.append(make("rect",{x:0,y:0,width:1000,height:500,fill:"#081c28"}));
         if(!local)svg.append(make("path",{d:LAND,fill:"#1b4245",stroke:"#427073","stroke-width":"1.2","stroke-linejoin":"round"}));
@@ -55,11 +55,11 @@
         const route=make("path",{d:local?"M"+(p.x+16)+" "+p.y+" Q"+((p.x+q.x)/2)+" "+(p.y-95)+" "+end.x+" "+end.y:"M"+p.x+" "+(p.y-4)+" Q"+(p.x+8)+" "+(p.y-36)+" "+end.x+" "+end.y,fill:"none",stroke:"#ffc27c","stroke-width":local?4:2.2,"stroke-linecap":"round","marker-end":"url(#gift-city-arrow)","data-gift-route":"palanga-vilnius"});
         route.append(make("title",{},"Palanga → Vilnius"));svg.append(route);
         cities.forEach((c,i)=>{
-          const pt=points[i],g=make("g",{"data-gift-city":c.id,role:"button",tabindex:0,"aria-label":(lt?"Priartinti ":"Zoom to ")+c.name,style:"cursor:pointer"});g.addEventListener("click",()=>selectCity(c));g.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();selectCity(c);$("gift-map-"+c.id)?.focus();}});g.append(make("title",{},c.name+" "+c.count));
+          const pt=points[i],g=make("g",{"data-gift-city":c.id,role:"button",tabindex:0,"aria-label":(lt?"Priartinti ":"Zoom to ")+c.name,style:"cursor:pointer"});g.addEventListener("click",()=>selectCity(c));g.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();selectCity(c);$("gift-map-"+c.id)?.focus();}});g.append(make("title",{},c.name));
           g.append(make("circle",{cx:pt.x,cy:pt.y,r:local?12:3.3,fill:"#ffc27c",stroke:"#081c28","stroke-width":local?3:1.2}));
           const x=local?pt.x:(i===0?pt.x-30:pt.x+30),y=local?pt.y+45:(i===0?pt.y-20:pt.y+24);
           if(!local)g.append(make("path",{d:"M"+pt.x+" "+pt.y+"L"+x+" "+(y-5),fill:"none",stroke:"#ffc27c","stroke-width":1.1}));
-          g.append(make("text",{x,y,"text-anchor":local?"middle":i===0?"end":"start",fill:"#fff3de","font-size":local?30:16,"font-weight":850,style:"paint-order:stroke;stroke:#081c28;stroke-width:4;stroke-linejoin:round"},c.name+" "+c.count));svg.append(g);
+          g.append(make("text",{x,y,"text-anchor":local?"middle":i===0?"end":"start",fill:"#fff3de","font-size":local?30:16,"font-weight":850,style:"paint-order:stroke;stroke:#081c28;stroke-width:4;stroke-linejoin:round"},c.name));svg.append(g);
         });
         $("gift-map-world")?.setAttribute("aria-pressed",String(!local));
         $("gift-map-lithuania")?.setAttribute("aria-pressed",String(local));

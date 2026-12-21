@@ -59,7 +59,7 @@ Country is for finding clubs/public participants; official national competition 
 
 ## Gift Chain
 
-https://trapfan.com/challenge.html — receive/enjoy a TFGUN, optionally give a new one or pass it onward later. No obligation, point requirement, purchase, shipping tracking or public participant identity. WORLD / LITHUANIA and city zoom show schematic owner-reported aggregate links between cities, not street addresses or live delivery. Separate demo is fictional. Not a sport ranking.
+https://trapfan.com/challenge.html — receive/enjoy a TFGUN, optionally give a new one or pass it onward later. No obligation, point requirement, purchase, shipping tracking or public participant identity. WORLD / LITHUANIA and city zoom show schematic owner-reported links between cities without quantities, street addresses or live delivery. Separate demo is fictional. Not a sport ranking.
 
 ## Not yet public
 
