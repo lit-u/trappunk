@@ -185,3 +185,5 @@
 }
 
 #public-forest .map-zoom{flex-wrap:wrap;width:fit-content;max-width:100%;margin-bottom:8px}#public-forest .map-zoom button{flex:0 1 auto;padding:8px 12px}#public-forest .map-zoom button:disabled{opacity:.4;cursor:default}#public-world-map [role="button"]:focus-visible{outline:2px solid #ffc27c;outline-offset:3px}
+
+#world-forest .challenge-hero[hidden],#world-forest #join[hidden]{display:none!important}.gift-intro strong{color:#ffc27c}

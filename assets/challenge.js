@@ -19,6 +19,8 @@
     $("explorer").hidden = false; $("public-forest").hidden = true;
     $("world-demo-banner").hidden = false;
     $("world-hero-demo").href = "#explorer";
+    document.querySelector(".challenge-hero").hidden = false;
+    $("join").hidden = false;
   }
   let selectedId = byId.has(params.get("person")) ? params.get("person") : people[0].id;
   let activeView = ["profiles","players","ambassadors"].includes(params.get("section")) ? "ambassadors" : ["map", "forest", "tree", "path", "ambassadors"].includes(params.get("view")) ? params.get("view") : "map";
