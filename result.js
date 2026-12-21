@@ -331,19 +331,25 @@ function countryOptions(){
 }
 $("card-country-search").oninput=()=>{countryOptions();};
 $("card-country-search").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();const select=$("card-country");const q=ProfileLocations.fold(e.currentTarget.value.trim());if(!q)return;const matches=Array.from(select.options).filter(o=>o.value&&(ProfileLocations.fold(o.textContent).startsWith(q)||ProfileLocations.fold(ProfileCountries.name(o.value,"en")).startsWith(q)||ProfileLocations.fold(o.value)===q));if(matches.length===1){select.value=matches[0].value;select.onchange();}select.focus();}};
+Object.assign(lt,{shareHistory:"Viešai rodyti QR serijų istoriją",shareCharts:"Viešai rodyti CHARTS statistiką",shareSportsHint:"Nuo 15 metų. Bet kas galės matyti pasirinktus sporto rezultatus, bet ne įrenginio numerius ar tikslų laiką.",settingsHint:"Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys ir nuotraukos neviešinami.",publicCardHint:"Patvirtinti asmeniniai rezultatai."});
+Object.assign(en,{shareHistory:"Show QR series history publicly",shareCharts:"Show CHARTS statistics publicly",shareSportsHint:"Age 15+. Anyone can view selected sports results, but not device identifiers or exact times.",settingsHint:"Choose your avatar and style and save. Personal details and photos stay private.",publicCardHint:"Verified personal results."});
+function syncSportsConsent(){
+  const allowed=$("public-toggle").checked&&(!profile?.restrictedPilot||profile.publicProfileEnabled===true);
+  for(const id of ["share-history","share-charts"]){$(id).disabled=!allowed;if(!allowed)$(id).checked=false;}
+}
 function syncCountryConsent(){
   const allowed=$("public-toggle").checked&&!!$("card-country").value&&(!profile?.restrictedPilot||profile.publicProfileEnabled===true);
   $("country-public").disabled=!allowed;
   if(!allowed)$("country-public").checked=false;
 }
-$("public-toggle").onchange=syncCountryConsent;
+$("public-toggle").onchange=()=>{syncCountryConsent();syncSportsConsent();};
 $("card-country").onchange=()=>{$("country-public").checked=false;syncCountryConsent();};
 function syncSettings(){
   const s=profile?.settings;
   if(s&&profile!==settingsProfile){
     settingsProfile=profile;
     applySkin(s.skin);applyAvatar(s.avatar);
-    if(!publicView){$("public-toggle").checked=s.isPublic===true;
+    if(!publicView){$("public-toggle").checked=s.isPublic===true;$("share-history").checked=s.shareHistory===true;$("share-charts").checked=s.shareCharts===true;
       if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age-group").value=profile.card.ageGroup||"";$("card-serial").value=profile.card.gunSerial||"";$("card-gender").value=profile.card.gender||"";setLocation(profile.card.city||"",profile.card.country||"");$("country-public").checked=profile.card.countryPublic===true;}
     }
   }
@@ -354,7 +360,7 @@ function syncSettings(){
   $("card-fields").hidden=!owner||!profile.card;
   $("card-name").disabled=!owner||!profile.card||profile.handleChangesRemaining===0;
   if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
-  syncCountryConsent();
+  syncCountryConsent();syncSportsConsent();
   updateAddressPreview();
   const quota=profile?.handleChangesRemaining;$("handle-quota").hidden=!owner||!Number.isInteger(quota);$("handle-quota").textContent=Number.isInteger(quota)?t("handleQuota")+quota+t("handleQuotaPeriod"):"";
   $("public-link").hidden=!s?.isPublic||!s?.handle||publicView||demo;
@@ -489,6 +495,14 @@ $("my-charts").onclick=()=>{
 Object.assign(lt,{chartsTitle:"Mano QR reitingai",chartsRule:"Paskutinės 8 ir geriausios 8 iš eilės pateiktos QR serijos kiekvienoje H/C kategorijoje. Įskaita nuo 8 serijų.",chartsCommunity:"Bendri reitingai",pilotNotOpen:"Pilotas dar uždarytas",schoolNotOpen:"Dar kuriama",calendarTitle:"Klubo kalendorius",matchesTitle:"Varžybos ir iššūkiai",matchesClosed:"Oficialios varžybos ir QR iššūkių registracija dar neaktyvios.",trophiesEmpty:"Oficialių varžybų trofėjų skiltis dar neaktyvi."});
 Object.assign(en,{chartsTitle:"My QR rankings",chartsRule:"Latest 8 and best 8 consecutive submitted QR series in each H/C division. Qualified from 8 series.",chartsCommunity:"Community rankings",pilotNotOpen:"Pilot not open yet",schoolNotOpen:"In development",calendarTitle:"Club calendar",matchesTitle:"Competitions and challenges",matchesClosed:"Official competitions and QR challenge registration are not open yet.",trophiesEmpty:"Official competition trophies are not available yet."});
 function syncEvents(){globalThis.TrapClubStats?.sync({profile,credential,publicView,demo,lang,active:activeTab==="club"});globalThis.TrapProfileEvents?.sync({profile,credential,publicView,demo,lang,active:activeTab==="events"});}
+function renderPublicCharts(){
+  const box=$("public-chart-overview");box.replaceChildren();
+  const table=node("table",null,"profile-chart-table"),head=node("thead"),tr=node("tr");
+  for(const title of (lang==="lt"?["Kategorija","Paskutinės 8","Geriausios 8","Serijos"]:["Division","Latest 8","Best 8","Series"]))tr.append(node("th",title));
+  head.append(tr);table.append(head);const tbody=node("tbody");
+  for(const row of profile.charts){const r=node("tr");const label=category(row)+(row.h>=2?" C"+row.c:"");for(const value of [label,row.latest===null?"—":row.latest+"/200",row.best===null?"—":row.best+"/200",String(row.series)])r.append(node("td",value));tbody.append(r);}
+  table.append(tbody);box.append(table);
+}
 function renderChartOverview(){
  const box=$("my-chart-overview");box.replaceChildren();
  const titles=lang==="lt"?["Kategorija","Paskutinės 8","Geriausios 8","Serijos"]:["Division","Latest 8","Best 8","Series"];
@@ -514,7 +528,9 @@ function renderProfile(){
   $("player-id").textContent=publicView?"":visibleId(profile.id);
   $("player-id").hidden=publicView;
   $("avatar-picker").hidden=publicView;
-  $("private-history").hidden=publicView;
+  $("private-history").hidden=publicView&&!Array.isArray(profile.history);
+  $("public-charts").hidden=!publicView||!Array.isArray(profile.charts);
+  if(publicView&&Array.isArray(profile.charts))renderPublicCharts();
   $("my-charts").hidden=publicView||demo||profileDemo||!credential||!Array.isArray(profile.history)||!profile.history.length;
   $("my-charts").textContent=lang==="lt"?"MANO CHARTS":"MY CHARTS";
   renderBests($("records"),profile.best||[],publicView?null:profile.history||[]);
@@ -527,7 +543,7 @@ function render(){
   document.title=lang==="lt"?"TrapFan – Profilis":"TrapFan – Profile";
   $("lang").textContent=lang==="lt"?"EN":"LT";
   for(const el of document.querySelectorAll("[data-msg]"))el.textContent=t(el.dataset.msg);
-  if(profile?.youthPilot)$("public-opt-in-note").textContent=lang==="lt"?"Viešinant matomas tik išgalvotas Nick, avataras ir rekordai. Leidimą galima atšaukti.":"Only your invented nickname, avatar and bests are shared. You can turn sharing off.";
+  if(profile?.youthPilot)$("public-opt-in-note").textContent=lang==="lt"?"Viešinant matomi išgalvotas Nick, avataras ir rekordai. QR serijų istorija ir CHARTS rodomi tik atskirai pasirinkus. Leidimus galima atšaukti.":"Your invented nickname, avatar and bests are shared. QR history and CHARTS require separate choices. You can turn sharing off.";
   $("footer-docs").href="/docs/index.html?lang="+lang;
   $("footer-tree").href="/challenge.html?lang="+lang;
   $("register").href="/register.html"+(lang==="en"?"?lang=en":"");
@@ -620,6 +636,8 @@ $("profile-settings").onsubmit=async e=>{
   try{
     const body={action:"updateProfile",recoveryToken:credential,
       isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
+    if($("share-history").checked||profile.settings.shareHistory===true)body.shareHistory=$("share-history").checked;
+    if($("share-charts").checked||profile.settings.shareCharts===true)body.shareCharts=$("share-charts").checked;
     if(profile.card){body.card=profile.youthPilot?{name:$("card-name").value,city:"",ageGroup:"15+",gunSerial:null,gender:null,country:null,countryPublic:false}:{name:$("card-name").value,city:$("card-city").value,ageGroup:$("card-age-group").value||null,gunSerial:$("card-serial").value.trim()||null,gender:$("card-gender").value||null,country:$("card-country").value||null,countryPublic:$("country-public").checked};}
     const r=await request(body);
     profile=r.profile;settingsStatus="settingsSaved";
