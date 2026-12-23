@@ -33,7 +33,7 @@ module.exports=async function handler(req,res){
           AND p.handle IS NOT NULL AND m.age_group IN ('18+','22+','60+')
           AND (m.age IS NULL OR m.age>=18)
           AND (m.recovery_hash=$1 OR ($2::boolean AND tf_community.qr_profile_allowed(m.recovery_hash)))
-        ORDER BY a.ended_utc DESC,a.device,a.attempt LIMIT 6`,
+        ORDER BY a.ended_utc DESC,a.device,a.attempt LIMIT 25`,
         [process.env.TF_OWNER_PILOT_RECOVERY_HASH,qrAccess(process.env)]);
       return res.status(200).json({series:rows.map(r=>({handle:r.handle,h:r.h,c:r.c,program:r.program,score:r.score,outcomes:r.outcomes}))});
     }catch{return res.status(503).json({error:"unavailable"});}
