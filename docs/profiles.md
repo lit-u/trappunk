@@ -31,6 +31,9 @@ Private by default. Eligible adults may edit optional city, country, age group, 
 
 The HOME page lists up to 25 recent verified standalone QR series from eligible adult profiles with renewed public-profile sharing: five visible and up to 20 under MORE. It shows @handle, discipline, ISSF, score and target strip, without exact times or device identifiers. Turning public visibility off removes these series from future feed responses. The 15–17 age group is excluded from the homepage feed.
 
+A public player profile displays the linked club name and the club's published city and country below the nickname, only if the player appears in that club's public member list. If the club country is blank, the city directory supplies it only for an unambiguous exact match. This is the club's location, not the player's residence.
+
+
 
 Private gallery: Add photo, select image, optional caption, save; edit captions or delete own photos. Up to 12 images per eligible profile, resized; originals and image metadata are not retained by the gallery. Photos and captions are private unless full public-profile sharing is explicitly enabled. Revoke by turning the checkbox off and saving. Respect other people's privacy.
 
