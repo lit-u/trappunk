@@ -33,6 +33,9 @@ Profilis pradžioje privatus. Suaugusieji gali pagal siūlomus laukus redaguoti 
 
 HOME puslapyje rodoma iki 25 naujausių patvirtintų savarankiškų QR serijų iš tinkamų suaugusiųjų profilių su atnaujintu viešinimo leidimu: penkios matomos, iki 20 po DAUGIAU. Rodomas @nick, disciplina, ISSF, rezultatas ir taikinių juosta, be tikslių laikų ar įrenginio numerių. Išjungus viešumą šios serijos nebepatenka į tolesnius juostos atsakymus. 15–17 m. grupė titulinio puslapio juostoje nerodoma.
 
+Viešame šaulio profilyje po Nick rodoma klubo nuoroda, viešas klubo miestas ir šalis tik tada, kai šaulys yra viešame to klubo narių sąraše. Jei klubo šalis nenurodyta, ji nustatoma iš miestų žinyno tik esant vienareikšmiam tiksliam atitikmeniui. Tai klubo vietovė, o ne šaulio gyvenamoji vieta.
+
+
 
 Galerija: „Pridėti nuotrauką“, pasirinkti failą, jei reikia parašyti aprašymą ir išsaugoti. Galima redaguoti aprašymą ar ištrinti savo nuotrauką. Iki 12 privačių vaizdų; sumažinami, originalai ir metaduomenys galerijoje nesaugomi. Neįkelkite kitų žmonių atvaizdų be tinkamo pagrindo.
 
