@@ -161,7 +161,7 @@ window.TRAPFAN_TRANSLATIONS = {
       "Event concept · Palanga 2027": "Renginio koncepcija · Palanga 2027",
       "Illustrative event artwork · Palanga 2027": "Renginio koncepcijos iliustracija · Palanga 2027",
       "TRAPFANGUN · 640 × 172 DISPLAY": "TRAPFANGUN · 640 × 172 EKRANAS",
-      "PUBLIC PREVIEW · WORK IN PROGRESS": "VIEŠA PERŽIŪRA · KURIAMA",
+      "E-TRAP · A NEW SPORT FOR EVERYONE": "E-TRAP · NAUJAS SPORTAS VISIEMS",
       "Small device.": "Mažas įrenginys.",
       "Big ambition.": "Didelės ambicijos.",
       "OLYMPIC TRAP GYRO SIMULATOR": "OLYMPIC TRAP ŠAUDYMO TRENIRUOKLIS",
