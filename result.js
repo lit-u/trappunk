@@ -527,6 +527,7 @@ function renderChartOverview(){
  $("chart-individual").href="/charts-preview.html?lang="+lang;$("chart-clubs").href="/community-charts-preview.html?scope=clubs&lang="+lang;$("chart-teams").href="/community-charts-preview.html?scope=teams&lang="+lang;
 }
 function renderProfile(){
+  globalThis.TrapPublicProfileClub?.sync({profile,publicView,lang});
   $("profile").hidden=!profile;$("no-profile").hidden=publicView||!!profile||(!!data&&!data.school);
   if(!profile)return;
   const displayName=publicView?"@"+profile.handle:profile.name;
