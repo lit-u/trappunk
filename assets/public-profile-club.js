@@ -36,7 +36,7 @@
   for(const club of clubs){
    const line=root.document.createElement("div");line.className="public-profile-club-row";
    const link=root.document.createElement("a");link.textContent=club.name;link.href="/club/"+encodeURIComponent(club.slug)+"?lang="+language;
-   line.append(link);
+   const label=root.document.createElement("span");label.className="public-profile-club-label";label.textContent=language==="lt"?"Klubas: ":"Club: ";line.append(label,link);
    const place=[club.city,root.ProfileCountries.name(club.country,language)].filter(Boolean).join(", ");
    if(place){const span=root.document.createElement("span");span.textContent=" · "+place;line.append(span);}
    target.append(line);
