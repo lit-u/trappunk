@@ -16,6 +16,29 @@ module.exports=async function handler(req,res){
   const restricted=restrictedPilot(process.env);
   const publicEnabled=restricted&&process.env.TF_PUBLIC_PROFILES_ENABLED==="1";
   const youth=youthAccess(process.env),youthOpen=youthSignup(process.env),youthVisible=youthPublic(process.env);
+  // Homepage discovery is restricted to adult profiles with renewed public
+  // profile consent. No timestamps, participant/device IDs or proofs leave DB.
+  if(req.method==="GET"&&req.query?.recent==="1"){
+    if(!enabled()||!publicEnabled||!process.env.TF_OWNER_PILOT_RECOVERY_HASH)return res.status(200).json({series:[]});
+    let recentDb;
+    try{
+      const {Client}=require("pg");
+      recentDb=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});
+      await recentDb.connect();
+      const {rows}=await recentDb.query(`SELECT p.handle,a.h,a.c,a.program,a.score,a.outcomes
+        FROM public.tf_attempt_owners a
+        JOIN public.tf_profile_preferences p ON p.participant_id=a.participant_id
+        JOIN public.tf_participants m ON m.id=p.participant_id
+        WHERE a.school_id IS NULL AND p.is_public AND p.share_history AND p.share_gallery
+          AND p.handle IS NOT NULL AND m.age_group IN ('18+','22+','60+')
+          AND (m.age IS NULL OR m.age>=18)
+          AND (m.recovery_hash=$1 OR ($2::boolean AND tf_community.qr_profile_allowed(m.recovery_hash)))
+        ORDER BY a.ended_utc DESC,a.device,a.attempt LIMIT 6`,
+        [process.env.TF_OWNER_PILOT_RECOVERY_HASH,qrAccess(process.env)]);
+      return res.status(200).json({series:rows.map(r=>({handle:r.handle,h:r.h,c:r.c,program:r.program,score:r.score,outcomes:r.outcomes}))});
+    }catch{return res.status(503).json({error:"unavailable"});}
+    finally{if(recentDb)await recentDb.end().catch(()=>{});}
+  }
   const publicGet=req.method==="GET"&&req.query?.handle!==undefined;
   if(req.method==="GET"&&!publicGet)return res.status(200).json({enabled:enabled(),restricted,...(qrSignup(process.env)?{qrSignup:true}:{})});
   if(req.method!=="POST"&&!publicGet){res.setHeader("Allow","GET, POST");return res.status(405).json({error:"method"});}
