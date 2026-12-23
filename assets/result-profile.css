@@ -234,3 +234,6 @@ button,.secondary{cursor:pointer}.primary,.secondary{display:block;text-align:ce
 
 /* Compact history score: the strip already shows the 25 targets. */
 #history .series-score{font-size:clamp(1.05rem,3.8vw,1.5rem);font-weight:950;line-height:1}
+
+/* Public profile: club membership links, only from the public roster. */
+#public-profile-club{margin:2px 0 4px;line-height:1.35;font-size:.86rem;overflow-wrap:anywhere}#public-profile-club[hidden]{display:none!important}.public-profile-club-row a{font-weight:850;font-size:.95rem;text-decoration:underline;text-underline-offset:2px}.public-profile-club-row span{font-size:.8rem}
