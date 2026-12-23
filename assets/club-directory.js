@@ -3,7 +3,15 @@
  const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),lang=params.get("lang")==="lt"?"lt":"en",T=(a,b)=>lang==="lt"?a:b;
  const world=!!$("world-catalogue");if(world&&window.tfWorldDemo)return;
  const parts=location.pathname.split("/").filter(Boolean),slug=parts[0]==="club"&&parts.length===2?parts[1]:null,valid=s=>typeof s==="string"&&/^[a-z0-9][a-z0-9_-]{1,23}$/.test(s);
- if(!world){document.documentElement.lang=lang;$("lang").textContent=T("EN","LT");$("lang").href=location.pathname+"?lang="+T("en","lt");$("profiles").textContent=T("PROFILIAI","PROFILES");$("profiles").href="/me?lang="+lang;$("all").href="/challenge.html?section=clubs&lang="+lang;$("all").textContent=T("KLUBAI","CLUBS");$("heading").textContent=T("KLUBAI","CLUBS");}
+ if(!world){
+  document.documentElement.lang=lang;
+  const links=[["club-nav-home","/?lang="+lang,T("PRADŽIA","HOME")],["club-nav-buy","/order.html?lang="+lang,T("PIRKTI","BUY DEVICE")],["club-nav-faq","/faq.html?lang="+lang,T("DUK","FAQ")],["club-nav-world","/challenge.html?section=clubs&lang="+lang,T("PASAULIS","WORLD")],["profiles","/me?lang="+lang,T("PROFILIAI","PROFILES")],["all","/challenge.html?section=clubs&lang="+lang,T("← KLUBAI","← CLUBS")]];
+  for(const [id,href,label] of links){const a=$(id);if(a){a.href=href;a.textContent=label;}}
+  if($("club-brand"))$("club-brand").href="/?lang="+lang;
+  for(const code of ["en","lt"]){const a=$("club-lang-"+code);if(a){a.href=location.pathname+"?lang="+code;if(lang===code)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");}}
+  const legacyLang=$("lang");if(legacyLang){legacyLang.textContent=T("EN","LT");legacyLang.href=location.pathname+"?lang="+T("en","lt");}
+  $("heading").textContent=T("KLUBAI","CLUBS");
+ }
  $("search-label").textContent=T("Ieškoti klubo, miesto ar šalies","Find a club, city or country");$("search").hidden=$("search-label").hidden=!!slug;
  $("sort-label").textContent=T("Rikiuoti pagal","Sort by");$("division-label").textContent=T("Kategorija","Division");$("sort").hidden=$("sort-label").hidden=!!slug;
  function option(el,value,label){const o=document.createElement("option");o.value=value;o.textContent=label;el.append(o);}
@@ -26,7 +34,7 @@
   let filtered=rows.filter(c=>fold([c.name,c.city,country(c.country),c.country,c.slug].join(" ")).includes(term));
   const cmp=(a,b)=>String(a||"").localeCompare(String(b||""),lang);
   filtered.sort((a,b)=>sort==="name"?cmp(a.name,b.name):sort==="city"?cmp(a.city,b.city)||cmp(a.name,b.name):sort==="country"?cmp(country(a.country),country(b.country))||cmp(a.city,b.city):((metric(b,sort)??-1)-(metric(a,sort)??-1))||cmp(a.name,b.name));
-  for(const c of filtered){const card=node("article",null,"club");const title=node("h2"),label=(faces[c.emblem]||"🎯")+" "+c.name;if(!slug&&valid(c.slug)){const link=node("a",label);link.href="/club/"+c.slug+"?lang="+lang;title.append(link);}else title.textContent=label;card.append(title,node("p",[c.city,country(c.country)].filter(Boolean).join(" · ")));
+  for(const c of filtered){const card=node("article",null,"club");const title=node("h2"),label=(faces[c.emblem]||"🎯")+" "+c.name;if(!slug&&valid(c.slug)){const link=node("a",label);link.href="/club/"+c.slug+"?lang="+lang;title.append(link);}else title.textContent=label;if(!slug||world)card.append(title);const place=[c.city,country(c.country)].filter(Boolean).join(" · ");if(place)card.append(node("p",place));
    if(c.stats){const stats=c.stats,dl=node("dl",null,"club-metrics");for(const [k,a,b] of [["members","Nariai","Members"],["qrSeries","QR serijos","QR series"]]){const div=node("div");div.append(node("dt",T(a,b)),node("dd",String(N(stats[k])??"—")));dl.append(div);}card.append(dl);
     const perf=performances(c);
     if(perf.length){const table=node("div",null,"club-performance");const head=node("div",null,"club-performance-row club-performance-head");head.append(node("span",T("Kategorija","Division")),node("span","BEST"),node("span","APPROX"));table.append(head);
@@ -36,7 +44,7 @@
    }
    else if(rows.some(x=>Object.hasOwn(x,"stats")))card.append(node("p",T("Klubas statistikos dar neskelbia.","Club statistics not published."),"stats-note"));
    if(Array.isArray(c.publicMembers)){const members=c.publicMembers.filter(m=>typeof m?.handle==="string"&&/^[a-z0-9][a-z0-9_-]{2,23}$/.test(m.handle));const details=node("details",null,"club-distribution");details.append(node("summary",T("Vieši nariai","Public members")+" ("+members.length+")"));const names=node("ul");for(const m of members){const li=node("li"),link=node("a","@"+m.handle);link.href="/@"+encodeURIComponent(m.handle)+"?lang="+lang;li.append(link);names.append(li);}if(members.length)details.append(names);else details.append(node("p",T("Viešų narių dar nėra.","No public members yet."),"stats-note"));card.append(details);}
-   list.append(card);if(slug&&!world)$("heading").textContent=c.name;
+   list.append(card);if(slug&&!world)$("heading").textContent=label;
   }if(world)window.TrapClubMap?.draw(filtered,lang);$("status").textContent=filtered.length?"":slug?T("Klubas nerastas arba privatus.","Club not found or private."):T("Klubų nerasta.","No clubs found.");
  }
  $("search").oninput=$("sort").onchange=$("division").onchange=draw;
