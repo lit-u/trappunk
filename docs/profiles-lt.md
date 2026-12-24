@@ -37,7 +37,7 @@ Viešame šaulio profilyje po Nick rodoma klubo nuoroda, viešas klubo miestas i
 
 
 
-Galerija: „Pridėti nuotrauką“, pasirinkti failą, jei reikia parašyti aprašymą ir išsaugoti. Galima redaguoti aprašymą ar ištrinti savo nuotrauką. Iki 12 privačių vaizdų; sumažinami, originalai ir metaduomenys galerijoje nesaugomi. Neįkelkite kitų žmonių atvaizdų be tinkamo pagrindo.
+Galerija: „Pridėti nuotrauką“, pasirinkti failą, jei reikia parašyti aprašymą ir išsaugoti. Privačiame ir viešame profilyje nuotraukos rodomos viena horizontaliai slenkama eile; paspaudus nuotrauka padidinama. Galima redaguoti aprašymą ar ištrinti savo nuotrauką. Iki 12 privačių vaizdų; sumažinami, originalai ir metaduomenys galerijoje nesaugomi. Neįkelkite kitų žmonių atvaizdų be tinkamo pagrindo.
 
 15–17 m. ribotas QR profilis su išgalvotu Nick ir deklaruota amžiaus grupe; galima keisti Nick/išvaizdą, naudoti privačią galeriją ir pasirinktinę viešą kortelę. Nerenkamas asmeninis miestas, šalis, el. paštas ar lytis. Vieša kortelė: Nick, integruotas avataras, suvestiniai rekordai ir įjungus bendrą viešinimą tokia pati QR istorija, CHARTS, galerija bei nuoroda viešų klubų narių sąraše kaip suaugusiesiems. Vieta, įrenginių numeriai ir tikslūs laikai lieka privatūs. Iki 15 metų savarankiška QR registracija neprieinama. FAMILY globėjų profiliai yra atskiras testuotas, bet viešai nepaleistas projektas. Atšaukus 15–17 m. profilio sutikimą profilis tampa nepasiekiamas, išjungiamas viešumas, pagal aktyvią politiką tvarkomos narystės, kvietimai, pokalbiai. Tai nėra visų įrašų ir atsarginių kopijų momentinio ištrynimo garantija. Dėl duomenų teisių: info@trapfan.com.
 
