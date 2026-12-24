@@ -84,19 +84,21 @@ BEGIN
  RETURN jsonb_build_object('role',role_name,'allowAssignment',consent,'members',roster);
 END $$;
 REVOKE ALL ON FUNCTION tf_community.club_qr_permissions_action(text,uuid,text,integer,boolean) FROM PUBLIC;
-CREATE FUNCTION tf_community.club_qr_record(p_hash text,p_club uuid,p_target integer,p_device text,p_attempt bigint,p_proof text) RETURNS boolean
+CREATE FUNCTION tf_community.club_qr_record(p_hash text,p_club uuid,p_target integer,p_device text,p_attempt bigint,p_proof text,p_created boolean) RETURNS boolean
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
 DECLARE a jsonb; saved tf_community.club_qr_audit%ROWTYPE;
 BEGIN
  a:=tf_community.club_qr_permissions_action(p_hash,p_club,'authorize',p_target,NULL);
  IF NOT EXISTS(SELECT 1 FROM public.tf_attempt_owners x WHERE x.device=p_device AND x.attempt=p_attempt AND x.participant_id=p_target AND x.proof_id=p_proof AND x.school_id IS NULL) THEN RAISE EXCEPTION 'receipt_mismatch' USING ERRCODE='42501'; END IF;
+ IF p_created IS TRUE THEN
  INSERT INTO tf_community.club_qr_audit(device,attempt,club_id,operator_id,recipient_id) VALUES(p_device,p_attempt,p_club,(a->>'operator')::integer,p_target)
  ON CONFLICT(device,attempt) DO NOTHING;
+ END IF;
  SELECT * INTO saved FROM tf_community.club_qr_audit WHERE device=p_device AND attempt=p_attempt;
- IF saved.club_id<>p_club OR saved.operator_id<>(a->>'operator')::integer OR saved.recipient_id<>p_target THEN RAISE EXCEPTION 'already_claimed' USING ERRCODE='23505'; END IF;
+ IF NOT FOUND OR saved.club_id<>p_club OR saved.operator_id<>(a->>'operator')::integer OR saved.recipient_id<>p_target THEN RAISE EXCEPTION 'already_claimed' USING ERRCODE='23505'; END IF;
  RETURN true;
 END $$;
-REVOKE ALL ON FUNCTION tf_community.club_qr_record(text,uuid,integer,text,bigint,text) FROM PUBLIC;
+REVOKE ALL ON FUNCTION tf_community.club_qr_record(text,uuid,integer,text,bigint,text,boolean) FROM PUBLIC;
 GRANT EXECUTE ON FUNCTION tf_community.club_qr_permissions_action(text,uuid,text,integer,boolean) TO tf_owner_pilot_app;
-GRANT EXECUTE ON FUNCTION tf_community.club_qr_record(text,uuid,integer,text,bigint,text) TO tf_owner_pilot_app;
+GRANT EXECUTE ON FUNCTION tf_community.club_qr_record(text,uuid,integer,text,bigint,text,boolean) TO tf_owner_pilot_app;
 COMMIT;
