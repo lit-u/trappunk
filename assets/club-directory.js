@@ -44,7 +44,7 @@
    }
    else if(rows.some(x=>Object.hasOwn(x,"stats")))card.append(node("p",T("Klubas statistikos dar neskelbia.","Club statistics not published."),"stats-note"));
    if(Array.isArray(c.publicMembers)){const members=c.publicMembers.filter(m=>typeof m?.handle==="string"&&/^[a-z0-9][a-z0-9_-]{2,23}$/.test(m.handle));const details=node("details",null,"club-distribution");details.append(node("summary",T("Vieši nariai","Public members")+" ("+members.length+")"));const names=node("ul");for(const m of members){const li=node("li"),link=node("a","@"+m.handle);link.href="/@"+encodeURIComponent(m.handle)+"?lang="+lang;li.append(link);names.append(li);}if(members.length)details.append(names);else details.append(node("p",T("Viešų narių dar nėra.","No public members yet."),"stats-note"));card.append(details);}
-   list.append(card);if(slug&&!world)$("heading").textContent=label;
+   list.append(card);if(slug&&!world){$("heading").textContent=label;const gallery=node("div");card.append(gallery);void window.TrapClubGallery?.publicMount(gallery,c.slug,lang);}
   }if(world)window.TrapClubMap?.draw(filtered,lang);$("status").textContent=filtered.length?"":slug?T("Klubas nerastas arba privatus.","Club not found or private."):T("Klubų nerasta.","No clubs found.");
  }
  $("search").oninput=$("sort").onchange=$("division").onchange=draw;
