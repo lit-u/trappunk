@@ -26,8 +26,8 @@
  const selfAccess=p=>allowed(p)&&p.access&&(!junior(p)||["10+","15+"].includes(p.age));
  const targets=s=>s.players.filter(p=>p.group===s.group&&allowed(p)&&(officiates(s)||p.id===s.actor&&selfAccess(p)));
  function assignable(s,p){return !!p&&targets(s).some(x=>x.id===p.id)}
- const events={fan:{name:"JUNIOR CUP",discipline:"FAN",program:5,series:2},open:{name:"OPEN CUP",discipline:"MASTER",program:5,series:2},training:{name:"Treniruotė",series:0}};
- function eventEligible(p,key){if(!allowed(p))return false;if(key==="training")return true;if(key==="fan")return junior(p)&&["10+","15+"].includes(p.age);if(key==="open")return adult(p)||junior(p)&&["10+","15+"].includes(p.age)&&p.status==="JUNIOR MASTER"&&p.invite;return false}
+ const events={fan:{name:"JUNIOR CUP",discipline:"FAN",program:5,series:2},pro:{name:"JUNIOR PRO CUP",discipline:"PRO",program:5,series:2},open:{name:"OPEN CUP",discipline:"MASTER",program:5,series:2},training:{name:"Treniruotė",series:0}};
+ function eventEligible(p,key){if(!allowed(p))return false;if(key==="training")return true;if(key==="fan")return junior(p)&&["10+","15+"].includes(p.age);if(key==="pro")return junior(p)&&["10+","15+"].includes(p.age)&&(p.age==="15+"||["JUNIOR PRO","JUNIOR MASTER"].includes(p.status));if(key==="open")return adult(p)||junior(p)&&["10+","15+"].includes(p.age)&&p.status==="JUNIOR MASTER"&&p.invite;return false}
  function authorizeDemo(s,id,value){if(!founder(s))throw Error("Tik Founder");const p=get(s,id);if(!p||!junior(p))throw Error("Netinkamas dalyvis");p.authorized=value===true;if(!p.authorized){p.access=false;p.invite=false}return s}
  function setReferee(s,id,value){if(!founder(s))throw Error("Tik Founder");const p=get(s,id);if(!p||!adult(p)||p.role==="FOUNDER"||!p.access)throw Error("Netinkamas teisėjas");p.role=value?"REFEREE":"MEMBER";return s}
  function createJunior(s,age){if(!officiates(s)||!["2+","5+","10+","15+"].includes(age))throw Error("Nėra teisės");const id="new-"+(++s.seq);s.players.push({id,alias:"Demo "+names[s.seq%names.length]+" "+s.seq,age,group:s.group,role:"MEMBER",status:"JUNIOR",authorized:false,access:false,evidence:[],invite:false});return s}
