@@ -18,7 +18,7 @@ CREATE FUNCTION tf_community.club_gallery_adult(p_id integer) RETURNS boolean
 LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
  SELECT EXISTS(SELECT 1 FROM public.tf_participants u WHERE u.id=p_id
  AND u.age_group IN ('18+','22+','60+') AND (u.age IS NULL OR u.age>=18)
- AND (tf_community.invited_profile_allowed(u.recovery_hash)
+ AND (EXISTS(SELECT 1 FROM tf_community.invited_profiles i WHERE i.participant_id=u.id AND i.active)
  OR EXISTS(SELECT 1 FROM tf_community.owner_club_pilot o WHERE o.participant_id=u.id AND o.active
  AND NOT EXISTS(SELECT 1 FROM tf_community.invited_profiles i WHERE i.participant_id=u.id AND NOT i.active))));
 $$;
