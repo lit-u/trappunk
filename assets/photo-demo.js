@@ -23,14 +23,15 @@
   $("photo-title").textContent=T("FOTO AKIMIRKOS","PHOTO MOMENTS");
   $("photo-note").textContent=demoMode?T("DEMO · tik šiame lange.","DEMO · this tab only."):remote?(shared?T("Vieša galerija. Visos nuotraukos ir aprašymai matomi viešame profilyje. Nekelk kitų žmonių nuotraukų be leidimo ar asmens duomenų.","Public gallery. All photos and captions appear on your public profile. Do not share others’ photos without permission or personal details."):T("Privati galerija. Nuotraukos matomos tik tau, kol neįjungsi viso profilio viešinimo.","Private gallery. Only you can see your photos until you enable full public profile sharing.")):T("Privati vietinė peržiūra · dingsta perkrovus puslapį.","Private local preview · disappears on reload.");
   $("photo-file-label").textContent=T("Pasirink nuotrauką","Choose photo");$("photo-caption-label").textContent=T("Trumpas aprašymas","Short caption");
-  updateForm();grid.replaceChildren();
-  if(demoMode){const sample=node("article",null,"photo-card"),image=node("img");image.src="/assets/photos/trap/trap-gameplay.webp";image.alt=T("Demonstracinė TRAP akimirka","Demo TRAP moment");const reaction=node("button","☀ "+(liked?1:0)+" "+T("Saulių","Suns")+" · DEMO");reaction.type="button";reaction.onclick=()=>{liked=!liked;render();};sample.append(image,node("p",T("Pavyzdinė klubo akimirka","Sample club moment")),reaction);grid.append(sample);}
+  updateForm();const left=grid.scrollLeft;grid.replaceChildren();grid.tabIndex=0;grid.setAttribute("aria-label",T("Nuotraukos, slinkti į šonus","Photos, scroll horizontally"));
+  if(demoMode){const sample=node("article",null,"photo-card"),image=node("img");image.src="/assets/photos/trap/trap-gameplay.webp";image.alt=T("Demonstracinė TRAP akimirka","Demo TRAP moment");const reaction=node("button","☀ "+(liked?1:0)+" "+T("Saulių","Suns")+" · DEMO");reaction.type="button";reaction.onclick=()=>{liked=!liked;render();};sample.append(globalThis.TrapPhotoViewer?.attach(image,T("Demonstracinė TRAP akimirka","Demo TRAP moment"),lt?"lt":"en")||image,node("p",T("Pavyzdinė klubo akimirka","Sample club moment")),reaction);grid.append(sample);}
   for(const p of items){const card=node("article",null,"photo-card"),canvas=node("canvas");canvas.setAttribute("role","img");canvas.setAttribute("aria-label",p.caption||T("Nuotrauka","Photo"));void paint(canvas,p.blob);
    const actions=node("div",null,"photo-card-actions"),edit=node("button",T("Keisti","Edit")),del=node("button",T("Pašalinti","Remove"));edit.type=del.type="button";edit.disabled=del.disabled=busy;
    edit.onclick=()=>{if(busy)return;closeForm();editing=p.id;expanded=true;$("photo-caption").value=p.caption;status.textContent="";updateForm();$("photo-caption").focus();};
    del.onclick=()=>{if(busy||!confirm(T("Pašalinti šią nuotrauką?","Remove this photo?")))return;void change({action:"remove",id:p.id});};
-   actions.append(edit,del);card.append(canvas,node("p",p.caption),...(demoMode?[node("p","☀ 0 "+T("Saulių","Suns"))]:[]),actions);grid.append(card);
+   actions.append(edit,del);card.append(globalThis.TrapPhotoViewer?.attach(canvas,p.caption,lt?"lt":"en")||canvas,node("p",p.caption),...(demoMode?[node("p","☀ 0 "+T("Saulių","Suns"))]:[]),actions);grid.append(card);
   }
+  grid.scrollLeft=left;
  }
  async function load(){if(!enabled||!remote||busy)return;const g=epoch,credential=token;busy=true;status.textContent=T("Kraunama…","Loading…");updateForm();
   try{const rows=await request({action:"list"},credential);if(g!==epoch)return;items=rows;loaded=true;status.textContent="";}
