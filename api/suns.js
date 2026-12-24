@@ -22,10 +22,11 @@ function handler(env=process.env,makeClient=()=>{const {Client}=require("pg");re
   finally{if(db)await db.end().catch(()=>{});}
  };
 }
-const suns=handler(),family=require("../lib/family-api.cjs"),ownerClub=require("../lib/owner-club.cjs").handler(),gallery=require("../lib/private-gallery.cjs").handler(),avatar=require("../lib/club-avatar.cjs").handler(),clubhome=require("../lib/owner-clubhome.cjs").handler(),clubAccess=require("../lib/club-access.cjs").handler(),clubMembership=require("../lib/club-membership.cjs").handler(),clubGallery=require("../lib/club-gallery.cjs").handler(),clubQr=require("../lib/club-qr-delegation.cjs").handler();
+const suns=handler(),family=require("../lib/family-api.cjs"),ownerClub=require("../lib/owner-club.cjs").handler(),gallery=require("../lib/private-gallery.cjs").handler(),avatar=require("../lib/club-avatar.cjs").handler(),clubhome=require("../lib/owner-clubhome.cjs").handler(),clubAccess=require("../lib/club-access.cjs").handler(),clubMembership=require("../lib/club-membership.cjs").handler(),clubGallery=require("../lib/club-gallery.cjs").handler(),clubQr=require("../lib/club-qr-delegation.cjs").handler(),clubCompetition=require("../lib/club-competition.cjs").handler();
 module.exports=(req,res)=>{
  let url;try{url=new URL(req.url||"/api/suns","https://local.invalid");}catch{return res.status(400).json({error:"invalid_request"});}
  const mode=req.query?.module??url.searchParams.get("module");
+ if(mode==="club-competition"||url.pathname==="/api/club-competition")return clubCompetition(req,res);
  if(mode==="club-qr"||url.pathname==="/api/club-qr")return clubQr(req,res);
  if(mode==="club-gallery"||url.pathname==="/api/club-gallery")return clubGallery(req,res);
  if(mode==="club-membership"||url.pathname==="/api/club-membership")return clubMembership(req,res);
