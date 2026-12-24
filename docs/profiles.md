@@ -35,7 +35,7 @@ A public player profile displays the linked club name and the club's published c
 
 
 
-Private gallery: Add photo, select image, optional caption, save; edit captions or delete own photos. Up to 12 images per eligible profile, resized; originals and image metadata are not retained by the gallery. Photos and captions are private unless full public-profile sharing is explicitly enabled. Revoke by turning the checkbox off and saving. Respect other people's privacy.
+Private gallery: Add photo, select image, optional caption, save; edit captions or delete own photos. Private and public profile galleries use a single horizontally scrollable row; tap a photo to enlarge it. Up to 12 images per eligible profile, resized; originals and image metadata are not retained by the gallery. Photos and captions are private unless full public-profile sharing is explicitly enabled. Revoke by turning the checkbox off and saving. Respect other people's privacy.
 
 Age 15–17: restricted QR profile with made-up nickname and self-declared age band; nickname and appearance editable; private gallery and optional limited public card. No personal city, country, gender or email collected in this profile. Public card shows nickname, built-in avatar and aggregate bests; the same opt-in QR series history, CHARTS, gallery and public club roster link as for adults. No personal location, device identifiers or exact times. Under 15 independent QR registration unavailable. Guardian-managed FAMILY is a separate development concept, not public service. Youth withdrawal disables access and sharing, cleans up memberships, invitations and conversations according to active policy; not a guarantee of instantaneous deletion of receipts/backups. Contact info@trapfan.com about data rights.
 
