@@ -494,15 +494,16 @@ Object.assign(lt,{chartsTitle:"Mano QR reitingai",chartsRule:"Paskutinės 8 ir g
 Object.assign(en,{chartsTitle:"My QR rankings",chartsRule:"Latest 8 and best 8 consecutive submitted QR series in each H/C division. Qualified from 8 series.",chartsCommunity:"Community rankings",pilotNotOpen:"Pilot not open yet",schoolNotOpen:"In development",calendarTitle:"Club calendar",matchesTitle:"Competitions and challenges",matchesClosed:"Official competitions and QR challenge registration are not open yet.",trophiesEmpty:"Official competition trophies are not available yet."});
 function syncEvents(){globalThis.TrapClubStats?.sync({profile,credential,publicView,demo,lang,active:activeTab==="club"});globalThis.TrapProfileEvents?.sync({profile,credential,publicView,demo,lang,active:activeTab==="events"});}
 function renderPublicGallery(){
-  const grid=$("public-photo-grid");grid.replaceChildren();
+  const grid=$("public-photo-grid");const left=grid.scrollLeft;grid.replaceChildren();grid.tabIndex=0;grid.setAttribute("aria-label",lang==="lt"?"Nuotraukos, slinkti į šonus":"Photos, scroll horizontally");
   const photos=publicView&&Array.isArray(profile?.photos)?profile.photos:[];
   $("public-gallery").hidden=!photos.length;
   for(const p of photos){
     const card=node("article",null,"photo-card"),canvas=node("canvas");
     canvas.setAttribute("role","img");canvas.setAttribute("aria-label",p.caption||t("publicGalleryTitle"));
-    card.append(canvas,node("p",p.caption));grid.append(card);
+    card.append(globalThis.TrapPhotoViewer?.attach(canvas,p.caption,lang)||canvas,node("p",p.caption));grid.append(card);
     void (async()=>{let image;try{image=await createImageBitmap(new Blob([Uint8Array.from(atob(p.image),x=>x.charCodeAt(0))],{type:"image/jpeg"}));canvas.width=image.width;canvas.height=image.height;canvas.getContext("2d").drawImage(image,0,0);}catch{canvas.hidden=true;}finally{image?.close();}})();
   }
+  grid.scrollLeft=left;
 }
 function renderPublicCharts(){
   const box=$("public-chart-overview");box.replaceChildren();
