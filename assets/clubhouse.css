@@ -19,3 +19,6 @@ dialog{background:var(--panel);color:var(--ink);border:1px solid #ffffff3a;borde
 .member-remove{font-size:.72rem;padding:4px 7px;margin-top:3px}.member-remove:hover{border-color:#f6a0a0}.embedded-clubhome .club-head{margin-bottom:10px}
 
 .theme-pink{--accent:#ff9bd1;--wash:#92285f}.theme-lime{--accent:#b4ed41;--wash:#415e18}.theme-black{--accent:#e0e0e0;--wash:#101010}
+
+/* Private embedded club home, compact by default. */
+.embedded-clubhome .club-fold{margin:6px 0;border:1px solid var(--line);border-radius:10px;background:#ffffff08;overflow-wrap:anywhere}.embedded-clubhome .club-fold-title{cursor:pointer;padding:10px 12px;font-weight:850;font-size:.85rem;list-style-position:inside}.embedded-clubhome .club-fold-title small{float:right;color:var(--muted);font-size:.77rem}.embedded-clubhome .club-fold[open]>.section-head{margin:4px 10px 8px}.embedded-clubhome .club-fold>.roster,.embedded-clubhome .club-fold>.teams{padding:0 10px 10px}.embedded-clubhome .club-events-link{width:100%;text-align:left;border-radius:10px;margin:6px 0 0;font-size:.84rem;padding:10px 12px}.embedded-clubhome .life-area{margin-top:9px;padding-top:8px}.embedded-clubhome .club-fold-title:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
