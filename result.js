@@ -611,7 +611,7 @@ function render(){
     $("save").textContent=t(demo?"saveDemo":signup?"qrCreate":"save");
     $("saved").hidden=!saved; if(clubSavedNick)$("saved").textContent=(lang==="lt"?"✓ Išsaugota žaidėjui: ":"✓ Saved for player: ")+clubSavedNick; else if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
   }
-  globalThis.TrapClubQr?.syncClaim({profile,credential,proof,data,saved,demo,publicView,lang,canSubmit:()=>!saved&&!$("save").disabled&&readCredential()===credential,setBusy:b=>{$("save").disabled=b;},onSaved:(result,nick)=>{clubSavedNick=nick;newRecord=false;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus("done");render();}});
+  globalThis.TrapClubQr?.syncClaim({profile,credential,proof,data,saved,demo,publicView,lang,onAvailable:available=>{if(available&&!saved)$("save").textContent=lang==="lt"?"Išsaugoti man":"Save for me";},canSubmit:()=>!saved&&!$("save").disabled&&readCredential()===credential,setBusy:b=>{$("save").disabled=b;},onSaved:(result,nick)=>{clubSavedNick=nick;newRecord=false;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus("done");render();}});
   renderProfile();
   globalThis.TrapProfileConnect?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapQrChartsProfile?.sync({profile,credential,publicView,demo,lang});
