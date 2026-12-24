@@ -72,7 +72,7 @@ $$;
 REVOKE ALL ON FUNCTION tf_community.club_competition_view(uuid) FROM PUBLIC;
 CREATE FUNCTION tf_community.club_competition_action(p_hash text,p_club uuid,p_action text,p_event uuid,p_config jsonb) RETURNS jsonb
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
-DECLARE auth jsonb; who integer; e tf_community.club_competitions%ROWTYPE; event_id uuid; nm text; dt date; cat text; hh smallint; cc smallint; ps smallint[]; ids integer[]; page integer; result jsonb;
+DECLARE auth jsonb; who integer; e tf_community.club_competitions%ROWTYPE; new_event uuid; nm text; dt date; cat text; hh smallint; cc smallint; ps smallint[]; ids integer[]; page integer; result jsonb;
 BEGIN
  IF p_action IS NULL OR p_action NOT IN ('list','load','prepare','copy','start','cancel') OR p_config IS NULL OR jsonb_typeof(p_config)<>'object'
  OR (p_action='list' AND p_event IS NOT NULL) OR (p_action<>'list' AND p_event IS NULL) THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
@@ -93,23 +93,23 @@ BEGIN
  END IF;
  IF p_action IN ('prepare','copy') THEN
   IF p_action='prepare' THEN
-   event_id:=p_event; nm:=btrim(p_config->>'name'); dt:=(p_config->>'date')::date; cat:=p_config->>'category'; hh:=(p_config->>'h')::smallint; cc:=(p_config->>'c')::smallint;
+   new_event:=p_event; nm:=btrim(p_config->>'name'); dt:=(p_config->>'date')::date; cat:=p_config->>'category'; hh:=(p_config->>'h')::smallint; cc:=(p_config->>'c')::smallint;
    IF jsonb_typeof(p_config->'programs') IS DISTINCT FROM 'array' OR jsonb_typeof(p_config->'roster') IS DISTINCT FROM 'array' THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
    SELECT array_agg(v::smallint ORDER BY i) INTO ps FROM jsonb_array_elements_text(p_config->'programs') WITH ORDINALITY AS a(v,i);
    SELECT array_agg(v::integer ORDER BY i) INTO ids FROM jsonb_array_elements_text(p_config->'roster') WITH ORDINALITY AS a(v,i);
   ELSE
-   event_id:=(p_config->>'newId')::uuid; nm:=e.name; dt:=(p_config->>'date')::date; cat:=e.category; hh:=e.h; cc:=e.c; ps:=e.programs;
+   new_event:=(p_config->>'newId')::uuid; nm:=e.name; dt:=(p_config->>'date')::date; cat:=e.category; hh:=e.h; cc:=e.c; ps:=e.programs;
    SELECT array_agg(participant_id ORDER BY position) INTO ids FROM tf_community.club_competition_entries WHERE event_id=e.id;
   END IF;
-  IF event_id IS NULL OR nm IS NULL OR char_length(nm) NOT BETWEEN 1 AND 60 OR nm ~ '[[:cntrl:]]' OR dt IS NULL OR dt NOT BETWEEN DATE '2020-01-01' AND DATE '2100-12-31'
+  IF new_event IS NULL OR nm IS NULL OR char_length(nm) NOT BETWEEN 1 AND 60 OR nm ~ '[[:cntrl:]]' OR dt IS NULL OR dt NOT BETWEEN DATE '2020-01-01' AND DATE '2100-12-31'
    OR cat IS NULL OR cat NOT IN ('all','18+','22+','60+') OR hh IS NULL OR hh NOT BETWEEN 1 AND 3 OR cc IS NULL OR cc NOT BETWEEN 1 AND 2
    OR ps IS NULL OR cardinality(ps) NOT BETWEEN 1 AND 8 OR array_position(ps,NULL::smallint) IS NOT NULL OR NOT ps <@ ARRAY[1,2,3,4,5,6,7,8,9,10]::smallint[]
    OR ids IS NULL OR cardinality(ids) NOT BETWEEN 1 AND 64 OR cardinality(ids)<>(SELECT count(DISTINCT id) FROM unnest(ids) id)
    THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
   IF EXISTS(SELECT 1 FROM unnest(ids) id WHERE NOT tf_community.club_competition_eligible(p_club,id,cat)) THEN RAISE EXCEPTION 'ineligible_roster' USING ERRCODE='42501'; END IF;
-  INSERT INTO tf_community.club_competitions(id,club_id,name,event_date,category,h,c,programs,created_by) VALUES(event_id,p_club,nm,dt,cat,hh,cc,ps,who);
-  INSERT INTO tf_community.club_competition_entries(event_id,participant_id,position) SELECT event_id,id,i::integer FROM unnest(ids) WITH ORDINALITY AS a(id,i);
-  RETURN tf_community.club_competition_view(event_id);
+  INSERT INTO tf_community.club_competitions(id,club_id,name,event_date,category,h,c,programs,created_by) VALUES(new_event,p_club,nm,dt,cat,hh,cc,ps,who);
+  INSERT INTO tf_community.club_competition_entries(event_id,participant_id,position) SELECT new_event,id,i::integer FROM unnest(ids) WITH ORDINALITY AS a(id,i);
+  RETURN tf_community.club_competition_view(new_event);
  ELSIF p_action='start' THEN
   IF e.state<>'draft' THEN RAISE EXCEPTION 'event_state' USING ERRCODE='55000'; END IF;
   IF EXISTS(SELECT 1 FROM tf_community.club_competitions WHERE club_id=p_club AND state='running') THEN RAISE EXCEPTION 'event_running' USING ERRCODE='55000'; END IF;
