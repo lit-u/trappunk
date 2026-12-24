@@ -50,7 +50,7 @@ A public player profile displays the linked club name and the club's published c
 
 
 
-Private gallery: Add photo, select image, optional caption, save; edit captions or delete own photos. Up to 12 images per eligible profile, resized; originals and image metadata are not retained by the gallery. Photos and captions are private unless full public-profile sharing is explicitly enabled. Revoke by turning the checkbox off and saving. Respect other people's privacy.
+Private gallery: Add photo, select image, optional caption, save; edit captions or delete own photos. Private and public profile galleries use a single horizontally scrollable row; tap a photo to enlarge it. Up to 12 images per eligible profile, resized; originals and image metadata are not retained by the gallery. Photos and captions are private unless full public-profile sharing is explicitly enabled. Revoke by turning the checkbox off and saving. Respect other people's privacy.
 
 Age 15–17: restricted QR profile with made-up nickname and self-declared age band; nickname and appearance editable; private gallery and optional limited public card. No personal city, country, gender or email collected in this profile. Public card shows nickname, built-in avatar and aggregate bests; the same opt-in QR series history, CHARTS, gallery and public club roster link as for adults. No personal location, device identifiers or exact times. Under 15 independent QR registration unavailable. Guardian-managed FAMILY is a separate development concept, not public service. Youth withdrawal disables access and sharing, cleans up memberships, invitations and conversations according to active policy; not a guarantee of instantaneous deletion of receipts/backups. Contact info@trapfan.com about data rights.
 
@@ -129,7 +129,7 @@ Viešame šaulio profilyje po Nick rodoma klubo nuoroda, viešas klubo miestas i
 
 
 
-Galerija: „Pridėti nuotrauką“, pasirinkti failą, jei reikia parašyti aprašymą ir išsaugoti. Galima redaguoti aprašymą ar ištrinti savo nuotrauką. Iki 12 privačių vaizdų; sumažinami, originalai ir metaduomenys galerijoje nesaugomi. Neįkelkite kitų žmonių atvaizdų be tinkamo pagrindo.
+Galerija: „Pridėti nuotrauką“, pasirinkti failą, jei reikia parašyti aprašymą ir išsaugoti. Privačiame ir viešame profilyje nuotraukos rodomos viena horizontaliai slenkama eile; paspaudus nuotrauka padidinama. Galima redaguoti aprašymą ar ištrinti savo nuotrauką. Iki 12 privačių vaizdų; sumažinami, originalai ir metaduomenys galerijoje nesaugomi. Neįkelkite kitų žmonių atvaizdų be tinkamo pagrindo.
 
 15–17 m. ribotas QR profilis su išgalvotu Nick ir deklaruota amžiaus grupe; galima keisti Nick/išvaizdą, naudoti privačią galeriją ir pasirinktinę viešą kortelę. Nerenkamas asmeninis miestas, šalis, el. paštas ar lytis. Vieša kortelė: Nick, integruotas avataras, suvestiniai rekordai ir įjungus bendrą viešinimą tokia pati QR istorija, CHARTS, galerija bei nuoroda viešų klubų narių sąraše kaip suaugusiesiems. Vieta, įrenginių numeriai ir tikslūs laikai lieka privatūs. Iki 15 metų savarankiška QR registracija neprieinama. FAMILY globėjų profiliai yra atskiras testuotas, bet viešai nepaleistas projektas. Atšaukus 15–17 m. profilio sutikimą profilis tampa nepasiekiamas, išjungiamas viešumas, pagal aktyvią politiką tvarkomos narystės, kvietimai, pokalbiai. Tai nėra visų įrašų ir atsarginių kopijų momentinio ištrynimo garantija. Dėl duomenų teisių: info@trapfan.com.
 
