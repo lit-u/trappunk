@@ -5,10 +5,12 @@
  const levels=["JUNIOR","JUNIOR PRO","JUNIOR MASTER"];
  const junior=p=>["2+","5+","10+","15+"].includes(p.age);
  const adult=p=>["18+","22+","60+"].includes(p.age);
- function initial(){return {group:"school",classCode:"7A",actor:"founder",seq:0,pending:null,selected:"",event:"fan",receipts:[],audit:[],players:[
- {id:"founder",alias:"Founder",age:"22+",group:"school",role:"FOUNDER",access:true},
+ function initial(){return {group:"sport",classCode:"7A",actor:"founder",seq:0,pending:null,selected:"",event:"fan",receipts:[],audit:[],players:[
+ {id:"founder",alias:"Oldboy",age:"60+",group:"sport",role:"MEMBER",primary:true,access:true},
+ {id:"sportfounder",alias:"Sporto klubo vadovas",age:"60+",group:"sport",role:"FOUNDER",primary:true,access:true},
+ {id:"founder",alias:"Oldboy",age:"60+",group:"school",role:"FOUNDER",access:true},
  {id:"teacher",alias:"Mokytojas",age:"22+",group:"school",role:"REFEREE",access:true},
- {id:"familyfounder",alias:"Tėtis",age:"22+",group:"family",role:"FOUNDER",access:true},
+ {id:"founder",alias:"Oldboy",age:"60+",group:"family",role:"FOUNDER",access:true},
  {id:"familyref",alias:"Mama",age:"22+",group:"family",role:"REFEREE",access:true},
  {id:"a",alias:"Robotas",age:"10+",group:"school",classCode:"7A",role:"MEMBER",status:"JUNIOR",authorized:true,access:true,evidence:[],invite:false},
  {id:"b",alias:"Vėjas",age:"10+",group:"school",classCode:"7A",role:"MEMBER",status:"JUNIOR PRO",authorized:true,access:true,evidence:["PRO"],invite:false},
@@ -28,6 +30,12 @@
  const founder=s=>officiates(s)&&operator(s).role==="FOUNDER";
  const allowed=p=>adult(p)?p.access:junior(p)&&p.authorized;
  const selfAccess=p=>allowed(p)&&p.access&&(!junior(p)||["10+","15+"].includes(p.age));
+ const memberships=(s,id=s.actor)=>s.players.filter(p=>p.id===id&&selfAccess(p));
+ const primary=(s,id=s.actor)=>memberships(s,id).find(p=>p.primary)||null;
+ const accounts=s=>Array.from(new Map(s.players.filter(selfAccess).map(p=>[p.id,p])).values());
+ const clubs={sport:"Sporto klubas",family:"Šeimos klubas",school:"Mokykla · SUPERCLUB"};
+ function switchClub(s,club){const m=memberships(s).find(p=>p.group===club);if(!m)throw Error("Nėra klubo prieigos");s.group=club;if(m.classCode)s.classCode=m.classCode;s.selected="";return s}
+ function switchActor(s,id){const m=memberships(s,id);if(!m.length)throw Error("Nėra prieigos");s.actor=id;s.pending=null;s.selected="";return switchClub(s,(m.find(p=>p.primary)||m[0]).group)}
  const targets=s=>s.players.filter(p=>inClass(s,p)&&allowed(p)&&(officiates(s)||p.id===s.actor&&selfAccess(p)));
  function assignable(s,p){return !!p&&targets(s).some(x=>x.id===p.id)}
  const events={fan:{name:"JUNIOR CUP",discipline:"FAN",program:5,series:2},pro:{name:"JUNIOR PRO CUP",discipline:"PRO",program:5,series:2},open:{name:"OPEN CUP",discipline:"MASTER",program:5,series:2},training:{name:"Treniruotė",series:0}};
@@ -40,8 +48,9 @@
  function invite(s,id,value){if(!founder(s))throw Error("Tik Founder");const p=get(s,id);if(!p||!p.authorized||p.status!=="JUNIOR MASTER"||!["10+","15+"].includes(p.age))throw Error("Reikia JUNIOR MASTER ir autorizacijos");p.invite=value===true;return s}
  function scan(s,discipline,score,program=5){if(!operator(s)||!selfAccess(operator(s)))throw Error("Nėra prieigos");if(!["FUNNY","FAN","PRO","MASTER"].includes(discipline)||!Number.isInteger(score)||score<0||score>25||!Number.isInteger(program)||program<1||program>15)throw Error("Netinkama serija");s.pending={id:"DEMO-"+(++s.seq),discipline,score,program};s.selected="";return s}
  function claim(s,id,event="training"){const p=get(s,id),r=s.pending;if(!r||!assignable(s,p)||!eventEligible(p,event))throw Error("Priskyrimas neleidžiamas");if(s.receipts.some(x=>x.id===r.id))throw Error("Serija jau priskirta");const e=events[event];if(!e)throw Error("Nežinomos varžybos");if(event!=="training"){if(!officiates(s))throw Error("Varžybų rezultatą priskiria teisėjas");if(e.discipline!==r.discipline||e.program!==r.program)throw Error("Netinkami varžybų nustatymai");if(s.receipts.filter(x=>x.group===s.group&&x.player===id&&x.event===event).length>=e.series)throw Error("Visos serijos jau įskaitytos")}
- s.receipts.push({...r,player:id,group:s.group,event,operator:s.actor});s.audit.push({id:r.id,player:id,operator:s.actor,group:s.group});s.pending=null;s.selected="";return s}
+ const receiptClub=event==="training"&&id===s.actor?(primary(s)?.group||s.group):s.group;
+ s.receipts.push({...r,player:id,group:receiptClub,event,operator:s.actor});s.audit.push({id:r.id,player:id,operator:s.actor,group:receiptClub});s.pending=null;s.selected="";return s}
  function board(s,event){const e=events[event];if(!e||!e.series)return [];const rows=s.players.filter(p=>inClass(s,p)&&eventEligible(p,event)).map(p=>{const scores=s.receipts.filter(r=>r.group===s.group&&r.player===p.id&&r.event===event).map(r=>r.score);return {id:p.id,alias:p.alias,scores,total:scores.length?scores.reduce((a,b)=>a+b,0):null,complete:scores.length===e.series}});rows.sort((a,b)=>Number(b.complete)-Number(a.complete)||(b.total??-1)-(a.total??-1)||a.alias.localeCompare(b.alias));let rank=0,prev=null;return rows.map((r,i)=>{if(r.complete){if(prev!==r.total)rank=i+1;prev=r.total}return {...r,rank:r.complete?rank:null}})}
- const api={initial,inClass,get,operator,officiates,founder,allowed,selfAccess,targets,eventEligible,authorizeDemo,setReferee,createJunior,setAccess,promote,invite,scan,claim,board,events,levels,junior,adult,copy};
+ const api={initial,inClass,get,memberships,primary,accounts,clubs,switchClub,switchActor,operator,officiates,founder,allowed,selfAccess,targets,eventEligible,authorizeDemo,setReferee,createJunior,setAccess,promote,invite,scan,claim,board,events,levels,junior,adult,copy};
  if(typeof module==="object"&&module.exports)module.exports=api;else root.SharedQRModel=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
