@@ -59,7 +59,7 @@ let historyCategory="all",historySort="latest",historyLimit=5;
 const tabs=["achievements","club","charts","events","profile"];
 function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true&&(!profile?.youthPilot||profile.youthClubsEnabled===true);}
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
-let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
+let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false,clubSavedNick="";
 Object.assign(lt,{qrAgeGroup:"Amžiaus grupė (nevieša)",qrChooseAge:"Pasirink",qrPrivacy:"Privatumo informacija",qrPrivate:"Profilis privatus, klubui nepriskiriamas.",qrConsent:"Esu pilnametis, perskaičiau privatumo informaciją ir sutinku su privataus profilio sukūrimu bei rezultato išsaugojimu.",qrCreate:"Sukurti profilį ir išsaugoti rezultatą",adult_required:"Šis pilotas skirtas tik pilnamečiams.",signup_capacity:"Registracijos pilotas pasiekė dalyvių limitą.",profile_changed:"Šioje naršyklėje pasikeitė profilis. Perkrauk puslapį.",qrFirstSaved:"Profilis sukurtas, rezultatas išsaugotas. Profilio skiltyje išsisaugok privačią atkūrimo nuorodą."});
 Object.assign(en,{qrAgeGroup:"Age group (private)",qrChooseAge:"Choose",qrPrivacy:"Privacy information",qrPrivate:"Your profile is private; no club membership is created.",qrConsent:"I am an adult, have read the privacy information and agree to create a private profile and save the result.",qrCreate:"Create profile and save result",adult_required:"This pilot is for adults only.",signup_capacity:"The registration pilot has reached its participant limit.",profile_changed:"The profile in this browser has changed. Reload the page.",qrFirstSaved:"Profile created and result saved. Save your private recovery link in the Profile tab."});
 Object.assign(lt,{publicCardTitle:"Vieša šaulio kortelė",publicCardHint:"Patvirtinti asmeniniai rekordai.",getprofile:"Mano profilis",profilehint:"Jau turi profilį? Šioje naršyklėje atverk savo privačią atkūrimo nuorodą iš telefono (Profilis → Papildomi veiksmai). Naujam profiliui nuskenuok nepanaudotą TFGUN RESULT QR.",register:"Dalyvio kortelė",none:"Šioje naršyklėje dar neprijungtas tavo profilis."});
@@ -596,7 +596,7 @@ function render(){
     $("record-message").textContent=t(newRecord?(demo?"recordEarned":"recordBest"):"recordPotential");
     $("record-celebration").classList.toggle("celebrate",newRecord);
     $("owner").hidden=!profile||!canClaim;
-    if(profile)$("owner").textContent=t("for")+": "+profile.name;
+    if(profile)$("owner").textContent=t("for")+": "+(clubSavedNick||profile.name);
     const signup=!profile&&!demo&&data.signupPilot===true&&data.signupAvailable===true;
     const closedSignup=!profile&&data.signupPilot===true&&!signup;
     $("claim").hidden=!canClaim||saved||!!(data.school&&!profile)||closedSignup;
@@ -609,8 +609,9 @@ function render(){
     $("qr-privacy-link").href="/privacy.html#"+lang;
     if(signup){const ages=$("qr-age-group"),opt=ages.querySelector('option[value="15+"]');if(data.youthSignup===true&&!opt)ages.add(new Option("15+","15+"),1);else if(data.youthSignup!==true&&opt)opt.remove();const label=$("consent").parentElement?.querySelector("[data-msg=consent]");if(label)label.textContent=t(data.youthSignup===true?"qrConsent15":"qrConsent");}
     $("save").textContent=t(demo?"saveDemo":signup?"qrCreate":"save");
-    $("saved").hidden=!saved; if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
+    $("saved").hidden=!saved; if(clubSavedNick)$("saved").textContent=(lang==="lt"?"✓ Išsaugota žaidėjui: ":"✓ Saved for player: ")+clubSavedNick; else if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
   }
+  globalThis.TrapClubQr?.syncClaim({profile,credential,proof,data,saved,demo,publicView,lang,canSubmit:()=>!saved&&!$("save").disabled&&readCredential()===credential,setBusy:b=>{$("save").disabled=b;},onSaved:(result,nick)=>{clubSavedNick=nick;newRecord=false;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus("done");render();}});
   renderProfile();
   globalThis.TrapProfileConnect?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapQrChartsProfile?.sync({profile,credential,publicView,demo,lang});
