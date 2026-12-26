@@ -59,7 +59,7 @@ let historyCategory="all",historySort="latest",historyLimit=5;
 const tabs=["achievements","club","charts","events","profile"];
 function canViewClub(){return canEditProfile()&&profile?.restrictedPilot===true&&(!profile?.youthPilot||profile.youthClubsEnabled===true);}
 let settingsProfile=null,settingsStatus="",stylesMoved=false,qrId=null;
-let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false;
+let lang=query.get("lang")==="en"?"en":"lt",proof=null,credential=null,data=null,profile=null,statusKey="loading",saved=false,newRecord=false,clubSavedNick="",clubSavedCompetition=null;
 Object.assign(lt,{qrAgeGroup:"Amžiaus grupė (nevieša)",qrChooseAge:"Pasirink",qrPrivacy:"Privatumo informacija",qrPrivate:"Profilis privatus, klubui nepriskiriamas.",qrConsent:"Esu pilnametis, perskaičiau privatumo informaciją ir sutinku su privataus profilio sukūrimu bei rezultato išsaugojimu.",qrCreate:"Sukurti profilį ir išsaugoti rezultatą",adult_required:"Šis pilotas skirtas tik pilnamečiams.",signup_capacity:"Registracijos pilotas pasiekė dalyvių limitą.",profile_changed:"Šioje naršyklėje pasikeitė profilis. Perkrauk puslapį.",qrFirstSaved:"Profilis sukurtas, rezultatas išsaugotas. Profilio skiltyje išsisaugok privačią atkūrimo nuorodą."});
 Object.assign(en,{qrAgeGroup:"Age group (private)",qrChooseAge:"Choose",qrPrivacy:"Privacy information",qrPrivate:"Your profile is private; no club membership is created.",qrConsent:"I am an adult, have read the privacy information and agree to create a private profile and save the result.",qrCreate:"Create profile and save result",adult_required:"This pilot is for adults only.",signup_capacity:"The registration pilot has reached its participant limit.",profile_changed:"The profile in this browser has changed. Reload the page.",qrFirstSaved:"Profile created and result saved. Save your private recovery link in the Profile tab."});
 Object.assign(lt,{publicCardTitle:"Vieša šaulio kortelė",publicCardHint:"Patvirtinti asmeniniai rekordai.",getprofile:"Mano profilis",profilehint:"Jau turi profilį? Šioje naršyklėje atverk savo privačią atkūrimo nuorodą iš telefono (Profilis → Papildomi veiksmai). Naujam profiliui nuskenuok nepanaudotą TFGUN RESULT QR.",register:"Dalyvio kortelė",none:"Šioje naršyklėje dar neprijungtas tavo profilis."});
@@ -596,7 +596,7 @@ function render(){
     $("record-message").textContent=t(newRecord?(demo?"recordEarned":"recordBest"):"recordPotential");
     $("record-celebration").classList.toggle("celebrate",newRecord);
     $("owner").hidden=!profile||!canClaim;
-    if(profile)$("owner").textContent=t("for")+": "+profile.name;
+    if(profile)$("owner").textContent=t("for")+": "+(clubSavedNick||profile.name);
     const signup=!profile&&!demo&&data.signupPilot===true&&data.signupAvailable===true;
     const closedSignup=!profile&&data.signupPilot===true&&!signup;
     $("claim").hidden=!canClaim||saved||!!(data.school&&!profile)||closedSignup;
@@ -608,9 +608,11 @@ function render(){
     $("qr-age-group").required=signup;
     $("qr-privacy-link").href="/privacy.html#"+lang;
     if(signup){const ages=$("qr-age-group"),opt=ages.querySelector('option[value="15+"]');if(data.youthSignup===true&&!opt)ages.add(new Option("15+","15+"),1);else if(data.youthSignup!==true&&opt)opt.remove();const label=$("consent").parentElement?.querySelector("[data-msg=consent]");if(label)label.textContent=t(data.youthSignup===true?"qrConsent15":"qrConsent");}
-    $("save").textContent=t(demo?"saveDemo":signup?"qrCreate":"save");
-    $("saved").hidden=!saved; if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
+    $("save").textContent=!demo&&profile?.restrictedPilot&&!data.school?(lang==="lt"?"Išsaugoti man":"Save for me"):t(demo?"saveDemo":signup?"qrCreate":"save");
+    $("club-next").hidden=!saved||!clubSavedCompetition;if(saved&&clubSavedCompetition){const n=clubSavedCompetition.next;$("club-next").textContent=n?"NEXT · "+n.nick+" · S"+n.round+" · ISSF "+n.program:clubSavedCompetition.state==="finished"?(lang==="lt"?"Varžybos baigtos.":"Competition finished."):(lang==="lt"?"Patikrink dalyvių teises.":"Check entrant permissions.");}
+    $("saved").hidden=!saved; if(clubSavedNick)$("saved").textContent=(lang==="lt"?"✓ Išsaugota žaidėjui: ":"✓ Saved for player: ")+clubSavedNick; else if(demo)$("saved").textContent=lang==="lt"?"✓ DEMO: atnaujintas pavyzdys.":"✓ DEMO: example updated.";
   }
+  globalThis.TrapClubQr?.syncClaim({profile,credential,proof,data,saved,demo,publicView,lang,onAvailable:(available,mode)=>{if(available&&!saved)$("save").textContent=mode==="event"?(lang==="lt"?"Išsaugoti man · treniruotė":"Save for me · practice"):(lang==="lt"?"Išsaugoti man":"Save for me");},canSubmit:()=>!saved&&!$("save").disabled&&readCredential()===credential,setBusy:b=>{$("save").disabled=b;if(!b)reloadNextProof();},onSaved:(result,nick)=>{clubSavedNick=nick;clubSavedCompetition=result.competition??null;newRecord=false;saved=true;clearClaimFragment();setStatus("done");render();}});
   renderProfile();
   globalThis.TrapProfileConnect?.sync({profile,credential,publicView,demo:profileDemo,lang});
   globalThis.TrapQrChartsProfile?.sync({profile,credential,publicView,demo,lang});
@@ -627,7 +629,9 @@ Object.assign(en,{storageBlocked:"This browser blocks sign-in storage. Open a re
 $("lang").onclick=()=>{lang=lang==="lt"?"en":"lt";render();};
 const demoData={result:{seriesLabel:"TFG001-24",h:2,c:2,program:3,score:21,first:18,second:3,miss:4,duration:97,outcomes:[1,1,2,1,3,1,1,1,1,2,1,3,1,1,1,1,1,3,2,1,1,1,1,3,1],start:1796200300,end:1796200397},verified:false};
 const demoProfile={name:"TEST ALPHA",id:"TF-000001 · DEMO",best:[{h:2,c:2,program:3,score:19,series:2},{h:1,c:2,program:1,score:14,series:1}],history:[{h:2,c:2,program:3,score:19,end:1796100000},{h:2,c:2,program:3,score:16,end:1796000000},{h:1,c:2,program:1,score:14,end:1795900000}]};
-globalThis.addEventListener?.("hashchange",()=>{if(!publicView&&!demo&&new URLSearchParams(location.hash.slice(1)).has("recover"))location.reload();});
+function reloadNextProof(){if(publicView||demo)return false;const p=new URLSearchParams(location.hash.slice(1)).get("p");if(p&&p!==proof){location.reload();return true}return false}
+function clearClaimFragment(){const p=new URLSearchParams(location.hash.slice(1)).get("p");if(!p||p===proof)history.replaceState(null,"",location.pathname+location.search)}
+globalThis.addEventListener?.("hashchange",()=>{if(publicView||demo)return;if(new URLSearchParams(location.hash.slice(1)).has("recover"))location.reload();else if(!$("save").disabled)reloadNextProof();});
 function trustedProfileOrigin(origin){return origin===location.origin||(["https://trapfan.com","https://www.trapfan.com"].includes(location.origin)&&["https://trapfan.com","https://www.trapfan.com"].includes(origin));}
 function readCredential(){try{const v=localStorage.getItem(KEY);return /^(?:s1_)?[a-f0-9]{64}$/.test(v||"")?v:null;}catch{return null;}}
 function createCredential(){
@@ -663,11 +667,12 @@ $("claim").onsubmit=async e=>{
     const target=await globalThis.TrapFamilyProfile?.choose();
     if(target){
       const r=await globalThis.TrapFamilyProfile.claimSelected(target,proof,data.result);
-      newRecord=false;saved=true;if(!demo)history.replaceState(null,"",location.pathname+location.search);
+      newRecord=false;saved=true;if(!demo)clearClaimFragment();
       setStatus(demo?"demo":r.created?"done":"duplicate");return;
     }
   }catch(e){if(e.message!=="family_choose")setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");return;}
   finally{$("save").disabled=false;render();}
+  if(reloadNextProof())return;
   if(demo){
     newRecord=isNewBest(data.result);
     profile.history.unshift({...data.result});
@@ -684,9 +689,9 @@ $("claim").onsubmit=async e=>{
     const newQrProfile=!profile&&data.signupPilot===true;
     if(!profile){body.nickname=$("nickname").value;body.consent=$("consent").checked;if(newQrProfile)body.ageGroup=$("qr-age-group").value;}
     const improves=isNewBest(data.result);
-    const r=await request(body);profile=r.profile;newRecord=r.created===true&&improves&&previousBest(data.result)===data.result.score;saved=true;history.replaceState(null,"",location.pathname+location.search);setStatus(newQrProfile?"qrFirstSaved":r.created?"done":"duplicate");
+    const r=await request(body);profile=r.profile;newRecord=r.created===true&&improves&&previousBest(data.result)===data.result.score;saved=true;clearClaimFragment();setStatus(newQrProfile?"qrFirstSaved":r.created?"done":"duplicate");
   }catch(e){setStatus(Object.hasOwn(lt,e.message)?e.message:"unavailable");}
-  finally{$("save").disabled=false;render();}
+  finally{$("save").disabled=false;render();reloadNextProof();}
 };
 (async()=>{
   // The fragment is not sent by HTTP GET. Send only the proof in a same-origin POST.

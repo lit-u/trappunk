@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/api/club-competition",
+      "destination": "/api/suns?module=club-competition"
+    },
+    {
+      "source": "/api/club-qr",
+      "destination": "/api/suns?module=club-qr"
+    },
+    {
       "source": "/api/club-gallery",
       "destination": "/api/suns?module=club-gallery"
     },
