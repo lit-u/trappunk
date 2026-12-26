@@ -33,8 +33,8 @@ REVOKE ALL ON tf_community.club_junior_permissions FROM PUBLIC;
 CREATE TABLE tf_community.club_junior_switch (id boolean PRIMARY KEY DEFAULT true CHECK(id),enabled boolean NOT NULL DEFAULT false);
 INSERT INTO tf_community.club_junior_switch(id,enabled) VALUES(true,false);
 REVOKE ALL ON tf_community.club_junior_switch FROM PUBLIC;
-CREATE FUNCTION tf_community.club_junior_enabled() RETURNS boolean LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $ SELECT coalesce((SELECT enabled FROM tf_community.club_junior_switch WHERE id),false) $;
-CREATE FUNCTION tf_community.club_youth_qr_allowed(p_id integer) RETURNS boolean LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $ SELECT tf_community.club_junior_enabled() AND tf_community.youth_club_member(p_id) $;
+CREATE FUNCTION tf_community.club_junior_enabled() RETURNS boolean LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$ SELECT coalesce((SELECT enabled FROM tf_community.club_junior_switch WHERE id),false) AND coalesce(current_setting('tf.club_junior_enabled',true),'0')='1' $$;
+CREATE FUNCTION tf_community.club_youth_qr_allowed(p_id integer) RETURNS boolean LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$ SELECT tf_community.club_junior_enabled() AND tf_community.youth_club_member(p_id) $$;
 REVOKE ALL ON FUNCTION tf_community.club_junior_enabled(),tf_community.club_youth_qr_allowed(integer) FROM PUBLIC;
 CREATE FUNCTION tf_community.club_junior_allowed(p_club uuid,p_child integer) RETURNS boolean
 LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
@@ -60,6 +60,27 @@ BEGIN
 END $$;
 REVOKE ALL ON FUNCTION tf_community.club_junior_reset() FROM PUBLIC;
 CREATE TRIGGER club_junior_reset AFTER UPDATE OF state,accepted_at OR DELETE ON tf_community.club_members FOR EACH ROW EXECUTE FUNCTION tf_community.club_junior_reset();
+-- Revocation or re-approval never restores an old grant.
+CREATE FUNCTION tf_community.club_junior_guardian_reset() RETURNS trigger
+LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
+BEGIN
+ IF OLD.active IS DISTINCT FROM NEW.active THEN
+  UPDATE tf_community.club_junior_permissions p SET allowed=false FROM tf_family.members j WHERE p.member_id=j.id AND j.guardian_id=OLD.participant_id;
+ END IF;
+ RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION tf_community.club_junior_guardian_reset() FROM PUBLIC;
+CREATE TRIGGER club_junior_guardian_reset AFTER UPDATE OF active ON tf_family.pilot_guardians FOR EACH ROW EXECUTE FUNCTION tf_community.club_junior_guardian_reset();
+CREATE FUNCTION tf_community.club_youth_qr_reset() RETURNS trigger
+LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
+BEGIN
+ IF TG_OP='DELETE' OR OLD.active IS DISTINCT FROM NEW.active OR OLD.withdrawn_at IS DISTINCT FROM NEW.withdrawn_at THEN
+  DELETE FROM tf_community.club_qr_permissions WHERE participant_id=OLD.participant_id;
+ END IF;
+ RETURN NULL;
+END $$;
+REVOKE ALL ON FUNCTION tf_community.club_youth_qr_reset() FROM PUBLIC;
+CREATE TRIGGER club_youth_qr_reset AFTER UPDATE OF active,withdrawn_at OR DELETE ON tf_community.youth_qr_profiles FOR EACH ROW EXECUTE FUNCTION tf_community.club_youth_qr_reset();
 CREATE OR REPLACE FUNCTION tf_community.club_qr_permissions_action(p_hash text,p_club uuid,p_action text,p_target integer,p_value boolean) RETURNS jsonb
 LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
 DECLARE who integer; founder integer; official boolean; adult_actor boolean; role_name text; roster jsonb; consent boolean;
@@ -70,6 +91,8 @@ BEGIN
  OR (p_action='referee' AND (p_target IS NULL OR p_value IS NULL))
  OR (p_action='authorize' AND (p_target IS NULL OR p_value IS NOT NULL)) THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
  PERFORM pg_advisory_xact_lock(827341,20261207);
+ PERFORM 1 FROM tf_community.club_junior_switch WHERE id FOR SHARE;
+ PERFORM 1 FROM tf_community.youth_club_switch WHERE id FOR SHARE;
  SELECT u.id INTO who FROM public.tf_participants u WHERE u.recovery_hash=p_hash FOR SHARE;
  IF NOT FOUND OR NOT (tf_community.club_qr_adult(who) OR tf_community.club_youth_qr_allowed(who)) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
  SELECT c.founder_id INTO founder FROM tf_community.clubs c JOIN tf_community.owner_club_pilot o ON o.club_id=c.id AND o.participant_id=c.founder_id AND o.active
@@ -79,6 +102,12 @@ BEGIN
  -- Lock enrollment rows while checking current permission, including in claim transaction.
  PERFORM 1 FROM tf_community.invited_profiles WHERE participant_id IN (who,p_target) FOR SHARE;
  PERFORM 1 FROM tf_community.owner_club_pilot WHERE participant_id IN (who,p_target) FOR SHARE;
+ PERFORM 1 FROM tf_community.youth_qr_profiles WHERE participant_id IN (who,p_target) FOR SHARE;
+ IF p_action='authorize' THEN
+  PERFORM 1 FROM tf_family.members j JOIN tf_family.pilot_guardians g ON g.participant_id=j.guardian_id JOIN tf_community.club_junior_permissions p ON p.member_id=j.id AND p.club_id=p_club JOIN tf_community.club_members m ON m.club_id=p_club AND m.participant_id=j.guardian_id JOIN public.tf_participants u ON u.id=j.guardian_id WHERE j.participant_id=p_target FOR SHARE OF j,g,p,m,u;
+  PERFORM 1 FROM tf_community.invited_profiles WHERE participant_id IN (SELECT guardian_id FROM tf_family.members WHERE participant_id=p_target) FOR SHARE;
+  PERFORM 1 FROM tf_community.owner_club_pilot WHERE participant_id IN (SELECT guardian_id FROM tf_family.members WHERE participant_id=p_target) FOR SHARE;
+ END IF;
  adult_actor:=tf_community.club_qr_adult(who);
  IF NOT adult_actor AND (NOT tf_community.club_youth_qr_allowed(who) OR p_action NOT IN ('load','consent')) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
  IF p_action='referee' OR (p_action='authorize' AND NOT tf_community.club_junior_allowed(p_club,p_target)) THEN
@@ -97,7 +126,7 @@ BEGIN
  role_name:=CASE WHEN adult_actor AND founder=who THEN 'FOUNDER' WHEN official THEN 'REFEREE' ELSE 'MEMBER' END;
  IF p_action='authorize' THEN
   IF NOT official OR (p_target<>who AND NOT tf_community.club_junior_allowed(p_club,p_target) AND NOT EXISTS(SELECT 1 FROM tf_community.club_qr_permissions WHERE club_id=p_club AND participant_id=p_target AND allow_assignment)) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
-  RETURN jsonb_build_object('operator',who,'recipient',p_target);
+  RETURN jsonb_build_object('operator',who,'recipient',p_target,'managed',tf_community.club_junior_allowed(p_club,p_target));
  END IF;
  SELECT coalesce((SELECT allow_assignment FROM tf_community.club_qr_permissions WHERE club_id=p_club AND participant_id=who),false) INTO consent;
  SELECT coalesce(jsonb_agg(jsonb_build_object('id',u.id,'nick',u.name,'ageGroup',u.age_group,'role',CASE WHEN u.id=founder THEN 'FOUNDER' WHEN coalesce(g.referee,false) THEN 'REFEREE' ELSE 'MEMBER' END,'allowAssignment',coalesce(g.allow_assignment,false),'self',u.id=who) ORDER BY u.name,u.id),'[]'::jsonb) INTO roster
@@ -189,7 +218,7 @@ BEGIN
   SELECT coalesce(jsonb_agg(to_jsonb(x) ORDER BY x.created_at DESC,x.id),'[]'::jsonb) INTO result FROM (
     SELECT id,name,event_date AS date,state,created_at FROM tf_community.club_competitions WHERE club_id=p_club ORDER BY created_at DESC,id LIMIT 50 OFFSET page*50
   ) x;
-  RETURN jsonb_build_object('events',result,'page',page,'members',auth->'members','active',(SELECT id FROM tf_community.club_competitions WHERE club_id=p_club AND state='running'));
+  RETURN jsonb_build_object('events',result,'page',page,'members',auth->'members','active',(SELECT id FROM tf_community.club_competitions WHERE club_id=p_club AND state='running'),'juniorEnabled',tf_community.club_junior_enabled());
  END IF;
  IF p_action<>'prepare' THEN
   SELECT * INTO e FROM tf_community.club_competitions WHERE id=p_event AND club_id=p_club FOR UPDATE;
@@ -258,4 +287,29 @@ BEGIN
  RETURN tf_community.club_competition_view(p_event);
 END $$;
 
+-- Private own/guardian result list. Ranking uses all completed slots, not the current visible roster.
+CREATE FUNCTION tf_community.club_competition_personal(p_hash text,p_club uuid,p_page integer) RETURNS jsonb
+LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
+DECLARE auth jsonb; who integer; result jsonb;
+BEGIN
+ IF p_page IS NULL OR p_page NOT BETWEEN 0 AND 1000 THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
+ auth:=tf_community.club_qr_permissions_action(p_hash,p_club,'load',NULL,NULL);
+ SELECT id INTO who FROM public.tf_participants WHERE recovery_hash=p_hash;
+ WITH targets AS (
+  SELECT who AS id,NULL::text AS alias
+  UNION ALL SELECT j.participant_id,j.alias FROM tf_family.members j WHERE j.guardian_id=who AND j.archived_at IS NULL AND tf_community.club_junior_allowed(p_club,j.participant_id)
+ ), events AS (
+  SELECT e.id,e.name,e.event_date,e.category,e.h,e.c,e.programs FROM tf_community.club_competitions e WHERE e.club_id=p_club AND e.state='finished' AND EXISTS(SELECT 1 FROM tf_community.club_competition_entries x JOIN targets t ON t.id=x.participant_id WHERE x.event_id=e.id)
+ ), totals AS (
+  SELECT e.id,s.participant_id,sum(a.score)::int AS total FROM events e JOIN tf_community.club_competition_slots s ON s.event_id=e.id JOIN public.tf_attempt_owners a USING(device,attempt) GROUP BY e.id,s.participant_id HAVING count(*)=(SELECT cardinality(programs) FROM events WHERE id=e.id)
+ ), ranked AS (
+  SELECT id,participant_id,total,rank() OVER(PARTITION BY id ORDER BY total DESC)::int AS place,count(*) OVER(PARTITION BY id)::int AS entrants FROM totals
+ ), own AS (
+  SELECT e.id,e.name,e.event_date AS date,e.category,e.h,e.c,cardinality(e.programs)*25 AS maximum,r.total,r.place,r.entrants,t.alias FROM ranked r JOIN events e ON e.id=r.id JOIN targets t ON t.id=r.participant_id ORDER BY e.event_date DESC,e.id,r.participant_id LIMIT 50 OFFSET p_page*50
+ )
+ SELECT coalesce(jsonb_agg(to_jsonb(own) ORDER BY date DESC,id),'[]'::jsonb) INTO result FROM own;
+ RETURN jsonb_build_object('results',result,'page',p_page);
+END $$;
+REVOKE ALL ON FUNCTION tf_community.club_competition_personal(text,uuid,integer) FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION tf_community.club_competition_personal(text,uuid,integer) TO tf_owner_pilot_app;
 COMMIT;
