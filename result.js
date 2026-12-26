@@ -221,7 +221,7 @@ function syncTabs(){
   $("profile-tabs").classList.toggle("has-club",canViewClub());
   $("profile-tabs").hidden=!enabled;$("profile-tabs").setAttribute("aria-label",t("tabLabel"));
   for(const name of tabs){
-    const allowed=name==="club"?canViewClub():name==="events"?(!profile?.youthPilot):name==="profile"?canEditProfile()||profileDemo:true;
+    const allowed=name==="club"?canViewClub():name==="events"?true:name==="profile"?canEditProfile()||profileDemo:true;
     const selected=activeTab===name&&allowed;
     $("tab-"+name).setAttribute("aria-selected",String(selected));$("tab-"+name).tabIndex=selected?0:-1;
     $("panel-"+name).hidden=!selected;
@@ -231,7 +231,7 @@ function syncTabs(){
   if(enabled){$("panel-achievements").setAttribute("role","tabpanel");$("panel-achievements").setAttribute("aria-labelledby","tab-achievements");}
   else{$("panel-achievements").setAttribute("role","region");$("panel-achievements").removeAttribute("aria-labelledby");$("panel-achievements").setAttribute("aria-label",t("tabAchievements"));}
 }
-function selectTab(name){if(!canEditProfile()&&!demo||publicView||!tabs.includes(name))return;if(name==="club"&&!canViewClub()||name==="events"&&profile?.youthPilot)return;activeTab=name;syncTabs();syncEvents();}
+function selectTab(name){if(!canEditProfile()&&!demo||publicView||!tabs.includes(name))return;if(name==="club"&&!canViewClub())return;activeTab=name;syncTabs();syncEvents();}
 for(const name of tabs){
   const button=$("tab-"+name);button.onclick=()=>selectTab(name);
   button.onkeydown=e=>{
