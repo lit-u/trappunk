@@ -30,9 +30,15 @@ CREATE TABLE tf_community.club_junior_permissions (
  PRIMARY KEY(club_id,member_id)
 );
 REVOKE ALL ON tf_community.club_junior_permissions FROM PUBLIC;
+CREATE TABLE tf_community.club_junior_switch (id boolean PRIMARY KEY DEFAULT true CHECK(id),enabled boolean NOT NULL DEFAULT false);
+INSERT INTO tf_community.club_junior_switch(id,enabled) VALUES(true,false);
+REVOKE ALL ON tf_community.club_junior_switch FROM PUBLIC;
+CREATE FUNCTION tf_community.club_junior_enabled() RETURNS boolean LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $ SELECT coalesce((SELECT enabled FROM tf_community.club_junior_switch WHERE id),false) $;
+CREATE FUNCTION tf_community.club_youth_qr_allowed(p_id integer) RETURNS boolean LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $ SELECT tf_community.club_junior_enabled() AND tf_community.youth_club_member(p_id) $;
+REVOKE ALL ON FUNCTION tf_community.club_junior_enabled(),tf_community.club_youth_qr_allowed(integer) FROM PUBLIC;
 CREATE FUNCTION tf_community.club_junior_allowed(p_club uuid,p_child integer) RETURNS boolean
 LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
- SELECT EXISTS(SELECT 1 FROM tf_family.members j JOIN tf_family.pilot_guardians g ON g.participant_id=j.guardian_id AND g.active
+ SELECT tf_community.club_junior_enabled() AND EXISTS(SELECT 1 FROM tf_family.members j JOIN tf_family.pilot_guardians g ON g.participant_id=j.guardian_id AND g.active
  JOIN tf_community.club_junior_permissions p ON p.member_id=j.id AND p.club_id=p_club AND p.allowed
  JOIN tf_community.club_members m ON m.club_id=p_club AND m.participant_id=j.guardian_id AND m.state='accepted'
  WHERE j.participant_id=p_child AND j.archived_at IS NULL AND tf_community.club_qr_adult(j.guardian_id));
@@ -65,7 +71,7 @@ BEGIN
  OR (p_action='authorize' AND (p_target IS NULL OR p_value IS NOT NULL)) THEN RAISE EXCEPTION 'invalid_request' USING ERRCODE='22023'; END IF;
  PERFORM pg_advisory_xact_lock(827341,20261207);
  SELECT u.id INTO who FROM public.tf_participants u WHERE u.recovery_hash=p_hash FOR SHARE;
- IF NOT FOUND OR NOT (tf_community.club_qr_adult(who) OR tf_community.youth_club_member(who)) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
+ IF NOT FOUND OR NOT (tf_community.club_qr_adult(who) OR tf_community.club_youth_qr_allowed(who)) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
  SELECT c.founder_id INTO founder FROM tf_community.clubs c JOIN tf_community.owner_club_pilot o ON o.club_id=c.id AND o.participant_id=c.founder_id AND o.active
  JOIN tf_community.club_members f ON f.club_id=c.id AND f.participant_id=c.founder_id AND f.state='accepted'
  JOIN tf_community.club_members m ON m.club_id=c.id AND m.participant_id=who AND m.state='accepted' WHERE c.id=p_club AND c.state='active' FOR SHARE OF c,o,f,m;
@@ -74,10 +80,10 @@ BEGIN
  PERFORM 1 FROM tf_community.invited_profiles WHERE participant_id IN (who,p_target) FOR SHARE;
  PERFORM 1 FROM tf_community.owner_club_pilot WHERE participant_id IN (who,p_target) FOR SHARE;
  adult_actor:=tf_community.club_qr_adult(who);
- IF NOT adult_actor AND (NOT tf_community.youth_club_member(who) OR p_action NOT IN ('load','consent')) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
+ IF NOT adult_actor AND (NOT tf_community.club_youth_qr_allowed(who) OR p_action NOT IN ('load','consent')) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
  IF p_action='referee' OR (p_action='authorize' AND NOT tf_community.club_junior_allowed(p_club,p_target)) THEN
   PERFORM 1 FROM tf_community.club_members m JOIN public.tf_participants u ON u.id=m.participant_id WHERE m.club_id=p_club AND m.participant_id=p_target AND m.state='accepted' FOR SHARE OF m,u;
-  IF NOT FOUND OR NOT (tf_community.club_qr_adult(p_target) OR (p_action='authorize' AND tf_community.youth_club_member(p_target))) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
+  IF NOT FOUND OR NOT (tf_community.club_qr_adult(p_target) OR (p_action='authorize' AND tf_community.club_youth_qr_allowed(p_target))) THEN RAISE EXCEPTION 'forbidden' USING ERRCODE='42501'; END IF;
  END IF;
  IF p_action='consent' THEN
   INSERT INTO tf_community.club_qr_permissions(club_id,participant_id,allow_assignment) VALUES(p_club,who,p_value)
@@ -97,10 +103,10 @@ BEGIN
  SELECT coalesce(jsonb_agg(jsonb_build_object('id',u.id,'nick',u.name,'ageGroup',u.age_group,'role',CASE WHEN u.id=founder THEN 'FOUNDER' WHEN coalesce(g.referee,false) THEN 'REFEREE' ELSE 'MEMBER' END,'allowAssignment',coalesce(g.allow_assignment,false),'self',u.id=who) ORDER BY u.name,u.id),'[]'::jsonb) INTO roster
  FROM tf_community.club_members m JOIN public.tf_participants u ON u.id=m.participant_id
  LEFT JOIN tf_community.club_qr_permissions g ON g.club_id=m.club_id AND g.participant_id=m.participant_id
- WHERE m.club_id=p_club AND m.state='accepted' AND (tf_community.club_qr_adult(u.id) OR tf_community.youth_club_member(u.id))
+ WHERE m.club_id=p_club AND m.state='accepted' AND (tf_community.club_qr_adult(u.id) OR tf_community.club_youth_qr_allowed(u.id))
  AND (u.id=who OR (adult_actor AND founder=who) OR (official AND g.allow_assignment));
  IF official THEN roster:=roster||tf_community.club_junior_roster(p_club); END IF;
- RETURN jsonb_build_object('role',role_name,'allowAssignment',consent,'members',roster,'juniorGuardian',adult_actor AND EXISTS(SELECT 1 FROM tf_family.pilot_guardians WHERE participant_id=who AND active));
+ RETURN jsonb_build_object('role',role_name,'allowAssignment',consent,'members',roster,'juniorGuardian',tf_community.club_junior_enabled() AND adult_actor AND EXISTS(SELECT 1 FROM tf_family.pilot_guardians WHERE participant_id=who AND active));
 END $$;
 
 -- Only an operator-reviewed guardian can create or grant a managed player. The child has no login.
@@ -138,7 +144,7 @@ LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,pg_temp AS $$
  JOIN public.tf_participants u ON u.id=m.participant_id
  JOIN tf_community.club_qr_permissions g ON g.club_id=m.club_id AND g.participant_id=m.participant_id AND g.allow_assignment
  WHERE m.club_id=p_club AND m.participant_id=p_id AND m.state='accepted'
- AND ((tf_community.club_qr_adult(p_id) AND (p_category='all' OR u.age_group=p_category)) OR (tf_community.youth_club_member(p_id) AND p_category='15+')))
+ AND ((tf_community.club_qr_adult(p_id) AND (p_category='all' OR u.age_group=p_category)) OR (tf_community.club_youth_qr_allowed(p_id) AND p_category='15+')))
  OR EXISTS(SELECT 1 FROM tf_family.members j WHERE j.participant_id=p_id AND j.age_group=p_category AND tf_community.club_junior_allowed(p_club,p_id));
 $$;
 REVOKE ALL ON FUNCTION tf_community.club_competition_eligible(uuid,integer,text) FROM PUBLIC;
