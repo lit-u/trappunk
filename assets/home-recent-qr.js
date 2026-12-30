@@ -7,6 +7,7 @@ const valid=r=>r&&typeof r.handle==="string"&&/^[a-z0-9][a-z0-9_-]{2,23}$/.test(
 const el=(tag,cls,value)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e};
 function row(r){const e=el("article","home-qr-row"),info=el("div","home-qr-info"),a=el("a","","@"+r.handle);
 a.href="/@"+encodeURIComponent(r.handle)+"?lang="+lang;info.append(a,el("span","",(r.h===1?(r.c===1?"MASTER":"PRO"):r.h===2?"FAN":"FUNNY")+" · H"+r.h+"C"+r.c+" · ISSF "+r.program));
+const seriesLabel=globalThis.TrapResultView?.seriesLabel(r);if(seriesLabel)info.append(el("small","home-qr-series-label",seriesLabel));
 const score=el("strong","home-qr-score",String(r.score));score.setAttribute("aria-label",r.score+" / 25");
 const strip=el("div","home-qr-strip");strip.setAttribute("role","img");strip.setAttribute("aria-label",r.outcomes.map(x=>x===1?"HIT1":x===2?"HIT2":"MISS").join(", "));
 for(const x of r.outcomes)strip.append(el("span",x===1?"hit1":x===2?"hit2":"miss"));e.append(info,score,strip);return e}

@@ -305,7 +305,7 @@ test("server settings override local preferences; owner submits exact change",as
   get("skin").value="funny";get("skin").onchange();get("avatar-select").value="punk";get("avatar-select").onchange();
   get("lang").onclick();assert.equal(get("handle").textContent,"trapfan.com/@benino");
   await get("profile-settings").onsubmit({preventDefault(){}});
-  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,isPublic:true,skin:"funny",avatar:"punk",shareGallery:true,card:{name:"Benino",city:"VILNIUS",ageGroup:"22+",gunSerial:"003",gender:null,country:null,countryPublic:false}});
+  assert.deepEqual(requests[1],{action:"updateProfile",recoveryToken:a,isPublic:true,skin:"funny",avatar:"punk",shareGallery:true,shareSeriesLabel:true,card:{name:"Benino",city:"VILNIUS",ageGroup:"22+",gunSerial:"003",gender:null,country:null,countryPublic:false}});
   assert.equal(get("public-link").href,"/@benino");assert.equal(get("public-link").hidden,false);assert.equal(get("member-card").hidden,false);assert.equal(get("handle-quota").textContent,"Nick changes remaining: 2 / 12 months");assert.equal(get("member-qr-name").textContent,"BENINO");assert.equal(get("member-qr-id").textContent,"ID 100000");assert.deepEqual(qrPayloads,["TF-100000"]);assert.equal(get("profile-nick").textContent,"BENINO");assert.equal(get("panel-profile").hidden,false);get("tab-achievements").onclick();assert.equal(get("panel-profile").hidden,true);assert.equal(get("panel-achievements").hidden,false);
   assert.equal(preferences.get("trapfan-profile-skin-v1:TF-100000"),"master");
 });
@@ -592,6 +592,10 @@ test("public sports projection is independently opt-in and strips private fields
  const get=async flags=>(await loadPublicProfile({publicProfile:async()=>({...raw,...flags})},"test-public")).profile;
  const no=await get({});assert.equal(no.history,undefined);assert.equal(no.charts,undefined);
  const history=await get({shareHistory:true});assert.deepEqual(history.history,[{h:1,c:2,program:3,score:25,outcomes:Array(25).fill(1)}]);assert.equal(history.charts,undefined);
+ const labeled=await loadPublicProfile({publicProfile:async()=>({...raw,shareHistory:true,shareSeriesLabel:true,history:[{...raw.history[0],series_label:"TFG001-2"},{...raw.history[0],series_label:"<bad>"},{...raw.history[0],series_label:null}]})},"test-public");
+ assert.equal(labeled.profile.history[0].seriesLabel,"TFG001-2");assert.equal(labeled.profile.history[1].seriesLabel,undefined);assert.equal(labeled.profile.history[2].seriesLabel,undefined);assert.equal(labeled.profile.history[0].device,undefined);assert.equal(labeled.profile.history[0].end,undefined);
+ assert.equal(normalizeSettings({handle:"test-public",skin:"play",avatar:"punk",isPublic:true,shareGallery:true,shareSeriesLabel:true}).shareSeriesLabel,true);
+ assert.equal(normalizeSettings({handle:"test-public",skin:"play",avatar:"punk",isPublic:false,shareGallery:true,shareSeriesLabel:true}).shareSeriesLabel,false);
  const charts=await get({shareCharts:true});assert.equal(charts.history,undefined);assert.deepEqual(charts.charts,[{h:1,c:2,latest:190,best:195,series:9}]);
  assert.equal(normalizeSettings({handle:"test-public",isPublic:false,skin:"play",avatar:"punk",shareHistory:true}).shareHistory,false);
  assert.throws(()=>normalizeSettings({handle:"test-public",isPublic:true,skin:"play",avatar:"punk",shareCharts:"true"}),{code:"invalid_settings"});

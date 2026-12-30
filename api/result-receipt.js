@@ -1,5 +1,5 @@
 "use strict";
-const {decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,loadPublicResults,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
+const {publicSeriesLabel,decode,view,inspect,claim,loadProfile,updateProfile,loadPublicProfile,loadPublicResults,ReceiptError,PILOT}=require("../lib/result-receipt.cjs");
 const {connectEnabled,isSession,accessHash,resolveHash}=require("../lib/profile-connect.cjs");
 const {withTransaction}=require("../lib/result-receipt-db.cjs");
 const {restrictedPilot,pilotEnabled,pilotAuthorized,pilotAuthorizedHash,hashToken}=require("../lib/participant-registration.cjs");
@@ -17,7 +17,7 @@ module.exports=async function handler(req,res){
   const publicEnabled=restricted&&process.env.TF_PUBLIC_PROFILES_ENABLED==="1";
   const youth=youthAccess(process.env),youthOpen=youthSignup(process.env),youthVisible=youthPublic(process.env);
   // Homepage discovery is restricted to adult profiles with renewed public
-  // profile consent. No timestamps, participant/device IDs or proofs leave DB.
+  // profile consent. Only consented display labels; no exact times, internal IDs or proofs.
   if(req.method==="GET"&&req.query?.recent==="1"){
     if(!enabled()||!publicEnabled||!process.env.TF_OWNER_PILOT_RECOVERY_HASH)return res.status(200).json({series:[]});
     let recentDb;
@@ -25,7 +25,8 @@ module.exports=async function handler(req,res){
       const {Client}=require("pg");
       recentDb=new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:5000,statement_timeout:5000,query_timeout:7000});
       await recentDb.connect();
-      const {rows}=await recentDb.query(`SELECT p.handle,a.h,a.c,a.program,a.score,a.outcomes
+      const labelReady=(await recentDb.query("SELECT count(*)=2 AS ready FROM information_schema.columns WHERE table_schema='public' AND ((table_name='tf_profile_preferences' AND column_name='share_series_label') OR (table_name='tf_attempt_owners' AND column_name='series_label'))")).rows[0]?.ready===true;
+      const {rows}=await recentDb.query(`SELECT p.handle,a.h,a.c,a.program,a.score,a.outcomes${labelReady?",CASE WHEN p.share_series_label THEN a.series_label ELSE NULL END AS series_label":""}
         FROM public.tf_attempt_owners a
         JOIN public.tf_profile_preferences p ON p.participant_id=a.participant_id
         JOIN public.tf_participants m ON m.id=p.participant_id
@@ -35,7 +36,7 @@ module.exports=async function handler(req,res){
           AND (m.recovery_hash=$1 OR ($2::boolean AND tf_community.qr_profile_allowed(m.recovery_hash)))
         ORDER BY a.ended_utc DESC,a.device,a.attempt LIMIT 25`,
         [process.env.TF_OWNER_PILOT_RECOVERY_HASH,qrAccess(process.env)]);
-      return res.status(200).json({series:rows.map(r=>({handle:r.handle,h:r.h,c:r.c,program:r.program,score:r.score,outcomes:r.outcomes}))});
+      return res.status(200).json({series:rows.map(r=>({handle:r.handle,h:r.h,c:r.c,program:r.program,score:r.score,outcomes:r.outcomes,...publicSeriesLabel(r.series_label)}))});
     }catch{return res.status(503).json({error:"unavailable"});}
     finally{if(recentDb)await recentDb.end().catch(()=>{});}
   }

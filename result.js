@@ -331,10 +331,10 @@ function countryOptions(){
 }
 $("card-country-search").oninput=()=>{countryOptions();};
 $("card-country-search").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();const select=$("card-country");const q=ProfileLocations.fold(e.currentTarget.value.trim());if(!q)return;const matches=Array.from(select.options).filter(o=>o.value&&(ProfileLocations.fold(o.textContent).startsWith(q)||ProfileLocations.fold(ProfileCountries.name(o.value,"en")).startsWith(q)||ProfileLocations.fold(o.value)===q));if(matches.length===1){select.value=matches[0].value;select.onchange();}select.focus();}};
-Object.assign(lt,{shareHistory:"Viešai rodyti QR serijų istoriją",shareCharts:"Viešai rodyti CHARTS statistiką",shareSportsHint:"Nuo 15 metų. Bet kas galės matyti pasirinktus sporto rezultatus, bet ne įrenginio numerius ar tikslų laiką.",settingsHint:"Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys ir nuotraukos neviešinami.",publicCardHint:"Patvirtinti asmeniniai rezultatai."});
-Object.assign(en,{shareHistory:"Show QR series history publicly",shareCharts:"Show CHARTS statistics publicly",shareSportsHint:"Age 15+. Anyone can view selected sports results, but not device identifiers or exact times.",settingsHint:"Choose your avatar and style and save. Personal details and photos stay private.",publicCardHint:"Verified personal results."});
-Object.assign(lt,{publicToggle:"Viešai rodyti mano profilį, QR serijas, CHARTS, ženklelius ir nuotraukas.",publicPilotToggle:"Viešai rodyti mano profilį, QR serijas, CHARTS, ženklelius ir nuotraukas.",publicOptInNote:"Bet kas galės matyti tavo Nick, avatarą, rekordus, QR serijas, CHARTS, ženklelius ir visas dabartines bei būsimas galerijos nuotraukas su aprašymais. Tavo @nick nuoroda bus rodoma viešų klubų, kuriems priklausai, narių sąrašuose. Nenaudok tikro vardo, kontaktų, mokyklos ar adreso. Viešinimą gali išjungti; kitų padarytų kopijų neatšauksi.",publicRenew:"Ankstesnis viešinimas galioja iki išsaugojimo. Pažymėk varnelę, jei nori viešinti ir serijas, CHARTS bei visas galerijos nuotraukas.",settingsHint:"Amžius, lytis, įrenginio numeriai ir tikslūs serijų laikai lieka privatūs.",publicGalleryTitle:"FOTO AKIMIRKOS"});
-Object.assign(en,{publicToggle:"Show my profile, QR series, CHARTS, badges and photos publicly.",publicPilotToggle:"Show my profile, QR series, CHARTS, badges and photos publicly.",publicOptInNote:"Anyone can see your nickname, avatar, bests, QR series, CHARTS, badges and all current and future gallery photos with captions. Your @nick link will also appear in the public member lists of clubs you belong to. Do not share real names, contacts, school or address. Turn sharing off anytime; other people's copies cannot be recalled.",publicRenew:"Your previous public settings remain until you save. Tick the box to include series, CHARTS and all gallery photos.",settingsHint:"Age, gender, device IDs and exact series times stay private.",publicGalleryTitle:"PHOTO MOMENTS"});
+Object.assign(lt,{shareHistory:"Viešai rodyti QR serijų istoriją",shareCharts:"Viešai rodyti CHARTS statistiką",shareSportsHint:"Nuo 15 metų. Bet kas galės matyti pasirinktus sporto rezultatus, įskaitant pasirašytą TFGUN serijos etiketę, bet ne vidinius identifikatorius ar tikslų laiką.",settingsHint:"Pasirink avatarą bei stilių ir išsaugok. Asmeniniai duomenys ir nuotraukos neviešinami.",publicCardHint:"Patvirtinti asmeniniai rezultatai."});
+Object.assign(en,{shareHistory:"Show QR series history publicly",shareCharts:"Show CHARTS statistics publicly",shareSportsHint:"Age 15+. Anyone can view selected sports results, including signed TFGUN series labels, but not internal identifiers or exact times.",settingsHint:"Choose your avatar and style and save. Personal details and photos stay private.",publicCardHint:"Verified personal results."});
+Object.assign(lt,{publicToggle:"Viešai rodyti mano profilį, QR serijas, CHARTS, ženklelius ir nuotraukas.",publicPilotToggle:"Viešai rodyti mano profilį, QR serijas, CHARTS, ženklelius ir nuotraukas.",publicOptInNote:"Bet kas galės matyti tavo Nick, avatarą, rekordus, QR serijas (įskaitant TFGUN ir serijos numerį, pvz., TFG001-24), CHARTS, ženklelius ir visas dabartines bei būsimas galerijos nuotraukas su aprašymais. Tavo @nick nuoroda bus rodoma viešų klubų, kuriems priklausai, narių sąrašuose. Nenaudok tikro vardo, kontaktų, mokyklos ar adreso. Viešinimą gali išjungti; kitų padarytų kopijų neatšauksi.",publicRenew:"Ankstesnis viešinimas galioja iki išsaugojimo. Pažymėk varnelę iš naujo, jei sutinki viešinti ir TFGUN serijų numerius, QR istoriją, CHARTS bei galeriją.",settingsHint:"Amžius, lytis, vidiniai įrenginio identifikatoriai ir tikslūs serijų laikai lieka privatūs. Pasirašyta TFGUN serijos etiketė rodoma tik patvirtinus viešinimą.",publicGalleryTitle:"FOTO AKIMIRKOS"});
+Object.assign(en,{publicToggle:"Show my profile, QR series, CHARTS, badges and photos publicly.",publicPilotToggle:"Show my profile, QR series, CHARTS, badges and photos publicly.",publicOptInNote:"Anyone can see your nickname, avatar, bests, QR series (including the signed TFGUN and series number, e.g. TFG001-24), CHARTS, badges and all current and future gallery photos with captions. Your @nick link will also appear in the public member lists of clubs you belong to. Do not share real names, contacts, school or address. Turn sharing off anytime; other people's copies cannot be recalled.",publicRenew:"Your previous public settings remain until you save. Tick the box again to include TFGUN series numbers, QR history, CHARTS and gallery photos.",settingsHint:"Age, gender, internal device IDs and exact series times stay private. Signed TFGUN series labels are shared only after renewed consent.",publicGalleryTitle:"PHOTO MOMENTS"});
 function syncCountryConsent(){
   const allowed=$("public-toggle").checked&&!!$("card-country").value&&(!profile?.restrictedPilot||profile.publicProfileEnabled===true);
   $("country-public").disabled=!allowed;
@@ -347,7 +347,7 @@ function syncSettings(){
   if(s&&profile!==settingsProfile){
     settingsProfile=profile;
     applySkin(s.skin);applyAvatar(s.avatar);
-    if(!publicView){$("public-toggle").checked=s.isPublic===true&&s.shareGallery===true;
+    if(!publicView){$("public-toggle").checked=s.isPublic===true&&s.shareGallery===true&&s.shareSeriesLabel===true;
       if(profile.card){$("card-name").value=profile.name;$("card-city").value=profile.card.city||"";$("card-age-group").value=profile.card.ageGroup||"";$("card-serial").value=profile.card.gunSerial||"";$("card-gender").value=profile.card.gender||"";setLocation(profile.card.city||"",profile.card.country||"");$("country-public").checked=profile.card.countryPublic===true;}
     }
   }
@@ -358,7 +358,7 @@ function syncSettings(){
   $("card-fields").hidden=!owner||!profile.card;
   $("card-name").disabled=!owner||!profile.card||profile.handleChangesRemaining===0;
   if(owner&&!stylesMoved){$("style-options").append($("skin-picker"),$("avatar-picker"));stylesMoved=true;}
-  syncCountryConsent();$("public-renew-note").hidden=!owner||s?.isPublic!==true||s?.shareGallery===true;
+  syncCountryConsent();$("public-renew-note").hidden=!owner||s?.isPublic!==true||(s?.shareGallery===true&&s?.shareSeriesLabel===true);
   updateAddressPreview();
   const quota=profile?.handleChangesRemaining;$("handle-quota").hidden=!owner||!Number.isInteger(quota);$("handle-quota").textContent=Number.isInteger(quota)?t("handleQuota")+quota+t("handleQuotaPeriod"):"";
   $("public-link").hidden=!s?.isPublic||!s?.handle||publicView||demo;
@@ -454,7 +454,7 @@ function seriesDate(r){
 function seriesRow(r,verified){
  const el=node("div",null,"series-row"),meta=node("div",null,"series-meta");
  const cat=categoryNode(r);meta.append(cat,node("small",preset(r)));
- const label=verified&&!publicView?TrapResultView.seriesLabel(r):"";
+ const label=verified?TrapResultView.seriesLabel(r):"";
  if(label)meta.append(node("small",label,"series-label"));
  // Existing single-series threshold; never award stars for unsigned imports.
  if(verified&&r.score>=16){const star=node("span","★","series-star");star.setAttribute("aria-label","1");meta.append(star);}
@@ -652,7 +652,7 @@ $("profile-settings").onsubmit=async e=>{
   try{
     const body={action:"updateProfile",recoveryToken:credential,
       isPublic:$("public-toggle").checked,skin:activeSkin,avatar:activeAvatar};
-    body.shareGallery=body.isPublic;
+    body.shareGallery=body.isPublic;body.shareSeriesLabel=body.isPublic;
     if(profile.card){body.card=profile.youthPilot?{name:$("card-name").value,city:"",ageGroup:"15+",gunSerial:null,gender:null,country:null,countryPublic:false}:{name:$("card-name").value,city:$("card-city").value,ageGroup:$("card-age-group").value||null,gunSerial:$("card-serial").value.trim()||null,gender:$("card-gender").value||null,country:$("card-country").value||null,countryPublic:$("country-public").checked};}
     const r=await request(body);
     profile=r.profile;settingsStatus="settingsSaved";
