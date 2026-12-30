@@ -25,7 +25,7 @@ test("proof binds key, MAC, number and nonce",()=>{
 });
 test("Production and unauthorized requests never connect",async()=>{
  const token="1".repeat(64),other="2".repeat(64),hash=t=>crypto.createHash("sha256").update(t).digest("hex");
- const env={VERCEL_ENV:"preview",TF_AUTO_INSTALL_ENABLED:"1",TF_AUTO_INSTALL_DB_URL:"isolated",DATABASE_URL:"different",TF_AUTO_INSTALL_MANIFEST_SHA:manifest,TF_AUTO_INSTALL_TOKEN_HASH:hash(token),TF_AUTO_VIEW_TOKEN_HASH:hash(other)};
+ const env={VERCEL_ENV:"preview",TF_AUTO_INSTALL_ENABLED:"1",TF_AUTO_INSTALL_LEDGER_READY:"1",TF_AUTO_INSTALL_DB_URL:"isolated",DATABASE_URL:"different",TF_AUTO_INSTALL_MANIFEST_SHA:manifest,TF_AUTO_INSTALL_TOKEN_HASH:hash(token),TF_AUTO_VIEW_TOKEN_HASH:hash(other)};
  let called=false;
  const run=async(e,body,auth)=>{
   const res={setHeader(){},status(s){this.s=s;return this;},json(){return this.s;}};
