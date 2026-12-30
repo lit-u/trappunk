@@ -7,7 +7,7 @@ function handler(env=process.env,makeClient=()=>{const {Client}=require("pg");re
   res.setHeader("X-Content-Type-Options","nosniff");
   res.setHeader("Referrer-Policy","no-referrer");
   // Deliberately isolated: no fallback to main DATABASE_URL or Production.
-  if(env.VERCEL_ENV!=="preview"||env.TF_AUTO_INSTALL_ENABLED!=="1"||!env.TF_AUTO_INSTALL_DB_URL||env.TF_AUTO_INSTALL_DB_URL===env.DATABASE_URL||!I.hex(env.TF_AUTO_INSTALL_MANIFEST_SHA,64)||!I.hex(env.TF_AUTO_INSTALL_TOKEN_HASH,64)||!I.hex(env.TF_AUTO_VIEW_TOKEN_HASH,64)||env.TF_AUTO_INSTALL_TOKEN_HASH===env.TF_AUTO_VIEW_TOKEN_HASH)return res.status(503).json({error:"install_closed"});
+  if(env.VERCEL_ENV!=="preview"||env.TF_AUTO_INSTALL_ENABLED!=="1"||env.TF_AUTO_INSTALL_LEDGER_READY!=="1"||!env.TF_AUTO_INSTALL_DB_URL||env.TF_AUTO_INSTALL_DB_URL===env.DATABASE_URL||!I.hex(env.TF_AUTO_INSTALL_MANIFEST_SHA,64)||!I.hex(env.TF_AUTO_INSTALL_TOKEN_HASH,64)||!I.hex(env.TF_AUTO_VIEW_TOKEN_HASH,64)||env.TF_AUTO_INSTALL_TOKEN_HASH===env.TF_AUTO_VIEW_TOKEN_HASH)return res.status(503).json({error:"install_closed"});
   if(req.method!=="POST")return res.status(405).json({error:"method"});
   if(req.headers.origin&&req.headers.origin!==env.TF_AUTO_INSTALL_ORIGIN)return res.status(403).json({error:"origin"});
   if(!/^application\/json(?:\s*;|$)/i.test(String(req.headers["content-type"]||"")))return res.status(415).json({error:"json"});
