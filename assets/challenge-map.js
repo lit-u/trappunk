@@ -20,7 +20,7 @@
     const svg = $("public-world-map");
     if (svg) {
       // Owner-provided city connections only; no quantities, recipient names or addresses.
-      const cities=[{id:"palanga",name:"Palanga",lat:55.92,lon:21.07},{id:"vilnius",name:"Vilnius",lat:54.69,lon:25.28},{id:"swords",name:"Swords",lat:53.46,lon:-6.22}];
+      const cities=[{id:"palanga",name:"Palanga",lat:55.92,lon:21.07},{id:"vilnius",name:"Vilnius",lat:54.69,lon:25.28},{id:"swords",name:"Swords (Dublin)",lat:53.46,lon:-6.22}];
       const links=[["palanga","vilnius"],["palanga","swords"]];
       const lt=window.tfLang==="lt";
       const make=(tag,attrs={},label)=>{const n=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(label!==undefined)n.textContent=label;return n;};
@@ -39,7 +39,7 @@
       function selectCity(c){mode=c.id==="swords"?"world":"local";focus=c;scale=2.5;draw(mode==="local");}
       function draw(local=false){
         svg.replaceChildren();
-        svg.setAttribute("aria-label",lt?"Dovanų grandinė: Palanga, Vilnius, Swords (Airija)":"Gift Chain: Palanga, Vilnius, Swords (Ireland)");
+        svg.setAttribute("aria-label",lt?"Dovanų grandinė: Palanga, Vilnius, Swords (Dublin), Airija":"Gift Chain: Palanga, Vilnius, Swords (Dublin), Ireland");
         svg.setAttribute("viewBox",local?"0 0 1000 420":"0 0 1000 500");
         svg.append(make("rect",{x:0,y:0,width:1000,height:500,fill:"#081c28"}));
         if(!local)svg.append(make("path",{d:LAND,fill:"#1b4245",stroke:"#427073","stroke-width":"1.2","stroke-linejoin":"round"}));
